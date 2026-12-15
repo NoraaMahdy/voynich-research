@@ -1,5 +1,3 @@
-أرشيف ليلة ١٤ ديسمبر
-
 import json,re,collections
 LETTERS=[c for c in 'abcdefghijklmnopqrstuvwxyz' if c not in 'jkwxy']
 L=set('abcdefghijklmnopqrstuvwxyz'); C=['cth','cph','cfh','ckh','ch','sh']

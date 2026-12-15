@@ -1,0 +1,135 @@
+{
+ "regen_matches_file": false,
+ "regen_tokens": 38338,
+ "truth_forms_observed": 5994,
+ "forms_with_conflict": 118,
+ "units_observed": 369,
+ "forms_per_unit_mean": 16.24,
+ "forms_per_unit_max": 36,
+ "attested_types": 5994,
+ "candidate_units": 341,
+ "A_acc_top100": [
+  2.0,
+  100
+ ],
+ "A_acc_top500": [
+  0.59,
+  341
+ ],
+ "A_acc_topall": [
+  0.59,
+  341
+ ],
+ "chance": 0.293,
+ "B_iters": 2000,
+ "B_acc_types800": [
+  0.62,
+  800
+ ],
+ "B_acc_top100": [
+  3.0,
+  100
+ ],
+ "C_iter0": {
+  "top100": [
+   5.0,
+   100
+  ],
+  "top500": [
+   1.0,
+   500
+  ],
+  "all": [
+   0.25,
+   5969
+  ],
+  "map_size": 5969
+ },
+ "C_iter1": {
+  "top100": [
+   5.0,
+   100
+  ],
+  "top500": [
+   1.0,
+   500
+  ],
+  "all": [
+   0.25,
+   5994
+  ],
+  "map_size": 5994
+ },
+ "C_iter2": {
+  "top100": [
+   5.0,
+   100
+  ],
+  "top500": [
+   1.0,
+   500
+  ],
+  "all": [
+   0.25,
+   5994
+  ],
+  "map_size": 5994
+ },
+ "C_iter3": {
+  "top100": [
+   5.0,
+   100
+  ],
+  "top500": [
+   1.0,
+   500
+  ],
+  "all": [
+   0.25,
+   5994
+  ],
+  "map_size": 5994
+ },
+ "C_iter4": {
+  "top100": [
+   5.0,
+   100
+  ],
+  "top500": [
+   1.0,
+   500
+  ],
+  "all": [
+   0.25,
+   5994
+  ],
+  "map_size": 5994
+ },
+ "C_iter5": {
+  "top100": [
+   5.0,
+   100
+  ],
+  "top500": [
+   1.0,
+   500
+  ],
+  "all": [
+   0.25,
+   5994
+  ],
+  "map_size": 5994
+ },
+ "C_acc_top100": [
+  5.0,
+  100
+ ],
+ "C_acc_top500": [
+  1.0,
+  500
+ ],
+ "C_acc_all": [
+  0.25,
+  5994
+ ]
+}

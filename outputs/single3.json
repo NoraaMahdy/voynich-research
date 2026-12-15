@@ -1,0 +1,7 @@
+{
+ "forms": 129,
+ "single_tokens": 18066,
+ "iters": 4000,
+ "acc_context_hillclimb": 7.75,
+ "chance": 4.35
+}

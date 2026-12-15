@@ -1,0 +1,66 @@
+{
+ "ZL3b": {
+  "obs": 4.15,
+  "null_mean": 2.15,
+  "null_sd": 0.441,
+  "z": 4.53,
+  "p": 0.0,
+  "blocks": 92
+ },
+ "gen_s61": {
+  "obs": 1.31,
+  "null_mean": 1.87,
+  "null_sd": 0.374,
+  "z": -1.51,
+  "p": 0.935,
+  "blocks": 86
+ },
+ "gen_s61_full": {
+  "obs": 1.16,
+  "null_mean": 1.5,
+  "null_sd": 0.298,
+  "z": -1.13,
+  "p": 0.835,
+  "blocks": 103
+ },
+ "Manzoni": {
+  "obs": 3.0,
+  "null_mean": 0.68,
+  "null_sd": 0.223,
+  "z": 10.37,
+  "p": 0.0,
+  "blocks": 134
+ },
+ "Dante": {
+  "obs": 1.56,
+  "null_mean": 0.55,
+  "null_sd": 0.182,
+  "z": 5.53,
+  "p": 0.0,
+  "blocks": 134
+ },
+ "Inferno": {
+  "obs": 1.73,
+  "null_mean": 0.7,
+  "null_sd": 0.223,
+  "z": 4.65,
+  "p": 0.0,
+  "blocks": 134
+ },
+ "Purgatorio": {
+  "obs": 1.08,
+  "null_mean": 0.76,
+  "null_sd": 0.241,
+  "z": 1.32,
+  "p": 0.095,
+  "blocks": 134
+ },
+ "Paradiso": {
+  "obs": 0.97,
+  "null_mean": 0.68,
+  "null_sd": 0.227,
+  "z": 1.29,
+  "p": 0.11,
+  "blocks": 134
+ }
+}

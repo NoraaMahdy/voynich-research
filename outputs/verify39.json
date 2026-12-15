@@ -1,0 +1,37 @@
+{
+ "ZL3b": {
+  "words": 837,
+  "mean_disp": 1.35,
+  "median_disp": 1.16,
+  "heavy_pct": 2.6,
+  "blocks": 92
+ },
+ "gen_s61": {
+  "words": 987,
+  "mean_disp": 1.26,
+  "median_disp": 1.19,
+  "heavy_pct": 1.0,
+  "blocks": 86
+ },
+ "gen_s61_full": {
+  "words": 1211,
+  "mean_disp": 1.23,
+  "median_disp": 1.15,
+  "heavy_pct": 0.8,
+  "blocks": 103
+ },
+ "Manzoni": {
+  "words": 825,
+  "mean_disp": 1.25,
+  "median_disp": 1.13,
+  "heavy_pct": 1.3,
+  "blocks": 134
+ },
+ "Dante": {
+  "words": 773,
+  "mean_disp": 1.06,
+  "median_disp": 0.96,
+  "heavy_pct": 0.0,
+  "blocks": 134
+ }
+}

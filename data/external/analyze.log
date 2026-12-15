@@ -1,0 +1,65 @@
+BPS-1 SCHEMA HASH: 33d94ca82f86e64a6ebb69ee62f9f04e2ec6d50af062f4d231b76318b8dd4076
+coded_pages 213
+feature single_plant pages1 114
+feature multi_plant pages1 31
+feature roots pages1 139
+feature flowers pages1 131
+feature humans pages1 32
+feature tubes pages1 34
+feature stars_circles pages1 45
+unique_vectors 13 vector_counts [96, 30, 17, 16, 15, 13, 12, 6, 3, 2, 1, 1, 1]
+IT file IT2a-n.txt sha256 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5 words_coded_pages 30015 pages_with_text 212
+IT roots_top10 [('daiin', 735), ('ol', 466), ('chedy', 373), ('shedy', 367), ('aiin', 351), ('chol', 348), ('or', 315), ('dar', 276), ('chey', 274), ('ar', 256)]
+ZL file ZL3b-n.txt sha256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc words_coded_pages 30064 pages_with_text 213
+ZL roots_top10 [('daiin', 726), ('ol', 488), ('aiin', 382), ('shedy', 373), ('chedy', 367), ('chol', 346), ('or', 343), ('ar', 301), ('s', 286), ('chey', 280)]
+N 140
+RESULT IT daiin single_plant actual 43.7215 L1 42.3201 L2 8.9548 L3 16.5608 p 0.00010 q 0.00061 occ 383 pages1 114 pass True
+RESULT IT chol single_plant actual 23.4018 L1 22.5780 L2 11.2126 L3 6.7278 p 0.00010 q 0.00061 occ 205 pages1 114 pass True
+RESULT IT daiin roots actual 40.6066 L1 39.8716 L2 9.1158 L3 13.6505 p 0.00010 q 0.00061 occ 490 pages1 139 pass True
+RESULT IT chol roots actual 19.5575 L1 18.9451 L2 11.4546 L3 6.2402 p 0.00010 q 0.00061 occ 236 pages1 139 pass True
+RESULT IT daiin flowers actual 40.5476 L1 39.7722 L2 9.2916 L3 14.5576 p 0.00010 q 0.00061 occ 465 pages1 131 pass True
+RESULT IT chol flowers actual 19.9686 L1 19.3271 L2 11.5781 L3 6.4161 p 0.00010 q 0.00061 occ 229 pages1 131 pass True
+RESULT IT chedy humans actual 24.4887 L1 23.4987 L2 12.7943 L3 8.2819 p 0.00010 q 0.00061 occ 188 pages1 32 pass True
+RESULT IT shedy humans actual 29.1781 L1 27.7929 L2 12.2733 L3 6.4016 p 0.00010 q 0.00061 occ 224 pages1 32 pass True
+RESULT IT ol tubes actual 31.5739 L1 29.9775 L2 12.4260 L3 9.3936 p 0.00010 q 0.00061 occ 262 pages1 34 pass True
+RESULT IT ar stars_circles actual 15.2609 L1 14.7894 L2 10.5176 L3 5.3157 p 0.00010 q 0.00061 occ 148 pages1 45 pass True
+RESULT ZL daiin single_plant actual 42.9190 L1 41.5732 L2 9.9404 L3 16.6876 p 0.00010 q 0.00061 occ 367 pages1 114 pass True
+RESULT ZL chol single_plant actual 23.1552 L1 22.2877 L2 12.1363 L3 6.8796 p 0.00010 q 0.00061 occ 198 pages1 114 pass True
+RESULT ZL s single_plant actual 15.7876 L1 14.8633 L2 12.9550 L3 7.0190 p 0.00010 q 0.00061 occ 135 pages1 114 pass True
+RESULT ZL daiin roots actual 40.4297 L1 39.6757 L2 10.1685 L3 13.5957 p 0.00010 q 0.00061 occ 478 pages1 139 pass True
+RESULT ZL chol roots actual 19.1153 L1 18.4885 L2 12.5368 L3 6.5786 p 0.00010 q 0.00061 occ 226 pages1 139 pass True
+pass_count 34
+LOVO IT daiin single_plant survives 13 of 13
+LOVO IT chol single_plant survives 13 of 13
+LOVO IT daiin roots survives 13 of 13
+LOVO IT chol roots survives 13 of 13
+LOVO IT or roots survives 13 of 13
+LOVO IT daiin flowers survives 13 of 13
+LOVO IT chol flowers survives 13 of 13
+LOVO IT or flowers survives 13 of 13
+LOVO IT ol humans survives 12 of 13
+LOVO IT chedy humans survives 13 of 13
+LOVO IT shedy humans survives 13 of 13
+LOVO IT ol tubes survives 13 of 13
+LOVO IT chedy tubes survives 12 of 13
+LOVO IT shedy tubes survives 13 of 13
+LOVO IT aiin stars_circles survives 13 of 13
+LOVO IT ar stars_circles survives 13 of 13
+LOVO ZL daiin single_plant survives 13 of 13
+LOVO ZL chol single_plant survives 13 of 13
+LOVO ZL s single_plant survives 13 of 13
+LOVO ZL daiin multi_plant survives 13 of 13
+LOVO ZL daiin roots survives 13 of 13
+LOVO ZL chol roots survives 13 of 13
+LOVO ZL s roots survives 13 of 13
+LOVO ZL daiin flowers survives 13 of 13
+LOVO ZL chol flowers survives 13 of 13
+LOVO ZL s flowers survives 13 of 13
+LOVO ZL ol humans survives 12 of 13
+LOVO ZL shedy humans survives 13 of 13
+LOVO ZL chedy humans survives 13 of 13
+LOVO ZL ol tubes survives 13 of 13
+LOVO ZL shedy tubes survives 12 of 13
+LOVO ZL chedy tubes survives 12 of 13
+LOVO ZL aiin stars_circles survives 13 of 13
+LOVO ZL ar stars_circles survives 13 of 13

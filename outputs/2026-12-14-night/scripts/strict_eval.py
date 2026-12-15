@@ -1,5 +1,3 @@
-أرشيف ليلة ١٤ ديسمبر
-
 # تقييم صارم: كلمات ≥5 حروف + تغطية على الطويلة + أطول سلسلة بدون تكرار
 import json,collections,re,sys
 path=sys.argv[1] if len(sys.argv)>1 else '/downloads/z/m7_ck.json'

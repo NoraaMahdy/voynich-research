@@ -1,0 +1,351 @@
+{
+ "letter_alphabet": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "l",
+  "m",
+  "n",
+  "o",
+  "p",
+  "q",
+  "r",
+  "s",
+  "t",
+  "u",
+  "v",
+  "z"
+ ],
+ "units": [
+  "o",
+  "e",
+  "y",
+  "a",
+  "d",
+  "i",
+  "ch",
+  "l",
+  "k",
+  "r",
+  "n",
+  "q",
+  "t",
+  "sh",
+  "s",
+  "p",
+  "m",
+  "cth",
+  "ckh",
+  "f",
+  "cph",
+  "g",
+  "cfh",
+  "x",
+  "b",
+  "j",
+  "u",
+  "c",
+  "z",
+  "h",
+  "v"
+ ],
+ "key": {
+  "e": [
+   "o",
+   "g"
+  ],
+  "a": [
+   "e",
+   "cfh"
+  ],
+  "i": [
+   "y",
+   "x"
+  ],
+  "o": [
+   "a",
+   "b"
+  ],
+  "n": [
+   "d",
+   "j"
+  ],
+  "r": [
+   "i",
+   "u"
+  ],
+  "l": [
+   "ch",
+   "c"
+  ],
+  "t": [
+   "l",
+   "z"
+  ],
+  "s": [
+   "k",
+   "h"
+  ],
+  "c": [
+   "r",
+   "v"
+  ],
+  "d": [
+   "n"
+  ],
+  "u": [
+   "q"
+  ],
+  "m": [
+   "t"
+  ],
+  "p": [
+   "sh"
+  ],
+  "v": [
+   "s"
+  ],
+  "g": [
+   "p"
+  ],
+  "h": [
+   "m"
+  ],
+  "f": [
+   "cth"
+  ],
+  "q": [
+   "ckh"
+  ],
+  "b": [
+   "f"
+  ],
+  "z": [
+   "cph"
+  ]
+ },
+ "true_unit_letter": {
+  "o": "e",
+  "g": "e",
+  "e": "a",
+  "cfh": "a",
+  "y": "i",
+  "x": "i",
+  "a": "o",
+  "b": "o",
+  "d": "n",
+  "j": "n",
+  "i": "r",
+  "u": "r",
+  "ch": "l",
+  "c": "l",
+  "l": "t",
+  "z": "t",
+  "k": "s",
+  "h": "s",
+  "r": "c",
+  "v": "c",
+  "n": "d",
+  "q": "u",
+  "t": "m",
+  "sh": "p",
+  "s": "v",
+  "p": "g",
+  "m": "h",
+  "cth": "f",
+  "ckh": "q",
+  "f": "b",
+  "cph": "z"
+ },
+ "recovered_map": {
+  "o": "e",
+  "e": "a",
+  "y": "i",
+  "a": "o",
+  "d": "n",
+  "i": "r",
+  "ch": "l",
+  "l": "t",
+  "k": "s",
+  "r": "c",
+  "n": "d",
+  "q": "u",
+  "t": "m",
+  "sh": "p",
+  "s": "v",
+  "p": "g",
+  "m": "h",
+  "cth": "f",
+  "ckh": "q",
+  "f": "b",
+  "cph": "z",
+  "g": "e",
+  "cfh": "a",
+  "x": "i",
+  "b": "o",
+  "j": "n",
+  "u": "r",
+  "c": "l",
+  "z": "t",
+  "h": "s",
+  "v": "c"
+ },
+ "char_accuracy": 1.0,
+ "symbol_accuracy": 1.0,
+ "symbols_correct": 31,
+ "best_seed": 1,
+ "passes": 2,
+ "score": -9.129264297645719,
+ "elapsed_s": 7.176697015762329,
+ "per_seed": [
+  {
+   "seed": 1,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 0.0006257101241411143,
+   "score": -9.129264297645719
+  },
+  {
+   "seed": 2,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 0.7075145133818099,
+   "score": -9.21581128949037
+  },
+  {
+   "seed": 3,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 0.0008534151648140426,
+   "score": -9.129264297645719
+  },
+  {
+   "seed": 4,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 1.5261671509614583,
+   "score": -9.214938018945515
+  },
+  {
+   "seed": 5,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 2.7329678394478227,
+   "score": -9.425653048315699
+  },
+  {
+   "seed": 6,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 1.745008661456207,
+   "score": -9.166566478612129
+  },
+  {
+   "seed": 7,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 4.686174840595138,
+   "score": -9.666671546680362
+  },
+  {
+   "seed": 8,
+   "acc": 1.0,
+   "passes": 3,
+   "imp_per_char": 1.4644275150646844,
+   "score": -9.164483881342578
+  },
+  {
+   "seed": 9,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 0.13819225390359288,
+   "score": -9.15264330906661
+  },
+  {
+   "seed": 10,
+   "acc": 0.9999950348060098,
+   "passes": 2,
+   "imp_per_char": 3.587283158200884,
+   "score": -9.47450820178432
+  },
+  {
+   "seed": 11,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 0.22841631782847188,
+   "score": -9.13339126169214
+  },
+  {
+   "seed": 12,
+   "acc": 0.9953947825741551,
+   "passes": 2,
+   "imp_per_char": 0.026630217268285707,
+   "score": -9.142869833718114
+  },
+  {
+   "seed": 13,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 1.0622197760124588,
+   "score": -9.185867388113351
+  },
+  {
+   "seed": 14,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 0.2556827134160087,
+   "score": -9.144666115502975
+  },
+  {
+   "seed": 15,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 2.4491634372169693,
+   "score": -9.40246477931764
+  },
+  {
+   "seed": 16,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 2.6751746821368645,
+   "score": -9.561872729562383
+  },
+  {
+   "seed": 17,
+   "acc": 0.9953947825741551,
+   "passes": 2,
+   "imp_per_char": 1.230140708027279,
+   "score": -9.150632913744097
+  },
+  {
+   "seed": 18,
+   "acc": 0.9925968957607174,
+   "passes": 3,
+   "imp_per_char": 2.7791345352808388,
+   "score": -9.379758149652062
+  },
+  {
+   "seed": 19,
+   "acc": 1.0,
+   "passes": 2,
+   "imp_per_char": 3.235202649604659,
+   "score": -9.622013964118144
+  },
+  {
+   "seed": 20,
+   "acc": 1.0,
+   "passes": 3,
+   "imp_per_char": 2.6768916496019868,
+   "score": -9.454828785542064
+  }
+ ],
+ "model": "4-gram from Manzoni clean_v1, add-alpha 0.01, letters-only stream (word boundaries ignored)",
+ "init": "frequency matching (symbol count desc -> Italian letter freq desc) + seeded perturbation of 2-6 symbols for seeds 2-20",
+ "ascent": "coordinate ascent 31 symbols x 21 letters, greedy, stop: no change / 200 passes / pass improvement < 1e-6 bits per char"
+}

@@ -1,0 +1,19 @@
+{
+ "whole_text": [
+  20.93,
+  129
+ ],
+ "section_level_20blocks": {
+  "n_blocks": 2,
+  "mean_acc": 8.6,
+  "min": 5.66,
+  "max": 11.54,
+  "mean_forms": 52.5
+ },
+ "oracle_table_split": {
+  "tables": 6,
+  "mean_acc": 54.42,
+  "min": 25.0,
+  "max": 86.36
+ }
+}

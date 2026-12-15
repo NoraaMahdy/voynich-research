@@ -1,0 +1,98 @@
+{
+  "acceptance": "Two parties agree only if schema_hash, cleaning_function_text and rules_json are byte-identical after normalization, and their BPS-1 HASH values match.",
+  "change_rule": "Any change to this schema, to the cleaning function, or to the rules produces a new fingerprint version (BPS-2, BPS-3, ...) and requires a new run.",
+  "encoding": "UTF-8 without BOM; LF line endings only; no CR characters anywhere.",
+  "file_requirements": {
+    "bom": "forbidden",
+    "encoding": "UTF-8",
+    "line_endings": "LF (0x0A) only; any CR (0x0D) is a violation",
+    "note": "These apply to this schema file itself, before schema_hash is computed.",
+    "trailing_newline": "exactly one LF at end of file, no more, no less",
+    "on_violation": "If any file_requirements condition is violated, the file is invalid and schema_hash must not be computed. An implementation that detects a violation must reject the file and report: SCHEMA FILE INVALID: <reason>. It must not attempt to repair the file."
+  },
+  "fingerprint": {
+    "computation": "SHA-256 over the UTF-8 bytes of the joined string",
+    "name": "BPS-1 HASH",
+    "output_format": "lowercase hex, 64 chars"
+  },
+  "hash_algorithm": "SHA-256",
+  "join": {
+    "note": "no other characters added; no labels, no headers",
+    "order": "concatenate parts 1, 2, 3 in ascending order, separated by a single LF byte (0x0A, the newline character)",
+    "separator_definition": "one LF byte, 0x0A (the newline character). Not the two characters backslash and n. Not CRLF. Not a space. One byte, value 10 decimal, 0x0A hex.",
+    "separator_hex": "0A"
+  },
+  "parts": [
+    {
+      "format": "lowercase hex, 64 chars",
+      "name": "schema_hash",
+      "normalization": "none",
+      "order": 1,
+      "type": "string",
+      "value_from": "SHA-256 of this schema file, hashed over its exact bytes as saved on disk, where the file obeys file_requirements above (UTF-8, no BOM, LF only, exactly one trailing LF)."
+    },
+    {
+      "format": "verbatim source text of the cleaning function, from its first line to its last line, no elision, no ellipsis, no truncation marker.",
+      "name": "cleaning_function_text",
+      "normalization": "LF line endings; no leading or trailing blank lines; exactly one trailing LF removed if present. No other transformation. Trailing whitespace on any line is preserved as-is, because removing it can change the function's behaviour when trailing whitespace appears inside string literals or is semantically significant.",
+      "order": 2,
+      "type": "string",
+      "validity_note": "If the cleaning function relies on trailing whitespace inside string literals (e.g. a literal ending in a space), or on leading blank lines, then it cannot be represented faithfully under this normalization. In that case the function is invalid for BPS-1 and the fingerprint must not be computed. Report: CLEANING FUNCTION NOT BPS-1 COMPLIANT: <reason>."
+    },
+    {
+      "format": "JSON object of the segmentation rules: one key per rule, value = rule definition as applied in code. The key set is exactly the one listed in canonical_rules_keys, no more and no less.",
+      "name": "rules_json",
+      "normalization": "keys sorted lexicographically by UTF-8 byte order; separators exactly ',' and ':' with no surrounding whitespace; no insignificant whitespace; Unicode characters preserved as UTF-8 bytes and not escaped as \\uXXXX; no trailing newline.",
+      "order": 3,
+      "canonical_rules_keys": [
+        "apostrophe",
+        "at_nnn",
+        "comma",
+        "hyphen",
+        "ivtff_alternatives",
+        "ivtff_braces",
+        "ligature_units",
+        "line_break",
+        "multiple_spaces",
+        "numbers",
+        "punctuation_marks",
+        "tags_comments"
+      ],
+      "canonical_rules_keys_note": "canonical_rules_keys is listed in sorted order for readability only. The output order is defined by serialization_rules.key_order. The same sorting convention applies to canonical_rules_keys_definition below.",
+      "canonical_rules_keys_definition": {
+        "apostrophe": "How the apostrophe character is handled. Value must be one of: 'deleted', 'kept_as_letter', 'kept_as_separator', or 'other: <description>'.",
+        "at_nnn": "How @NNN; high-ASCII codes are handled. Value must be one of: 'deleted', 'kept', or 'other: <description>'.",
+        "comma": "How the comma character is handled. Value must be one of: 'word_break', 'deleted', 'kept_as_letter', or 'other: <description>'.",
+        "hyphen": "How hyphens and the <-> and <~> markers are handled. Value must be one of: 'word_break', 'deleted', 'point_marker', or 'other: <description>'.",
+        "ivtff_alternatives": "How [a:b] in IVTFF is handled. Value must be one of: 'read_first_only' (kept, reads a, ignores b), 'deleted_whole', 'kept_as_unit', or 'other: <description>'.",
+        "ivtff_braces": "How {...} in IVTFF is handled. Value must be one of: 'deleted_whole' (the entire brace group removed from the word), 'letters_kept' (braces removed, inner letters kept as separate letters), 'kept_as_unit' (treated as one unit), or 'other: <description>'.",
+        "ligature_units": "How the ordinary ligature groups ch, sh, cth, ckh are counted. Value must be one of: 'separate_letters' (ch = c + h, each a unit; this is the 5.1 convention, 26 types), 'single_units' (ch = one unit; this is the 6.35 units-A convention, 30 types), or 'other: <description>'.",
+        "line_break": "How a word broken across two lines is handled. Value must be one of: 'not_rejoined' (counted separately per locus; this is the 5.1 convention), 'rejoined', or 'other: <description>'.",
+        "multiple_spaces": "How multiple consecutive spaces are handled. Value must be one of: 'single_separator', 'deleted', 'kept_verbatim', or 'other: <description>'.",
+        "numbers": "How numeric characters inside the text are handled. Value must be one of: 'deleted', 'kept_as_letters', 'kept_as_numbers', or 'other: <description>'.",
+        "punctuation_marks": "How ?, !, * are handled. Value must be one of: 'deleted', 'word_break', 'kept', or 'other: <description>'.",
+        "tags_comments": "How the markers <!...>, <%>, <$>, <@X=y> are handled. Value must be one of: 'deleted', 'kept', or 'other: <description>'."
+      },
+      "rules_keys_cardinality": "rules_json must contain exactly the keys in canonical_rules_keys. Any additional key makes rules_json invalid and the fingerprint must not be computed. Any missing key likewise. Report: RULES_JSON INVALID: <reason>.",
+      "serialization_rules": {
+        "escapes": "JSON string escaping must be canonical. Use the named escapes where they exist: \\\" (U+0022), \\\\ (U+005C), \\b (U+0008), \\f (U+000C), \\n (U+000A), \\r (U+000D), \\t (U+0009). All other control characters (U+0000 through U+001F, excluding the five above) are written as \\uXXXX with lowercase hex. The forward slash / (U+002F) is emitted literally, not escaped as \\/. All other Unicode characters, including Arabic, Hebrew, and any non-ASCII, are emitted as their UTF-8 bytes, not as \\uXXXX.",
+        "key_order": "Sort keys by their UTF-8 byte sequence, not by locale, not by language-default ordering, not by insertion order.",
+        "note": "These rules are language-agnostic. Any language that produces the same UTF-8 byte sequence is acceptable.",
+        "separators": "Exactly ',' between elements and ':' between key and value. No space after ',' and no space after ':'.",
+        "whitespace": "No spaces, no tabs, no newlines, except inside string values where they are literal."
+      }
+    }
+  ],
+  "purpose": "Fingerprint of the segmentation rules used to tokenize a corpus, so that independent parties can prove they used identical rules.",
+  "reported_separately_not_hashed": {
+    "fields": [
+      "n_tokens",
+      "n_types",
+      "n_hapax",
+      "mean_token_length"
+    ],
+    "reason": "these depend on the corpus, not on the rules"
+  },
+  "spec_id": "BPS-1",
+  "spec_version": 5
+}

@@ -1,0 +1,135 @@
+[
+ {
+  "name": "ZL3b",
+  "words": 32396,
+  "units": 146741,
+  "H0": 3.864,
+  "H1": 2.485,
+  "H2": 2.283,
+  "H1H0": 0.643,
+  "ic_k1": 0.0812,
+  "ic_mean_2_200": 0.0818,
+  "ic_peak_k": 196,
+  "ic_peak": 0.0824,
+  "ic_peak_dev_pct": 0.79,
+  "cov": {
+   "cov_tokens": 70.03,
+   "cov_unseen_types": 37.63,
+   "cov_insample": 70.4,
+   "n_test_tokens": 12294,
+   "n_unseen_types": 2764
+  },
+  "rep3": {
+   "tot": 25016,
+   "types": 24862,
+   "rep_pct": 1.16,
+   "max_rep": 5
+  },
+  "layers40": {
+   "blocks": 93,
+   "shared_pct": 80.2,
+   "specific_pct": 15.1
+  },
+  "layers_sections": {
+   "sections": 7,
+   "shared_pct": 72.7,
+   "specific_pct": 18.8
+  }
+ },
+ {
+  "name": "workshop_k2_s61",
+  "words": 38338,
+  "units": 186345,
+  "H0": 3.847,
+  "H1": 2.5,
+  "H2": 2.291,
+  "H1H0": 0.65,
+  "ic_k1": 0.082,
+  "ic_mean_2_200": 0.0825,
+  "ic_peak_k": 200,
+  "ic_peak": 0.083,
+  "ic_peak_dev_pct": 0.62,
+  "cov": {
+   "cov_tokens": 68.53,
+   "cov_unseen_types": 36.14,
+   "cov_insample": 69.14,
+   "n_test_tokens": 15351,
+   "n_unseen_types": 2150
+  },
+  "rep3": {
+   "tot": 29698,
+   "types": 29589,
+   "rep_pct": 0.7,
+   "max_rep": 6
+  },
+  "layers40": {
+   "blocks": 108,
+   "shared_pct": 84.0,
+   "specific_pct": 8.8
+  }
+ },
+ {
+  "name": "workshop_k2_s62",
+  "words": 38417,
+  "units": 188880,
+  "H0": 3.86,
+  "H1": 2.518,
+  "H2": 2.309,
+  "H1H0": 0.652,
+  "ic_k1": 0.0813,
+  "ic_mean_2_200": 0.0818,
+  "ic_peak_k": 196,
+  "ic_peak": 0.0823,
+  "ic_peak_dev_pct": 0.6,
+  "cov": {
+   "cov_tokens": 68.1,
+   "cov_unseen_types": 37.46,
+   "cov_insample": 68.84,
+   "n_test_tokens": 15419,
+   "n_unseen_types": 2133
+  },
+  "rep3": {
+   "tot": 29777,
+   "types": 29680,
+   "rep_pct": 0.63,
+   "max_rep": 4
+  },
+  "layers40": {
+   "blocks": 108,
+   "shared_pct": 83.4,
+   "specific_pct": 8.8
+  }
+ },
+ {
+  "name": "workshop_k2_s63",
+  "words": 38226,
+  "units": 187359,
+  "H0": 3.848,
+  "H1": 2.508,
+  "H2": 2.301,
+  "H1H0": 0.652,
+  "ic_k1": 0.0823,
+  "ic_mean_2_200": 0.0828,
+  "ic_peak_k": 198,
+  "ic_peak": 0.0833,
+  "ic_peak_dev_pct": 0.64,
+  "cov": {
+   "cov_tokens": 69.18,
+   "cov_unseen_types": 35.44,
+   "cov_insample": 69.42,
+   "n_test_tokens": 15319,
+   "n_unseen_types": 2122
+  },
+  "rep3": {
+   "tot": 29586,
+   "types": 29491,
+   "rep_pct": 0.62,
+   "max_rep": 3
+  },
+  "layers40": {
+   "blocks": 108,
+   "shared_pct": 83.2,
+   "specific_pct": 8.8
+  }
+ }
+]

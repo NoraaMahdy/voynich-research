@@ -20,3 +20,5 @@
 `corpora/` — متون مرجعية نزّلتها نورا من جوتنبرج وLatin Library، وفيها ٢١ متن صالح. الملفات اللي بيقراها `scripts/invariants.py` بالاسم: `es_quijote`، `fr_candide`، `de_faust`، `pt_1`، `fi_kalevala`، `cs_1`، `cs_2`، `nl_1`، `hu_1`، `cy_1`، `lat1.html`، `lat_gall2.html`..`lat_gall5.html`، `lat_vulgate_*`.
 
 الملفات `lat2_*.html` كانت صفحات خطأ (Pagina Amissa) من thelatinlibrary.com واتشالت من المستودع. لو أي حد ضاف واحد تاني بالغلط، حساب اللاتيني يتلوث.
+
+النتيجة الجديدة: فحص دورية على تدفق الوحدات (مفيش دور من ٢ لـ٢٠٠) + فايض تطابق بين الكلمات المتجاورة (+0.0271 عند k=6 مقابل +0.0019 في الإيطالي).

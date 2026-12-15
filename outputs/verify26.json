@@ -1,0 +1,285 @@
+{
+ "rates": {
+  "voy": {
+   "2": {
+    "tot": 28706,
+    "types": 24198,
+    "rep_pct": 23.1,
+    "max_rep": 54
+   },
+   "3": {
+    "tot": 25016,
+    "types": 24862,
+    "rep_pct": 1.2,
+    "max_rep": 5
+   },
+   "4": {
+    "tot": 21326,
+    "types": 21325,
+    "rep_pct": 0.0,
+    "max_rep": 2
+   }
+  },
+  "Manzoni": {
+   "2": {
+    "tot": 32395,
+    "types": 23313,
+    "rep_pct": 38.5,
+    "max_rep": 67
+   },
+   "3": {
+    "tot": 32394,
+    "types": 30964,
+    "rep_pct": 7.4,
+    "max_rep": 17
+   },
+   "4": {
+    "tot": 32393,
+    "types": 32141,
+    "rep_pct": 1.4,
+    "max_rep": 14
+   }
+  },
+  "Dante": {
+   "2": {
+    "tot": 32395,
+    "types": 23119,
+    "rep_pct": 37.4,
+    "max_rep": 141
+   },
+   "3": {
+    "tot": 32394,
+    "types": 30916,
+    "rep_pct": 7.3,
+    "max_rep": 23
+   },
+   "4": {
+    "tot": 32393,
+    "types": 32201,
+    "rep_pct": 1.0,
+    "max_rep": 22
+   }
+  }
+ },
+ "words": 32396,
+ "top": [
+  {
+   "g": "s aiin",
+   "n": 54,
+   "dom": "H",
+   "share": 0.426,
+   "base": 0.316
+  },
+  {
+   "g": "or aiin",
+   "n": 51,
+   "dom": "S",
+   "share": 0.314,
+   "base": 0.356
+  },
+  {
+   "g": "chol daiin",
+   "n": 28,
+   "dom": "H",
+   "share": 0.857,
+   "base": 0.316
+  },
+  {
+   "g": "ol shedy",
+   "n": 24,
+   "dom": "B",
+   "share": 0.667,
+   "base": 0.18
+  },
+  {
+   "g": "chol chol",
+   "n": 21,
+   "dom": "H",
+   "share": 0.81,
+   "base": 0.316
+  },
+  {
+   "g": "r aiin",
+   "n": 21,
+   "dom": "S",
+   "share": 0.619,
+   "base": 0.356
+  },
+  {
+   "g": "shedy qokedy",
+   "n": 21,
+   "dom": "B",
+   "share": 0.81,
+   "base": 0.18
+  },
+  {
+   "g": "ol chedy",
+   "n": 21,
+   "dom": "B",
+   "share": 0.667,
+   "base": 0.18
+  },
+  {
+   "g": "ar aiin",
+   "n": 19,
+   "dom": "S",
+   "share": 0.632,
+   "base": 0.356
+  },
+  {
+   "g": "chedy qokeey",
+   "n": 19,
+   "dom": "S",
+   "share": 0.789,
+   "base": 0.356
+  },
+  {
+   "g": "o l",
+   "n": 18,
+   "dom": "S",
+   "share": 0.389,
+   "base": 0.356
+  },
+  {
+   "g": "qokeedy qokeedy",
+   "n": 18,
+   "dom": "S",
+   "share": 0.556,
+   "base": 0.356
+  },
+  {
+   "g": "chedy qokain",
+   "n": 17,
+   "dom": "B",
+   "share": 0.824,
+   "base": 0.18
+  },
+  {
+   "g": "shedy qokaiin",
+   "n": 16,
+   "dom": "B",
+   "share": 0.688,
+   "base": 0.18
+  },
+  {
+   "g": "s ar",
+   "n": 15,
+   "dom": "H",
+   "share": 0.533,
+   "base": 0.316
+  },
+  {
+   "g": "qokedy qokeedy",
+   "n": 15,
+   "dom": "B",
+   "share": 0.533,
+   "base": 0.18
+  },
+  {
+   "g": "ar al",
+   "n": 15,
+   "dom": "S",
+   "share": 0.8,
+   "base": 0.356
+  },
+  {
+   "g": "shey qokain",
+   "n": 15,
+   "dom": "S",
+   "share": 0.533,
+   "base": 0.356
+  },
+  {
+   "g": "qol chedy",
+   "n": 15,
+   "dom": "B",
+   "share": 0.733,
+   "base": 0.18
+  },
+  {
+   "g": "shedy qokeedy",
+   "n": 14,
+   "dom": "B",
+   "share": 0.714,
+   "base": 0.18
+  }
+ ],
+ "conc": 31,
+ "spread": 7,
+ "top50": 50,
+ "base": {
+  "T": 0.066,
+  "H": 0.316,
+  "S": 0.356,
+  "A": 0.006,
+  "C": 0.005,
+  "B": 0.18,
+  "P": 0.071
+ },
+ "control": [
+  {
+   "g": "ol shedy",
+   "dom": "B",
+   "in_n": 16,
+   "in_words": 5825,
+   "in_rate": 2.75,
+   "out_n": 3,
+   "out_words": 5882,
+   "out_rate": 0.51,
+   "ratio": 5.4
+  },
+  {
+   "g": "shedy qokedy",
+   "dom": "B",
+   "in_n": 17,
+   "in_words": 5825,
+   "in_rate": 2.92,
+   "out_n": 1,
+   "out_words": 5882,
+   "out_rate": 0.17,
+   "ratio": 17.2
+  },
+  {
+   "g": "ol chedy",
+   "dom": "B",
+   "in_n": 14,
+   "in_words": 5825,
+   "in_rate": 2.4,
+   "out_n": 1,
+   "out_words": 5882,
+   "out_rate": 0.17,
+   "ratio": 14.1
+  },
+  {
+   "g": "chedy qokain",
+   "dom": "B",
+   "in_n": 14,
+   "in_words": 5825,
+   "in_rate": 2.4,
+   "out_n": 0,
+   "out_words": 5882,
+   "out_rate": 0.0,
+   "ratio": null
+  },
+  {
+   "g": "qol chedy",
+   "dom": "B",
+   "in_n": 11,
+   "in_words": 5825,
+   "in_rate": 1.89,
+   "out_n": 0,
+   "out_words": 5882,
+   "out_rate": 0.0,
+   "ratio": null
+  }
+ ],
+ "mixed": [
+  "A",
+  "H",
+  "I",
+  "M",
+  "N",
+  "O"
+ ],
+ "quires": 16
+}

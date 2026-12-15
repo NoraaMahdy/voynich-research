@@ -1,0 +1,41 @@
+{
+ "sa|in": {
+  "n": 54,
+  "mean_words": 9.22,
+  "para_start": 0.0,
+  "first_of_page": 0.0,
+  "out_share": 33.94,
+  "tv_rest": 0.191,
+  "null": {
+   "mean": 0.1647,
+   "p95": 0.191,
+   "max": 0.2109
+  }
+ },
+ "da|in": {
+  "n": 75,
+  "mean_words": 10.48,
+  "para_start": 0.0,
+  "first_of_page": 0.0,
+  "out_share": 36.64,
+  "tv_rest": 0.1398,
+  "null": {
+   "mean": 0.1429,
+   "p95": 0.1673,
+   "max": 0.1904
+  }
+ },
+ "qo|dy": {
+  "n": 36,
+  "mean_words": 9.19,
+  "para_start": 2.78,
+  "first_of_page": 2.78,
+  "out_share": 36.86,
+  "tv_rest": 0.2328,
+  "null": {
+   "mean": 0.1959,
+   "p95": 0.2292,
+   "max": 0.266
+  }
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "full": [
+  {
+   "label": "ZL3b",
+   "n_tokens": 32396,
+   "n_used": 31337,
+   "suf_types": 215,
+   "suf_c50": 4,
+   "suf_c80": 10,
+   "suf_c90": 18,
+   "suf_H": 4.1364,
+   "suf_top10_pct": 81.4,
+   "pre_types": 262,
+   "pre_c50": 7,
+   "pre_c80": 30,
+   "pre_H": 5.3641,
+   "suf_Hcond": 3.9412,
+   "suf_MI": 0.1952,
+   "suf_ratio": 0.9528,
+   "suf_ratio_shuf": 0.969,
+   "suf_order_gain": 0.0162,
+   "w_ratio": 0.725,
+   "w_types_ge5": 837,
+   "w_ratio_shuf": 0.7456,
+   "w_order_gain": 0.0206,
+   "combo_n": 23247,
+   "combo_types": 2256,
+   "combo_possible": 56330,
+   "combo_coverage_pct": 4.0,
+   "combo_single_pct": 50.62,
+   "combo_top251_pct": 79.73,
+   "combo_top10_pct": 27.63,
+   "combo_top5": [
+    [
+     "qo|dy",
+     1197
+    ],
+    [
+     "da|in",
+     939
+    ],
+    [
+     "qo|in",
+     871
+    ],
+    [
+     "qo|ey",
+     670
+    ],
+    [
+     "che|dy",
+     662
+    ]
+   ]
+  },
+  {
+   "label": "Manzoni",
+   "n_tokens": 222056,
+   "n_used": 200341,
+   "suf_types": 159,
+   "suf_c50": 16,
+   "suf_c80": 35,
+   "suf_c90": 49,
+   "suf_H": 5.8259,
+   "suf_top10_pct": 36.5,
+   "pre_types": 196,
+   "pre_c50": 20,
+   "pre_c80": 49,
+   "pre_H": 6.2479,
+   "suf_Hcond": 5.4211,
+   "suf_MI": 0.4048,
+   "suf_ratio": 0.9305,
+   "suf_ratio_shuf": 0.9916,
+   "suf_order_gain": 0.0611,
+   "w_ratio": 0.6611,
+   "w_types_ge5": 3947,
+   "w_ratio_shuf": 0.7706,
+   "w_order_gain": 0.1095,
+   "combo_n": 125650,
+   "combo_types": 5067,
+   "combo_possible": 31164,
+   "combo_coverage_pct": 16.26,
+   "combo_single_pct": 23.25,
+   "combo_top251_pct": 48.95,
+   "combo_top10_pct": 6.6,
+   "combo_top5": [
+    [
+     "co|me",
+     1287
+    ],
+    [
+     "qu|el",
+     982
+    ],
+    [
+     "de|la",
+     929
+    ],
+    [
+     "qu|la",
+     770
+    ],
+    [
+     "an|che",
+     770
+    ]
+   ]
+  },
+  {
+   "label": "Dante",
+   "n_tokens": 101602,
+   "n_used": 88418,
+   "suf_types": 167,
+   "suf_c50": 18,
+   "suf_c80": 40,
+   "suf_c90": 55,
+   "suf_H": 5.9923,
+   "suf_top10_pct": 34.0,
+   "pre_types": 199,
+   "pre_c50": 21,
+   "pre_c80": 51,
+   "pre_H": 6.3034,
+   "suf_Hcond": 5.6124,
+   "suf_MI": 0.3799,
+   "suf_ratio": 0.9366,
+   "suf_ratio_shuf": 0.9815,
+   "suf_order_gain": 0.0449,
+   "w_ratio": 0.6813,
+   "w_types_ge5": 2102,
+   "w_ratio_shuf": 0.7772,
+   "w_order_gain": 0.0959,
+   "combo_n": 50414,
+   "combo_types": 4982,
+   "combo_possible": 33233,
+   "combo_coverage_pct": 14.99,
+   "combo_single_pct": 31.35,
+   "combo_top251_pct": 43.52,
+   "combo_top10_pct": 6.39,
+   "combo_top5": [
+    [
+     "co|me",
+     654
+    ],
+    [
+     "qu|el",
+     379
+    ],
+    [
+     "qu|to",
+     351
+    ],
+    [
+     "co|si",
+     341
+    ],
+    [
+     "di|se",
+     280
+    ]
+   ]
+  }
+ ],
+ "matched": [
+  {
+   "label": "ZL3b",
+   "n_tokens": 32396,
+   "n_used": 31337,
+   "suf_types": 215,
+   "suf_c50": 4,
+   "suf_c80": 10,
+   "suf_c90": 18,
+   "suf_H": 4.1364,
+   "suf_top10_pct": 81.4,
+   "pre_types": 262,
+   "pre_c50": 7,
+   "pre_c80": 30,
+   "pre_H": 5.3641,
+   "suf_Hcond": 3.9412,
+   "suf_MI": 0.1952,
+   "suf_ratio": 0.9528,
+   "suf_ratio_shuf": 0.969,
+   "suf_order_gain": 0.0162,
+   "w_ratio": 0.725,
+   "w_types_ge5": 837,
+   "w_ratio_shuf": 0.7456,
+   "w_order_gain": 0.0206,
+   "combo_n": 23247,
+   "combo_types": 2256,
+   "combo_possible": 56330,
+   "combo_coverage_pct": 4.0,
+   "combo_single_pct": 50.62,
+   "combo_top251_pct": 79.73,
+   "combo_top10_pct": 27.63,
+   "combo_top5": [
+    [
+     "qo|dy",
+     1197
+    ],
+    [
+     "da|in",
+     939
+    ],
+    [
+     "qo|in",
+     871
+    ],
+    [
+     "qo|ey",
+     670
+    ],
+    [
+     "che|dy",
+     662
+    ]
+   ]
+  },
+  {
+   "label": "Manzoni",
+   "n_tokens": 32396,
+   "n_used": 29302,
+   "suf_types": 137,
+   "suf_c50": 16,
+   "suf_c80": 35,
+   "suf_c90": 49,
+   "suf_H": 5.83,
+   "suf_top10_pct": 36.7,
+   "pre_types": 176,
+   "pre_c50": 20,
+   "pre_c80": 48,
+   "pre_H": 6.2378,
+   "suf_Hcond": 5.6035,
+   "suf_MI": 0.2265,
+   "suf_ratio": 0.9611,
+   "suf_ratio_shuf": 0.9605,
+   "suf_order_gain": -0.0006,
+   "w_ratio": 0.7718,
+   "w_types_ge5": 828,
+   "w_ratio_shuf": 0.7706,
+   "w_order_gain": -0.0012,
+   "combo_n": 18408,
+   "combo_types": 2914,
+   "combo_possible": 24112,
+   "combo_coverage_pct": 12.09,
+   "combo_single_pct": 36.89,
+   "combo_top251_pct": 49.74,
+   "combo_top10_pct": 6.77,
+   "combo_top5": [
+    [
+     "co|me",
+     198
+    ],
+    [
+     "qu|el",
+     153
+    ],
+    [
+     "de|la",
+     150
+    ],
+    [
+     "qu|to",
+     122
+    ],
+    [
+     "qu|la",
+     116
+    ]
+   ]
+  },
+  {
+   "label": "Dante",
+   "n_tokens": 32396,
+   "n_used": 28161,
+   "suf_types": 150,
+   "suf_c50": 18,
+   "suf_c80": 41,
+   "suf_c90": 55,
+   "suf_H": 5.998,
+   "suf_top10_pct": 34.0,
+   "pre_types": 189,
+   "pre_c50": 21,
+   "pre_c80": 51,
+   "pre_H": 6.3067,
+   "suf_Hcond": 5.7231,
+   "suf_MI": 0.2749,
+   "suf_ratio": 0.9542,
+   "suf_ratio_shuf": 0.9546,
+   "suf_order_gain": 0.0004,
+   "w_ratio": 0.7862,
+   "w_types_ge5": 778,
+   "w_ratio_shuf": 0.7873,
+   "w_order_gain": 0.0011,
+   "combo_n": 16035,
+   "combo_types": 3325,
+   "combo_possible": 28350,
+   "combo_coverage_pct": 11.73,
+   "combo_single_pct": 41.17,
+   "combo_top251_pct": 44.05,
+   "combo_top10_pct": 6.31,
+   "combo_top5": [
+    [
+     "co|me",
+     208
+    ],
+    [
+     "qu|el",
+     115
+    ],
+    [
+     "qu|to",
+     108
+    ],
+    [
+     "co|si",
+     106
+    ],
+    [
+     "di|se",
+     92
+    ]
+   ]
+  }
+ ]
+}

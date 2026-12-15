@@ -1,0 +1,71 @@
+[
+ {
+  "label": "ZL3b",
+  "tokens": 32396,
+  "combos": 23247,
+  "types": 2256,
+  "sing_pct": 50.62,
+  "singleton": {
+   "n": 1142,
+   "med_prefix": 19.6,
+   "med_suffix": 13.3,
+   "both_top25": 33.01
+  },
+  "repeated": {
+   "n": 1114,
+   "med_prefix": 10.9,
+   "med_suffix": 4.2,
+   "both_top25": 74.6
+  },
+  "diff_prefix": 8.7,
+  "diff_suffix": 9.1,
+  "prefix_types": 230,
+  "suffix_types": 166
+ },
+ {
+  "label": "Manzoni",
+  "tokens": 32396,
+  "combos": 18282,
+  "types": 2884,
+  "sing_pct": 37.1,
+  "singleton": {
+   "n": 1070,
+   "med_prefix": 33.3,
+   "med_suffix": 21.8,
+   "both_top25": 15.23
+  },
+  "repeated": {
+   "n": 1814,
+   "med_prefix": 19.0,
+   "med_suffix": 11.8,
+   "both_top25": 45.31
+  },
+  "diff_prefix": 14.3,
+  "diff_suffix": 10.0,
+  "prefix_types": 168,
+  "suffix_types": 119
+ },
+ {
+  "label": "Dante",
+  "tokens": 32396,
+  "combos": 16020,
+  "types": 3310,
+  "sing_pct": 40.63,
+  "singleton": {
+   "n": 1345,
+   "med_prefix": 28.3,
+   "med_suffix": 23.6,
+   "both_top25": 16.58
+  },
+  "repeated": {
+   "n": 1965,
+   "med_prefix": 17.8,
+   "med_suffix": 14.2,
+   "both_top25": 44.02
+  },
+  "diff_prefix": 10.5,
+  "diff_suffix": 9.4,
+  "prefix_types": 180,
+  "suffix_types": 127
+ }
+]

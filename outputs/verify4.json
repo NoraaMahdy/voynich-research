@@ -1,0 +1,38 @@
+[
+ {
+  "label": "ZL3b",
+  "n": 23247,
+  "MI": 0.4963,
+  "H_prefix": 4.9952,
+  "H_suffix": 3.7741,
+  "MI_over_Hsuffix": 0.1315,
+  "MI_over_Hprefix": 0.0993,
+  "cells": 2256,
+  "possible": 38180,
+  "MI_ceiling_indep": 3.7741
+ },
+ {
+  "label": "Manzoni",
+  "n": 18282,
+  "MI": 1.5072,
+  "H_prefix": 6.2792,
+  "H_suffix": 5.4717,
+  "MI_over_Hsuffix": 0.2755,
+  "MI_over_Hprefix": 0.24,
+  "cells": 2884,
+  "possible": 19992,
+  "MI_ceiling_indep": 5.4717
+ },
+ {
+  "label": "Dante",
+  "n": 16020,
+  "MI": 1.5442,
+  "H_prefix": 6.353,
+  "H_suffix": 5.7683,
+  "MI_over_Hsuffix": 0.2677,
+  "MI_over_Hprefix": 0.2431,
+  "cells": 3310,
+  "possible": 22860,
+  "MI_ceiling_indep": 5.7683
+ }
+]

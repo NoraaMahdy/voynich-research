@@ -1,0 +1,15 @@
+# خريطة المصدر — 2026-12-14
+
+عدد صفحات السجل العربي 41 صفحة، وعدد صفحات التقرير الإنجليزي 44 صفحة. [من الشات]
+عدد صفوف `figures.csv` هو 4941 صف بيانات غير صف العناوين. [من الشات]
+عدد صفوف `corpora.csv` هو 30 صف بيانات غير صف العناوين. [من الشات]
+عدد صفوف `ambiguities.csv` هو 267 صف بيانات غير صف العناوين. [من الشات]
+هاش السجل العربي `57fd70f7e71dc57a7b33d845a8f4d145c78724636c9242a51057c6c65ab62cda`. [من الشات]
+هاش التقرير الإنجليزي `988a203efab1c83d0050805a041f4db701cdeeba925145c7dadee76182c11e4e`. [من الشات]
+هاش `figures.csv` هو `6d8c51ed8e09ec1efc326f2f95e823ae9de7b1f4d09c6aa3d44a27b917638c61`. [من الشات]
+هاش `corpora.csv` هو `256c5ab8fb572d08f043b111755fb6f8f0af8afe74e1f18d6796f5cd1cbf938a`. [من الشات]
+هاش `ambiguities.csv` هو `0068e2956a2a4bbc460fe7c470fe8a6436fc07c5cbd7aee2befa29d63f65490a`. [من الشات]
+طريقة الاستخراج هي `pdftotext -layout` صفحة بصفحة، مع حفظ سطر السياق الحرفي كما خرج من الأداة. [من الشات]
+مواصفة الأعمدة العشرين في v23 مش موجودة في التقريرين ولا في بحث مساحة العمل المذكور في أمر الاستخراج. [من الشات]
+الأعمدة العشرون المستخدمة هي: figure_id, report_name, page, section_heading, figure_label_literal, value_literal, unit_literal, context_literal, corpus_literal, language_literal, method_literal, control_literal, threshold_literal, result_literal, classification_literal, file_path_literal, hash_literal, footnote_literal, table_or_figure_literal, source. [من الشات]
+استخراج العربي فيه مواضع ترتيبها من اليمين لليسار وكلمات متقسمة في ناتج الأداة، واتسجلت كحد استخراج في `ambiguities.csv`. [من الشات]

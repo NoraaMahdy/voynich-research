@@ -1,0 +1,98 @@
+{
+ "manuscript": {
+  "name": "manuscript",
+  "tokens": 9992,
+  "len4": {
+   "n": 2120,
+   "decomposable": 1361,
+   "pct": 64.2,
+   "distinct_parts": 58,
+   "mean_part_freq": 50.4
+  },
+  "len5": {
+   "n": 2329,
+   "decomposable": 1667,
+   "pct": 71.58,
+   "distinct_parts": 108,
+   "mean_part_freq": 59.68
+  },
+  "len6": {
+   "n": 1531,
+   "decomposable": 928,
+   "pct": 60.61,
+   "distinct_parts": 157,
+   "mean_part_freq": 52.84
+  },
+  "positions": {
+   "initial_only": 13,
+   "final_only": 2,
+   "middle_only": 0,
+   "multi_position": 167,
+   "distinct_parts": 182
+  }
+ },
+ "pliny_words": {
+  "name": "pliny_words",
+  "tokens": 9992,
+  "len4": {
+   "n": 1049,
+   "decomposable": 201,
+   "pct": 19.16,
+   "distinct_parts": 23,
+   "mean_part_freq": 26.85
+  },
+  "len5": {
+   "n": 1580,
+   "decomposable": 136,
+   "pct": 8.61,
+   "distinct_parts": 36,
+   "mean_part_freq": 53.37
+  },
+  "len6": {
+   "n": 1381,
+   "decomposable": 90,
+   "pct": 6.52,
+   "distinct_parts": 29,
+   "mean_part_freq": 22.88
+  },
+  "positions": {
+   "initial_only": 22,
+   "final_only": 1,
+   "middle_only": 0,
+   "multi_position": 42,
+   "distinct_parts": 65
+  }
+ },
+ "generated_syllable_mix": {
+  "name": "generated",
+  "tokens": 9992,
+  "len4": {
+   "n": 2120,
+   "decomposable": 837,
+   "pct": 39.48,
+   "distinct_parts": 90,
+   "mean_part_freq": 15.92
+  },
+  "len5": {
+   "n": 2329,
+   "decomposable": 333,
+   "pct": 14.3,
+   "distinct_parts": 88,
+   "mean_part_freq": 11.11
+  },
+  "len6": {
+   "n": 1531,
+   "decomposable": 40,
+   "pct": 2.61,
+   "distinct_parts": 40,
+   "mean_part_freq": 8.56
+  },
+  "positions": {
+   "initial_only": 0,
+   "final_only": 0,
+   "middle_only": 0,
+   "multi_position": 98,
+   "distinct_parts": 98
+  }
+ }
+}

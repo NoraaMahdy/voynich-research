@@ -1,0 +1,27 @@
+{
+ "corpus": "ZL3b",
+ "symbols": 2522,
+ "lines": 3676,
+ "start": "rank",
+ "iters": 3000,
+ "attest_end": 32.95,
+ "trace": [
+  [
+   0,
+   8.18
+  ],
+  [
+   1000,
+   29.28
+  ],
+  [
+   2000,
+   32.26
+  ],
+  [
+   3000,
+   32.95
+  ]
+ ],
+ "first_line_80": "nm e tp t as"
+}

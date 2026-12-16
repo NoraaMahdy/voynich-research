@@ -1,0 +1,96 @@
+GATE_1 — UNIT INVENTORY (printed before any calculation)
+  units (31): a b c cfh ch ckh cph cth d e f g h i j k l m n o p q r s sh t u v x y z
+  singles (25): a b c d e f g h i j k l m n o p q r s t u v x y z
+  compounds (6): cfh ch ckh cph cth sh
+  |A| = 31 (expected 31) -> PASS
+
+GATE_2 — DETERMINISM
+  run1 corpus hash: 349a69e32e469d1088d3dd3333582f199a412707b5714e61b1fe1ca6d525eb00
+  run2 corpus hash: 349a69e32e469d1088d3dd3333582f199a412707b5714e61b1fe1ca6d525eb00
+  -> PASS
+
+GATE_3 — SANITY BOUNDS
+  |A| in [20,40]             31         -> PASS
+  total units > 100,000      146741     -> PASS
+  lines > 1,000              3690       -> PASS
+  words > 10,000             32396      -> PASS
+
+GATE_4 — SAMPLE VERIFICATION (100 loci, SHA256(locus_id + "gate"))
+  sampled loci: 100, mismatches: 0
+  sample signature: 614a1859d3a454088ae5adf9efe66ae9c84b867e0ef3fed0a004c03f1ff7a0dd
+  -> PASS
+
+GATE_5 — TYPE ACCOUNTING
+  Table A — textual line types
+  type          raw   filtered      words
+  @P0           224        221       1938
+  +P0          3607       3469      30458
+  +Pb            98         52        328
+  +P1            67         61        347
+  =P0            36         32        235
+  @Pb            35         18         95
+  *P0            18         18        174
+  +Pc            17          7         37
+  +Pr            12          8         43
+  =Pt            10          1          5
+  @P1             5          5         35
+  *Pb             1          1          5
+  check @P0++P0   lines     got 3690    expected 3690    PASS
+  check @P0++P0   words     got 32396   expected 32396   PASS
+  check ten       lines     got 203     expected 203     PASS
+  check ten       words     got 1304    expected 1304    PASS
+  check ten       raw       got 299     expected 299     PASS
+  check @P0       raw       got 224     expected 224     PASS
+  check @P0       lines     got 221     expected 221     PASS
+  check @P0+ten   raw       got 523     expected 523     PASS
+  check @P0+ten   lines     got 424     expected 424     PASS
+  check all12     raw       got 4130    expected 4130    PASS
+  check all12     lines     got 3893    expected 3893    PASS
+
+  Table B — non-textual types (excluded from all calculations)
+  &L0          44
+  &Ls          11
+  &Lz         270
+  *L0          35
+  *Ln           1
+  *Ls           1
+  *Lt           1
+  +L0          74
+  +La           1
+  +Lc           4
+  +Lf           1
+  +Ln          13
+  +Ls           3
+  +Lt           6
+  =L0           6
+  =Ln          15
+  =Ls           2
+  =Lt           8
+  @L0         136
+  @La           6
+  @Lc          36
+  @Lf         193
+  @Ln          30
+  @Lp           3
+  @Ls          59
+  @Lt          27
+  @Lx           3
+  @Lz          29
+  ~L0           1
+  ~Ln           4
+  ~Lt           5
+  L total     1028
+  +Ca           1
+  +Cc           9
+  =Cc           1
+  @Cc          73
+  Cc total       84   (@Cc alone = 73; family incl. +Ca = 84)
+  @Ri 75, @Ro 67, Ri+Ro = 142 (expected 142)
+  -> Table A PASS, Table B PASS
+
+GATE_OUTPUT_HASH
+  lines=3690 words=32396 units=146741 pairs=114345 |A|=31
+  GATE_OUTPUT_HASH = 9ac839b9cbe4ca213f26849f4713b641aad1166d4ef3e1a37a104ac2e14a4f23
+
+RESULT: GATE PASS
+written: gate-result.json

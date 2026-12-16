@@ -1,0 +1,30 @@
+{
+ "corpus": "generated",
+ "symbols": 5994,
+ "tokens": 19921,
+ "published_start": {
+  "attest": 53.24,
+  "endings": 20.03
+ },
+ "published_end": {
+  "attest": 16.1,
+  "endings": 8.44
+ },
+ "rank_start": {
+  "attest": 5.6,
+  "endings": 9.11
+ },
+ "rank_end": {
+  "attest": 15.23,
+  "endings": 8.48
+ },
+ "random_start": {
+  "attest": 4.85,
+  "endings": 6.3
+ },
+ "random_end": {
+  "attest": 15.38,
+  "endings": 8.29
+ },
+ "first_line_80": "qq qf ra pa ci pa vt"
+}

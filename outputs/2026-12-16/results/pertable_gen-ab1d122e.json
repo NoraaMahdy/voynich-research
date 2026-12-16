@@ -1,0 +1,26 @@
+{
+ "corpus": "generated",
+ "symbols": 5994,
+ "lines": 4221,
+ "bigram_types": 15433,
+ "bigram_tokens": 15700,
+ "attest_start": 53.24,
+ "seeds": 5,
+ "iters": 20000,
+ "attest_best_end": 53.24,
+ "trace_best_run": [
+  [
+   0,
+   53.24
+  ],
+  [
+   10000,
+   53.24
+  ],
+  [
+   20000,
+   53.24
+  ]
+ ],
+ "first_line_80": "cp cp li ni at ni vr"
+}

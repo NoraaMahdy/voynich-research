@@ -1,0 +1,100 @@
+{
+ "rows": [
+  {
+   "label": "ZL3b",
+   "tokens": 32396,
+   "types": 6945,
+   "type_token": 0.2144,
+   "hapax_types": 4848,
+   "hapax_pct_of_types": 69.8,
+   "mean_len": 5.061,
+   "p_len_le3": 18.6,
+   "p_len_ge7": 19.4
+  },
+  {
+   "label": "Pliny (Gutenberg) (same tokens)",
+   "tokens": 32396,
+   "types": 8706,
+   "type_token": 0.2687,
+   "hapax_types": 5255,
+   "hapax_pct_of_types": 60.4,
+   "mean_len": 6.222,
+   "p_len_le3": 21.7,
+   "p_len_ge7": 45.1
+  },
+  {
+   "label": "Pliny (Gutenberg) (available tokens)",
+   "tokens": 33935,
+   "types": 9017
+  },
+  {
+   "label": "Antidotarium (same tokens)",
+   "tokens": 13574,
+   "types": 5914,
+   "type_token": 0.4357,
+   "hapax_types": 5167,
+   "hapax_pct_of_types": 87.4,
+   "mean_len": 11.258,
+   "p_len_le3": 35.0,
+   "p_len_ge7": 53.2
+  },
+  {
+   "label": "Antidotarium (available tokens)",
+   "tokens": 13574,
+   "types": 5914
+  },
+  {
+   "label": "Cato (same tokens)",
+   "tokens": 15667,
+   "types": 4753,
+   "type_token": 0.3034,
+   "hapax_types": 2901,
+   "hapax_pct_of_types": 61.0,
+   "mean_len": 5.398,
+   "p_len_le3": 25.3,
+   "p_len_ge7": 31.6
+  },
+  {
+   "label": "Cato (available tokens)",
+   "tokens": 15667,
+   "types": 4753
+  }
+ ],
+ "curve": [
+  {
+   "n": 2000,
+   "zl_types": 939,
+   "lat_types": 1095,
+   "zl_hapax_pct": 77.4,
+   "lat_hapax_pct": 74.5
+  },
+  {
+   "n": 4000,
+   "zl_types": 1548,
+   "lat_types": 1938,
+   "zl_hapax_pct": 74.0,
+   "lat_hapax_pct": 72.7
+  },
+  {
+   "n": 8000,
+   "zl_types": 2662,
+   "lat_types": 3252,
+   "zl_hapax_pct": 72.4,
+   "lat_hapax_pct": 68.5
+  },
+  {
+   "n": 16000,
+   "zl_types": 4159,
+   "lat_types": 5401,
+   "zl_hapax_pct": 71.0,
+   "lat_hapax_pct": 65.0
+  },
+  {
+   "n": 32000,
+   "zl_types": 6898,
+   "lat_types": 8648,
+   "zl_hapax_pct": 69.7,
+   "lat_hapax_pct": 60.4
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "A_manuscript": {
+  "tokens": 9992,
+  "mean_len": 4.9,
+  "sd_len": 2.15,
+  "types_pct": 32.17,
+  "hapax_pct": 72.28,
+  "zipf_slope": -0.783,
+  "bigram_rep_pct": 8.39
+ },
+ "W_pliny_words": {
+  "tokens": 9992,
+  "mean_len": 5.79,
+  "sd_len": 2.62,
+  "types_pct": 42.25,
+  "hapax_pct": 70.87,
+  "zipf_slope": -0.669,
+  "bigram_rep_pct": 5.92,
+  "distance_to_A": 0.536
+ },
+ "S_syllables_n9992": {
+  "tokens": 9992,
+  "mean_len": 2.36,
+  "sd_len": 0.7,
+  "types_pct": 6.77,
+  "hapax_pct": 28.55,
+  "zipf_slope": -1.383,
+  "bigram_rep_pct": 43.24,
+  "distance_to_A": 4.422
+ },
+ "R_random_n9992": {
+  "tokens": 9992,
+  "mean_len": 2.36,
+  "sd_len": 0.72,
+  "types_pct": 21.68,
+  "hapax_pct": 53.42,
+  "zipf_slope": -0.994,
+  "bigram_rep_pct": 11.03,
+  "distance_to_A": 1.028
+ },
+ "T_two_n9992": {
+  "tokens": 9992,
+  "mean_len": 2.0,
+  "sd_len": 0.0,
+  "types_pct": 3.25,
+  "hapax_pct": 10.77,
+  "zipf_slope": -1.295,
+  "bigram_rep_pct": 45.53,
+  "distance_to_A": 4.786
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "corpus": "generated",
+ "symbols": 5994,
+ "lines": 4221,
+ "start": "published",
+ "iters": 3000,
+ "attest_end": 53.24,
+ "trace": [
+  [
+   0,
+   53.24
+  ],
+  [
+   1000,
+   53.24
+  ],
+  [
+   2000,
+   53.24
+  ],
+  [
+   3000,
+   53.24
+  ]
+ ],
+ "first_line_80": "cp cp li ni at ni vr"
+}

@@ -1,0 +1,212 @@
+{
+ "gate1": {
+  "alphabet": 31,
+  "singles": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f",
+   "g",
+   "h",
+   "i",
+   "j",
+   "k",
+   "l",
+   "m",
+   "n",
+   "o",
+   "p",
+   "q",
+   "r",
+   "s",
+   "t",
+   "u",
+   "v",
+   "x",
+   "y",
+   "z"
+  ],
+  "compounds": [
+   "cfh",
+   "ch",
+   "ckh",
+   "cph",
+   "cth",
+   "sh"
+  ],
+  "pass": true
+ },
+ "gate2": {
+  "hash1": "349a69e32e469d1088d3dd3333582f199a412707b5714e61b1fe1ca6d525eb00",
+  "hash2": "349a69e32e469d1088d3dd3333582f199a412707b5714e61b1fe1ca6d525eb00",
+  "pass": true
+ },
+ "gate3": {
+  "|A| in [20,40]": {
+   "value": 31,
+   "pass": true
+  },
+  "total units > 100,000": {
+   "value": 146741,
+   "pass": true
+  },
+  "lines > 1,000": {
+   "value": 3690,
+   "pass": true
+  },
+  "words > 10,000": {
+   "value": 32396,
+   "pass": true
+  }
+ },
+ "gate4": {
+  "n": 100,
+  "mismatches": [],
+  "signature": "614a1859d3a454088ae5adf9efe66ae9c84b867e0ef3fed0a004c03f1ff7a0dd",
+  "pass": true
+ },
+ "gate5": {
+  "tableA": {
+   "@P0": {
+    "raw": 224,
+    "filtered": 221,
+    "words": 1938
+   },
+   "+P0": {
+    "raw": 3607,
+    "filtered": 3469,
+    "words": 30458
+   },
+   "+Pb": {
+    "raw": 98,
+    "filtered": 52,
+    "words": 328
+   },
+   "+P1": {
+    "raw": 67,
+    "filtered": 61,
+    "words": 347
+   },
+   "=P0": {
+    "raw": 36,
+    "filtered": 32,
+    "words": 235
+   },
+   "@Pb": {
+    "raw": 35,
+    "filtered": 18,
+    "words": 95
+   },
+   "*P0": {
+    "raw": 18,
+    "filtered": 18,
+    "words": 174
+   },
+   "+Pc": {
+    "raw": 17,
+    "filtered": 7,
+    "words": 37
+   },
+   "+Pr": {
+    "raw": 12,
+    "filtered": 8,
+    "words": 43
+   },
+   "=Pt": {
+    "raw": 10,
+    "filtered": 1,
+    "words": 5
+   },
+   "@P1": {
+    "raw": 5,
+    "filtered": 5,
+    "words": 35
+   },
+   "*Pb": {
+    "raw": 1,
+    "filtered": 1,
+    "words": 5
+   }
+  },
+  "checks": {
+   "@P0++P0": {
+    "lines": 3690,
+    "words": 32396
+   },
+   "ten": {
+    "lines": 203,
+    "words": 1304,
+    "raw": 299
+   },
+   "@P0": {
+    "raw": 224,
+    "lines": 221
+   },
+   "@P0+ten": {
+    "raw": 523,
+    "lines": 424
+   },
+   "all12": {
+    "raw": 4130,
+    "lines": 3893
+   }
+  },
+  "L_total": 1028,
+  "L_by_type": {
+   "@Lp": 3,
+   "@L0": 136,
+   "*L0": 35,
+   "@Lx": 3,
+   "+L0": 74,
+   "&L0": 44,
+   "@Ls": 59,
+   "&Ls": 11,
+   "@La": 6,
+   "+La": 1,
+   "=Ls": 2,
+   "+Ls": 3,
+   "*Ls": 1,
+   "=L0": 6,
+   "@Lz": 29,
+   "&Lz": 270,
+   "~L0": 1,
+   "@Ln": 30,
+   "+Ln": 13,
+   "@Lt": 27,
+   "=Lt": 8,
+   "*Lt": 1,
+   "+Lt": 6,
+   "~Lt": 5,
+   "~Ln": 4,
+   "=Ln": 15,
+   "*Ln": 1,
+   "@Lc": 36,
+   "@Lf": 193,
+   "+Lc": 4,
+   "+Lf": 1
+  },
+  "Cc_total": 84,
+  "Cc_by_type": {
+   "@Cc": 73,
+   "+Cc": 9,
+   "=Cc": 1,
+   "+Ca": 1
+  },
+  "Ri": 75,
+  "Ro": 67,
+  "pass": true
+ },
+ "gate_output_hash": "9ac839b9cbe4ca213f26849f4713b641aad1166d4ef3e1a37a104ac2e14a4f23",
+ "counts": {
+  "lines": 3690,
+  "words": 32396,
+  "units": 146741,
+  "pairs": 114345,
+  "alphabet": 31
+ },
+ "corpus_hash": "349a69e32e469d1088d3dd3333582f199a412707b5714e61b1fe1ca6d525eb00",
+ "failed_layers": [],
+ "result": "GATE PASS"
+}

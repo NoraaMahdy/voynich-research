@@ -1,0 +1,45 @@
+{
+ "lexicon": {
+  "words": 3301,
+  "min": 4,
+  "max": 12,
+  "lambda": 0.5,
+  "train_lines": 856,
+  "held_lines": 215
+ },
+ "pliny_heldout": {
+  "chars": 11669,
+  "coverage": 0.5002,
+  "words": 1018,
+  "mean_len": 5.73,
+  "score": 5328.0
+ },
+ "pliny_heldout_shuffled": {
+  "chars": 11669,
+  "coverage": 0.026,
+  "words": 73,
+  "mean_len": 4.15,
+  "score": 266.5
+ },
+ "pliny_heldout_random": {
+  "chars": 11669,
+  "coverage": 0.0057,
+  "words": 16,
+  "mean_len": 4.12,
+  "score": 58.0
+ },
+ "zl_identity": {
+  "chars": 28312,
+  "coverage": 0.0296,
+  "words": 203,
+  "mean_len": 4.13,
+  "score": 737.5
+ },
+ "zl_identity_shuffled": {
+  "chars": 28312,
+  "coverage": 0.0277,
+  "words": 190,
+  "mean_len": 4.13,
+  "score": 690.0
+ }
+}

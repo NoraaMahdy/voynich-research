@@ -1,0 +1,26 @@
+{
+ "corpus": "ZL3b",
+ "symbols": 2522,
+ "lines": 3676,
+ "bigram_types": 8626,
+ "bigram_tokens": 9268,
+ "attest_start": 25.68,
+ "seeds": 30,
+ "iters": 20000,
+ "attest_best_end": 0.5,
+ "trace_best_run": [
+  [
+   0,
+   25.68
+  ],
+  [
+   10000,
+   0.45
+  ],
+  [
+   20000,
+   0.5
+  ]
+ ],
+ "first_line_80": "gf z qt z xz"
+}

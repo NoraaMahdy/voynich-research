@@ -1,0 +1,38 @@
+{
+ "manuscript": {
+  "inv": 175,
+  "mean_len": 2.7,
+  "chunks_per_token": 1.84,
+  "chunks": 36818,
+  "symbol_rate": 30.2,
+  "H_cond": 5.421,
+  "H_cond_shuffled": 6.169
+ },
+ "italian": {
+  "inv": 171,
+  "mean_len": 1.89,
+  "chunks_per_token": 2.09,
+  "chunks": 41802,
+  "symbol_rate": 37.1,
+  "H_cond": 5.279,
+  "H_cond_shuffled": 6.264
+ },
+ "german": {
+  "inv": 169,
+  "mean_len": 2.04,
+  "chunks_per_token": 2.34,
+  "chunks": 46802,
+  "symbol_rate": 44.8,
+  "H_cond": 5.001,
+  "H_cond_shuffled": 6.18
+ },
+ "manuscript_scrambled": {
+  "inv": 176,
+  "mean_len": 1.64,
+  "chunks_per_token": 3.02,
+  "chunks": 60432,
+  "symbol_rate": 46.2,
+  "H_cond": 5.858,
+  "H_cond_shuffled": 6.194
+ }
+}

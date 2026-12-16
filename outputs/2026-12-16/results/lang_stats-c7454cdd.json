@@ -1,0 +1,45 @@
+{
+ "A_manuscript": {
+  "tokens": 9992,
+  "mean_len": 4.9,
+  "sd_len": 2.15,
+  "types_pct": 32.17,
+  "hapax_pct": 72.28,
+  "zipf_slope": -0.783,
+  "bigram_rep_pct": 8.39,
+  "bigram_types": 9153
+ },
+ "B_pliny": {
+  "tokens": 9992,
+  "mean_len": 5.79,
+  "sd_len": 2.62,
+  "types_pct": 42.25,
+  "hapax_pct": 70.87,
+  "zipf_slope": -0.669,
+  "bigram_rep_pct": 5.92,
+  "bigram_types": 9400,
+  "distance_to_A": 0.536
+ },
+ "C_homophonic": {
+  "tokens": 9992,
+  "mean_len": 5.79,
+  "sd_len": 2.62,
+  "types_pct": 90.17,
+  "hapax_pct": 96.58,
+  "zipf_slope": -0.157,
+  "bigram_rep_pct": 0.0,
+  "bigram_types": 9991,
+  "distance_to_A": 2.255
+ },
+ "D_simple": {
+  "tokens": 9992,
+  "mean_len": 5.79,
+  "sd_len": 2.62,
+  "types_pct": 42.25,
+  "hapax_pct": 70.87,
+  "zipf_slope": -0.669,
+  "bigram_rep_pct": 5.92,
+  "bigram_types": 9400,
+  "distance_to_A": 0.536
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "published": {
+  "any": 76.96,
+  "unique": 39.43
+ },
+ "tokens": 38206,
+ "types": 8346,
+ "letters_bijection": {
+  "median_any": 76.96,
+  "max_any": 76.96,
+  "distinct_values": 1
+ },
+ "glyph_shuffle": {
+  "median_any": 35.3,
+  "max_any": 50.72,
+  "min_any": 22.82
+ },
+ "random_strings": {
+  "median_any": 4.08,
+  "max_any": 11.26,
+  "min_any": 0.28,
+  "p95": 7.84
+ }
+}

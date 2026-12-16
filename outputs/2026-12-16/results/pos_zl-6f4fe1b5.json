@@ -1,0 +1,30 @@
+{
+ "corpus": "ZL3b",
+ "symbols": 2522,
+ "tokens": 12944,
+ "published_start": {
+  "attest": 25.68,
+  "endings": 20.71
+ },
+ "published_end": {
+  "attest": 23.72,
+  "endings": 13.42
+ },
+ "rank_start": {
+  "attest": 8.18,
+  "endings": 13.52
+ },
+ "rank_end": {
+  "attest": 24.68,
+  "endings": 16.62
+ },
+ "random_start": {
+  "attest": 5.78,
+  "endings": 7.11
+ },
+ "random_end": {
+  "attest": 24.86,
+  "endings": 16.42
+ },
+ "first_line_80": "ct e il e cs"
+}

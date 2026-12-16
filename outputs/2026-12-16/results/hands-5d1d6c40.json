@@ -1,0 +1,81 @@
+{
+ "h1_h2": {
+  "label": "hand 1 vs hand 2",
+  "shared": 35,
+  "acc": 88.57142857142857,
+  "p": 0.001,
+  "identity": 54.285714285714285,
+  "map_AB": {
+   "edy": "edy",
+   "eey": "edy",
+   "y": "y",
+   "dy": "dy",
+   "hey": "hey"
+  },
+  "map_BA": {
+   "edy": "eey",
+   "y": "y",
+   "dy": "dy",
+   "hey": "hey"
+  },
+  "vocab": {
+   "before_types_pct": 34.4,
+   "after_types_pct": 37.5,
+   "before_tok_pct": 64.0,
+   "after_tok_pct": 78.2
+  }
+ },
+ "h1_h3": {
+  "label": "hand 1 vs hand 3",
+  "shared": 34,
+  "acc": 55.88235294117647,
+  "p": 0.002,
+  "identity": 73.52941176470588,
+  "map_AB": {
+   "edy": "edy",
+   "eey": "edy",
+   "y": "y",
+   "dy": "dy",
+   "hey": "hey"
+  },
+  "map_BA": {
+   "edy": "eey",
+   "eey": "eey",
+   "y": "y",
+   "dy": "dy",
+   "hey": "hey"
+  },
+  "vocab": {
+   "before_types_pct": 35.4,
+   "after_types_pct": 38.5,
+   "before_tok_pct": 66.2,
+   "after_tok_pct": 75.4
+  }
+ },
+ "h2_h3": {
+  "label": "hand 2 vs hand 3",
+  "shared": 63,
+  "acc": 84.12698412698413,
+  "p": 0.001,
+  "identity": 84.12698412698413,
+  "map_AB": {
+   "edy": "edy",
+   "y": "y",
+   "dy": "dy",
+   "hey": "hey"
+  },
+  "map_BA": {
+   "edy": "edy",
+   "eey": "edy",
+   "y": "y",
+   "dy": "dy",
+   "hey": "hey"
+  },
+  "vocab": {
+   "before_types_pct": 50.8,
+   "after_types_pct": 48.6,
+   "before_tok_pct": 88.6,
+   "after_tok_pct": 89.7
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "published_attest": 25.37,
+ "frequency_key_attest": 27.88,
+ "frequency_key_agreement_with_published": 14.49,
+ "random_attest_median": 6.2,
+ "random_attest_max": 12.81,
+ "random_attest_min": 1.91,
+ "random_attest_p95": 9.92,
+ "random_agreement_median": 4.35,
+ "random_agreement_max": 10.87,
+ "tokens": 15066,
+ "latin_order": "eiautsrnomcldpqbvgfxhyz"
+}

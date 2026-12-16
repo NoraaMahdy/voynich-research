@@ -1,0 +1,111 @@
+{
+ "rows": [
+  {
+   "label": "ZL3b / identity map (no search)",
+   "chars": 24408,
+   "tokens": 12944,
+   "coverage": 0.3784,
+   "covered": 9237,
+   "words": 2518,
+   "mean_word_len": 3.67,
+   "attest_unit_bigram": 24.92
+  },
+  {
+   "label": "ZL3b / best identity-start map (seed file st_identity_6.json, sample score 357.0)",
+   "chars": 24408,
+   "tokens": 12944,
+   "coverage": 0.3428,
+   "covered": 8368,
+   "words": 2237,
+   "mean_word_len": 3.74,
+   "attest_unit_bigram": 20.05
+  },
+  {
+   "label": "ZL3b / random-start map (st_random_0.json, it 29205)",
+   "chars": 24408,
+   "tokens": 12944,
+   "coverage": 0.2695,
+   "covered": 6578,
+   "words": 1785,
+   "mean_word_len": 3.69,
+   "attest_unit_bigram": 18.67
+  },
+  {
+   "label": "generated cipher / best searched map (st_genc_identity_1.json)",
+   "chars": 38449,
+   "tokens": 19921,
+   "coverage": 0.3288,
+   "covered": 12642,
+   "words": 3336,
+   "mean_word_len": 3.79,
+   "attest_unit_bigram": 19.74
+  },
+  {
+   "label": "generated cipher / identity map (no search)",
+   "chars": 38449,
+   "tokens": 19921,
+   "coverage": 0.4593,
+   "covered": 17660,
+   "words": 4316,
+   "mean_word_len": 4.09,
+   "attest_unit_bigram": 51.04
+  },
+  {
+   "label": "generated plaintext (true map = exact ground truth)",
+   "chars": 56396,
+   "tokens": 36491,
+   "coverage": 0.5088,
+   "covered": 28694,
+   "words": 6426,
+   "mean_word_len": 4.47,
+   "attest_unit_bigram": 80.58
+  },
+  {
+   "label": "Pliny plaintext (segmenter sanity check)",
+   "chars": 57858,
+   "tokens": 1071,
+   "coverage": 0.7792,
+   "covered": 45085,
+   "words": 7493,
+   "mean_word_len": 6.02,
+   "attest_unit_bigram": 0.0
+  }
+ ],
+ "zl_identity_seed_coverages": [
+  0.3428,
+  0.3391,
+  0.3512,
+  0.3278,
+  0.3188,
+  0.3281,
+  0.2881,
+  0.3392
+ ],
+ "zl_identity_mean": 0.3294,
+ "gen_seed_coverages": [
+  0.3288,
+  0.3371,
+  0.3342
+ ],
+ "zl_first80_letters": "cceamamuneamoleleoumdcaaalliatioleutoasiladeresaritcsimiaissiaooeuaanedileasitty",
+ "zl_first80_words": [
+  "ceam",
+  "mune",
+  "mole",
+  "leo",
+  "alliati",
+  "ole",
+  "uto",
+  "sila",
+  "ere",
+  "sari",
+  "simia",
+  "issi",
+  "aoo",
+  "eua",
+  "ane",
+  "leas"
+ ],
+ "zl_first80_coverage": 0.7625,
+ "zl_first80_identity": "ineaboiousoialslsmsgciaailldamtuoesmaoeelagsrenbredretisasoisbuaesabuegtleaiemdq"
+}

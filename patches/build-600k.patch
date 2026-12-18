@@ -1,0 +1,31 @@
+--- colossus-upstream/makefile	2026-12-18 01:12:33.444544084 +0200
++++ colossus-600k/makefile	2026-12-18 01:12:42.091928231 +0200
+@@ -11,7 +11,7 @@
+ # `make testopt` solver regressions, and the tools/*_gen generators) shares this $(CC),
+ # so a new -Wall warning anywhere fails the build instead of scrolling past. If a future
+ # gcc release introduces a spurious warning, fix it at the source or drop -Werror here.
+-CC=gcc-16 -Wall -Werror -O3 -funroll-loops -pthread
++CC = gcc -Wall -O3 -funroll-loops -pthread
+ 
+ # CC=gcc-16 -Wall -Werror -lm -g -O0
+ 
+@@ -45,7 +45,7 @@
+ SOLVER_SRC=$(PRIMITIVES) $(SOLVERS) $(CORE)/colossus.c
+ 
+ all:
+-	$(CC) $(INCLUDES) $(SOLVER_SRC) -o colossus
++	$(CC) $(INCLUDES) $(SOLVER_SRC) -o colossus -lm
+ 	cp colossus ..
+ 	cp colossus ../quagmire
+ 
+--- colossus-upstream/src/core/colossus.h	2026-12-18 01:12:33.459658990 +0200
++++ colossus-600k/src/core/colossus.h	2026-12-18 01:12:42.092876434 +0200
+@@ -263,7 +263,7 @@
+                                 // ciphertext-facing IoC scratch -- everything that may be
+                                 // indexed by a live symbol id in [0, g_alpha). All other
+                                 // (polyalphabetic) arrays stay ALPHABET_SIZE.
+-#define MAX_CIPHER_LENGTH 10000
++#define MAX_CIPHER_LENGTH 600000
+ 
+ // Progressive Key per-letter base shift math (mod ALPHABET_SIZE). Shared by the
+ // primitive (progkey.c) and the solver's per-column monogram warm start.

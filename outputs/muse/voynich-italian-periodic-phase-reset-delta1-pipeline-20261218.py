@@ -10,7 +10,7 @@ import math
 import statistics
 
 SPEC = "phase-reset-delta1-prereg-20261218"
-GATE_CHANGES_TODAY = 0
+GATE_CHANGES_TODAY = 1
 QUESTION = "هل طور الدورة بيتصفر عند حدود الكلمة بدل الطور العام"
 # المدخلات الثابتة
 WORDS, UNITS, LETTERS = 32396, 31, 21
@@ -86,7 +86,10 @@ def gate_k3(gap1, gap2, diff1, diff2):
     """عتبة المواصفة المستقبلية المسجلة: فجوة 0.04 بالضبط عتبتها 0.01،
     وفرق يساوي العتبة بالضبط يعني K3 ضربت."""
     threshold = 0.02 if (gap1 > 0.04 and gap2 > 0.04) else 0.01
-    return (diff1 <= threshold and diff2 <= threshold), threshold
+    # K3 تضرب (توقف INVALID-K3) لو الفرقين أصغر من العتبة أو يساوياها؛
+    # القيمة المرجعة هي نجاح البوابة، فالتساوي يرجع False ويوقف.
+    fires = diff1 <= threshold and diff2 <= threshold
+    return (not fires), threshold
 
 
 def verdict(providers):
@@ -124,7 +127,8 @@ def synthetic_checks():
     add("y_gate", gate_y(70, 100) and not gate_y(69, 100))
     ok, q = gate_k2(10.0, [float(i) for i in range(95)])
     add("k2_bar_q_fifth", q == 90.0 and not ok and gate_k2(91.0, [float(i) for i in range(95)])[0])
-    add("k3_equality_fires", gate_k3(0.05, 0.06, 0.02, 0.02)[0] is True)
+    add("k3_equality_stops", gate_k3(0.05, 0.06, 0.02, 0.02)[0] is False)
+    add("k3_above_threshold_passes", gate_k3(0.05, 0.06, 0.021, 0.02)[0] is True)
     add("k3_gap_eq_threshold", gate_k3(0.04, 0.06, 0.015, 0.0)[1] == 0.01)
     # وقوف كسول: K1 ساقطة فلا بوابة بعدها تتحسب
     called = []
@@ -140,7 +144,7 @@ def synthetic_checks():
     providers = {g: prov(g, True, "") for g in GATES}
     v, trace = verdict(providers)
     add("full_pass_trace", v == "قبول ناجح" and trace == GATES)
-    add("spec_and_changes", SPEC == "phase-reset-delta1-prereg-20261218" and GATE_CHANGES_TODAY == 0 and DELTA_POST_DATA_LABEL)
+    add("spec_and_changes", SPEC == "phase-reset-delta1-prereg-20261218" and GATE_CHANGES_TODAY == 1 and DELTA_POST_DATA_LABEL)
     return checks
 
 

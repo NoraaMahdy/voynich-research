@@ -1,0 +1,74 @@
+INDEPENDENT VERIFICATION of endconc3.py (own parser, no import of the script)
+
+INPUTS
+  inputs/ZL3b-n.txt SHA-256              : bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+  inputs/section-map-pages.csv SHA-256   : 937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d
+  inputs/section-map.csv SHA-256         : 7cd79ad3118b2c458104ba9b0ffa7c21f649137a18399f692818a584112d8963
+  endconc3.py SHA-256                    : 15a7ffb5a3fd2d9c89f8259f045a729878a0fdc07edfaef32c83eb7d6b3c5225
+  endconc3.json SHA-256                  : cdb0f9b3f2ba44fcbd496e883e9f821020abff0978419fbd5ad00e0b73f67e4f
+  tests.json SHA-256                     : c440669d90fecce258f1a04769647d3c2961a5132b79a6ee93eb47a5bbee39eb
+
+GATES (recomputed from the raw IVTFF)
+GATE_1 lines                                   got=3686     expected=3686     -> PASS
+GATE_2 words                                   got=32220    expected=32220    -> PASS
+GATE_3 y at word end (count)                   got=13105    expected=13105    -> PASS
+GATE_3 y at word end (percent, 2dp)            got=40.67    expected=40.67    -> PASS
+  y_final raw = 13105/32220 = 40.673495%
+endconc3.json preflight.lines                  got=3686     expected=3686     -> PASS
+endconc3.json preflight.words                  got=32220    expected=32220    -> PASS
+
+CURRIER (recomputed vs endconc3.json)
+  ?    tokens                                  got=296      expected=296      -> PASS
+  ?    pages                                   got=8        expected=8        -> PASS
+  ?    rows                                    got=33       expected=33       -> PASS
+  A    tokens                                  got=10120    expected=10120    -> PASS
+  A    pages                                   got=113      expected=113      -> PASS
+  A    rows                                    got=1378     expected=1378     -> PASS
+  B    tokens                                  got=21804    expected=21804    -> PASS
+  B    pages                                   got=81       expected=81       -> PASS
+  B    rows                                    got=2275     expected=2275     -> PASS
+  currier token sum                            got=32220    expected=32220    -> PASS
+  A 10120/113 pages, B 21804/81 pages, ? 296/8 pages expected
+  A tokens                                     got=10120    expected=10120    -> PASS
+  A pages                                      got=113      expected=113      -> PASS
+  B tokens                                     got=21804    expected=21804    -> PASS
+  B pages                                      got=81       expected=81       -> PASS
+  ? tokens                                     got=296      expected=296      -> PASS
+  ? pages                                      got=8        expected=8        -> PASS
+
+SECTIONS (page-level map, recomputed vs endconc3.json)
+  eligible pages not in section-map-pages.csv: none
+  recipes          tokens                      got=11478    expected=11478    -> PASS
+  recipes          pages(eligible)=25 pages(map)=25 top3=[['y', 40.18], ['n', 18.98], ['r', 15.13]]
+  herbal           tokens                      got=10197    expected=10197    -> PASS
+  herbal           pages(eligible)=127 pages(map)=129 top3=[['y', 35.89], ['r', 17.12], ['n', 15.85]]
+  biological       tokens                      got=5805     expected=5805     -> PASS
+  biological       pages(eligible)=19 pages(map)=19 top3=[['y', 52.97], ['l', 18.36], ['n', 14.02]]
+  pharmaceutical   tokens                      got=2268     expected=2268     -> PASS
+  pharmaceutical   pages(eligible)=16 pages(map)=16 top3=[['y', 32.23], ['l', 23.72], ['r', 15.78]]
+  text-only        tokens                      got=2117     expected=2117     -> PASS
+  text-only        pages(eligible)=6 pages(map)=6 top3=[['y', 41.0], ['r', 19.79], ['n', 16.77]]
+  astronomical     tokens                      got=181      expected=181      -> PASS
+  astronomical     pages(eligible)=5 pages(map)=7 top3=[['y', 46.96], ['r', 15.47], ['l', 10.5]]
+  cosmological     tokens                      got=174      expected=174      -> PASS
+  cosmological     pages(eligible)=4 pages(map)=12 top3=[['y', 42.53], ['l', 18.39], ['r', 17.24]]
+  zodiac           tokens                      got=0        expected=0        -> PASS
+  zodiac           pages(eligible)=0 pages(map)=12 top3=[]
+  unclassified     tokens                      got=0        expected=0        -> PASS
+  unclassified     pages(eligible)=0 pages(map)=1 top3=[]
+  section token sum                            got=32220    expected=32220    -> PASS
+  endconc3.json sections_total_tokens          got=32220    expected=32220    -> PASS
+  number of sections in table                  got=9        expected=9        -> PASS
+
+CROSS-CHECK against tests.json (test_4_y_by_section.section_rows)
+  astronomical     word_count                  got=181      expected=181      -> PASS
+  biological       word_count                  got=5805     expected=5805     -> PASS
+  cosmological     word_count                  got=174      expected=174      -> PASS
+  herbal           word_count                  got=10197    expected=10197    -> PASS
+  pharmaceutical   word_count                  got=2268     expected=2268     -> PASS
+  recipes          word_count                  got=11478    expected=11478    -> PASS
+  text-only        word_count                  got=2117     expected=2117     -> PASS
+  unclassified     word_count                  got=0        expected=0        -> PASS
+  zodiac           word_count                  got=0        expected=0        -> PASS
+
+RESULT: ALL CHECKS PASS

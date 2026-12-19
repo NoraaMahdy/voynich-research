@@ -1,0 +1,45 @@
+GATE_1 lines=3686 expected 3686 -> PASS
+GATE_2 words=32220 expected 32220 -> PASS
+GATE_3 y_final=13105/32220 = 40.673495% -> 2dp 40.67% expected 40.67 -> PASS
+inputs/ZL3b-n.txt SHA-256: bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+inputs/section-map.csv SHA-256: 7cd79ad3118b2c458104ba9b0ffa7c21f649137a18399f692818a584112d8963
+endconc2.py SHA-256: 8083cb06ce98d417eead7772bfad9bdd0ac15a5c530e1e4ad47e90b596f654f0
+endconc2.json SHA-256: e2193825bc6afd70018ef7dd8deaec76990c79c5cf46533ce21e53c5e26ce11f
+
+CURRIER (from endconc2.json):
+  ?    tokens=296 top3=[['y', 47.3], ['r', 13.51], ['l', 12.5]] | recomputed rows=33 pages=8 tokens=296
+  A    tokens=10120 top3=[['y', 31.53], ['l', 18.93], ['r', 17.38]] | recomputed rows=1378 pages=113 tokens=10120
+  B    tokens=21804 top3=[['y', 44.83], ['n', 17.1], ['l', 14.23]] | recomputed rows=2275 pages=81 tokens=21804
+  sum_tokens=32220 expected 32220 -> PASS
+  bucket_count=3 -> PASS
+
+SECTIONS (from endconc2.json):
+  recipes                        pages=24 tokens=10935 top3=[['y', 39.94], ['n', 18.83], ['r', 15.25]]
+  herbal                         pages=124 tokens=9926 top3=[['y', 35.65], ['r', 17.29], ['n', 16.13]]
+  biological                     pages=18 tokens=5416 top3=[['y', 52.42], ['l', 18.91], ['n', 14.11]]
+  pharmaceutical                 pages=16 tokens=2268 top3=[['y', 32.23], ['l', 23.72], ['r', 15.78]]
+  cosmological+text-only         pages=5 tokens=1297 top3=[['y', 35.77], ['r', 23.67], ['n', 18.74]]
+  biological+text-only           pages=2 tokens=841 top3=[['y', 56.48], ['n', 13.79], ['l', 12.13]]
+  herbal+text-only               pages=4 tokens=660 top3=[['y', 42.73], ['l', 16.97], ['r', 15.3]]
+  recipes+unclassified           pages=1 tokens=543 top3=[['y', 45.12], ['n', 22.1], ['r', 12.71]]
+  rows_kept=8 sum_tokens=31886 ; dropped_by_300_floor={'herbal+cosmological': 77, 'astronomical+cosmological': 221, 'cosmological': 36} ; all_sections_tokens=32220 expected 32220 -> PASS
+
+LANGUAGES (from endconc2.json):
+  count=12 missing_file_blocks=none
+  manuscript final-symbol conc: top1=40.67 top5=91.31 top10=99.02
+  Italian - Dante (Petrocchi)  tokens=101602   top1=23.79 top5=83.16 top10=98.26
+  Italian - Manzoni 1840       tokens=222056   top1=25.44 top5=87.92 top10=98.95
+  Latin - Vulgate              tokens=29245    top1=19.16 top5=63.14 top10=89.73
+  German - Faust               tokens=31272    top1=20.77 top5=68.80 top10=91.16
+  Spanish - Quijote            tokens=383633   top1=21.05 top5=80.66 top10=98.82
+  French - Candide             tokens=36451    top1=28.33 top5=75.52 top10=94.24
+  Czech                        tokens=3085     top1=19.09 top5=62.85 top10=85.48
+  Welsh                        tokens=41444    top1=17.98 top5=57.72 top10=82.41
+  Finnish                      tokens=68501    top1=29.98 top5=93.06 top10=99.56
+  Hungarian                    tokens=70408    top1=15.33 top5=55.17 top10=84.24
+  Dutch                        tokens=43967    top1=23.91 top5=70.27 top10=88.13
+  Portuguese                   tokens=67299    top1=22.70 top5=85.14 top10=99.54
+  languages_above_manuscript_top1=0
+  languages_above_manuscript_top5=1 -> ['Finnish']
+  highest_language_top1=Finnish 29.98
+  highest_language_top5=Finnish 93.06

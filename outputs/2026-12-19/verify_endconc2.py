@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Independent check of outputs/2026-12-19/endconc2.py.
+"""Re-run check (NOT an independent check) of outputs/2026-12-19/endconc2.py.
 
-Re-runs the script's own parse_zl/units_of (imported, unchanged) to recompute the
-gates, the Currier buckets and the section buckets from inputs/ZL3b-n.txt, and
-compares the saved endconc2.json against them. Writes EXTERNAL_VERIFICATION_endconc2.
+What this file actually does: it imports endconc2.py's own parse_zl and units_of and
+re-executes them, then compares the saved endconc2.json against the numbers those same
+functions produce. That shows the script is internally reproducible; it cannot catch a
+defect in the parser or in the word-count rule, because it repeats that code rather than
+checking it. It is not independent verification.
+
+For a check that reads inputs/ZL3b-n.txt with separate code and compares the numbers, see
+verify_endconc3_independent.py in this folder.
+
+Writes EXTERNAL_VERIFICATION_endconc2.
 """
 import hashlib, importlib.util, json, collections, csv, re
 from pathlib import Path

@@ -1,0 +1,118 @@
+test,entity,field,value,unit,definition
+test_1_y_position,y,unique_occurrences,15150,count,Distinct symbol occurrences in all cleaned words
+test_1_y_position,y,position_assignments,15385,count,sum of start/middle/end assignments; L=1 is assigned to both start and end
+test_1_y_position,start,count,1490,count,Occurrences assigned to this position; L=1 assigned to both start and end
+test_1_y_position,start,percent,9.685,percent,sum of start/middle/end assignments; L=1 is assigned to both start and end
+test_1_y_position,middle,count,790,count,Occurrences assigned to this position; L=1 assigned to both start and end
+test_1_y_position,middle,percent,5.135,percent,sum of start/middle/end assignments; L=1 is assigned to both start and end
+test_1_y_position,end,count,13105,count,Occurrences assigned to this position; L=1 assigned to both start and end
+test_1_y_position,end,percent,85.18,percent,sum of start/middle/end assignments; L=1 is assigned to both start and end
+test_1_y_position,all_positions,reported_percent_sum,100.0,percent,Sum of rounded position percentages
+test_2_q_position,q,unique_occurrences,5094,count,Distinct symbol occurrences in all cleaned words
+test_2_q_position,q,position_assignments,5094,count,sum of start/middle/end assignments; L=1 is assigned to both start and end
+test_2_q_position,start,count,5040,count,Occurrences assigned to this position; L=1 assigned to both start and end
+test_2_q_position,start,percent,98.94,percent,sum of start/middle/end assignments; L=1 is assigned to both start and end
+test_2_q_position,middle,count,54,count,Occurrences assigned to this position; L=1 assigned to both start and end
+test_2_q_position,middle,percent,1.06,percent,sum of start/middle/end assignments; L=1 is assigned to both start and end
+test_2_q_position,end,count,0,count,Occurrences assigned to this position; L=1 assigned to both start and end
+test_2_q_position,end,percent,0.0,percent,sum of start/middle/end assignments; L=1 is assigned to both start and end
+test_2_q_position,all_positions,reported_percent_sum,100.0,percent,Sum of rounded position percentages
+test_3_core_144,astronomical,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,astronomical,section_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,astronomical,section_word_count,181,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,astronomical,intersection_global_section,30,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,astronomical,union_global_section,258,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,astronomical,jaccard,0.116279,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,biological,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,biological,section_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,biological,section_word_count,5805,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,biological,intersection_global_section,103,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,biological,union_global_section,185,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,biological,jaccard,0.556757,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,cosmological,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,cosmological,section_core_count,135,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,cosmological,section_word_count,174,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,cosmological,intersection_global_section,45,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,cosmological,union_global_section,234,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,cosmological,jaccard,0.192308,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,herbal,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,herbal,section_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,herbal,section_word_count,10197,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,herbal,intersection_global_section,102,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,herbal,union_global_section,186,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,herbal,jaccard,0.548387,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,pharmaceutical,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,pharmaceutical,section_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,pharmaceutical,section_word_count,2268,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,pharmaceutical,intersection_global_section,80,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,pharmaceutical,union_global_section,208,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,pharmaceutical,jaccard,0.384615,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,recipes,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,recipes,section_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,recipes,section_word_count,11478,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,recipes,intersection_global_section,116,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,recipes,union_global_section,172,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,recipes,jaccard,0.674419,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,text-only,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,text-only,section_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,text-only,section_word_count,2117,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,text-only,intersection_global_section,108,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,text-only,union_global_section,180,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,text-only,jaccard,0.6,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,unclassified,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,unclassified,section_core_count,0,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,unclassified,section_word_count,0,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,unclassified,intersection_global_section,0,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,unclassified,union_global_section,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,unclassified,jaccard,0.0,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,zodiac,global_core_count,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,zodiac,section_core_count,0,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,zodiac,section_word_count,0,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,zodiac,intersection_global_section,0,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,zodiac,union_global_section,144,count,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_3_core_144,zodiac,jaccard,0.0,jaccard,Top 144 by frequency; ties resolved by first appearance in cleaned corpus
+test_4_y_by_section,astronomical,word_count,181,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,astronomical,y_end_word_count,85,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,astronomical,y_end_percent,46.961326,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,biological,word_count,5805,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,biological,y_end_word_count,3075,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,biological,y_end_percent,52.971576,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,cosmological,word_count,174,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,cosmological,y_end_word_count,74,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,cosmological,y_end_percent,42.528736,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,herbal,word_count,10197,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,herbal,y_end_word_count,3660,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,herbal,y_end_percent,35.89291,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,pharmaceutical,word_count,2268,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,pharmaceutical,y_end_word_count,731,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,pharmaceutical,y_end_percent,32.231041,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,recipes,word_count,11478,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,recipes,y_end_word_count,4612,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,recipes,y_end_percent,40.181216,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,text-only,word_count,2117,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,text-only,y_end_word_count,868,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,text-only,y_end_percent,41.001417,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,unclassified,word_count,0,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,unclassified,y_end_word_count,0,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,unclassified,y_end_percent,,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,zodiac,word_count,0,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,zodiac,y_end_word_count,0,count,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_section,zodiac,y_end_percent,,percent,Final single_unit equals y; percentage denominator is eligible words in this section
+test_4_y_by_currier,A,page_count,113,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,A,word_count,10120,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,A,y_end_word_count,3191,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,A,y_end_percent,31.531621,percent,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,B,page_count,81,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,B,word_count,21804,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,B,y_end_word_count,9774,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,B,y_end_percent,44.826637,percent,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,unassigned,page_count,8,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,unassigned,word_count,296,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,unassigned,y_end_word_count,140,count,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_currier,unassigned,y_end_percent,47.297297,percent,Explicit IVTFF page-header $L code; unassigned pages are not inferred
+test_4_y_by_section,summary,section_count_in_page_map,9,count,Distinct section labels in section-map-pages.csv
+test_4_y_by_section,summary,sections_with_eligible_words,7,count,Mapped sections with nonzero eligible word count
+test_4_y_by_section,summary,range_percent_min,32.231041,percent,Minimum y-final percentage among sections with eligible words
+test_4_y_by_section,summary,range_percent_max,52.971576,percent,Maximum y-final percentage among sections with eligible words
+test_4_y_by_section,summary,population_standard_deviation_percentage_points,6.342515,percentage_points,Population standard deviation of section y-final percentages with eligible words
+test_4_y_by_section,summary,standard_deviation_n,7,count,Number of section percentages used in population standard deviation

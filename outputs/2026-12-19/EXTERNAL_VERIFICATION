@@ -1,0 +1,5 @@
+GATE_1: PASS
+inputs/ZL3b-n.txt SHA-256: bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+inputs/section-map-pages.csv SHA-256: 937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d
+GATE_2: PASS — 32220 words; expected 32220
+GATE_3: PASS — y at word end 13105/32220 = 40.673495% ; rounded to 2 decimals: 40.67%; expected 40.67%

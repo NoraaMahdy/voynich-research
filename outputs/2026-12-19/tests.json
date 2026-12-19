@@ -1,0 +1,242 @@
+{
+  "source": {
+    "repository": "NoraaMahdy/voynich-research",
+    "commit": "98a04560d5dcb8a6238dbf5ed1d25d4963537faf",
+    "input_sha256": {
+      "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "inputs/section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d"
+    },
+    "cleaning": "Original attached endconc.py; parse_zl() and clean() unchanged",
+    "cleaning_script_sha256": "b50eeff8a6a0d97bb732c46b179758d6c936ea32d8eac35d503d2dac5f613b9a",
+    "eligible_lines": 3686,
+    "cleaned_word_count": 32220,
+    "single_units": "original endconc.py units_of() unchanged"
+  },
+  "test_1_y_position": {
+    "symbol": "y",
+    "unique_occurrences": 15150,
+    "position_assignments": 15385,
+    "percent_denominator": "sum of start/middle/end assignments; L=1 is assigned to both start and end",
+    "positions": [
+      {
+        "position": "start",
+        "count": 1490,
+        "percent": 9.685
+      },
+      {
+        "position": "middle",
+        "count": 790,
+        "percent": 5.135
+      },
+      {
+        "position": "end",
+        "count": 13105,
+        "percent": 85.18
+      }
+    ],
+    "reported_percent_sum": 100.0
+  },
+  "test_2_q_position": {
+    "symbol": "q",
+    "unique_occurrences": 5094,
+    "position_assignments": 5094,
+    "percent_denominator": "sum of start/middle/end assignments; L=1 is assigned to both start and end",
+    "positions": [
+      {
+        "position": "start",
+        "count": 5040,
+        "percent": 98.94
+      },
+      {
+        "position": "middle",
+        "count": 54,
+        "percent": 1.06
+      },
+      {
+        "position": "end",
+        "count": 0,
+        "percent": 0.0
+      }
+    ],
+    "reported_percent_sum": 100.0
+  },
+  "test_3_core_144": {
+    "global_core_count": 144,
+    "global_cutoff_frequency": 37,
+    "tie_break": "Counter.most_common stable first-appearance order in the cleaned corpus",
+    "section_core_count_rule": "up to 144 highest-frequency words per mapped section",
+    "rows": [
+      {
+        "section": "astronomical",
+        "jaccard": 0.116279,
+        "intersection_global_section": 30,
+        "union_global_section": 258,
+        "global_core_count": 144,
+        "section_core_count": 144,
+        "section_word_count": 181
+      },
+      {
+        "section": "biological",
+        "jaccard": 0.556757,
+        "intersection_global_section": 103,
+        "union_global_section": 185,
+        "global_core_count": 144,
+        "section_core_count": 144,
+        "section_word_count": 5805
+      },
+      {
+        "section": "cosmological",
+        "jaccard": 0.192308,
+        "intersection_global_section": 45,
+        "union_global_section": 234,
+        "global_core_count": 144,
+        "section_core_count": 135,
+        "section_word_count": 174
+      },
+      {
+        "section": "herbal",
+        "jaccard": 0.548387,
+        "intersection_global_section": 102,
+        "union_global_section": 186,
+        "global_core_count": 144,
+        "section_core_count": 144,
+        "section_word_count": 10197
+      },
+      {
+        "section": "pharmaceutical",
+        "jaccard": 0.384615,
+        "intersection_global_section": 80,
+        "union_global_section": 208,
+        "global_core_count": 144,
+        "section_core_count": 144,
+        "section_word_count": 2268
+      },
+      {
+        "section": "recipes",
+        "jaccard": 0.674419,
+        "intersection_global_section": 116,
+        "union_global_section": 172,
+        "global_core_count": 144,
+        "section_core_count": 144,
+        "section_word_count": 11478
+      },
+      {
+        "section": "text-only",
+        "jaccard": 0.6,
+        "intersection_global_section": 108,
+        "union_global_section": 180,
+        "global_core_count": 144,
+        "section_core_count": 144,
+        "section_word_count": 2117
+      },
+      {
+        "section": "unclassified",
+        "jaccard": 0.0,
+        "intersection_global_section": 0,
+        "union_global_section": 144,
+        "global_core_count": 144,
+        "section_core_count": 0,
+        "section_word_count": 0
+      },
+      {
+        "section": "zodiac",
+        "jaccard": 0.0,
+        "intersection_global_section": 0,
+        "union_global_section": 144,
+        "global_core_count": 144,
+        "section_core_count": 0,
+        "section_word_count": 0
+      }
+    ]
+  },
+  "test_4_y_by_section": {
+    "definition": "100 * words whose final single_unit is y / eligible words",
+    "section_rows": [
+      {
+        "section": "astronomical",
+        "word_count": 181,
+        "y_end_word_count": 85,
+        "y_end_percent": 46.961326
+      },
+      {
+        "section": "biological",
+        "word_count": 5805,
+        "y_end_word_count": 3075,
+        "y_end_percent": 52.971576
+      },
+      {
+        "section": "cosmological",
+        "word_count": 174,
+        "y_end_word_count": 74,
+        "y_end_percent": 42.528736
+      },
+      {
+        "section": "herbal",
+        "word_count": 10197,
+        "y_end_word_count": 3660,
+        "y_end_percent": 35.89291
+      },
+      {
+        "section": "pharmaceutical",
+        "word_count": 2268,
+        "y_end_word_count": 731,
+        "y_end_percent": 32.231041
+      },
+      {
+        "section": "recipes",
+        "word_count": 11478,
+        "y_end_word_count": 4612,
+        "y_end_percent": 40.181216
+      },
+      {
+        "section": "text-only",
+        "word_count": 2117,
+        "y_end_word_count": 868,
+        "y_end_percent": 41.001417
+      },
+      {
+        "section": "unclassified",
+        "word_count": 0,
+        "y_end_word_count": 0,
+        "y_end_percent": null
+      },
+      {
+        "section": "zodiac",
+        "word_count": 0,
+        "y_end_word_count": 0,
+        "y_end_percent": null
+      }
+    ],
+    "currier_rows": [
+      {
+        "currier_label": "A",
+        "page_count": 113,
+        "word_count": 10120,
+        "y_end_word_count": 3191,
+        "y_end_percent": 31.531621
+      },
+      {
+        "currier_label": "B",
+        "page_count": 81,
+        "word_count": 21804,
+        "y_end_word_count": 9774,
+        "y_end_percent": 44.826637
+      },
+      {
+        "currier_label": "unassigned",
+        "page_count": 8,
+        "word_count": 296,
+        "y_end_word_count": 140,
+        "y_end_percent": 47.297297
+      }
+    ],
+    "summary": {
+      "section_count_in_page_map": 9,
+      "sections_with_eligible_words": 7,
+      "range_percent_min": 32.231041,
+      "range_percent_max": 52.971576,
+      "population_standard_deviation_percentage_points": 6.342515,
+      "standard_deviation_n": 7
+    }
+  }
+}

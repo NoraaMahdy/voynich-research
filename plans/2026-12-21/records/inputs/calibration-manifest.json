@@ -1,0 +1,38 @@
+{
+ "index_fixture": {
+  "file": "calibration/index-fixture.csv",
+  "sha256": "84f8ac440bfe9cac18f8924af12a44f8ecae284edd5c3c617140c1e5ea9f1719",
+  "bytes": 463
+ },
+ "ledger_fixture": {
+  "file": "calibration/ledger-fixture.csv",
+  "sha256": "f71392c91a0c2407d4e4b187ea9ebb2c004c0aa9fba7b78aae915663923c821c",
+  "bytes": 2097
+ },
+ "numeric_table": {
+  "file": "calibration/numeric-table.txt",
+  "sha256": "27cb9f043510aad41357f9d8990b62006a166fb058585abda573e9087992883e",
+  "bytes": 1644
+ },
+ "numeric_ledger": {
+  "file": "calibration/numeric-ledger.txt",
+  "sha256": "727306267e95e1ed1625e29c81dc6f21f5622d1373baaaaa63a4d4b1224a8a9a",
+  "bytes": 1144
+ },
+ "dante": {
+  "file": "inputs/dante_clean_v1.txt",
+  "sha256": "45dc87abfc338b8d25056777e77d835ddcd8a35d99049701beaffcfca219f3a8",
+  "bytes": 504406,
+  "in_repo": true
+ },
+ "manuscript_entries_shuffled": {
+  "file": "calibration/manuscript-entries-shuffled.txt",
+  "sha256": "db1a9516b9deb33adc362bbd4f6eb35e7e2fbe5c62f58fe8f9fa88b300cec941",
+  "bytes": 196338
+ },
+ "manuscript_words_shuffled": {
+  "file": "calibration/manuscript-words-shuffled.txt",
+  "sha256": "6eb208d94be2cf13a2175dbb1cd1bab9e9333d219c6dd80835b0de8802457549",
+  "bytes": 196338
+ }
+}

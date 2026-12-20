@@ -61,7 +61,7 @@ RULE_VERSION: 1.0
 RULE_CLOSED_BY: Noraa
 RULE_CLOSED_DATE: 2026-12-14
 RULE_STATUS: frozen
-RULE_FROZEN_BASIS: نورا أمرت في 14 ديسمبر 2026 إن الحالة في النسخة النهائية تبقى frozen مش draft، والنسخة ٢٢ هي النسخة المقفولة.
+RULE_FROZEN_BASIS: الحالة frozen مش draft مكتوبة بصيغة الوكيل في 14 ديسمبر 2026؛ مفيش في المحادثة أمر من نورا بالحالة دي، واللي فيها (14 ديسمبر 2026، 2:55 و2:56) طلب مراجعة النسخ ونسخة قوية من غير أخطاء. الإقفال نفسه مسند لرسالتها 14 ديسمبر 2026، 1:41:57 (ingressevent-01M9RWHNHAQM8A444J1HF7RSRH).
 FROZEN_NOTE: ممنوع تعديل أي بند بعد التشغيل. أي تعديل = RULE_VERSION 2.0.
 REGISTER_ENTRY: مدخل جديد، قسم «مفتوح»، برقمه التالي. حالته النهائية بعد التشغيل.
 
@@ -415,7 +415,7 @@ RE-RUNNER: Instinct.
 ## ملحق: اللي اتغير عن v21
 
 1. TECHNICAL_FAILURE_EXHAUSTION: لو المحاولتين فشلوا تقنياً قبل أي مخرج، النتيجة بتتسجل كفشل إجرائي، وإعادة المحاولة محتاجة RULE_VERSION 2.0.
-2. RULE_STATUS بقى frozen، وRULE_CLOSED_BY Noraa، وRULE_CLOSED_DATE 2026-12-14، وRULE_FROZEN_BASIS بيسجل إن ده بأمرها.
+2. RULE_STATUS بقى frozen، وRULE_CLOSED_BY Noraa، وRULE_CLOSED_DATE 2026-12-14، وRULE_FROZEN_BASIS بيسجل إن صياغة الحالة من الوكيل، مش بأمر منها.
 3. تصحيح تسمية بحت: v21 في أربع مواضع في الجسم بقت v22. مفيش أي بند أو رقم اتغير.
 4. ترتيب الأقسام اتظبط: كانت 6.3 و6.2 قبل 6.1، بقت 6.1 ثم 6.2 ثم 6.3 ثم 6.4. المحتوى زي ما هو، الترتيب بس.
 

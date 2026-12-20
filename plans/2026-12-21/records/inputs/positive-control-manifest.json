@@ -1,0 +1,20 @@
+{
+ "id": "POSITIVE-CONTROL-1",
+ "file": "positive-control/positive-control-record-20261221.csv",
+ "bytes": 13359,
+ "sha256": "3441f0c1b1d6ab8f58fd7c1b9a31c4ae64167553d1b1088466a4715ff4e8992c",
+ "generator": "positive-control/make_positive_control.py",
+ "generator_bytes": 2241,
+ "generator_sha256": "32bcd3d5aa5b33cdbb1d494c7623c459116396302e9e227b91d738ce50432e95",
+ "construction": {
+  "rows": 400,
+  "slots": 6,
+  "closed_slots": {
+   "account": 3,
+   "month": 3
+  },
+  "note": "fixed 6 slots per row; account and month repeat across rows with 3 values each so inventory80 covers every value; deterministic from SHA256('42|posctrl|v1|...')"
+ },
+ "role": "K1a positive control (decision 36, supervisor 2026-12-21). The index and ledger fixtures stay NEGATIVE controls: coverage expected low there and not counted as procedure failure.",
+ "frozen": "2026-12-21 before any run; must not be edited after any result is seen"
+}

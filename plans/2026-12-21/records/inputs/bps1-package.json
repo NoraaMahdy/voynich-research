@@ -1,0 +1,20 @@
+{
+ "spec": "BPS-1",
+ "spec_version": 5,
+ "schema_file": "specs/bps1-schema-v5.json",
+ "schema_hash": "33d94ca82f86e64a6ebb69ee62f9f04e2ec6d50af062f4d231b76318b8dd4076",
+ "cleaning_function_source": "outputs/2026-12-16/gate/gate.py (functions su, clean_body, clean_words)",
+ "cleaning_function_text": "def su(w):\n    out, i = [], 0\n    while i < len(w):\n        for g in LIG:\n            if w.startswith(g, i):\n                out.append(g); i += len(g); break\n        else:\n            out.append(w[i]); i += 1\n    return out\n\ndef clean_body(body):\n    b = re.sub(r\"\\[([^:\\]]*):[^\\]]*\\]\", r\"\\1\", body)\n    b = re.sub(r\"\\{[^}]*\\}\", \"\", b)\n    b = re.sub(r\"<[^>]*>\", \"\", b)\n    b = re.sub(r\"@\\d+;?\", \"\", b)\n    b = re.sub(r\"\\d+\", \"\", b)\n    b = re.sub(r\"[.,\\-]\", \" \", b)\n    b = re.sub(r\"[!?;:'\\\"()\\[\\]{}%$&*+=_/\\\\|~^#]\", \"\", b)\n    return b\n\ndef clean_words(body):\n    return \" \".join(clean_body(body).split()).split()",
+ "cleaning_function_sha256": "9ce378c04b865c8e18adb6f6240e59fbf3164877187efa7a3babfe50ad6c2354",
+ "rules_json": "{\"apostrophe\":\"deleted\",\"at_nnn\":\"deleted\",\"comma\":\"word_break\",\"hyphen\":\"word_break\",\"ivtff_alternatives\":\"read_first_only\",\"ivtff_braces\":\"deleted_whole\",\"ligature_units\":\"single_units\",\"line_break\":\"not_rejoined\",\"multiple_spaces\":\"single_separator\",\"numbers\":\"deleted\",\"punctuation_marks\":\"deleted\",\"tags_comments\":\"deleted\"}",
+ "rules_json_sha256": "522ff78191d52210e77186dfce6024ac39d5a0a70fc4da26498c647c0f5b3fad",
+ "bps1_hash_formula": "SHA-256 over UTF-8 of schema_hash + LF + cleaning_function_text + LF + rules_json",
+ "bps1_hash": "e109803e67aa5f7e1e74d0a0216054dbb49e32cc2ef7d0854ee3434189e4de6a",
+ "known_defect": "BPS-1 v5 declares ligature_units single_units = 30 types; the applied cleaning keeps ch, sh, cth, ckh, cph, cfh = 6 compounds + 25 singles = 31. The extra line (cph, cfh) is the declared extension recorded in v22 section 4 and section 11.",
+ "applied_counts": {
+  "n_tokens": 146741,
+  "n_types": 31,
+  "n_hapax": 1,
+  "mean_token_length": 1.11722
+ }
+}

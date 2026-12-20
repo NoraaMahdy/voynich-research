@@ -11,8 +11,8 @@
 ./numeric/script/numeric_v32.py                                   48789  11909546dd01f588dfcec9fdc8cf26c9c9ecc9bef8e00e04709163020d6f10a8
 ./numeric/spec/README.md                                            289  85db8c148b4cc16a670529c75671b42bd5163a02d80d7bd1fd671963f662b2b4
 ./numeric/verdict/numeric-path-2026-12-21-record.md                6094  d38f8515f808c8f48ffaab704c3157cb0bc7dfa87eaa8c1ff15806384d683a17
-./records/README.md                                                 881  fe427dcad831bf3bfbf9a101e344ec15d0cc44d15da04bdcf528c9f6f03891de
-./records/RECEIVE.md                                               1715  eca7bab5794105ebf7cba74515a7b94c954d675b1c01278f2b1698d7332e0588
+./records/README.md                                                1162  2e6717fe8d7b348522eceae24a91f00fe18879a3a4256c0f424f08d9f68a325d
+./records/RECEIVE.md                                               2034  0a9eea714c972d61ae39afd294b1cc2ad19bdc81be9c2214a030cda94d3dd98f
 ./records/inputs/MANIFEST.json                                     2547  fd3e43bdc20e4636fb1e1f22e6cf0afd1a7875ecbe5b147cccf2986452498cb6
 ./records/inputs/bps1-package.json                                 2129  abdd01baa1c58ff502deb427cb9920b320bdd20930adb0068a3759ce3dc96b7c
 ./records/inputs/calibration-manifest.json                         1211  7121c73ea6bcbb32c21bf572c2ed867fdf36e05ce3eb4224ae0fd569553c14ce
@@ -32,6 +32,7 @@
 ./records/spec/sys-records-v3.0-source.pdf                        96512  eb695e3e2fe9cf4ac82e66f6b5567712d2ec9810fcebcc0e887f9ece6c7a907f
 ./records/spec/sys-records-v3.1-amendment.md                       4294  a1a1055c70a86331630355d495a59bab2d1bbd494973bb85d277830c1c061fc8
 ./records/verdict/records-v3.0-INVALID.md                          1497  32db494447bf31c1c4a83d21a0a63b7f21c4a7802663d9a1072dabfff3675e29
+./records/verdict/records-v3.1-NO-VERDICT.md                       1697  c941fc14d0fe98362db996948183a69559164f73f651b4e1cb3a037f0eb5b70a
 ./shared/SHARED.md                                                  807  a47e3870e172e7cdbf9657557e8823454b380cc7c9089b663487a0b64d5a9f20
 ./shared/ZL3b-n.txt                                              411671  bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
 ./shared/dante_clean_v1.txt                                      504406  45dc87abfc338b8d25056777e77d835ddcd8a35d99049701beaffcfca219f3a8

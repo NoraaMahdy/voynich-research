@@ -16,10 +16,12 @@ Hash every file you received and match it against inputs/inputs-manifest.md and 
 - Shared inputs live in ../shared/ and are referenced, never copied.
 
 ## Continue from
-Lock v3.1. Write the run script from the v3.1 amendment, print its SHA-256 before running, run exactly once (MAX_PIPELINE_RUNS: 1), and return every output as base64 in parts.
+The run has already happened. v3.1 was executed once on 2026-12-21 01:06 (script hash 81dadb78… printed before the run) and returned NO_VERDICT_K1b — see verdict/records-v3.1-NO-VERDICT.md. Do NOT run again: the single run is spent.
+
+What remains is transport verification, not execution: pull the four output files (output.json 104745, script 30900, raw-output.md 16541, run.log 553) in base64 batches and match their hashes to the values in the verdict record.
 
 ## Still open
 1. The base64 return direction (executor to supervisor) has not been demonstrated for this path.
-2. No v3.1 script and no v3.1 output exist.
+2. The v3.1 outputs exist only in the executor's chat, unverified here.
 3. A3 prints NOT_APPLICABLE (no closed slot in the manuscript), per the amendment.
 4. Publishing is frozen until the supervisor signs; nothing goes to Nora directly.

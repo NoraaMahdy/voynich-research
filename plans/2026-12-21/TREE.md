@@ -22,6 +22,7 @@
 ./records/README.md                                                      1162  2e6717fe8d7b348522eceae24a91f00fe18879a3a4256c0f424f08d9f68a325d
 ./records/RECEIVE.md                                                     2034  0a9eea714c972d61ae39afd294b1cc2ad19bdc81be9c2214a030cda94d3dd98f
 ./records/inputs/MANIFEST.json                                           2547  fd3e43bdc20e4636fb1e1f22e6cf0afd1a7875ecbe5b147cccf2986452498cb6
+./records/inputs/PATH-MAP.md                                              929  8d4e3bc64daff9bc8fa4bc29f8db6edccedcce5ca701f15166b9c5d1185ca6ee
 ./records/inputs/bps1-package.json                                       2129  abdd01baa1c58ff502deb427cb9920b320bdd20930adb0068a3759ce3dc96b7c
 ./records/inputs/calibration-manifest.json                               1211  7121c73ea6bcbb32c21bf572c2ed867fdf36e05ce3eb4224ae0fd569553c14ce
 ./records/inputs/controls-manifest.json                                 12493  8e2d5cd8b18d22d41a0dce230ddfceb2b02fa10c98b2ab387ac94dc422a0a858
@@ -32,6 +33,8 @@
 ./records/inputs/manuscript-words-shuffled.txt                         196338  6eb208d94be2cf13a2175dbb1cd1bab9e9333d219c6dd80835b0de8802457549
 ./records/inputs/positive-control-manifest.json                           924  205e6b3fc6d5d069e93b141e36bc59ef9330c55ed46714b12586c28360bbc95d
 ./records/inputs/reference-counts.json                                    465  89bd8be75c9dd0c6baec2f643de85da8639c92ef8a7ed5887714df8ecf73693f
+./records/inputs/reserved15-summary.json                                 2034  711f1ef09b88d8159b43d2b53f9274b5d9ab68ac043bd55fb46b8efabd14e3a6
+./records/inputs/reserved15.csv                                        115935  c11aded89011c831ddb8d7629f158dda4e5b37f4bbec521cf300724150844ff6
 ./records/inputs/v22-section6.md                                         2130  666ebea4096a53c9a79ee93ddfa14b075f618eaa5a5dcad88e544888161c378a
 ./records/lock/README.md                                                  378  72e9f57f04f73355d37f1f85c462f1a2a30fbca799ab975da4b29a32d2a689be
 ./records/outputs/README.md                                               170  6317ab62825bb0c16cb826c4ceff7a54cce1f83496489131f07b3a5a38c2bdd6

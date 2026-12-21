@@ -1,0 +1,9 @@
+spec PDF received hash eb695e3e ≠ a43ff268، الحجم 96512 مطابق، يُعامل كأثر نقل؛ الحاكم هو نص v3.1 في الشات والـlock
+SYS-RECORDS-1 v3.1 run log
+v3.1 تحل محل v3.0 في §4 و§8 و§9 حيث تتعارض
+script_sha256_before_run 81dadb7847c508c1b258b0aa729be60c91d3bf49ac83d58d952262d0559ad8ef
+BPS-1 SCHEMA HASH 33d94ca82f86e64a6ebb69ee62f9f04e2ec6d50af062f4d231b76318b8dd4076
+overall NO_VERDICT_K1b
+A1 فشل A2 فشل A3 NOT_APPLICABLE K1a False K1b True K2 True K3 True
+mismatch_count 1
+completed

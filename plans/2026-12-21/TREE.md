@@ -6,6 +6,8 @@
 ./numeric/README.md                                                      2964  ab29226e60333207669fb0ec913adf3cbfae701e698517db145d8c9ffeabd8bb
 ./numeric/RECEIVE.md                                                     1187  3df2c6304e20ce2125ced35638592a49fb2a930cbae2917ec45bc841250eeb84
 ./numeric/lock/README.md                                                  514  c49d588f9a472c9f7d7cc43ee395cabb74c41e06b88787978a7c9dfcc60c8166
+./numeric/lock/RUN-BINDINGS-reference.md                                 1069  dee231e1f398bee9d47fcf2f04111d3c1f9ba964224ca682940077b960d8fa63
+./numeric/outputs/SHA256SUMS-v32                                          167  3187cadc3f67a498de7a945e2b9cdea46bce2563b8021cc075d02b52e7e1eb8c
 ./numeric/outputs/official-v34/SHA256SUMS                                 235  240eb32ef8169e1eb7558abf830d9b15a5243e69bd2181bd564be3c603f0c725
 ./numeric/outputs/official-v34/manifest.json                              981  eefdfe0844b88cb7042afe19450cb50bfbb51009b919d17ab56bca7c4261bbce
 ./numeric/outputs/official-v34/report.md                                 2620  257a371e225a1fcb55f61a67e232cff951bc539acfaed765f84c7dfa4074f228
@@ -38,10 +40,12 @@
 ./records/spec/sys-records-v3.1-amendment.md                             4294  a1a1055c70a86331630355d495a59bab2d1bbd494973bb85d277830c1c061fc8
 ./records/verdict/records-v3.0-INVALID.md                                1497  32db494447bf31c1c4a83d21a0a63b7f21c4a7802663d9a1072dabfff3675e29
 ./records/verdict/records-v3.1-NO-VERDICT.md                             1697  c941fc14d0fe98362db996948183a69559164f73f651b4e1cb3a037f0eb5b70a
-./shared/SHARED.md                                                        807  a47e3870e172e7cdbf9657557e8823454b380cc7c9089b663487a0b64d5a9f20
+./shared/SHARED.md                                                       1000  0061ca1f98d0eb74c361572daa1f26b24bb14d7a5e7b156a6fbc0ec3c124ec7b
 ./shared/ZL3b-n.txt                                                    411671  bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
 ./shared/dante_clean_v1.txt                                            504406  45dc87abfc338b8d25056777e77d835ddcd8a35d99049701beaffcfca219f3a8
 ./shared/make_positive_control.py                                        2241  32bcd3d5aa5b33cdbb1d494c7623c459116396302e9e227b91d738ce50432e95
+./shared/numeric-ledger.txt                                              1144  727306267e95e1ed1625e29c81dc6f21f5622d1373baaaaa63a4d4b1224a8a9a
+./shared/numeric-table.txt                                               1644  27cb9f043510aad41357f9d8990b62006a166fb058585abda573e9087992883e
 ./shared/positive-control-record-20261221.csv                           13359  3441f0c1b1d6ab8f58fd7c1b9a31c4ae64167553d1b1088466a4715ff4e8992c
 ./taxonomy/README.md                                                     1801  a5bc6a77ce5b2da02c656bb46c9fab05b17440f7e1a97b20c51245d55bbdfa6f
 ./taxonomy/outputs/MANIFEST.md                                           4640  f9c4b092e6cccf6b0f933be44147504ff4a21ea884f68a0a9893fbec2200eddc

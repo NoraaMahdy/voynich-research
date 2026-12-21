@@ -1,5 +1,6 @@
 # Tree — plans/2026-12-21
 
+./STANDING-RULES.md                                                      1290  a354ca7ead5f64168eba468171116f59d419f18d35c6a7b5944f930f3355d2b4
 ./concept/README.md                                                       703  add6e50fda5c7e250845b4391bd29f81937c9aa8afdd8a04a601f9c6fedb602a
 ./concept/RECEIVE.md                                                     1006  c91a1c6a6cdaf37e012870436a9b957370fe6f2c45e3b9f468f650ee243da3bf
 ./concept/verdict/concept-BETWEEN.md                                     1102  40e8cef4ce6f6f36be6c50213b2c8194df617da662f5be7b4ab69a8a71b37e3c

@@ -209,12 +209,12 @@ function compactMetric(m) {
   };
 }
 function toCsv(rows) {
-  const headers = ["row_type","dataset","slot","L_star","n_learn_L","learn_entries","eval_entries","inventory80_size","inventory80_share","observed_cells","matching_cells","numerator_N","denominator_D","coverage","old_v3_1_coverage","difference_new_minus_old"];
+  const headers = ["record_scope","row_type","dataset","slot","L_star","n_learn_L","learn_entries","eval_entries","inventory80_size","inventory80_share","observed_cells","matching_cells","numerator_N","denominator_D","coverage","old_v3_1_coverage","difference_new_minus_old"];
   const esc = x => {
     const s = x === null || x === undefined ? "" : String(x);
     return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
   };
-  return [headers.join(","), ...rows.map(r => headers.map(h => esc(r[h])).join(","))].join("\n") + "\n";
+  return [headers.join(","), ...rows.map(r => headers.map(h => esc(h === "record_scope" ? "DIAGNOSTIC_ONLY_NOT_OFFICIAL_ATTEMPT" : r[h])).join(","))].join("\n") + "\n";
 }
 
 const manuscriptPath = process.argv[2] || "inputs/ZL3b-n.txt";
@@ -243,8 +243,8 @@ const raw = {
   diagnostic_scope: "K1a and K1b cell-coverage calculation only; no path verdict or dependent metrics",
   source_commit: "9cb840da1b13698b15d649271d69b4a5f2ab5147",
   input_checks: {
-    "ZL3b-n.txt": ms,
-    "positive-control-record-20261221.csv": pc
+    "ZL3b-n.txt": { bytes: ms.bytes, sha256: ms.sha256 },
+    "positive-control-record-20261221.csv": { bytes: pc.bytes, sha256: pc.sha256 }
   },
   manuscript_totals: totals,
   manuscript_split_counts: split.counts,

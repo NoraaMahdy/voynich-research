@@ -1,0 +1,111 @@
+{
+ "spec_sha256": "8e56ab094c9d5ec74c60a769b524bdc4b7e5fa27ccd4d2dfac5200f539061f35",
+ "code_sha256": "01009c63624fd5e95028ce26b6eac8e55b3684aa3a06b57e12334dcbda8541ce",
+ "manuscript_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "section_map_sha256": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d",
+ "bar4_region_sha256": "cfe0d0d05df0f47667e64efaa1c8e8322681329c6242b581c1bc1021891d083c",
+ "zodiac_pages": [
+  "f70v2",
+  "f70v1",
+  "f71r",
+  "f71v",
+  "f72r1",
+  "f72r2",
+  "f72r3",
+  "f72v3",
+  "f72v2",
+  "f72v1",
+  "f73r",
+  "f73v"
+ ],
+ "labels": 294,
+ "dropped": [
+  {
+   "page": "f70v2",
+   "code": "&Lz",
+   "time": "10:30",
+   "raw": "otar?"
+  },
+  {
+   "page": "f70v2",
+   "code": "@Lz",
+   "time": null,
+   "raw": "otolal"
+  },
+  {
+   "page": "f72v1",
+   "code": "&Lz",
+   "time": "02:45",
+   "raw": "od[?:ch]dy"
+  },
+  {
+   "page": "f72v1",
+   "code": "&Lz",
+   "time": "04:30",
+   "raw": "ok[?:ch]ody"
+  },
+  {
+   "page": "f73v",
+   "code": "&Lz",
+   "time": "02:00",
+   "raw": "oia?"
+  }
+ ],
+ "slots_with_multiplicity": 86,
+ "distinct_label_messages": 259,
+ "distinct_label_surface": 259,
+ "quarter_hour_labels": 15,
+ "started": "2026-12-21 16:27:12",
+ "primary": {
+  "rule": "slot-matched, message, first label in file order",
+  "hits": 0,
+  "cells": 810,
+  "rate": 0.0
+ },
+ "secondary": {
+  "first_word_only": {
+   "hits": 0,
+   "cells": 810,
+   "rate": 0.0
+  },
+  "surface_form": {
+   "hits": 0,
+   "cells": 810,
+   "rate": 0.0
+  },
+  "tolerance_1_unit": {
+   "hits": 728,
+   "cells": 810,
+   "rate": 0.8987654320987655
+  },
+  "label_index": {
+   "hits": 1,
+   "cells": 1375,
+   "rate": 0.0007272727272727272
+  }
+ },
+ "nulls": {
+  "R": 1000,
+  "seed": 20261221,
+  "permutation": {
+   "mean": 0.001016049382716041,
+   "q99": 0.003703703703703704,
+   "max": 0.006172839506172839
+  },
+  "random_words": {
+   "mean": 0.0033061728395061825,
+   "q99": 0.009876543209876543,
+   "max": 0.012345679012345678,
+   "distinct_words": 7396
+  }
+ },
+ "verdict": {
+  "passed": false,
+  "rate": 0.0,
+  "perm_q99": 0.003703703703703704,
+  "random_q99": 0.009876543209876543,
+  "ratio_to_random": 0.0,
+  "reading": "labels_not_position_bound"
+ },
+ "finished": "2026-12-21 16:27:13"
+}

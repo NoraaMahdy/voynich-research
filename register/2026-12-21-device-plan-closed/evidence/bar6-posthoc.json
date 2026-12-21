@@ -1,0 +1,7 @@
+{
+ "label": "post-hoc (not part of the registered decision)",
+ "tolerance_1_unit_actual": 0.03333333333333333,
+ "tolerance_null_mean": 0.036254320987654395,
+ "tolerance_null_q99": 0.05185185185185185,
+ "tolerance_null_max": 0.06049382716049383
+}

@@ -1,9 +1,9 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:49:00+02:00",
+  "last_update": "2026-12-22T17:54:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
-    "item_in_progress": "4.10 ink-boundary attribution (native images ready)",
+    "item_in_progress": "4.10 ink-block attribution",
     "branch": "open-items-audit",
     "main_commit": "4aca4ff",
     "branch_commit": "ad99697"
@@ -40,8 +40,22 @@
       "id": "H4",
       "title": "القراءة بالعكس",
       "priority": 4,
-      "status": "queued",
+      "status": "paused-by-order",
       "criterion_ref": "QUEUE.json#H4"
+    },
+    {
+      "id": "H6",
+      "title": "تجانس الصفحة",
+      "priority": 6,
+      "status": "paused-by-order",
+      "criterion_ref": "NOTES-new-questions.md#H6"
+    },
+    {
+      "id": "H7",
+      "title": "هل المسطرة عامة",
+      "priority": 7,
+      "status": "paused-by-order",
+      "criterion_ref": "NOTES-new-questions.md#H7"
     }
   ],
   "observations": [
@@ -234,7 +248,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:49:00+02:00"
+      "last_activity": "2026-12-22T17:54:00+02:00"
     },
     {
       "id": "analysis",
@@ -260,5 +274,11 @@
       "scope": "H4 القراءة بالعكس — wake عند ٧:٥٠ م",
       "last_activity": null
     }
+  ],
+  "open_items": [
+    "4.10",
+    "4.6-وصفي",
+    "4.9",
+    "3.1"
   ]
 }

@@ -1,0 +1,111 @@
+==============================================================================
+SYS-TAX-1 v2.0 — run log
+==============================================================================
+
+[0] DECLARATIONS (values the spec leaves open; printed before any measurement)
+  unit         The table's unit is the whole cleaned text: every signature in section 2 is a whole-text property and the controls are built at the manuscript's size. The closed 15% is used as an independent replication of the placement, not as the verdict, because repetition and inventory are size-dependent.
+  five         The five properties of K1 are measured as: inventory = number of distinct units; H0 = zero-order entropy of the unit stream; H1w = first-order conditional entropy inside words; endings = share of words covered by the ten most frequent final two-unit strings; repetition = share of word-level 3-gram tokens whose type recurs (the register's 3-gram measure: manuscript 0.97%, Dante 7.28%, Manzoni 7.44%, reproducing the register's 1.2 / 7.4 / 7.3).
+  controls     80 synthetic = 10 per class for the eight classes that have a generator (2-9). Class 1 has no generator: a synthesised natural language is a substitution. Its 10 controls are real corpora at 32,396 words each.
+  inventory    'Same unit inventory' is applied as 'same 31-symbol set': every synthetic text draws its symbols from the manuscript's 31 units. The effective inventory is whatever the mechanism yields, and inventory size is property 1.
+  k1_target    K1's target is the manuscript's five measured properties, the reading the table's own rows carry (the team's usage: 'the five properties'). +-5% is relative, per property, class mean over its 10 instances.
+  split        TEST_SPLIT 59.5/25.5/15 drawn by SHA256(locus_id + '42') within each section, v22 section 8 rule as written: loci sorted by SHA256(locus_id + '42'), reserved (3n+10)//20 per section, a section under 200 words reserves nothing, then 70/30 learn/select on the remainder. Section map: section-map-pages.csv, page->section, hash recorded under inputs. This is the only change from the 2026-12-20 17:52 run, which applied the same 59.5/25.5/15 rule globally. The 15% is used once, for replication.
+  placement    Placement uses the measured envelope of each class: the text must lie inside the [min,max] of all five properties across that class's 10 controls. No class = the table is incomplete (DECISION_RULE).
+
+[1] INPUTS
+  ZL3b-n.txt                                   bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc  411671 bytes
+  dante_clean_v1.txt                           45dc87abfc338b8d25056777e77d835ddcd8a35d99049701beaffcfca219f3a8  504406 bytes
+  manzoni_promessi_sposi_1840_clean_v1.txt     cc8dcb363a2a1fe5534d591b58488b6353c75652e7bc0dcf53c726d66b947678  1239673 bytes
+  gen_s61_trunc32396.txt                       580b242e56e978fe9748ea16710739a30f6d8b9ac75340799f023c0e445fc70d  203813 bytes
+  gate.py                                      35799004bd476f49da91429b6381472f9abe9e63a682373a95fb952f2444b224  10141 bytes
+  es_quijote.txt                               8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321  2225777 bytes
+  fr_candide.txt                               1cc10ab3268a76aa01bd3f9722ae2ae0e5e36b869a18b0bb0832b75bc0327806  234120 bytes
+  de_faust.txt                                 fed2a58edd6910ee96d27ada614d34bcc41f03750d86541c41246bb74c564ff7  218440 bytes
+  pt_1.txt                                     0fc3dbf384544d81d87e5a731e67b7976ac3a57acb378f0f354d12a3b52bd0c7  418230 bytes
+  fi_kalevala.txt                              23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631  658382 bytes
+  cs_1.txt                                     9008a1cae510b8bf4e2630ddb609be6fdc200113665735602d1681aaed85317d  49102 bytes
+  nl_1.txt                                     919ef72184834fce871d3ea7c9508571d29203243c4a3c809f79ac114895a91f  288234 bytes
+  hu_1.txt                                     499533966a72477a240cff98d3295c988f96b19c3ee156b7cfa6af564dc6862d  555936 bytes
+  cy_1.txt                                     e1d0215741f5e00b1b14fa5c36976475a239e802c9129707e0c430ad8a1a7447  274282 bytes
+  lat_vulgate_826.txt                          f9c5959d2d2c66386c2aee192f74c58852420894d181c3a9e29e42d6e61bc93b  70968 bytes
+  section-map-pages.csv                        937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d  5231 bytes
+
+[2] MANUSCRIPT AND GATE
+  lines=3690 words=32396 units=146741 pairs=114345 |A|=31  gate=PASS
+  corpus_hash 349a69e32e469d1088d3dd3333582f199a412707b5714e61b1fe1ca6d525eb00
+
+[3] TEST_SPLIT (SHA256(locus + '42'), per section — v22 section 8)
+  sections: 7 (astronomical=20 lines/181 words, biological=663 lines/5825 words, cosmological=19 lines/176 words, herbal=1422 lines/10249 words, pharmaceutical=219 lines/2294 words, recipes=1142 lines/11548 words, text-only=205 lines/2123 words)
+  train 2200 lines | select 943 | test 547 (547 words)
+  split_hash bc2e99bb9c4cfcb7a90baa153df512ccd693fc32007f6110a10acf17c856936c
+
+[4] MANUSCRIPT FIVE PROPERTIES
+  inv        full    31.0000 | test    24.0000
+  H0         full     3.8642 | test     3.8522
+  H1w        full     2.2014 | test     2.2299
+  end_top10  full    81.4373 | test    74.8092
+  rep        full     0.9693 | test     0.0000
+  descriptive: end_types 215 pos_TV 0.532 combo_cov 4.70 order_gain 0.430
+
+[5] CONTROLS (distribution printed before any classification)
+  controls: 90
+    class 1: 10 instances, seeds real corpora
+    class 2: 10 instances, seeds [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010]
+    class 3: 10 instances, seeds [3001, 3002, 3003, 3004, 3005, 3006, 3007, 3008, 3009, 3010]
+    class 4: 10 instances, seeds [4001, 4002, 4003, 4004, 4005, 4006, 4007, 4008, 4009, 4010]
+    class 5: 10 instances, seeds [5001, 5002, 5003, 5004, 5005, 5006, 5007, 5008, 5009, 5010]
+    class 6: 10 instances, seeds [6001, 6002, 6003, 6004, 6005, 6006, 6007, 6008, 6009, 6010]
+    class 7: 10 instances, seeds [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008, 7009, 7010]
+    class 8: 10 instances, seeds [8001, 8002, 8003, 8004, 8005, 8006, 8007, 8008, 8009, 8010]
+    class 9: 10 instances, seeds [9001, 9002, 9003, 9004, 9005, 9006, 9007, 9008, 9009, 9010]
+  scrambles: 20, seed 42, units shuffled inside word boundaries (v22 section 6)
+
+[6] FEATURES
+  90 control vectors, 20 scramble vectors
+
+[7] K1 — each class's generator against the manuscript's five properties (+-5%)
+  class 1: inv   -18.06%  H0    +5.60%  H1w   +39.88%  end   -49.26%  rep    +45.25%  -> REMOVED
+  class 2: inv   -32.26%  H0    +4.12%  H1w   +35.65%  end   -59.75%  rep    -80.86%  -> REMOVED
+  class 3: inv    +0.00%  H0   +24.03%  H1w   +93.26%  end   -89.11%  rep    -96.88%  -> REMOVED
+  class 4: inv    +0.00%  H0   +24.12%  H1w   +73.38%  end   -83.11%  rep    -99.68%  -> REMOVED
+  class 5: inv   -32.26%  H0    +4.09%  H1w   +76.21%  end   -85.88%  rep    -98.25%  -> REMOVED
+  class 6: inv    +0.00%  H0    +6.53%  H1w   +86.77%  end   -71.12%  rep   -100.00%  -> REMOVED
+  class 7: inv    +0.00%  H0   +27.82%  H1w   +95.05%  end   -88.52%  rep   +389.43%  -> REMOVED
+  class 8: inv   -67.74%  H0   -28.94%  H1w   +19.52%  end   -59.91%  rep  +1958.69%  -> REMOVED
+  class 9: inv   -25.81%  H0    -0.19%  H1w    -0.43%  end    -2.39%  rep    -39.14%  -> REMOVED
+  surviving classes: [] (0) — K1 needs >= 7
+  K1: FIRES — the table is not viable as instantiated
+
+[7b] INSTANCE STABILITY (diagnostic: spread of the 10 instances, % of the mean)
+  class 2: {'inv': 0.0, 'H0': 0.1, 'H1w': 0.2, 'end_top10': 1.8, 'rep': 18.3}
+  class 3: {'inv': 0.0, 'H0': 5.8, 'H1w': 11.7, 'end_top10': 61.4, 'rep': 204.1}
+  class 4: {'inv': 0.0, 'H0': 0.1, 'H1w': 0.2, 'end_top10': 4.4, 'rep': 200.0}
+  class 5: {'inv': 0.0, 'H0': 0.1, 'H1w': 0.1, 'end_top10': 6.6, 'rep': 127.3}
+  class 6: {'inv': 0.0, 'H0': 0.4, 'H1w': 0.4, 'end_top10': 3.1, 'rep': 0.0}
+  class 7: {'inv': 0.0, 'H0': 0.2, 'H1w': 1.0, 'end_top10': 20.7, 'rep': 14.2}
+  class 8: {'inv': 0.0, 'H0': 6.2, 'H1w': 11.7, 'end_top10': 76.8, 'rep': 129.2}
+  class 9: {'inv': 0.0, 'H0': 0.2, 'H1w': 0.6, 'end_top10': 0.9, 'rep': 46.0}
+
+[8] PLACEMENT (measured envelope of each class, all five properties)
+  full text matches: no class
+  test 15% matches: no class
+  DECISION_RULE: no class
+  properties within +-5% of the manuscript, per class: {1: 0, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 0, 9: 3}
+  nearest classes by z: [(4.86, 1), (8.08, 9), (29.74, 3)]
+
+[9] K2 / K3 (on the surviving classes)
+  not reached: K1 removed every class before K2
+  K3: does not fire (0 classes matched the manuscript)
+
+[10] CALIBRATION (20 repeats: 80% resample of the manuscript, same envelopes)
+  placements: {'no class': 20}
+
+[11] BAR_VALUE — >= 7 of 9 classes with a measured signature, no two identical
+  classes with a measured signature: 9
+  pairs whose five-property ranges overlap on all five: none
+
+[12] SECTION 6
+  Only this path (taxonomy) returns a result in this run. With fewer than two paths carrying a valid result, rule (4) applies: the cross-path decision is deferred.
+
+==============================================================================
+OUT_HASH 46a25bd7fd78e36d7c5f1c84e50e86392a1b1a8573edff2525fd56d364c449a1
+==============================================================================

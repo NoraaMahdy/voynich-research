@@ -1,0 +1,87 @@
+{
+ "built": "2026-12-20",
+ "repo": "https://github.com/NoraaMahdy/voynich-research",
+ "repo_commit": "30b3940",
+ "files": [
+  {
+   "path": "bps1-package.json",
+   "bytes": 2129,
+   "sha256": "abdd01baa1c58ff502deb427cb9920b320bdd20930adb0068a3759ce3dc96b7c"
+  },
+  {
+   "path": "calibration-manifest.json",
+   "bytes": 1211,
+   "sha256": "7121c73ea6bcbb32c21bf572c2ed867fdf36e05ce3eb4224ae0fd569553c14ce"
+  },
+  {
+   "path": "calibration/index-fixture.csv",
+   "bytes": 463,
+   "sha256": "84f8ac440bfe9cac18f8924af12a44f8ecae284edd5c3c617140c1e5ea9f1719"
+  },
+  {
+   "path": "calibration/ledger-fixture.csv",
+   "bytes": 2097,
+   "sha256": "f71392c91a0c2407d4e4b187ea9ebb2c004c0aa9fba7b78aae915663923c821c"
+  },
+  {
+   "path": "calibration/manuscript-entries-shuffled.txt",
+   "bytes": 196338,
+   "sha256": "db1a9516b9deb33adc362bbd4f6eb35e7e2fbe5c62f58fe8f9fa88b300cec941"
+  },
+  {
+   "path": "calibration/manuscript-words-shuffled.txt",
+   "bytes": 196338,
+   "sha256": "6eb208d94be2cf13a2175dbb1cd1bab9e9333d219c6dd80835b0de8802457549"
+  },
+  {
+   "path": "calibration/numeric-ledger.txt",
+   "bytes": 1144,
+   "sha256": "727306267e95e1ed1625e29c81dc6f21f5622d1373baaaaa63a4d4b1224a8a9a"
+  },
+  {
+   "path": "calibration/numeric-table.txt",
+   "bytes": 1644,
+   "sha256": "27cb9f043510aad41357f9d8990b62006a166fb058585abda573e9087992883e"
+  },
+  {
+   "path": "controls-manifest.json",
+   "bytes": 12493,
+   "sha256": "8e2d5cd8b18d22d41a0dce230ddfceb2b02fa10c98b2ab387ac94dc422a0a858"
+  },
+  {
+   "path": "positive-control-manifest.json",
+   "bytes": 924,
+   "sha256": "205e6b3fc6d5d069e93b141e36bc59ef9330c55ed46714b12586c28360bbc95d"
+  },
+  {
+   "path": "positive-control/make_positive_control.py",
+   "bytes": 2241,
+   "sha256": "32bcd3d5aa5b33cdbb1d494c7623c459116396302e9e227b91d738ce50432e95"
+  },
+  {
+   "path": "positive-control/positive-control-record-20261221.csv",
+   "bytes": 13359,
+   "sha256": "3441f0c1b1d6ab8f58fd7c1b9a31c4ae64167553d1b1088466a4715ff4e8992c"
+  },
+  {
+   "path": "reference-counts.json",
+   "bytes": 465,
+   "sha256": "89bd8be75c9dd0c6baec2f643de85da8639c92ef8a7ed5887714df8ecf73693f"
+  },
+  {
+   "path": "reserved15-summary.json",
+   "bytes": 2034,
+   "sha256": "711f1ef09b88d8159b43d2b53f9274b5d9ab68ac043bd55fb46b8efabd14e3a6"
+  },
+  {
+   "path": "reserved15.csv",
+   "bytes": 115935,
+   "sha256": "c11aded89011c831ddb8d7629f158dda4e5b37f4bbec521cf300724150844ff6"
+  },
+  {
+   "path": "v22-section6.md",
+   "bytes": 2130,
+   "sha256": "666ebea4096a53c9a79ee93ddfa14b075f618eaa5a5dcad88e544888161c378a"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "rule": "v22 section 8: within each section, loci sorted by SHA256(locus_id + '42') ascending; reserved_count(n) = (3n+10)//20 lines (~15%); of the remainder learn_count(r) = (7r+5)//10 (~70% of the remainder = 59.5% of the section); sections under 200 words reserve 0.",
+ "recorded_implementation": "outputs/muse/voynich-italian-periodic-future-pipeline-smoothing-20261217.py, split_rows()",
+ "per_section": [
+  {
+   "section": "astronomical",
+   "lines": 20,
+   "words": 181,
+   "reserved_lines": 0
+  },
+  {
+   "section": "biological",
+   "lines": 663,
+   "words": 5825,
+   "reserved_lines": 99
+  },
+  {
+   "section": "cosmological",
+   "lines": 19,
+   "words": 176,
+   "reserved_lines": 0
+  },
+  {
+   "section": "herbal",
+   "lines": 1422,
+   "words": 10249,
+   "reserved_lines": 213
+  },
+  {
+   "section": "pharmaceutical",
+   "lines": 219,
+   "words": 2294,
+   "reserved_lines": 33
+  },
+  {
+   "section": "recipes",
+   "lines": 1142,
+   "words": 11548,
+   "reserved_lines": 171
+  },
+  {
+   "section": "text-only",
+   "lines": 205,
+   "words": 2123,
+   "reserved_lines": 31
+  }
+ ],
+ "counts": {
+  "learn": 2200,
+  "selection": 943,
+  "heldout": 547
+ },
+ "words": {
+  "learn": 19341,
+  "selection": 8273,
+  "heldout": 4782
+ },
+ "membership_hash": {
+  "learn": "417c7dbaff748da0cb51cac85bb6c346771dbb14cc01b2f807fb7dccd583f416",
+  "selection": "a703a8a0e898066c4229e9391af1201418f30cde11f8715d9357c78351bc1fab",
+  "heldout": "0ac0864a7dce50ed603ce197b3ec00aa256f8e698fea2249c6f3ac865a3eaba5"
+ },
+ "global_variant": {
+  "note": "same rule applied over the cleaned loci with the section map ignored",
+  "counts": {
+   "learn": 2195,
+   "selection": 941,
+   "heldout": 554
+  },
+  "words": {
+   "learn": 19309,
+   "selection": 8272,
+   "heldout": 4815
+  },
+  "membership_hash": {
+   "learn": "055ae0fc8b3f112454e2c8a3102e108a092780d0b416d128a0bf4758c50a5bb4",
+   "selection": "75715ac7d814c592e03617a2011bd682a6b860664b70ee2e7a127ac7db08e2b9",
+   "heldout": "c758e399e100d5b45e564516a67d93dda493cf981de683ce00a9db506bf43b45"
+  }
+ }
+}

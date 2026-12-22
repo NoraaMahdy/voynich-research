@@ -1,0 +1,79 @@
+{
+  "record_scope": "DIAGNOSTIC_ONLY_NOT_OFFICIAL_ATTEMPT",
+  "manuscript_processing": false,
+  "path_verdict": false,
+  "positive_control": {
+    "file": "plans/2026-12-21/shared/positive-control-record-20261221.csv",
+    "bytes": 13359,
+    "sha256": "3441f0c1b1d6ab8f58fd7c1b9a31c4ae64167553d1b1088466a4715ff4e8992c",
+    "rows": 400,
+    "fields_per_row": 6,
+    "learn_rows": 238,
+    "selection_rows": 102,
+    "heldout_rows": 60,
+    "L_star": 6,
+    "n_learn_L": 238
+  },
+  "rule": {
+    "name": "K1-CLOSED-ONLY-2",
+    "inventory80": "per position, from learn rows of length L*",
+    "closed_definition": "inventory80 distinct value count <= 30",
+    "minimum_closed_positions": 2,
+    "numerator": "matching observed cells in closed positions only",
+    "denominator": "number of evaluation entries multiplied by number of closed positions; missing closed cells remain in denominator",
+    "open_positions": "excluded from numerator and denominator",
+    "threshold": "> 0.80"
+  },
+  "closed_positions": [
+    {
+      "position": 2,
+      "field": "account",
+      "inventory80": [
+        "wages",
+        "stock",
+        "rent"
+      ],
+      "matches": 102,
+      "denominator": 102
+    },
+    {
+      "position": 4,
+      "field": "month",
+      "inventory80": [
+        "mar",
+        "jan",
+        "feb"
+      ],
+      "matches": 102,
+      "denominator": 102
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "definition": "All-position inventory80 cell coverage; scores open and closed positions",
+      "N": 234,
+      "D": 612,
+      "coverage": 0.38235294117647056,
+      "threshold": 0.8,
+      "passed": false,
+      "disposition": "REJECTED",
+      "reason": "Failed the positive control because naturally open positions entered the denominator and diluted coverage."
+    },
+    {
+      "attempt": 2,
+      "definition": "Closed-position-only; ignore open positions; require at least 2 closed positions",
+      "closed_position_count": 2,
+      "N": 204,
+      "D": 204,
+      "coverage": 1,
+      "threshold": 0.8,
+      "passed": true,
+      "disposition": "ACCEPTED_ON_POSITIVE_CONTROL",
+      "reason": "Both closed positions matched in all 102 selection rows; open positions excluded."
+    }
+  ],
+  "stop_after_attempt": 2,
+  "no_further_definition_attempts": true,
+  "manuscript_note": "Not included: the prior recorded path description has no closed positions. No manuscript file was accessed or processed in this diagnostic."
+}

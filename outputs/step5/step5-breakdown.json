@@ -1,0 +1,171 @@
+{
+ "manuscript": "/downloads/ZL3b-n-7b351ee4.txt",
+ "substitutions": {
+  "g": "y",
+  "j": "d",
+  "x": "s",
+  "v": "a",
+  "z": "ch",
+  "u": "an",
+  "b": "y"
+ },
+ "note": "تطبيع افتراضي: هذه استبدالات قياسية في تحليل زانتبرجن، وليست وصفًا للمخطوط كما هو. أبجدية النص تتغيّر فعليًا بعدها.",
+ "shape_changes": {
+  "g": 120,
+  "v": 1,
+  "b": 15,
+  "j": 10,
+  "u": 7,
+  "z": 4,
+  "x": 22
+ },
+ "shapes_changed_total": 179,
+ "words_changed": 177,
+ "alphabet_before": {
+  "f": 420,
+  "a": 12886,
+  "ch": 10184,
+  "y": 16123,
+  "s": 2258,
+  "k": 10064,
+  "l": 9495,
+  "r": 6552,
+  "t": 6027,
+  "ii": 4240,
+  "n": 5807,
+  "sh": 4254,
+  "o": 22374,
+  "c": 2126,
+  "h": 2228,
+  "e": 9497,
+  "d": 11864,
+  "i": 2579,
+  "ee": 4311,
+  "p": 1498,
+  "m": 936,
+  "q": 5349,
+  "g": 120,
+  "v": 1,
+  "b": 15,
+  "j": 10,
+  "u": 7,
+  "z": 4,
+  "x": 22
+ },
+ "alphabet_after": {
+  "f": 420,
+  "a": 12894,
+  "ch": 10188,
+  "y": 16258,
+  "s": 2280,
+  "k": 10064,
+  "l": 9495,
+  "r": 6552,
+  "t": 6027,
+  "ii": 4240,
+  "n": 5814,
+  "sh": 4254,
+  "o": 22374,
+  "c": 2126,
+  "h": 2228,
+  "e": 9497,
+  "d": 11874,
+  "i": 2579,
+  "ee": 4311,
+  "p": 1498,
+  "m": 936,
+  "q": 5349
+ },
+ "alphabet_size_before": 29,
+ "alphabet_size_after": 22,
+ "table": {
+  "A": {
+   "before": {
+    "n_words": 10765,
+    "correct": 9654,
+    "acceptable": 652,
+    "correct_acceptable": 10306,
+    "pct_correct_acceptable": 95.7361820715281,
+    "invalid": 459,
+    "pct_invalid": 4.2638179284719
+   },
+   "after": {
+    "n_words": 10765,
+    "correct": 9739,
+    "acceptable": 655,
+    "correct_acceptable": 10394,
+    "pct_correct_acceptable": 96.55364607524385,
+    "invalid": 371,
+    "pct_invalid": 3.446353924756154
+   }
+  },
+  "B": {
+   "before": {
+    "n_words": 22854,
+    "correct": 21405,
+    "acceptable": 946,
+    "correct_acceptable": 22351,
+    "pct_correct_acceptable": 97.7990723724512,
+    "invalid": 503,
+    "pct_invalid": 2.200927627548788
+   },
+   "after": {
+    "n_words": 22854,
+    "correct": 21471,
+    "acceptable": 953,
+    "correct_acceptable": 22424,
+    "pct_correct_acceptable": 98.11849129255273,
+    "invalid": 430,
+    "pct_invalid": 1.881508707447274
+   }
+  },
+  "unspecified": {
+   "before": {
+    "n_words": 571,
+    "correct": 491,
+    "acceptable": 40,
+    "correct_acceptable": 531,
+    "pct_correct_acceptable": 92.99474605954465,
+    "invalid": 40,
+    "pct_invalid": 7.005253940455342
+   },
+   "after": {
+    "n_words": 571,
+    "correct": 498,
+    "acceptable": 40,
+    "correct_acceptable": 538,
+    "pct_correct_acceptable": 94.22066549912434,
+    "invalid": 33,
+    "pct_invalid": 5.779334500875657
+   }
+  }
+ },
+ "gaps": {
+  "before": {
+   "diff_pct_correct_acceptable": 2.062890300923101,
+   "diff_pct_invalid": 2.0628903009231117
+  },
+  "after": {
+   "diff_pct_correct_acceptable": 1.5648452173088856,
+   "diff_pct_invalid": 1.56484521730888
+  }
+ },
+ "reasons_after": {
+  "A": {
+   "بلا نهائي أو بنية أخرى": 137,
+   "ينتهي بذيل بلا نهائي": 28,
+   "بقايا c/h": 161,
+   "يبدأ بذيل": 45
+  },
+  "B": {
+   "بقايا c/h": 136,
+   "يبدأ بذيل": 49,
+   "بلا نهائي أو بنية أخرى": 200,
+   "ينتهي بذيل بلا نهائي": 45
+  }
+ },
+ "verdict": {
+  "result": "فرق بنيوي باقٍ",
+  "diff_after": 1.5648452173088856
+ }
+}

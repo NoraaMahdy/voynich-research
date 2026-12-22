@@ -218,10 +218,23 @@ def main(argv=None):
         out['subsets'][name] = m
 
     # ٢) متن @P0/+P0 مع 4 كلمات على الأقل (متن أقدم في الريبو)، كرقم منفصل
+    #    نفس التصنيف الثلاثي ونفس القياس لكل subset، ويتكتب في alt_text_P0_4words
     alt_words = load_p0(a.manuscript)
     alt = bar5.measure(alt_words)
     alt['n_words'] = len(alt_words)
     alt['note'] = 'loci @P0/+P0 with >=4 words (analyze.py rule); same bar5 tokenisation'
+    alt_classes = {w: classify(w) for w in set(alt_words)}
+    alt_correct = [w for w in alt_words if alt_classes[w] == 'correct']
+    alt_accept = [w for w in alt_words if alt_classes[w] == 'acceptable']
+    alt_invalid = [w for w in alt_words if alt_classes[w] == 'invalid']
+    alt['subsets'] = {}
+    for name, ws in [('CORRECT', alt_correct),
+                     ('CORRECT+ACCEPTABLE', alt_correct + alt_accept),
+                     ('INVALID', alt_invalid),
+                     ('ALL', alt_words)]:
+        m = bar5.measure(ws)
+        m['n_words'] = len(ws)
+        alt['subsets'][name] = m
     out['alt_text_P0_4words'] = alt
 
     with open(os.path.join(a.outdir, 'step2-redundancy.json'), 'w', encoding='utf-8') as f:

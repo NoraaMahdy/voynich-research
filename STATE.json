@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:29:00+02:00",
+  "last_update": "2026-12-22T17:30:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "H3 controls (length effect)",
@@ -31,9 +31,10 @@
       "id": "H3",
       "title": "علاقة حسابية بين القيم المتتالية",
       "priority": 3,
-      "status": "pending-replication",
+      "status": "done",
       "criterion_ref": "QUEUE.json#H3",
-      "note": "A: M1b ناجح (0.3365) · B: M3 ناجح (0.1409) — إشارتين مختلفتين، ٨ اختبارات ⇒ التكرار يحكم (بونفيروني 0.05/8)"
+      "note": "خام A 0.1132 → جزئي 0.0262 (p=0.84) · B 0.1409 → −0.0147 · الطول A 0.1342 وB 0.1854 (p=0.001) · دانتي سالب في التلاتة",
+      "result": "أثر طول (M3 مش بنية)"
     },
     {
       "id": "H4",
@@ -188,6 +189,14 @@
       "numbers": "٣ حلقات محسومة · ٣٦ خانة نظرية منها ٣٠ مستخدمة (٣٦٠÷٢٨ = ١٢.٨ ⇒ ١٣ جسمًا كحد أقصى للحلقة) · التعيين جسم-بخانة غير محسوم: الخطأ = خانة كاملة",
       "source": "outputs/2026-12-22/4.4-bodies-to-cells/RESULT.md + RESULT-2.md",
       "prereg": "PROTOCOL.md قبل أي تعيين"
+    },
+    {
+      "item": "H3-controls",
+      "title": "ضوابط الطول على M3",
+      "status": "done — أثر طول",
+      "numbers": "A: خام 0.1132 → جزئي 0.0262 (p=0.83958) · B: 0.1409 → −0.0147 (p=0.001) · الطول: A 0.1342، B 0.1854 (p=0.00100) · دانتي −0.0713/−0.0702 · أعلام القاعدة الأصلية كلها لا (خطأ إشارة في القاعدة)",
+      "source": "register/2026-12-22-H3-controls.md",
+      "prereg": "القاعدة الأصلية + تصحيح الإشارة مكتوبين في README"
     }
   ],
   "lanes": [
@@ -195,7 +204,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:29:00+02:00"
+      "last_activity": "2026-12-22T17:30:00+02:00"
     },
     {
       "id": "analysis",

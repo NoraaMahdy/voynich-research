@@ -1,0 +1,165 @@
+{
+ "cells": {
+  "C1_book_A_raw": {
+   "alpha": 0.00625,
+   "gap": 0.05655146332715429,
+   "kind": "raw",
+   "null_median": 0.056678356277168086,
+   "null_p2_5": 0.021379021929433497,
+   "null_p97_5": 0.09214219659897904,
+   "observed": 0.11322981960432238,
+   "p_two_sided": 0.001999000499750125,
+   "pairs": 2374,
+   "passes": true,
+   "passes_alpha": true,
+   "within_tolerance": true
+  },
+  "C2_book_B_raw": {
+   "alpha": 0.00625,
+   "gap": 0.07387306378138037,
+   "kind": "raw",
+   "null_median": 0.06704191096281042,
+   "null_p2_5": 0.04266002856366636,
+   "null_p97_5": 0.09277546382469792,
+   "observed": 0.1409149747441908,
+   "p_two_sided": 0.0009995002498750624,
+   "pairs": 4311,
+   "passes": true,
+   "passes_alpha": true,
+   "within_tolerance": true
+  },
+  "C3_dante_raw": {
+   "alpha": 0.00625,
+   "gap": 0.03795656055218317,
+   "kind": "raw",
+   "null_median": -0.033318673394284896,
+   "null_p2_5": -0.05564458002531573,
+   "null_p97_5": -0.010581412854681067,
+   "observed": -0.07127523394646806,
+   "p_two_sided": 0.00399800099950025,
+   "pairs": 5220,
+   "passes": false,
+   "passes_alpha": true,
+   "within_tolerance": false
+  },
+  "C4_book_A_partial": {
+   "alpha": 0.00625,
+   "gap": 0.0037053122153979344,
+   "kind": "partial",
+   "null_median": 0.02993130681587471,
+   "null_p2_5": -0.007849433577776309,
+   "null_p97_5": 0.06658733469733698,
+   "observed": 0.026225994600476775,
+   "p_two_sided": 0.8395802098950524,
+   "pairs": 2374,
+   "passes": false,
+   "passes_alpha": false,
+   "within_tolerance": false
+  },
+  "C5_book_B_partial": {
+   "alpha": 0.00625,
+   "gap": 0.055246543889348715,
+   "kind": "partial",
+   "null_median": 0.04054552309238425,
+   "null_p2_5": 0.014353060425359483,
+   "null_p97_5": 0.06688316285150192,
+   "observed": -0.014701020796964464,
+   "p_two_sided": 0.0009995002498750624,
+   "pairs": 4311,
+   "passes": true,
+   "passes_alpha": true,
+   "within_tolerance": true
+  },
+  "C6_dante_partial": {
+   "alpha": 0.00625,
+   "gap": 0.004964350680195809,
+   "kind": "partial",
+   "null_median": -0.06523074718225187,
+   "null_p2_5": -0.08844608498771386,
+   "null_p97_5": -0.04162063628369504,
+   "observed": -0.07019509786244768,
+   "p_two_sided": 0.6746626686656672,
+   "pairs": 5220,
+   "passes": false,
+   "passes_alpha": false,
+   "within_tolerance": false
+  },
+  "C7_book_A_length": {
+   "alpha": 0.00625,
+   "gap": 0.07310638278411628,
+   "kind": "length",
+   "null_median": 0.06104688814822466,
+   "null_p2_5": 0.027511358501033686,
+   "null_p97_5": 0.09639842952054682,
+   "observed": 0.13415327093234095,
+   "p_two_sided": 0.0009995002498750624,
+   "pairs": 2374,
+   "passes": true,
+   "passes_alpha": true,
+   "within_tolerance": true
+  },
+  "C8_book_B_length": {
+   "alpha": 0.00625,
+   "gap": 0.11288666491539427,
+   "kind": "length",
+   "null_median": 0.072522091439139,
+   "null_p2_5": 0.04659272756365455,
+   "null_p97_5": 0.09714930839998745,
+   "observed": 0.18540875635453327,
+   "p_two_sided": 0.0009995002498750624,
+   "pairs": 4311,
+   "passes": true,
+   "passes_alpha": true,
+   "within_tolerance": true
+  },
+  "C9_dante_length": {
+   "alpha": 0.00625,
+   "gap": 0.0375443559021198,
+   "kind": "length",
+   "null_median": -0.03868633170833885,
+   "null_p2_5": -0.06089630751545679,
+   "null_p97_5": -0.015511005043386086,
+   "observed": -0.07623068761045865,
+   "p_two_sided": 0.0009995002498750624,
+   "pairs": 5220,
+   "passes": false,
+   "passes_alpha": true,
+   "within_tolerance": false
+  }
+ },
+ "flags": {
+  "book_partial_survives": false,
+  "dante_above_half_of_book_partial": true,
+  "distinctive": false,
+  "general_property": false,
+  "length_effect": false
+ },
+ "half_of_min_book_partial": -0.007350510398482232,
+ "preregistration": {
+  "alpha": 0.00625,
+  "dante_definition": "value = vowel letters a e i o u; length = letters",
+  "dante_lines": 1000,
+  "purpose": "separate the signal from a general text property and from a length artifact",
+  "seed_lengths": 20261224,
+  "seed_values": 20261222,
+  "shuffles": 2000,
+  "tolerance_absolute": 0.05
+ },
+ "samples": {
+  "book_A": {
+   "lines_total": 1557,
+   "test_lines": 312,
+   "words_test": 2686
+  },
+  "book_B": {
+   "lines_total": 2478,
+   "test_lines": 496,
+   "words_test": 4807
+  },
+  "dante": {
+   "lines": 1000,
+   "words": 6220
+  }
+ },
+ "state": "mixed (see the flags and the numbers)"
+}

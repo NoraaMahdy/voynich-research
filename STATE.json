@@ -1,0 +1,37 @@
+{
+  "iteration": 1,
+  "last_update": "2026-12-22T17:10:00+02:00",
+  "current": {
+    "task": "close every open register item with a number or a named state",
+    "item_in_progress": "4.6 letter table (data column done, glyph column pending)",
+    "branch": "open-items-audit",
+    "main_commit": "4aca4ff",
+    "branch_commit": "c8cd374"
+  },
+  "hypotheses_queue": [
+    {"id": "H1", "title": "القيد محلي", "priority": 1, "status": "queued", "criterion_ref": "QUEUE.json#H1"},
+    {"id": "H2", "title": "مصدر فصل الأقسام", "priority": 2, "status": "queued", "criterion_ref": "QUEUE.json#H2"},
+    {"id": "H3", "title": "علاقة حسابية بين القيم المتتالية", "priority": 3, "status": "queued", "criterion_ref": "QUEUE.json#H3"},
+    {"id": "H4", "title": "القراءة بالعكس", "priority": 4, "status": "queued", "criterion_ref": "QUEUE.json#H4"}
+  ],
+  "observations": [
+    {"id": "O-2026-12-22-01", "text": "قالب السطر Failed", "source": "register/2026-12-22-line-template.md", "verified_in_repo": true},
+    {"id": "O-2026-12-22-02", "text": "الأقسام بتحتفظ بأشكالها: 0.086683 مقابل 0.108959، p=0.004975", "source": "register/2026-12-22-line-template.md", "verified_in_repo": true},
+    {"id": "O-2026-12-22-03", "text": "عدم الرجوع Failed: D=+0.016757 للكتاب مقابل +0.636142 لدانتي", "source": "outputs/2026-12-22/4.14-nonreversibility/RESULT.md (فرع open-items-audit)", "verified_in_repo": true},
+    {"id": "O-2026-12-22-04", "text": "مفيش عبارات: أعلى bigram 30، أعلى trigram 2", "source": "تقرير main ٢٢ ديسمبر ٢٠٢٦", "verified_in_repo": false},
+    {"id": "O-2026-12-22-05", "text": "الأقسام/الملصقات: 0/10 ارتباط بالرسومات", "source": "تقرير main ٢٢ ديسمبر ٢٠٢٦", "verified_in_repo": false},
+    {"id": "O-2026-12-22-06", "text": "نص فقط = 91% رقمي", "source": "تقرير main ٢٢ ديسمبر ٢٠٢٦", "verified_in_repo": false},
+    {"id": "O-2026-12-22-07", "text": "A ≠ B بنيويًا", "source": "تقرير main ٢٢ ديسمبر ٢٠٢٦", "verified_in_repo": false}
+  ],
+  "findings": [
+    {"id": "F-01", "text": "حلقات لوحات البروج: ٣ على كل لوحة من الخمس", "source": "outputs/2026-12-22/4.3-zodiac-count/RESULT.md"},
+    {"id": "F-02", "text": "عدّ الأجسام: ٢٩–٣٥ لكل لوحة بعدم يقين ±٢–٣، والفرق مع ديبيريو ١٩٧٨ أصغر من خطأ القياس", "source": "outputs/2026-12-22/4.3-zodiac-count/RESULT.md"},
+    {"id": "F-03", "text": "جدول الحروف من ZL3b: ٢٦ حرفًا مختلفًا، ١٩٣٬٠٩١ حرفًا، o أعلى تكرارًا 13.27%", "source": "outputs/2026-12-22/4.6-letter-table/letters.csv"}
+  ],
+  "blockers": [
+    {"id": "B-01", "text": "4.9 Naibbe: مستني تسليم Claude", "reason": "تسليم خارجي"},
+    {"id": "B-02", "text": "3.2 هارلي ١٥٨٥", "reason": "أرشيف مقفول — صور المكتبة البريطانية غير متاحة"},
+    {"id": "B-03", "text": "4.6 العمود الوصفي (١١ من ٢٦)", "reason": "محتاج مسح بدقة أعلى من IIIF المتاحة لوصف شكل كل حرف ومتغيّراته"},
+    {"id": "B-04", "text": "4.3 حسم فرق ديبيريو", "reason": "الفرق ٢–٤ أجسام أصغر من خطأ القياس ±٢–٣ عند الدقة المتاحة"}
+  ]
+}

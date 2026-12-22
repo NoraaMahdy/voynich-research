@@ -1,0 +1,7 @@
+section,lines,distinct_shapes,shapes_shared_with_other_sections,share_of_lines_whose_shape_occurs_elsewhere
+astronomical,56,51,23,0.5
+biological,745,729,41,0.075168
+cosmological,107,103,23,0.252336
+herbal,1608,1420,97,0.118159
+pharmaceutical,224,224,8,0.035714
+text-only,1390,1384,46,0.035252

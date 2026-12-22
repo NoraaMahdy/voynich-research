@@ -1,0 +1,12 @@
+ALL A lines 1489 words 10036 chi2 93.937 p95 30.841 above_p95 True
+ALL B lines 2307 words 21403 chi2 293.648 p95 29.293 above_p95 True
+B B lines 667 words 5701 chi2 115.416 p95 25.688 above_p95 True
+C B lines 12 words 98 chi2 22.849 p95 27.407 above_p95 False
+H A lines 1167 words 6922 chi2 89.633 p95 29.518 above_p95 True
+H B lines 365 words 3158 chi2 59.17 p95 27.42 above_p95 True
+P A lines 223 words 2217 chi2 34.641 p95 27.565 above_p95 True
+S A lines 78 words 720 chi2 12.048 p95 27.48 above_p95 False
+S B lines 1078 words 10544 chi2 164.599 p95 30.866 above_p95 True
+T A lines 21 words 177 chi2 12.595 p95 27.156 above_p95 False
+T B lines 185 words 1902 chi2 38.476 p95 27.686 above_p95 True
+excluded_pages_no_L 30 total_lines 3796 total_words 31439

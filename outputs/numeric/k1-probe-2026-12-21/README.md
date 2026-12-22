@@ -24,7 +24,10 @@ d925dfcd3a35fb81b914622cadee19aaa5a0b5caf36f69ddf82c8babc71cadc4  k1_probe_out_v
 ```
 
 The two superseded files were renamed, not edited: their bytes and hashes are unchanged
-from the versions first uploaded here.
+from the versions first uploaded here. Those uploads had themselves been normalised before
+upload (a no-break space replaced by an ordinary space, and a final newline added), so they
+are the preserved copies rather than the byte-exact files the numeric path agent executed.
+v1 is kept as a record of the error and is not used for any result.
 
 The two current files carry the hashes of the versions actually executed. Copies taken
 through the chat viewer pick up a three-byte line at end of file (`0A C2 A0 0A`: newline,

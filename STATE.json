@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:55:00+02:00",
+  "last_update": "2026-12-22T17:58:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -105,6 +105,18 @@
       "id": "O-2026-12-22-11",
       "text": "الطبقة غير الرقمية: أعلى الكلمات غير الرقمية daiin 457، chol 261، chor 165 (بالتعريف الحرفي)؛ وبالتعريف بالعلامة chor 165، s 161، shol 107",
       "source": "observations/2026-12-22/top50-nonnumeric-literal.csv · observations/2026-12-22/top50-nonnumeric-marker.csv",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-12",
+      "text": "13 سكربت في outputs/2026-12-16/scripts/ بيقروا ملف naibbe_tables_greshko2025-f3504ab9.csv مش موجود في الشجرة ولا في تاريخ git",
+      "source": "outputs/2026-12-22-4.9-naibbe-tables/README.md",
+      "verified_in_repo": false
+    },
+    {
+      "id": "O-2026-12-22-13",
+      "text": "رمزين من 414 (qotdy، olkdy) مش موجودين في ZL3b",
+      "source": "outputs/2026-12-22-4.9-naibbe-tables/results/naibbe-checks.json",
       "verified_in_repo": true
     }
   ],
@@ -241,6 +253,14 @@
       "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
       "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
       "prereg": "PROTOCOL.md قبل التشغيل"
+    },
+    {
+      "item": "4.9",
+      "title": "جداول Naibbe الرسمية (414 تعيين)",
+      "status": "done — 414 مكتمل",
+      "numbers": "414 تعيين بلا خلية فاضية · 6 جداول × 23 حرفًا × 3 حالات · مطابقة ZL3b: unigram 136/138 (98.55%)، bigram_start 138/138، bigram_end 138/138 · 48 رمزًا على أكتر من ثلاثية، 0 ثلاثية بأكتر من رمز",
+      "source": "register/2026-12-22-4.9-naibbe.md",
+      "prereg": "PREREG.md قبل التشغيل"
     }
   ],
   "lanes": [
@@ -248,7 +268,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:54:00+02:00"
+      "last_activity": "2026-12-22T17:58:00+02:00"
     },
     {
       "id": "analysis",

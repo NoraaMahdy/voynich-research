@@ -6,4 +6,3 @@ numeric-ledger.txt | k=10 additive | inventory -:7 0:5 1:9 2:6 3:0 4:8 5:3 6:1 8
   tokens 244 | outside the denominator 14 | parsed/denominator = 170/230 (0.739130)
   expected                                          = 170/230 (0.739130) -> MATCH
   failures by reason: {'more than 8 digits': 60} | first example per reason: {'more than 8 digits': '1494-02-01'}
- 

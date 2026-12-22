@@ -8,8 +8,8 @@ result stands.
 
 | file | bytes | status |
 |---|---:|---|
-| `k1_probe.py` | 2590 | **current** — the corrected probe (v2) |
-| `k1_probe_out.txt` | 666 | output of the corrected probe |
+| `k1_probe.py` | 2587 | **current** — the corrected probe (v2), byte-identical to the version that was executed |
+| `k1_probe_out.txt` | 663 | output of the corrected probe, byte-identical to the recorded run |
 | `k1_probe_v1_INVALID.py` | 1100 | superseded — applied the manuscript cleaning function to numeric files |
 | `k1_probe_out_v1_INVALID.txt` | 437 | output of the superseded probe |
 | `numeric-k1-independent-check-2026-12-21.md` | 3861 | independent check; agrees with the corrected result |
@@ -17,14 +17,19 @@ result stands.
 sha256:
 
 ```
-5d40d1b03c4d3de8e6c81a76bb35deabc4ede1870307d43b58ba4c670182ca9e  k1_probe.py
-6df2a1b08ab5dabe0fc1a7a4117a92e90de869233f4bb31ef913027af004d41e  k1_probe_out.txt
+6194cbc3897085b6813c4e57f21a68540d91e52489d637b0b137b1a3342a5152  k1_probe.py
+5fe147c866dcbe1fdf7b8fce27a96c526b7155ba161fc4a95373977e47adcd04  k1_probe_out.txt
 8665d6fcab44b76e7e0d51c0585273623fbbc6d172e09036574df24a28399b70  k1_probe_v1_INVALID.py
 d925dfcd3a35fb81b914622cadee19aaa5a0b5caf36f69ddf82c8babc71cadc4  k1_probe_out_v1_INVALID.txt
 ```
 
 The two superseded files were renamed, not edited: their bytes and hashes are unchanged
 from the versions first uploaded here.
+
+The two current files carry the hashes of the versions actually executed. Copies taken
+through the chat viewer pick up a three-byte line at end of file (`0A C2 A0 0A`: newline,
+no-break space, newline); those copies were 2590 and 666 bytes. That line was not part of
+the executed script or its output and is not present here.
 
 ## Result (corrected probe)
 

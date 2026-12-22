@@ -1,0 +1,12 @@
+ALL A lines 1489 words 10036 chi2 118.226 p95 28.031 above True ratio 4.218 per1000 11.78
+ALL B lines 2307 words 21403 chi2 171.663 p95 28.69 above True ratio 5.983 per1000 8.021
+B B lines 667 words 5701 chi2 86.113 p95 26.86 above True ratio 3.206 per1000 15.105
+C B lines 12 words 98 chi2 14.897 p95 25.9 above False ratio 0.575 per1000 152.009
+H A lines 1167 words 6922 chi2 106.77 p95 30.108 above True ratio 3.546 per1000 15.425
+H B lines 365 words 3158 chi2 22.493 p95 27.328 above False ratio 0.823 per1000 7.123
+P A lines 223 words 2217 chi2 38.378 p95 27.639 above True ratio 1.389 per1000 17.311
+S A lines 78 words 720 chi2 23.124 p95 29.085 above False ratio 0.795 per1000 32.116
+S B lines 1078 words 10544 chi2 135.299 p95 30.055 above True ratio 4.502 per1000 12.832
+T A lines 21 words 177 chi2 19.377 p95 20.315 above False ratio 0.954 per1000 109.477
+T B lines 185 words 1902 chi2 16.378 p95 28.156 above False ratio 0.582 per1000 8.611
+DANTE - lines 14233 words 89451 chi2 8176.165 p95 87.059 above True ratio 93.915 per1000 91.404

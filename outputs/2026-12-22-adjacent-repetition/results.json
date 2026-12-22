@@ -1,0 +1,83 @@
+{
+ "input": "/tmp/m2/inputs/ZL3b-n.txt",
+ "input_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "lines": 5376,
+ "tokens": 39048,
+ "types": 7947,
+ "pairs": 297,
+ "runs": {
+  "2": 286,
+  "3": 10,
+  "4": 1
+ },
+ "expected_unigram": 109.1,
+ "ratio": 2.722,
+ "positions": {
+  "start": 16,
+  "mid": 256,
+  "end": 25
+ },
+ "lines_with_repeat": 290,
+ "top_words": [
+  [
+   "chol",
+   22
+  ],
+  [
+   "qokeedy",
+   17
+  ],
+  [
+   "qokedy",
+   13
+  ],
+  [
+   "daiin",
+   12
+  ],
+  [
+   "qokeey",
+   12
+  ],
+  [
+   "chedy",
+   10
+  ],
+  [
+   "ar",
+   9
+  ],
+  [
+   "shedy",
+   9
+  ],
+  [
+   "dy",
+   8
+  ],
+  [
+   "ol",
+   8
+  ]
+ ],
+ "lang_A": {
+  "tokens": 11666,
+  "pairs": 96,
+  "expected": 50.1,
+  "ratio": 1.92
+ },
+ "lang_B": {
+  "tokens": 27382,
+  "pairs": 201,
+  "expected": 87.4,
+  "ratio": 2.3
+ },
+ "shuffle_null": {
+  "draws": 1000,
+  "mean": 108.4,
+  "sd": 10.3,
+  "min": 77,
+  "max": 145,
+  "z_observed": 18.26
+ }
+}

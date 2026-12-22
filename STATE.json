@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T20:22:00+02:00",
+  "last_update": "2026-12-22T20:24:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
@@ -160,9 +160,9 @@
         "f71v.jpg": "45f7caf4b58744fd..."
       },
       "file": "outputs/2026-12-22/4.10-ink-attribution/RESULT.md",
-      "status": "عدّان مختلفان — تحت التسوية",
-      "superseded_by": "outputs/2026-12-22/4.10-ink-attribution/RECONCILIATION.md",
-      "note": "الخلاف تعريف حلقات: عدّي داخل الدايرة (C4=21)، العدّ التاني بيضم الشريط الخارجي (C4=36). مفيش رقم نهائي لحد التسوية."
+      "status": "مقفول بعدّين — عدّي كان الناقص",
+      "superseded_by": "outputs/2026-12-22/4.10-ink-attribution/FINAL.md",
+      "note": "العدّ النهائي 108-109 جسمًا (f71r 14-15 + دوائر f71v 94). عدّي الأول كان ناقص: مركز قصّة C4 غلط بـ~300px فالحلقة الخارجية ما اتشافتش. فاضل ~46 جسم عن السجل (155) مش مفسّرين."
     }
   ],
   "blockers": [

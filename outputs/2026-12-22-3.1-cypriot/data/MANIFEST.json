@@ -1,0 +1,21 @@
+{
+ "name": "Cypriot syllabic corpus, IG XV (Cyprus) digital edition",
+ "source": "Inscriptiones Graecae XV, digital edition, Berlin-Brandenburgische Akademie der Wissenschaften",
+ "source_url": "https://telota.bbaw.de/ig/",
+ "endpoint": "https://telota.bbaw.de/ig/api/xml/<IG-Nummer>",
+ "retrieved": "2026-12-22T18:34-18:36 EET",
+ "license": "CC BY 4.0 (stated in every EpiDoc file; reuse must link back to the edition page)",
+ "inscriptions_listed": 1509,
+ "inscriptions_with_syllabic_text": 390,
+ "words": 1209,
+ "syllables": 4122,
+ "distinct_syllables": 107,
+ "sha256": "dd6e1043159eb0851ab014acfcd219619122c2bccbe5930460e95bab360ab753",
+ "sha256_normalized": "73937a6a1aa1b7345e03a1b6776fd88dcc897aafd7eb843925de8247361dc3a9",
+ "files": [
+  "cypriot-syllabic.txt",
+  "cypriot-syllabic-normalized.txt"
+ ],
+ "encoding": "UTF-8; one line per fragment; words separated by one space; syllables joined by \"-\" (one symbol per syllable)",
+ "extraction_rules": "see PREREG.md"
+}

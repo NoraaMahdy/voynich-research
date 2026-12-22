@@ -1,0 +1,187 @@
+{
+ "counts": {
+  "distinct_syllables": 107,
+  "distinct_syllables_normalized": 57,
+  "fragments_lines": 452,
+  "inscriptions_with_syllabic_text": 390,
+  "parse_errors": [],
+  "sample_lines": [
+   "ị-te-ọ-j̣ạ",
+   "o-ṃụ",
+   "ka-no-wo",
+   "a-ri te-to",
+   "ṃụ-wo-wa-se",
+   "mi-u"
+  ],
+  "sample_lines_normalized": [
+   "i-te-o-ja",
+   "o-mu",
+   "ka-no-wo",
+   "a-ri te-to",
+   "mu-wo-wa-se",
+   "mi-u"
+  ],
+  "sha256_normalized": "73937a6a1aa1b7345e03a1b6776fd88dcc897aafd7eb843925de8247361dc3a9",
+  "syllables": 4122,
+  "top_syllables": [
+   [
+    "se",
+    267
+   ],
+   [
+    "i",
+    226
+   ],
+   [
+    "ta",
+    165
+   ],
+   [
+    "o",
+    162
+   ],
+   [
+    "ti",
+    161
+   ],
+   [
+    "to",
+    158
+   ],
+   [
+    "a",
+    151
+   ],
+   [
+    "ko",
+    149
+   ],
+   [
+    "ka",
+    132
+   ],
+   [
+    "na",
+    129
+   ],
+   [
+    "pa",
+    128
+   ],
+   [
+    "e",
+    119
+   ],
+   [
+    "ro",
+    115
+   ],
+   [
+    "wo",
+    110
+   ],
+   [
+    "sa",
+    107
+   ]
+  ],
+  "top_syllables_normalized": [
+   [
+    "se",
+    278
+   ],
+   [
+    "i",
+    237
+   ],
+   [
+    "ti",
+    174
+   ],
+   [
+    "ta",
+    171
+   ],
+   [
+    "o",
+    170
+   ],
+   [
+    "to",
+    164
+   ],
+   [
+    "ko",
+    164
+   ],
+   [
+    "a",
+    160
+   ],
+   [
+    "ka",
+    140
+   ],
+   [
+    "na",
+    136
+   ],
+   [
+    "pa",
+    130
+   ],
+   [
+    "e",
+    127
+   ]
+  ],
+  "verdict": "valid as a control (>= 1000 words)",
+  "words": 1209,
+  "words_max": 47,
+  "words_min": 1,
+  "xml_files": 1509
+ },
+ "inscriptions_by_words": {
+  "IG_XV_1__162.xml": 10,
+  "IG_XV_1__3.xml": 10,
+  "IG_XV_1__4.xml": 17,
+  "IG_XV_1__406.xml": 10,
+  "IG_XV_1__408.xml": 37,
+  "IG_XV_1__410.xml": 21,
+  "IG_XV_1__5.xml": 28,
+  "IG_XV_1__6.xml": 47,
+  "IG_XV_2__566.xml": 20,
+  "IG_XV_2__567.xml": 21,
+  "IG_XV_2__629.xml": 13,
+  "IG_XV_2__651.xml": 11,
+  "IG_XV_2__655.xml": 12,
+  "IG_XV_2__657.xml": 21,
+  "IG_XV_2__669.xml": 14,
+  "IG_XV_2__701.xml": 12,
+  "IG_XV_2__710.xml": 35,
+  "IG_XV_2__711.xml": 25,
+  "IG_XV_2__717.xml": 10,
+  "IG_XV_2__740.xml": 11
+ },
+ "manifest": {
+  "distinct_syllables": 107,
+  "encoding": "UTF-8; one line per fragment; words separated by one space; syllables joined by \"-\" (one symbol per syllable)",
+  "endpoint": "https://telota.bbaw.de/ig/api/xml/<IG-Nummer>",
+  "extraction_rules": "see PREREG.md",
+  "files": [
+   "cypriot-syllabic.txt",
+   "cypriot-syllabic-normalized.txt"
+  ],
+  "inscriptions_listed": 1509,
+  "inscriptions_with_syllabic_text": 390,
+  "license": "CC BY 4.0 (stated in every EpiDoc file; reuse must link back to the edition page)",
+  "name": "Cypriot syllabic corpus, IG XV (Cyprus) digital edition",
+  "retrieved": "2026-12-22T18:34-18:36 EET",
+  "sha256": "dd6e1043159eb0851ab014acfcd219619122c2bccbe5930460e95bab360ab753",
+  "sha256_normalized": "73937a6a1aa1b7345e03a1b6776fd88dcc897aafd7eb843925de8247361dc3a9",
+  "source": "Inscriptiones Graecae XV, digital edition, Berlin-Brandenburgische Akademie der Wissenschaften",
+  "source_url": "https://telota.bbaw.de/ig/",
+  "syllables": 4122,
+  "words": 1209
+ }
+}

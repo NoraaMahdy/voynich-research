@@ -34,4 +34,3 @@ for name, c in SRC.items():
     print("  tokens %d | outside the denominator %d | parsed/denominator = %d/%d (%.6f)" % (len(toks), len(toks) - den, num, den, cov))
     print("  expected                                          = %d/%d (%.6f) -> %s" % (e[0], e[1], e[2], "MATCH" if (num, den) == (e[0], e[1]) and abs(cov - e[2]) < 5e-7 else "NO MATCH"))
     print("  failures by reason:", dict(fails), "| first example per reason:", ex)
- 

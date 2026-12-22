@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T18:30:00+02:00",
+  "last_update": "2026-12-22T18:41:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -117,6 +117,12 @@
       "id": "O-2026-12-22-13",
       "text": "رمزين من 414 (qotdy، olkdy) مش موجودين في ZL3b",
       "source": "outputs/2026-12-22-4.9-naibbe-tables/results/naibbe-checks.json",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-14",
+      "text": "md5 المكتوب في تسليم الكوربس القبرصي (a064761e…) لا يطابق الملف؛ الـsha256 مطابق فالملف صحيح والـmd5 المكتوب خطأ",
+      "source": "outputs/2026-12-22-3.1-cypriot/scripts/build_cypriot.py",
       "verified_in_repo": true
     }
   ],
@@ -324,7 +330,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T18:30:00+02:00"
+      "last_activity": "2026-12-22T18:41:00+02:00"
     },
     {
       "id": "analysis",

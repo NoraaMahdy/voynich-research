@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:15:00+02:00",
+  "last_update": "2026-12-22T17:18:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.4 bodies-to-cells assignment (protocol first)",
@@ -13,8 +13,10 @@
       "id": "H1",
       "title": "القيد محلي",
       "priority": 1,
-      "status": "queued",
-      "criterion_ref": "QUEUE.json#H1"
+      "status": "done",
+      "criterion_ref": "QUEUE.json#H1",
+      "result": "Failed",
+      "note": "ضابط الخلط الأول كان معطوبًا (مدى صفر)؛ الحكم اتصحح بنفس اليوم على bootstrap السطور المحجوزة"
     },
     {
       "id": "H2",
@@ -151,6 +153,14 @@
       "numbers": "٢٥ حرفًا + رمز شاذ «I» بعدد ١؛ ١٩٣٬٠٩١ حرفًا؛ ٣٨٬٢٠٦ كلمة؛ o 13.2678% · e 10.5779% · y 9.2594%",
       "source": "outputs/2026-12-22/4.6-letter-table/letters.csv",
       "prereg": "تعريف الأعمدة قبل التشغيل في letter_inventory.py"
+    },
+    {
+      "item": "H1",
+      "title": "القيد محلي (ماركوف رتبة أولى)",
+      "status": "Failed",
+      "numbers": "A: M1 0.094737 (مدى 0.011661–0.036291) فشل · M2 0.388974 نجح · M3 0.105680 مقابل 0.064376 (+64.2%) فشل. B: M1 0.025470 فشل · M2 0.392931 مقابل 0.333680 فشل · M3 0.064496 مقابل 0.050915 (+26.7%) فشل. الضابط bootstrap 1000 على السطور المحجوزة، بذرة 20261222.",
+      "source": "register/2026-12-22-H1-local-constraint.md",
+      "prereg": "التسامح والفترة مكتوبين في README قبل التشغيل"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:19:00+02:00",
+  "last_update": "2026-12-22T17:27:00+02:00",
   "queue": [
     {
       "id": "H1",
@@ -20,13 +20,15 @@
       "id": "H2",
       "title": "مصدر فصل الأقسام",
       "priority": 2,
-      "status": "queued",
+      "status": "done",
       "method": "مقارنة تشابه المفردات بين الأقسام بتشابه الأشكال بين نفس الأقسام، على نفس التقسيم.",
       "criterion": "تمرير = تشابه المفردات بين الأقسام يفسّر تشابه الأشكال (ارتباط موجب، p<0.05 تحت خلط داخل القسم). فشل = تشابه الأشكال مستقل عن المفردات. يُكتب قبل التشغيل.",
       "corpora": [
         "inputs/ZL3b-n.txt"
       ],
-      "data_in_repo": true
+      "data_in_repo": true,
+      "result": "Standing",
+      "source": "register/2026-12-22-H2-section-word-vs-shape.md"
     },
     {
       "id": "H3",

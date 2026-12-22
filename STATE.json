@@ -205,7 +205,13 @@
       "numbers": "A: M1 0.094737 (مدى 0.011661–0.036291) فشل · M2 0.388974 نجح · M3 0.105680 مقابل 0.064376 (+64.2%) فشل. B: M1 0.025470 فشل · M2 0.392931 مقابل 0.333680 فشل · M3 0.064496 مقابل 0.050915 (+26.7%) فشل. الضابط bootstrap 1000 على السطور المحجوزة، بذرة 20261222.",
       "source": "register/2026-12-22-H1-local-constraint.md",
       "prereg": "التسامح والفترة مكتوبين في README قبل التشغيل",
-      "number_gate": "ناقص — هاش مبتور بس"
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+        ],
+        "input": "inputs/ZL3b-n.txt"
+      }
     },
     {
       "item": "H3",
@@ -341,7 +347,15 @@
       "numbers": "تحقق مستقل: الهاشات مطابقة، المقاطع مطابقة (38,139/2,216/241,139)، UTF-8 سليم، 0 رموز غريبة · cypriot 594 كلمة ⇒ غير صالح",
       "source": "register/2026-12-22-H5-control-corpora.md",
       "prereg": "معيار مكتوب في QUEUE.json",
-      "number_gate": "ناقص — بيذكر هاش بلا قيمة"
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "4ce7d6c7d9ae70d79fe376df9781874a60911411a3415dd40cab02732bb76cfd",
+          "eab9ccdfc4324b62f015bccd5e3f917f256cab8c058840842127eadecfbca2d2",
+          "e3c52344a6e5821c2e1b3b8b5888bfe9825ec4a38c4f0b16d643bb6c6ebe1cc5"
+        ],
+        "input": "كوربسات linearb / akkadian / cypriot (MANIFEST.md)"
+      }
     },
     {
       "item": "3.1",
@@ -350,7 +364,14 @@
       "numbers": "linearb 13,734 كلمة/38,139 مقطعًا/94 مخزون (CC BY-NC-SA 4.0) · akkadian 107,749/241,139/822 (CC0) · cypriot 1,209/4,122/57 (CC BY 4.0) · كل الهاشات متحققة مستقلاً",
       "source": "register/2026-12-22-H5-control-corpora.md + register/2026-12-22-3.1-cypriot.md",
       "prereg": "معيار H5 في QUEUE.json + PREREG في مجلد 3.1",
-      "number_gate": "ناقص — بيذكر هاش بلا قيمة"
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "dd6e1043159eb0851ab014acfcd219619122c2bccbe5930460e95bab360ab753",
+          "73937a6a1aa1b7345e03a1b6776fd88dcc897aafd7eb843925de8247361dc3a9"
+        ],
+        "input": "cypriot-syllabic.txt (خام) + cypriot-syllabic-normalized.txt"
+      }
     },
     {
       "item": "4.6-وصفي",
@@ -359,7 +380,13 @@
       "numbers": "26 شكلًا · 10 خصائص · 0 تصادم · أقرب زوج n/b بمسافة 6 (عند مقارنة تامة؛ عند 0.01 تنزل لـ5 I/c) · العمود البياني 5,376 سطرًا/38,206 كلمة/193,091 حرفًا/26 رمزًا/0 فروق",
       "source": "outputs/2026-12-22-4.6-descriptive/ (VERIFICATION.md)",
       "prereg": "— (بند بناء جدول، مش اختبار فرضية)",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+        ],
+        "input": "inputs/ZL3b-n.txt + رسم EVA المرجعي"
+      }
     },
     {
       "item": "adjacent-repetition",
@@ -368,7 +395,13 @@
       "numbers": "المعتمد (inputs/ZL3b-n.txt sha256 bf5b6d4a…): 5,376 سطرًا · 39,048 كلمة · 7,947 نوع · 297 تسلسلًا أقصى متكررًا · متوقع 109.1 · 2.72× · أطوال 286/10/1 وصفر 5+ · A 11,666/96/1.92× · B 27,382/201/2.30× · الموضع 256/25/16 · 290 سطرًا فيها تكرار. الاختبار المضاد الرسمي: 1000 سحب عشوائي متوسط 108.4 ± 10.3 (مدى 77–145) ⇒ z = 18.26. غير معتمد: نسخة ملف تانية (7b351ee4) 38,843/304/126.1/2.41. الضابط العربي مرفوض ومش في السجل.",
       "source": "outputs/2026-12-22-adjacent-repetition/ (null-and-split.py + results.json بهاش الدخل)",
       "prereg": "— (تسجيل نتيجة، مش اختبار جديد)",
-      "number_gate": "ناقص — هاش مبتور بس"
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+        ],
+        "input": "inputs/ZL3b-n.txt"
+      }
     }
   ],
   "lanes": [

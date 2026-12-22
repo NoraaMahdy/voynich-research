@@ -1,0 +1,12 @@
+C1_book_A_raw        raw      pairs=2374  rho=  0.1132 null med=  0.0567 [ 0.0214, 0.0921] p=0.00200 pass=True
+C2_book_B_raw        raw      pairs=4311  rho=  0.1409 null med=  0.0670 [ 0.0427, 0.0928] p=0.00100 pass=True
+C3_dante_raw         raw      pairs=5220  rho= -0.0713 null med= -0.0333 [-0.0556,-0.0106] p=0.00400 pass=False
+C4_book_A_partial    partial  pairs=2374  rho=  0.0262 null med=  0.0299 [-0.0078, 0.0666] p=0.83958 pass=False
+C5_book_B_partial    partial  pairs=4311  rho= -0.0147 null med=  0.0405 [ 0.0144, 0.0669] p=0.00100 pass=True
+C6_dante_partial     partial  pairs=5220  rho= -0.0702 null med= -0.0652 [-0.0884,-0.0416] p=0.67466 pass=False
+C7_book_A_length     length   pairs=2374  rho=  0.1342 null med=  0.0610 [ 0.0275, 0.0964] p=0.00100 pass=True
+C8_book_B_length     length   pairs=4311  rho=  0.1854 null med=  0.0725 [ 0.0466, 0.0971] p=0.00100 pass=True
+C9_dante_length      length   pairs=5220  rho= -0.0762 null med= -0.0387 [-0.0609,-0.0155] p=0.00100 pass=False
+flags: {'length_effect': False, 'general_property': False, 'distinctive': False, 'book_partial_survives': False, 'dante_above_half_of_book_partial': True}
+state: mixed (see the flags and the numbers)
+written to /home/hatch/workspace/research_notes/h3-accept-20261222/clone/outputs/2026-12-22-H3-controls/results

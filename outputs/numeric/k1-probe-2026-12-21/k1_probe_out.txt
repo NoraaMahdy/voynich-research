@@ -1,6 +1,9 @@
-numeric-table.txt: raw lines 144 | words per line after cleaning: {1: 144} | lines with >=4 words (kept): 0 | words in kept lines: 0
-  distinct cleaned words over all lines: ['x']
-numeric-ledger.txt: raw lines 61 | words per line after cleaning: {4: 1, 0: 60} | lines with >=4 words (kept): 1 | words in kept lines: 4
-  distinct cleaned words over all lines: ['date', 'quantity', 'total', 'unitprice']
-rules_json numbers rule: deleted
- 
+numeric-table.txt | k=7 additive | inventory 0:2 1:6 2:3 4:1 6:0 =:5 x:4
+  tokens 720 | outside the denominator 145 | parsed/denominator = 575/575 (1.000000)
+  expected                                          = 575/575 (1.000000) -> MATCH
+  failures by reason: {} | first example per reason: {}
+numeric-ledger.txt | k=10 additive | inventory -:7 0:5 1:9 2:6 3:0 4:8 5:3 6:1 8:2 9:4
+  tokens 244 | outside the denominator 14 | parsed/denominator = 170/230 (0.739130)
+  expected                                          = 170/230 (0.739130) -> MATCH
+  failures by reason: {'more than 8 digits': 60} | first example per reason: {'more than 8 digits': '1494-02-01'}
+ 

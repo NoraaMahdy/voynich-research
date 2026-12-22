@@ -1,0 +1,460 @@
+{
+ "corpus": "ZL3b, bar5 loader (step6/bar5-reimpl tokenisation), split by page $L",
+ "words": {
+  "A": 10765,
+  "B": 22854,
+  "unspecified": 571,
+  "total": 34190
+ },
+ "input_numbers": {
+  "A": 10765,
+  "B": 22854,
+  "total": 34190
+ },
+ "alphabet_A": {
+  "a": 1,
+  "ch": 3,
+  "d": 0,
+  "e": 4,
+  "i": 2,
+  "o": 6,
+  "y": 5
+ },
+ "alphabet_B": {
+  "a": 3,
+  "d": 2,
+  "e": 6,
+  "i": 1,
+  "k": 0,
+  "o": 5,
+  "y": 4
+ },
+ "k_A": 7,
+ "k_B": 7,
+ "only_A": [
+  "ch"
+ ],
+ "only_B": [
+  "k"
+ ],
+ "top50_A": [
+  {
+   "word": "daiin",
+   "count": 457,
+   "value_A": 5
+  },
+  {
+   "word": "chol",
+   "count": 261,
+   "value_A": 9
+  },
+  {
+   "word": "chor",
+   "count": 165,
+   "value_A": 9
+  },
+  {
+   "word": "s",
+   "count": 161,
+   "value_A": null
+  },
+  {
+   "word": "shol",
+   "count": 107,
+   "value_A": 6
+  },
+  {
+   "word": "ol",
+   "count": 99,
+   "value_A": 6
+  },
+  {
+   "word": "or",
+   "count": 99,
+   "value_A": 6
+  },
+  {
+   "word": "chy",
+   "count": 97,
+   "value_A": 8
+  },
+  {
+   "word": "dy",
+   "count": 95,
+   "value_A": 5
+  },
+  {
+   "word": "sho",
+   "count": 94,
+   "value_A": 6
+  },
+  {
+   "word": "cthy",
+   "count": 88,
+   "value_A": 5
+  },
+  {
+   "word": "chey",
+   "count": 87,
+   "value_A": 12
+  },
+  {
+   "word": "dar",
+   "count": 85,
+   "value_A": 1
+  },
+  {
+   "word": "y",
+   "count": 83,
+   "value_A": 5
+  },
+  {
+   "word": "aiin",
+   "count": 81,
+   "value_A": 5
+  },
+  {
+   "word": "dain",
+   "count": 79,
+   "value_A": 3
+  },
+  {
+   "word": "dal",
+   "count": 72,
+   "value_A": 1
+  },
+  {
+   "word": "cheol",
+   "count": 65,
+   "value_A": 13
+  },
+  {
+   "word": "shor",
+   "count": 64,
+   "value_A": 6
+  },
+  {
+   "word": "o",
+   "count": 59,
+   "value_A": 6
+  },
+  {
+   "word": "dol",
+   "count": 56,
+   "value_A": 6
+  },
+  {
+   "word": "shey",
+   "count": 56,
+   "value_A": 9
+  },
+  {
+   "word": "shy",
+   "count": 56,
+   "value_A": 5
+  },
+  {
+   "word": "cho",
+   "count": 55,
+   "value_A": 9
+  },
+  {
+   "word": "r",
+   "count": 53,
+   "value_A": null
+  },
+  {
+   "word": "ar",
+   "count": 52,
+   "value_A": 1
+  },
+  {
+   "word": "cthol",
+   "count": 51,
+   "value_A": 6
+  },
+  {
+   "word": "cheor",
+   "count": 50,
+   "value_A": 13
+  },
+  {
+   "word": "qotchy",
+   "count": 48,
+   "value_A": 14
+  },
+  {
+   "word": "qokol",
+   "count": 46,
+   "value_A": 12
+  },
+  {
+   "word": "dor",
+   "count": 43,
+   "value_A": 6
+  },
+  {
+   "word": "chody",
+   "count": 41,
+   "value_A": 14
+  },
+  {
+   "word": "dair",
+   "count": 41,
+   "value_A": 3
+  },
+  {
+   "word": "qokchy",
+   "count": 40,
+   "value_A": 14
+  },
+  {
+   "word": "qokeey",
+   "count": 40,
+   "value_A": 19
+  },
+  {
+   "word": "sheey",
+   "count": 40,
+   "value_A": 13
+  },
+  {
+   "word": "cheey",
+   "count": 39,
+   "value_A": 16
+  },
+  {
+   "word": "cthor",
+   "count": 38,
+   "value_A": 6
+  },
+  {
+   "word": "okol",
+   "count": 38,
+   "value_A": 12
+  },
+  {
+   "word": "sheol",
+   "count": 38,
+   "value_A": 10
+  },
+  {
+   "word": "okeol",
+   "count": 37,
+   "value_A": 16
+  },
+  {
+   "word": "dam",
+   "count": 36,
+   "value_A": 1
+  },
+  {
+   "word": "chaiin",
+   "count": 35,
+   "value_A": 8
+  },
+  {
+   "word": "char",
+   "count": 35,
+   "value_A": 4
+  },
+  {
+   "word": "oty",
+   "count": 35,
+   "value_A": 11
+  },
+  {
+   "word": "okal",
+   "count": 34,
+   "value_A": 7
+  },
+  {
+   "word": "otol",
+   "count": 34,
+   "value_A": 12
+  },
+  {
+   "word": "d",
+   "count": 33,
+   "value_A": 0
+  },
+  {
+   "word": "okaiin",
+   "count": 33,
+   "value_A": 11
+  },
+  {
+   "word": "oky",
+   "count": 33,
+   "value_A": 11
+  }
+ ],
+ "common20": [
+  {
+   "word": "daiin",
+   "count_A": 457,
+   "count_B": 296,
+   "value_A": 5,
+   "value_B": 7,
+   "verdict": "different"
+  },
+  {
+   "word": "ol",
+   "count_A": 99,
+   "count_B": 420,
+   "value_A": 6,
+   "value_B": 5,
+   "verdict": "different"
+  },
+  {
+   "word": "chedy",
+   "count_A": 1,
+   "count_B": 487,
+   "value_A": 12,
+   "value_B": 12,
+   "verdict": "equal"
+  },
+  {
+   "word": "aiin",
+   "count_A": 81,
+   "count_B": 366,
+   "value_A": 5,
+   "value_B": 5,
+   "verdict": "equal"
+  },
+  {
+   "word": "shedy",
+   "count_A": 2,
+   "count_B": 419,
+   "value_A": 9,
+   "value_B": 12,
+   "verdict": "different"
+  },
+  {
+   "word": "chol",
+   "count_A": 261,
+   "count_B": 99,
+   "value_A": 9,
+   "value_B": 5,
+   "verdict": "different"
+  },
+  {
+   "word": "or",
+   "count_A": 99,
+   "count_B": 252,
+   "value_A": 6,
+   "value_B": 5,
+   "verdict": "different"
+  },
+  {
+   "word": "chey",
+   "count_A": 87,
+   "count_B": 245,
+   "value_A": 12,
+   "value_B": 10,
+   "verdict": "different"
+  },
+  {
+   "word": "ar",
+   "count_A": 52,
+   "count_B": 262,
+   "value_A": 1,
+   "value_B": 3,
+   "verdict": "different"
+  },
+  {
+   "word": "qokeey",
+   "count_A": 40,
+   "count_B": 262,
+   "value_A": 19,
+   "value_B": 21,
+   "verdict": "different"
+  },
+  {
+   "word": "qokain",
+   "count_A": 4,
+   "count_B": 274,
+   "value_A": 9,
+   "value_B": 9,
+   "verdict": "equal"
+  },
+  {
+   "word": "qokedy",
+   "count_A": 1,
+   "count_B": 267,
+   "value_A": 15,
+   "value_B": 17,
+   "verdict": "different"
+  },
+  {
+   "word": "qokaiin",
+   "count_A": 22,
+   "count_B": 243,
+   "value_A": 11,
+   "value_B": 10,
+   "verdict": "different"
+  },
+  {
+   "word": "dar",
+   "count_A": 85,
+   "count_B": 175,
+   "value_A": 1,
+   "value_B": 5,
+   "verdict": "different"
+  },
+  {
+   "word": "s",
+   "count_A": 161,
+   "count_B": 98,
+   "value_A": null,
+   "value_B": null,
+   "verdict": "not comparable"
+  },
+  {
+   "word": "shey",
+   "count_A": 56,
+   "count_B": 197,
+   "value_A": 9,
+   "value_B": 10,
+   "verdict": "different"
+  },
+  {
+   "word": "y",
+   "count_A": 83,
+   "count_B": 161,
+   "value_A": 5,
+   "value_B": 4,
+   "verdict": "different"
+  },
+  {
+   "word": "al",
+   "count_A": 24,
+   "count_B": 183,
+   "value_A": 1,
+   "value_B": 3,
+   "verdict": "different"
+  },
+  {
+   "word": "okaiin",
+   "count_A": 33,
+   "count_B": 166,
+   "value_A": 11,
+   "value_B": 10,
+   "verdict": "different"
+  },
+  {
+   "word": "dal",
+   "count_A": 72,
+   "count_B": 125,
+   "value_A": 1,
+   "value_B": 5,
+   "verdict": "different"
+  }
+ ],
+ "verdict_counts": {
+  "different": 16,
+  "equal": 3,
+  "not comparable": 1
+ },
+ "verdict": "mixed"
+}

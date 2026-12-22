@@ -1,0 +1,21 @@
+rank,word,count_A,count_B,value_A,value_B,verdict
+1,daiin,457,296,5,7,different
+2,ol,99,420,6,5,different
+3,chedy,1,487,12,12,equal
+4,aiin,81,366,5,5,equal
+5,shedy,2,419,9,12,different
+6,chol,261,99,9,5,different
+7,or,99,252,6,5,different
+8,chey,87,245,12,10,different
+9,ar,52,262,1,3,different
+10,qokeey,40,262,19,21,different
+11,qokain,4,274,9,9,equal
+12,qokedy,1,267,15,17,different
+13,qokaiin,22,243,11,10,different
+14,dar,85,175,1,5,different
+15,s,161,98,—,—,not comparable
+16,shey,56,197,9,10,different
+17,y,83,161,5,4,different
+18,al,24,183,1,3,different
+19,okaiin,33,166,11,10,different
+20,dal,72,125,1,5,different

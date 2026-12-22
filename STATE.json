@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:59:00+02:00",
+  "last_update": "2026-12-22T18:30:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -309,6 +309,14 @@
       "numbers": "Yale radiocarbon letter + UA/EurekAlert + voynich.nu",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
       "prereg": "—"
+    },
+    {
+      "item": "H5",
+      "title": "كوربسات ضابطة مقطعية",
+      "status": "done — ٢ من ٣ صالحة",
+      "numbers": "تحقق مستقل: الهاشات مطابقة، المقاطع مطابقة (38,139/2,216/241,139)، UTF-8 سليم، 0 رموز غريبة · cypriot 594 كلمة ⇒ غير صالح",
+      "source": "register/2026-12-22-H5-control-corpora.md",
+      "prereg": "معيار مكتوب في QUEUE.json"
     }
   ],
   "lanes": [
@@ -316,7 +324,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:59:00+02:00"
+      "last_activity": "2026-12-22T18:30:00+02:00"
     },
     {
       "id": "analysis",
@@ -334,7 +342,7 @@
       "id": "muse",
       "owner": "agent-01M9FTJK4XXKYPYXPR3H7RGEF9",
       "scope": "موضع الكلمة جوه السطر (فرع muse-word-position)",
-      "last_activity": null
+      "last_activity": "2026-12-22T18:30:00+02:00"
     },
     {
       "id": "claude",
@@ -345,7 +353,6 @@
   ],
   "open_items": [
     "4.10",
-    "4.6-وصفي",
-    "3.1"
+    "4.6-وصفي"
   ]
 }

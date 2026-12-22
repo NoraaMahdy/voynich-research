@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-22",
+ "languages": {
+  "linearb": {
+   "file": "linearb.txt",
+   "sha256": "4ce7d6c7d9ae70d79fe376df9781874a60911411a3415dd40cab02732bb76cfd",
+   "source": "DAMOS — Database of Mycenaean at Oslo (F. Aurora, University of Oslo)",
+   "url": "https://damos.hf.uio.no via pyaegean release asset https://github.com/ryanpavlicek/pyaegean/releases/download/damos-corpus-v2/damos-corpus.json (decoded from DAMOS public ajax API, generated 2026-06-11)",
+   "license": "CC BY-NC-SA 4.0",
+   "download_date": "2026-12-22",
+   "documents": 5932,
+   "source_file_sha256": "eab9ccdfc4324b62f015bccd5e3f917f256cab8c058840842127eadecfbca2d2",
+   "words": 13734,
+   "symbols": 38139,
+   "inventory": 94,
+   "mean_word_len_syllables": 2.777,
+   "median_word_len": 3.0,
+   "length_distribution": {
+    "1": 2956,
+    "2": 2704,
+    "3": 4048,
+    "4": 2796,
+    "5": 996,
+    "6": 180,
+    "7": 45,
+    "8": 9
+   },
+   "top_symbols": [
+    [
+     "to",
+     1634
+    ],
+    [
+     "a",
+     1575
+    ],
+    [
+     "jo",
+     1478
+    ],
+    [
+     "e",
+     1450
+    ],
+    [
+     "ko",
+     1436
+    ],
+    [
+     "o",
+     1412
+    ],
+    [
+     "ro",
+     1353
+    ],
+    [
+     "ke",
+     1146
+    ],
+    [
+     "ra",
+     1132
+    ],
+    [
+     "ja",
+     1076
+    ],
+    [
+     "ta",
+     1058
+    ],
+    [
+     "te",
+     1005
+    ],
+    [
+     "wo",
+     893
+    ],
+    [
+     "pa",
+     883
+    ],
+    [
+     "na",
+     882
+    ]
+   ],
+   "verdict": "صالح كضابط"
+  },
+  "cypriot": {
+   "file": "cypriot.txt",
+   "sha256": "e3c52344a6e5821c2e1b3b8b5888bfe9825ec4a38c4f0b16d643bb6c6ebe1cc5",
+   "source": "Inscriptiones Graecae XV 1, Berlin-Brandenburg Academy of Sciences and Humanities (telota)",
+   "url": "https://telota.bbaw.de/ig/api/xml/IG XV 1, <n> for n=1..420 (EpiDoc XML, edition div)",
+   "license": "CC BY 4.0",
+   "download_date": "2026-12-22",
+   "inscriptions_with_edition": 310,
+   "fetched_range": "IG XV 1, 1-420",
+   "words": 594,
+   "symbols": 2216,
+   "inventory": 54,
+   "mean_word_len_syllables": 3.7306,
+   "median_word_len": 3.0,
+   "length_distribution": {
+    "2": 193,
+    "3": 114,
+    "4": 93,
+    "5": 102,
+    "6": 58,
+    "7": 21,
+    "8": 10,
+    "9": 1,
+    "10": 1,
+    "12": 1
+   },
+   "top_symbols": [
+    [
+     "se",
+     167
+    ],
+    [
+     "ti",
+     130
+    ],
+    [
+     "o",
+     103
+    ],
+    [
+     "ta",
+     92
+    ],
+    [
+     "e",
+     88
+    ],
+    [
+     "i",
+     86
+    ],
+    [
+     "a",
+     78
+    ],
+    [
+     "mo",
+     78
+    ],
+    [
+     "na",
+     77
+    ],
+    [
+     "mi",
+     76
+    ],
+    [
+     "si",
+     67
+    ],
+    [
+     "sa",
+     64
+    ],
+    [
+     "to",
+     63
+    ],
+    [
+     "wo",
+     62
+    ],
+    [
+     "ra",
+     58
+    ]
+   ],
+   "verdict": "غير صالح + السبب: عدد كلمات أقل من 1000"
+  },
+  "akkadian": {
+   "file": "akkadian.txt",
+   "sha256": "33fa92b50f1a1126f558277f19ae386a2c6d19410f7a57d0282a65310015afaa",
+   "source": "ORACC SAAo (State Archives of Assyria online), C-ATF transliterations, oracc/catf repository",
+   "url": "https://raw.githubusercontent.com/oracc/catf/master/saao-saa<nn>.catf ; downloads page https://oracc.museum.upenn.edu/saao/SAAoDownloads/index.html",
+   "license": "CC0 / Public Domain (per SAAo Downloads page)",
+   "download_date": "2026-12-22",
+   "catf_files": [
+    "saao-saa01.catf",
+    "saao-saa02.catf",
+    "saao-saa03.catf",
+    "saao-saa04.catf",
+    "saao-saa05.catf",
+    "saao-saa06.catf",
+    "saao-saa07.catf",
+    "saao-saa08.catf",
+    "saao-saa09.catf",
+    "saao-saa10.catf",
+    "saao-saa11.catf",
+    "saao-saa12.catf",
+    "saao-saa13.catf",
+    "saao-saa14.catf",
+    "saao-saa15.catf",
+    "saao-saa16.catf",
+    "saao-saa17.catf",
+    "saao-saa18.catf",
+    "saao-saa19.catf",
+    "saao-saa20.catf",
+    "saao-saa21.catf",
+    "saao-saas2.catf"
+   ],
+   "words": 107749,
+   "symbols": 241139,
+   "inventory": 822,
+   "mean_word_len_syllables": 2.238,
+   "median_word_len": 2,
+   "length_distribution": {
+    "1": 28220,
+    "2": 42355,
+    "3": 24736,
+    "4": 9062,
+    "5": 2650,
+    "6": 610,
+    "7": 88,
+    "8": 25,
+    "9": 3
+   },
+   "top_symbols": [
+    [
+     "a",
+     19027
+    ],
+    [
+     "sza",
+     13244
+    ],
+    [
+     "na",
+     11842
+    ],
+    [
+     "x",
+     11169
+    ],
+    [
+     "ina",
+     10059
+    ],
+    [
+     "ni",
+     7667
+    ],
+    [
+     "i",
+     7555
+    ],
+    [
+     "ma",
+     6803
+    ],
+    [
+     "u2",
+     5113
+    ],
+    [
+     "nu",
+     4830
+    ],
+    [
+     "e",
+     3997
+    ],
+    [
+     "u",
+     3719
+    ],
+    [
+     "lu",
+     3632
+    ],
+    [
+     "an",
+     3353
+    ],
+    [
+     "ta",
+     3190
+    ]
+   ],
+   "verdict": "صالح كضابط"
+  }
+ },
+ "voynich_ZL3b": {
+  "words": 33289,
+  "symbols_chars": 169683,
+  "inventory_chars": 31,
+  "mean_word_len_chars": 5.0973,
+  "median_word_len": 5,
+  "length_distribution": {
+   "2": 2313,
+   "3": 3168,
+   "4": 6287,
+   "5": 8575,
+   "6": 6669,
+   "7": 3893,
+   "8": 1565,
+   "9": 570,
+   "10": 164,
+   "11": 55,
+   "12": 21
+  }
+ }
+}

@@ -1,0 +1,9 @@
+group,metric,observed,null_p2.5,null_median,null_p97.5,boot_p2.5,boot_median,boot_p97.5,outside_null_band,bootstrap_overlaps_null,gap_from_null_median,gap_within_tolerance,relation,direction
+A,M1a_distinct_sums,50,49,53,56,39,44,47,False,False,3,False,False,inside
+A,M1b_top5_sum_coverage,0.336538,0.24359,0.269231,0.294872,0.307692,0.352564,0.407051,True,False,0.067308,True,True,above
+A,M2_mean_abs_diff,1.17481,1.190817,1.217776,1.242207,1.128352,1.172691,1.223587,True,True,0.042965,False,False,below
+A,M3_spearman_lag1,0.11323,0.023727,0.057236,0.093001,0.074067,0.11318,0.153759,True,True,0.055994,True,False,above
+B,M1a_distinct_sums,38,37,40,42,34,36,38,False,True,2,False,False,inside
+B,M1b_top5_sum_coverage,0.336694,0.290323,0.314516,0.346774,0.314516,0.34879,0.387097,False,True,0.022177,False,False,inside
+B,M2_mean_abs_diff,1.188355,1.225934,1.247274,1.271167,1.155363,1.1885,1.221092,True,False,0.058919,False,False,below
+B,M3_spearman_lag1,0.140915,0.042302,0.066853,0.090843,0.112336,0.1403,0.16775,True,False,0.074062,True,True,above

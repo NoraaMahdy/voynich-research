@@ -1,0 +1,77 @@
+report_md: /home/hatch/workspace/research_notes/sys-numeric-1-v3-20261221/report.md sha256: 257a371e225a1fcb55f61a67e232cff951bc539acfaed765f84c7dfa4074f228
+manifest_json: /home/hatch/workspace/research_notes/sys-numeric-1-v3-20261221/manifest.json sha256: eefdfe0844b88cb7042afe19450cb50bfbb51009b919d17ab56bca7c4261bbce
+SHA256SUMS written
+SYS-NUMERIC-1 v3.0 single run
+MAX_PIPELINE_RUNS: 1
+STOP_DATE: 2026-12-21
+script_sha256: 38f6ecc60228bc9e77c35f1f9d5ca8b505c96353c9d0b05c3220dad5ade27803
+spec_sha256: 4935675c2556a9d22c80e41f37775141d364440eae4fb33f15cd317651a404d7
+cleaning: 3690 32396 146741 114345 31
+split_lines: {'learn': 2200, 'selection': 943, 'heldout': 547}
+split_words: {'learn': 19341, 'selection': 8273, 'heldout': 4782}
+membership_hash: {'learn': '417c7dbaff748da0cb51cac85bb6c346771dbb14cc01b2f807fb7dccd583f416', 'selection': 'a703a8a0e898066c4229e9391af1201418f30cde11f8715d9357c78351bc1fab', 'heldout': '0ac0864a7dce50ed603ce197b3ec00aa256f8e698fea2249c6f3ac865a3eaba5'}
+bps1_hash_computed: e109803e67aa5f7e1e74d0a0216054dbb49e32cc2ef7d0854ee3434189e4de6a
+bps1_hash_binding_decision35: e109803e67aa5f7e1e74d0a0216054dbb49e32cc2ef7d0854ee3434189e4de6a
+bps1_hash_spec_section11_stale: 96e13f37747da0e4537901d6e4fab242bb7da5af904254d3fdf1728f2deb8989
+total_rotations_computed: 278010 written: 278010
+per_k:
+ k=5 rule=additive tiebreak_step=4 PROCEDURAL_TIEBREAK coverage_learn=0.631696 column_score=1.000000 numeric_gain=0.347391 coverage_selection=0.625031
+ k=6 rule=positional tiebreak_step=2 PROCEDURAL_TIEBREAK coverage_learn=0.803916 column_score=0.350000 numeric_gain=7.104964 coverage_selection=0.803839
+ k=7 rule=additive tiebreak_step=4 PROCEDURAL_TIEBREAK coverage_learn=0.919240 column_score=1.000000 numeric_gain=2.540158 coverage_selection=0.921414
+ k=8 rule=additive tiebreak_step=4 PROCEDURAL_TIEBREAK coverage_learn=0.969799 column_score=0.619048 numeric_gain=3.937172 coverage_selection=0.967445
+ k=9 rule=additive tiebreak_step=4 PROCEDURAL_TIEBREAK coverage_learn=0.975991 column_score=0.476190 numeric_gain=4.839082 coverage_selection=0.974699
+ k=10 rule=additive tiebreak_step=4 PROCEDURAL_TIEBREAK coverage_learn=0.977132 column_score=0.428571 numeric_gain=5.753166 coverage_selection=0.976158
+ k=11 rule=positional tiebreak_step=2 PROCEDURAL_TIEBREAK coverage_learn=0.975774 column_score=0.380952 numeric_gain=17.547831 coverage_selection=0.974697
+ k=12 rule=positional tiebreak_step=2 PROCEDURAL_TIEBREAK coverage_learn=0.974939 column_score=0.380952 numeric_gain=17.477809 coverage_selection=0.973720
+chosen_k: 7
+chosen_rule: additive
+digit_values: {'o': 6, 'e': 5, 'y': 4, 'a': 3, 'd': 2, 'i': 1, 'ch': 0}
+S: [0, 2, 1, -2, -1, -3, 5, 3, 6]
+manuscript_numeric_gain: 2.5401582600
+manuscript_column_score: 1.0000000000
+coverage_selection: 0.9214135673 (7457/8093)
+coverage_whole: 0.9204198052 (29204/31729)
+bar_q_numeric_gain: 1.8814418209
+bar_raw_max_numeric_gain: 1.9437940378
+bar_q_column_score: 1.0000000000
+bar_raw_max_column_score: 1.0000000000
+calibration:
+ numeric_table k=7 rule=additive coverage_whole=1.000000 coverage_selection=1.000000 numeric_gain=-0.068325 column_score=1.000000 gain_delta=0.000000 column_delta=0.000000
+ numeric_ledger k=10 rule=additive coverage_whole=0.739130 coverage_selection=0.746032 numeric_gain=0.252786 column_score=1.000000 gain_delta=0.000000 column_delta=0.000000
+ dante k=7 rule=additive coverage_whole=0.716931 coverage_selection=0.717911 numeric_gain=0.991258 column_score=1.000000 gain_delta=0.000000 column_delta=0.000000
+ manuscript_entries_shuffled k=7 rule=additive coverage_whole=0.920420 coverage_selection=0.914855 numeric_gain=2.702431 column_score=0.857143 gain_delta=0.000000 column_delta=0.000000
+ manuscript_words_shuffled k=6 rule=positional coverage_whole=0.802787 coverage_selection=0.809080 numeric_gain=7.662497 column_score=0.250000 gain_delta=0.000000 column_delta=0.000000
+calibration_gates: {"numeric_gain": {"deltas": [0.0, 0.0, 0.0, 0.0, 0.0], "delta_mean": 0.0, "range": 0.0, "invalid_delta_gt_0_3": false, "invalid_range_gt_half_delta": false}, "column_score": {"deltas": [0.0, 0.0, 0.0, 0.0, 0.0], "delta_mean": 0.0, "range": 0.0, "invalid_delta_gt_0_3": false, "invalid_range_gt_half_delta": false}}
+DEFINITION_FREEZE: {"K1_NUMERIC": {"threshold": 0.95, "unit": "eligible words (separators excluded)", "gate_document": "numeric_table", "gate_passed": true, "negative_controls": "printed, not gating", "manuscript_coverage": 0.9204198052255035, "manuscript_coverage_is_a_gate": false}, "COVERAGE_DISCRIMINATION_NOTE": {"manuscript": 0.9204198052255035, "scrambled_entries": 0.9204198052255035, "scrambled_words": 0.8027870820956835, "coverage_is_a_discriminator": false, "K1a": "procedural only", "K2": "NUMERIC_GAIN is the discriminator", "A3": "validation (column + 15% + sections), not coverage"}, "K2": {"rule": "NUMERIC_GAIN > Bar_q", "bar_q_rule": "5th highest of 95 controls", "column_score": "decision 37 degeneracy check before K2"}, "K3": {"rule": "< 5 of 100 random assignments reach the manuscript NUMERIC_GAIN", "threshold_count": 5}, "A3": {"denominator": "eligible words (decision 36)", "A3_THRESHOLD": 0.9}, "COLUMN_SCORE": "decision 37: removed from K2 if degenerate", "FROZEN_BY": "Noraa", "FROZEN_DATE": "2026-12-21", "NO_CHANGE_AFTER": "official run"}
+K1 rows (frozen threshold 0.95 on eligible words):
+  numeric_table                  role=governing        coverage=1.000000 old=0.798611 pass=True
+      detail: eligible=575 analyzable=575 no_digit=145 too_many_digits=0 consecutive_separators=0 separator_not_between_digits=0
+  numeric_ledger                 role=governing        coverage=0.739130 old=0.696721 pass=False
+      detail: eligible=230 analyzable=170 no_digit=14 too_many_digits=60 consecutive_separators=0 separator_not_between_digits=0
+  dante                          role=negative_control coverage=0.716931 old=0.691148 pass=False
+      detail: eligible=97948 analyzable=70222 no_digit=3654 too_many_digits=68 consecutive_separators=13520 separator_not_between_digits=14138
+  manuscript_entries_shuffled    role=negative_control coverage=0.920420 old=0.901469 pass=False
+      detail: eligible=31729 analyzable=29204 no_digit=667 too_many_digits=69 consecutive_separators=1091 separator_not_between_digits=1365
+  manuscript_words_shuffled      role=negative_control coverage=0.802787 old=0.784202 pass=False
+      detail: eligible=31646 analyzable=25405 no_digit=750 too_many_digits=41 consecutive_separators=2829 separator_not_between_digits=3371
+K1 gate passed: True manuscript passed: False K1 passed: True
+K1_NEGATIVE_CONTROLS_CONFLICT: []
+K1 manuscript coverage (NOTE, not a gate): 0.9204198052
+COVERAGE_DISCRIMINATION_NOTE: manuscript 0.9204198052 vs scrambled_entries 0.9204198052 vs scrambled_words 0.8027870821 -> coverage is not a discriminator
+K2 degenerate: {'numeric_gain': False, 'column_score': True} compared: ['numeric_gain']
+K2 fired: False gain 2.5401582600 vs bar_q 1.8814418209; column 1.0000000000 vs bar_q 1.0000000000
+K3 fired: False within_0_05: 0 of 100
+A1: True
+A2: True
+A3 section coverage both definitions: {'recipes': {'new': 0.9095401994528285, 'old': 0.8924489089019744}, 'herbal': {'new': 0.9412707957506514, 'old': 0.9163820860571763}}
+A3 (non-blind): True a: True b: True c: True column: 2 relative_deviation: 0.042626328667518566 section_coverage: {'recipes': 0.9095401994528285, 'herbal': 0.9412707957506514}
+A3_OLD_DENOMINATOR (reference run, all tokens in the denominator): {'recipes': {'new': 0.9095401994528285, 'old': 0.8924489089019744}, 'herbal': {'new': 0.9412707957506514, 'old': 0.9163820860571763}}
+A3 under old denominator would be: fail
+VERDICT: numeric system — conditional | confidence: medium
+  caveat: A3 passed on a denominator changed on 2026-12-21 (decision 36); the pre-36 numbers are printed in a3.section_coverage_old
+  caveat: manuscript coverage 0.9204 is a note, not a gate: coverage does not discriminate manuscript from scrambled (0.920 vs 0.920)
+  caveat: conditional: not a statement about meaning or translation
+mismatches: []
+output_json: /home/hatch/workspace/research_notes/sys-numeric-1-v3-20261221/results.json
+output_json_sha256: 8ffa1853a0f2fb5899c20197a517607d7eeb1d5f6ebb4ae4ab61170722908b35
+output_json_bytes: 120369

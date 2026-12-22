@@ -1,9 +1,9 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:45:00+02:00",
+  "last_update": "2026-12-22T17:47:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
-    "item_in_progress": "4.5/3.5 seven stars line spacing",
+    "item_in_progress": "3.1 syllabic control corpora (lane muse, H5) / next repo item",
     "branch": "open-items-audit",
     "main_commit": "4aca4ff",
     "branch_commit": "ad99697"
@@ -205,6 +205,22 @@
       "numbers": "شرط القتل المسجل اتحقق: ١٢ كلمة شهر على ١٢ عجلة (المسار ١٢) مش ١١ · manifest Yale: ٨ canvases لقسم البروج، و٦ عجلات اتعدّت بصريًا في ٥ صور · عدد العجلات الكلي غير متحقق",
       "source": "outputs/2026-12-22/4.11-eleven-month/RESULT.md",
       "prereg": "شرط القتل مسجل في السجل قبل التشغيل"
+    },
+    {
+      "item": "4.5",
+      "title": "النجوم في هامش f115v مقابل السطور",
+      "status": "Failed",
+      "numbers": "pitch 48 بكسل، 52 سطرًا، 11 علامة في الهامش · إحصائية +2.36 بكسل مقابل مدى عشوائي [−7.65، +8.78] · p = 0.2953 ⇒ مفيش ترتيب على السطور · العدد 7 غير مؤكد (الكشف طلّع 11)",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT.md",
+      "prereg": "PROTOCOL.md قبل التشغيل"
+    },
+    {
+      "item": "3.5",
+      "title": "النجوم في هامش f115v مقابل السطور",
+      "status": "Failed",
+      "numbers": "pitch 48 بكسل، 52 سطرًا، 11 علامة في الهامش · إحصائية +2.36 بكسل مقابل مدى عشوائي [−7.65، +8.78] · p = 0.2953 ⇒ مفيش ترتيب على السطور · العدد 7 غير مؤكد (الكشف طلّع 11)",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT.md",
+      "prereg": "PROTOCOL.md قبل التشغيل"
     }
   ],
   "lanes": [
@@ -212,7 +228,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:45:00+02:00"
+      "last_activity": "2026-12-22T17:47:00+02:00"
     },
     {
       "id": "analysis",

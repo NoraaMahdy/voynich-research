@@ -1,0 +1,31 @@
+{
+ "page": "f115v",
+ "image": "/tmp/z45/f115v.jpg",
+ "pitch": 48,
+ "phase": 44,
+ "n_lines": 52,
+ "first_line": 164,
+ "last_line": 2612,
+ "n_stars": 11,
+ "star_centres": [
+  160,
+  219,
+  509,
+  780,
+  1116,
+  1438,
+  1686,
+  1756,
+  2046,
+  2071,
+  2592
+ ],
+ "mean_d_line": 11.18,
+ "mean_d_mid": 13.55,
+ "statistic": 2.36,
+ "null_median": 0.22,
+ "null_q025": -7.65,
+ "null_q975": 8.78,
+ "p_upper": 0.2953,
+ "p_lower": 0.7047
+}

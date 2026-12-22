@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:19:00+02:00",
+  "last_update": "2026-12-22T17:22:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.4 bodies-to-cells assignment (protocol first)",
@@ -170,6 +170,38 @@
       "numbers": "A: M1b 0.3365 مقابل وسيط عدم 0.2692 (ناجح) · M3 0.1132 مقابل [0.0237، 0.0930] (خارج لكن متداخل مع bootstrap) · B: M3 0.1409 مقابل 0.0669 (ناجح) · M1b فشل. مفيش مقياس ناجح في المجموعتين.",
       "source": "register/2026-12-22-H3-value-arithmetic.md",
       "prereg": "المقاييس والتسامح في README قبل التشغيل"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "repo",
+      "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
+      "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
+      "last_activity": "2026-12-22T17:22:00+02:00"
+    },
+    {
+      "id": "analysis",
+      "owner": "agent-01MAES9S3V5NXD147EG5KDYGVR",
+      "scope": "H1 (خلص Failed)، H3 (pending-replication) والتكرار",
+      "last_activity": "2026-12-22T17:19:00+02:00"
+    },
+    {
+      "id": "gpt",
+      "owner": "agent-01MACWVWY7NZ5GHEZHVF94JRR7",
+      "scope": "H2 فصل الأقسام",
+      "last_activity": null
+    },
+    {
+      "id": "muse",
+      "owner": "agent-01M9FTJK4XXKYPYXPR3H7RGEF9",
+      "scope": "موضع الكلمة جوه السطر (فرع muse-word-position)",
+      "last_activity": null
+    },
+    {
+      "id": "claude",
+      "owner": "(خارجي)",
+      "scope": "H4 القراءة بالعكس — wake عند ٧:٥٠ م",
+      "last_activity": null
     }
   ]
 }

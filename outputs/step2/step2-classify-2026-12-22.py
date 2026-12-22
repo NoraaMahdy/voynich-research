@@ -3,7 +3,7 @@
 """
 step2-classify-2026-12-22.py
 ============================
-تصنيف ثلاثي لكل كلمة في متن البار الخامس بقواعد M2 المفروغة (/downloads/m2-spec-transcribed.md):
+تصنيف ثلاثي لكل كلمة في متن البار الخامس بقواعد M2 المفروغة (m2-spec-transcribed.md):
   CORRECT     : الكلمة تُقطَّع كاملة إلى بلوكات صحيحة (كل بلوك ينتهي بنهائي، 1-3 عناصر جذر).
   ACCEPTABLE  : تُقطَّع كاملة، وفيها بلوك مقبول واحد على الأقل (بلا نهائي وينتهي بـ s/d، أو 4 عناصر جذر).
   INVALID     : لا يوجد تقطيع كامل (الحالات الثلاث: بداية في غير أول البلوك، بلوك بلا نهائي
@@ -12,7 +12,7 @@ step2-classify-2026-12-22.py
 قياس البار الخامس مستورد من bar5-reimpl-2026-12-22.py (نفس الملف المجاور)، بلا أي تغيير في المعاملات.
 
 المخرجات: step2-classification.csv · step2-redundancy.json · step2-interpretation.md
-التشغيل:  python3 step2-classify-2026-12-22.py --manuscript /downloads/ZL3b-n-7b351ee4.txt --outdir /downloads
+التشغيل:  python3 step2-classify-2026-12-22.py --manuscript inputs/ZL3b-n.txt
 """
 import argparse
 import collections
@@ -24,11 +24,43 @@ import os
 import re
 import sys
 
+
+# ---------------------------------------------------------------- مسارات محمولة
+def find_manuscript(arg=None):
+    """مسار المخطوط: من --manuscript، وإلا inputs/ZL3b-n.txt صعودًا من مكان السكربت."""
+    if arg:
+        return arg
+    d = os.path.dirname(os.path.abspath(__file__))
+    while True:
+        cand = os.path.join(d, 'inputs', 'ZL3b-n.txt')
+        if os.path.exists(cand):
+            return cand
+        parent = os.path.dirname(d)
+        if parent == d:
+            break
+        d = parent
+    cand = os.path.join(os.getcwd(), 'inputs', 'ZL3b-n.txt')
+    if os.path.exists(cand):
+        return cand
+    raise SystemExit('manuscript not found: pass --manuscript PATH (default: inputs/ZL3b-n.txt)')
+
+
+def find_module(filename):
+    """مسار سكربت مساعد: مجلد السكربت أولًا، ثم ../step2/."""
+    d = os.path.dirname(os.path.abspath(__file__))
+    for cand in (os.path.join(d, filename),
+                 os.path.join(d, '..', 'step2', filename),
+                 os.path.join(d, '..', '..', 'step2', filename)):
+        if os.path.exists(cand):
+            return os.path.abspath(cand)
+    raise SystemExit('helper not found: %s (looked in script dir and ../step2/)' % filename)
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def load_bar5(path=None):
-    path = path or os.path.join(HERE, 'bar5-reimpl-2026-12-22.py')
+    path = path or find_module('bar5-reimpl-2026-12-22.py')
     spec = importlib.util.spec_from_file_location('bar5_reimpl', path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
@@ -136,9 +168,10 @@ def classify(word):
 # ---------------------------------------------------------------- التشغيل
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument('--manuscript', required=True)
-    ap.add_argument('--outdir', default='/downloads')
+    ap.add_argument('--manuscript')
+    ap.add_argument('--outdir', default=HERE)
     a = ap.parse_args(argv)
+    a.manuscript = find_manuscript(a.manuscript)
     bar5 = load_bar5()
 
     words = bar5.load_manuscript(a.manuscript)

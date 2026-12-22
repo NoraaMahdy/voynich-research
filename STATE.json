@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:59:00+02:00",
+  "last_update": "2026-12-22T16:16:37+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -56,6 +56,15 @@
       "priority": 7,
       "status": "paused-by-order",
       "criterion_ref": "NOTES-new-questions.md#H7"
+    },
+    {
+      "id": "H5",
+      "title": "كوربسات ضابطة لثلاث لغات مقطعية",
+      "priority": 5,
+      "status": "done",
+      "criterion_ref": "QUEUE.json#H5",
+      "result": "linearb صالح (13734 كلمة، مخزون 94)، akkadian صالح (107749، 822)، cypriot غير صالح لصغر الحجم (594، 54)",
+      "branch": "muse-control-corpora"
     }
   ],
   "observations": [

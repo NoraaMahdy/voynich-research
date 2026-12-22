@@ -1,0 +1,884 @@
+{
+ "symbols_29": [
+  {
+   "symbol": "o",
+   "count": 22374
+  },
+  {
+   "symbol": "y",
+   "count": 16123
+  },
+  {
+   "symbol": "a",
+   "count": 12886
+  },
+  {
+   "symbol": "d",
+   "count": 11864
+  },
+  {
+   "symbol": "ch",
+   "count": 10184
+  },
+  {
+   "symbol": "k",
+   "count": 10064
+  },
+  {
+   "symbol": "e",
+   "count": 9497
+  },
+  {
+   "symbol": "l",
+   "count": 9495
+  },
+  {
+   "symbol": "r",
+   "count": 6552
+  },
+  {
+   "symbol": "t",
+   "count": 6027
+  },
+  {
+   "symbol": "n",
+   "count": 5807
+  },
+  {
+   "symbol": "q",
+   "count": 5349
+  },
+  {
+   "symbol": "ee",
+   "count": 4311
+  },
+  {
+   "symbol": "sh",
+   "count": 4254
+  },
+  {
+   "symbol": "ii",
+   "count": 4240
+  },
+  {
+   "symbol": "i",
+   "count": 2579
+  },
+  {
+   "symbol": "s",
+   "count": 2258
+  },
+  {
+   "symbol": "h",
+   "count": 2228
+  },
+  {
+   "symbol": "c",
+   "count": 2126
+  },
+  {
+   "symbol": "p",
+   "count": 1498
+  },
+  {
+   "symbol": "m",
+   "count": 936
+  },
+  {
+   "symbol": "f",
+   "count": 420
+  },
+  {
+   "symbol": "g",
+   "count": 120
+  },
+  {
+   "symbol": "x",
+   "count": 22
+  },
+  {
+   "symbol": "b",
+   "count": 15
+  },
+  {
+   "symbol": "j",
+   "count": 10
+  },
+  {
+   "symbol": "u",
+   "count": 7
+  },
+  {
+   "symbol": "z",
+   "count": 4
+  },
+  {
+   "symbol": "v",
+   "count": 1
+  }
+ ],
+ "merges": [
+  {
+   "step": 1,
+   "left": "d",
+   "right": "y",
+   "unit": "dy",
+   "pair_count": 6417,
+   "dL": -10860.972511747852
+  },
+  {
+   "step": 2,
+   "left": "o",
+   "right": "k",
+   "unit": "ok",
+   "pair_count": 5558,
+   "dL": -5916.449956306606
+  },
+  {
+   "step": 3,
+   "left": "o",
+   "right": "l",
+   "unit": "ol",
+   "pair_count": 5142,
+   "dL": -7358.842592040775
+  },
+  {
+   "step": 4,
+   "left": "ch",
+   "right": "e",
+   "unit": "che",
+   "pair_count": 3997,
+   "dL": -6758.034259504871
+  },
+  {
+   "step": 5,
+   "left": "a",
+   "right": "ii",
+   "unit": "aii",
+   "pair_count": 3982,
+   "dL": -12775.069887474529
+  },
+  {
+   "step": 6,
+   "left": "aii",
+   "right": "n",
+   "unit": "aiin",
+   "pair_count": 3677,
+   "dL": -16902.5811744394
+  },
+  {
+   "step": 7,
+   "left": "o",
+   "right": "t",
+   "unit": "ot",
+   "pair_count": 3211,
+   "dL": -5514.868787705549
+  },
+  {
+   "step": 8,
+   "left": "q",
+   "right": "ok",
+   "unit": "qok",
+   "pair_count": 3092,
+   "dL": -9919.615733910003
+  },
+  {
+   "step": 9,
+   "left": "a",
+   "right": "r",
+   "unit": "ar",
+   "pair_count": 2858,
+   "dL": -4801.895292239846
+  },
+  {
+   "step": 10,
+   "left": "a",
+   "right": "l",
+   "unit": "al",
+   "pair_count": 2646,
+   "dL": -7921.407265859831
+  },
+  {
+   "step": 11,
+   "left": "o",
+   "right": "r",
+   "unit": "or",
+   "pair_count": 2478,
+   "dL": -6347.715633954445
+  },
+  {
+   "step": 12,
+   "left": "a",
+   "right": "i",
+   "unit": "ai",
+   "pair_count": 2307,
+   "dL": -11756.088946405158
+  },
+  {
+   "step": 13,
+   "left": "sh",
+   "right": "e",
+   "unit": "she",
+   "pair_count": 1978,
+   "dL": -4748.551267085422
+  },
+  {
+   "step": 14,
+   "left": "ai",
+   "right": "n",
+   "unit": "ain",
+   "pair_count": 1643,
+   "dL": -8517.028344404243
+  },
+  {
+   "step": 15,
+   "left": "ee",
+   "right": "y",
+   "unit": "eey",
+   "pair_count": 1596,
+   "dL": -1491.0138707057922
+  },
+  {
+   "step": 16,
+   "left": "d",
+   "right": "aiin",
+   "unit": "daiin",
+   "pair_count": 1341,
+   "dL": -2385.899247985333
+  },
+  {
+   "step": 17,
+   "left": "che",
+   "right": "dy",
+   "unit": "chedy",
+   "pair_count": 1226,
+   "dL": -1436.2870953677339
+  },
+  {
+   "step": 18,
+   "left": "ee",
+   "right": "dy",
+   "unit": "eedy",
+   "pair_count": 1127,
+   "dL": -2282.5050600214163
+  },
+  {
+   "step": 19,
+   "left": "q",
+   "right": "ot",
+   "unit": "qot",
+   "pair_count": 1099,
+   "dL": -3432.775944290159
+  },
+  {
+   "step": 20,
+   "left": "e",
+   "right": "dy",
+   "unit": "edy",
+   "pair_count": 1059,
+   "dL": -1918.401594189112
+  },
+  {
+   "step": 21,
+   "left": "o",
+   "right": "dy",
+   "unit": "ody",
+   "pair_count": 998,
+   "dL": -1327.1110691123758
+  },
+  {
+   "step": 22,
+   "left": "h",
+   "right": "y",
+   "unit": "hy",
+   "pair_count": 966,
+   "dL": -1282.0571219209232
+  },
+  {
+   "step": 23,
+   "left": "c",
+   "right": "t",
+   "unit": "ct",
+   "pair_count": 925,
+   "dL": -2796.6385527408565
+  },
+  {
+   "step": null,
+   "candidate": "chy",
+   "pair_count": 919,
+   "dL": 295.2347271036706,
+   "stopped": true
+  }
+ ],
+ "units_52": [
+  {
+   "unit": "y",
+   "count": 7144,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "ch",
+   "count": 6187,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "ol",
+   "count": 5142,
+   "origin": "merged",
+   "from": "o+l",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "o",
+   "count": 4987,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "k",
+   "count": 4506,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "d",
+   "count": 4106,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "qok",
+   "count": 3092,
+   "origin": "merged",
+   "from": "q+ok",
+   "m2_class": "composition",
+   "m2_detail": "q{q}+ok{c}",
+   "reason": "تركيب سليم داخل بلوك",
+   "in_140": false
+  },
+  {
+   "unit": "ar",
+   "count": 2858,
+   "origin": "merged",
+   "from": "a+r",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "che",
+   "count": 2771,
+   "origin": "merged",
+   "from": "ch+e",
+   "m2_class": "single",
+   "m2_detail": "root {ct}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "al",
+   "count": 2646,
+   "origin": "merged",
+   "from": "a+l",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "or",
+   "count": 2478,
+   "origin": "merged",
+   "from": "o+r",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "ok",
+   "count": 2466,
+   "origin": "merged",
+   "from": "o+k",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "e",
+   "count": 2463,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "ذيل بلا core (إحدى حالات البطلان الثلاث في M2)",
+   "in_140": false
+  },
+  {
+   "unit": "aiin",
+   "count": 2336,
+   "origin": "merged",
+   "from": "aii+n",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "sh",
+   "count": 2276,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "s",
+   "count": 2258,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "ot",
+   "count": 2112,
+   "origin": "merged",
+   "from": "o+t",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "dy",
+   "count": 2007,
+   "origin": "merged",
+   "from": "d+y",
+   "m2_class": "composition",
+   "m2_detail": "d{c}+y{f}",
+   "reason": "تركيب سليم داخل بلوك",
+   "in_140": false
+  },
+  {
+   "unit": "she",
+   "count": 1978,
+   "origin": "merged",
+   "from": "sh+e",
+   "m2_class": "single",
+   "m2_detail": "root {ct}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "t",
+   "count": 1891,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "l",
+   "count": 1707,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "ain",
+   "count": 1643,
+   "origin": "merged",
+   "from": "ai+n",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "eey",
+   "count": 1596,
+   "origin": "merged",
+   "from": "ee+y",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "يبدأ بذيل (ee) ثم y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة",
+   "in_140": false
+  },
+  {
+   "unit": "ee",
+   "count": 1588,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "ذيل بلا core (إحدى حالات البطلان الثلاث في M2)",
+   "in_140": false
+  },
+  {
+   "unit": "p",
+   "count": 1498,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "daiin",
+   "count": 1341,
+   "origin": "merged",
+   "from": "d+aiin",
+   "m2_class": "composition",
+   "m2_detail": "d{c}+aiin{f}",
+   "reason": "تركيب سليم داخل بلوك",
+   "in_140": false
+  },
+  {
+   "unit": "h",
+   "count": 1262,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e)",
+   "in_140": false
+  },
+  {
+   "unit": "chedy",
+   "count": 1226,
+   "origin": "merged",
+   "from": "che+dy",
+   "m2_class": "composition",
+   "m2_detail": "che{ct}+d{c}+y{f}",
+   "reason": "تركيب سليم داخل بلوك",
+   "in_140": false
+  },
+  {
+   "unit": "r",
+   "count": 1216,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "c",
+   "count": 1201,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e)",
+   "in_140": false
+  },
+  {
+   "unit": "q",
+   "count": 1158,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "prefix {q}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "eedy",
+   "count": 1127,
+   "origin": "merged",
+   "from": "ee+dy",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "يبدأ بذيل (ee) ثم d{c}+y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة",
+   "in_140": false
+  },
+  {
+   "unit": "qot",
+   "count": 1099,
+   "origin": "merged",
+   "from": "q+ot",
+   "m2_class": "composition",
+   "m2_detail": "q{q}+ot{c}",
+   "reason": "تركيب سليم داخل بلوك",
+   "in_140": false
+  },
+  {
+   "unit": "a",
+   "count": 1093,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "edy",
+   "count": 1059,
+   "origin": "merged",
+   "from": "e+dy",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "يبدأ بذيل (e) ثم d{c}+y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة",
+   "in_140": false
+  },
+  {
+   "unit": "ody",
+   "count": 998,
+   "origin": "merged",
+   "from": "o+dy",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "نهائي (o) ثم بلوك جديد: يمر على حد بلوك",
+   "in_140": false
+  },
+  {
+   "unit": "hy",
+   "count": 966,
+   "origin": "merged",
+   "from": "h+y",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e)",
+   "in_140": false
+  },
+  {
+   "unit": "m",
+   "count": 936,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "ct",
+   "count": 925,
+   "origin": "merged",
+   "from": "c+t",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e)",
+   "in_140": false
+  },
+  {
+   "unit": "ai",
+   "count": 664,
+   "origin": "merged",
+   "from": "a+i",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "n",
+   "count": 487,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "f",
+   "count": 420,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "root {c}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "aii",
+   "count": 305,
+   "origin": "merged",
+   "from": "a+ii",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "i",
+   "count": 272,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": true
+  },
+  {
+   "unit": "ii",
+   "count": 258,
+   "origin": "original",
+   "from": "",
+   "m2_class": "single",
+   "m2_detail": "final {f}",
+   "reason": "",
+   "in_140": false
+  },
+  {
+   "unit": "g",
+   "count": 120,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حرف خارج أبجدية M2 (g/x/j/b/u/v/z)",
+   "in_140": false
+  },
+  {
+   "unit": "x",
+   "count": 22,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حرف خارج أبجدية M2 (g/x/j/b/u/v/z)",
+   "in_140": false
+  },
+  {
+   "unit": "b",
+   "count": 15,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حرف خارج أبجدية M2 (g/x/j/b/u/v/z)",
+   "in_140": false
+  },
+  {
+   "unit": "j",
+   "count": 10,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حرف خارج أبجدية M2 (g/x/j/b/u/v/z)",
+   "in_140": false
+  },
+  {
+   "unit": "u",
+   "count": 7,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حرف خارج أبجدية M2 (g/x/j/b/u/v/z)",
+   "in_140": false
+  },
+  {
+   "unit": "z",
+   "count": 4,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حرف خارج أبجدية M2 (g/x/j/b/u/v/z)",
+   "in_140": false
+  },
+  {
+   "unit": "v",
+   "count": 1,
+   "origin": "original",
+   "from": "",
+   "m2_class": "invalid",
+   "m2_detail": "",
+   "reason": "حرف خارج أبجدية M2 (g/x/j/b/u/v/z)",
+   "in_140": false
+  }
+ ],
+ "m2_counts": {
+  "prefix": 1,
+  "c_values": 25,
+  "ct_values": 100,
+  "finals_theoretical": 99,
+  "roots_occurring_in_zl": 75,
+  "finals_occurring_in_zl": 49,
+  "m2_140_derived": 125,
+  "theoretical_total": 225
+ },
+ "C": {
+  "units_in_140": 29,
+  "units_not_in_140": 23,
+  "only52": [
+   "qok",
+   "e",
+   "dy",
+   "eey",
+   "ee",
+   "daiin",
+   "h",
+   "chedy",
+   "c",
+   "eedy",
+   "qot",
+   "edy",
+   "ody",
+   "hy",
+   "ct",
+   "ii",
+   "g",
+   "x",
+   "b",
+   "j",
+   "u",
+   "z",
+   "v"
+  ],
+  "only140_count": 96
+ },
+ "C2": {
+  "single": 30,
+  "composition": 5,
+  "invalid": 17,
+  "single_tokens": 69799,
+  "composition_tokens": 8765,
+  "invalid_tokens": 13364,
+  "total_tokens": 91928
+ }
+}

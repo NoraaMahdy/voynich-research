@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Independent re-run + shuffle null for the adjacent-repetition result (repo input only)."""
 import re, collections, random, statistics, json, hashlib
-RAW='/tmp/m2/inputs/ZL3b-n.txt'
+RAW='inputs/ZL3b-n.txt'
 def clean_line(t):
     t=re.sub(r'<!.*?>',' ',t); t=re.sub(r'<\$>',' ',t); t=re.sub(r'<%>',' ',t)
     t=re.sub(r'@\d+;',' ',t); t=re.sub(r'\[([^:\]]*):[^\]]*\]',r'\1',t)
@@ -56,5 +56,5 @@ for _ in range(1000):
 mu=statistics.mean(null); sd=statistics.pstdev(null)
 out['shuffle_null']={'draws':1000,'mean':round(mu,1),'sd':round(sd,1),'min':min(null),'max':max(null),
                      'z_observed':round((npair-mu)/sd,2)}
-json.dump(out,open('/tmp/m2/outputs/2026-12-22-adjacent-repetition/results.json','w'),ensure_ascii=False,indent=1)
+json.dump(out,open('outputs/2026-12-22-adjacent-repetition/results.json','w'),ensure_ascii=False,indent=1)
 print(json.dumps(out,ensure_ascii=False,indent=1))

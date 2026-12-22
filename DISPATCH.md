@@ -35,6 +35,19 @@
 ## ٦) الإنقاذ
 لو خط واقف أكتر من **٣ ساعات** (من `last_activity` في `STATE.json`)، أول خط فاضي ياخده — ويتكتب في `LOG.md` إن ده حصل وليه.
 
+
+## ٧) بوابة الأرقام (Number Gate) — إلزامية على كل الخطوط
+أي رقم بيتبعت لنورا أو بيتسجل كبند مقفول، لازم معاه **تلاتة**:
+1. **هاش ملف الدخل** اللي الرقم اتحسب منه (sha256).
+2. **أمر إعادة التشغيل** من الريبو نفسه: السكربت ومساره والباراميترات.
+3. **تأكيد تشغيل تاني من كلون نضيف** بيطلع نفس الأرقام.
+
+اللي ما يستوفيش التلاتة **ما يتبعتش كرقم**: يتقال كسؤال، أو يتسجل «غير متحقق»، أو يستنى.
+
+**ليه:** النهاردة رقم اتبعت لنورا قبل التحقق، والتصحيح بعده لخبطها، وقالت إن ده حصل أكتر من مرة. البوابة دي منع تكرار، مش إجراء شكلي.
+
+**قاعدة مساعدة:** أي بند في `register_items` فيه أرقام بلا هاش دخل = **ناقص**، وبيتعلم كده.
+
 ---
 
 # Dispatch rules (English)
@@ -57,3 +70,9 @@
 **5. Every result** goes into `LOG.md` with its time, result and status; the verdict goes into `STATE.json`.
 
 **6. Rescue.** A lane idle for more than **3 hours** (per `last_activity` in `STATE.json`) may be taken by the first free lane — recorded in `LOG.md` with the reason.
+
+**7) The Number Gate — binding on every lane.** Any number sent to Noraa or recorded as a closed item must carry three things: (a) the **sha256 of the input file** it was computed from; (b) the **re-run command** from the repo itself (script path + parameters); (c) **confirmation from a second run on a fresh clone** producing the same numbers. A number that does not meet all three is **not sent as a number**: it is asked as a question, recorded as "unverified", or waits.
+
+**Why:** today a number went to Noraa before verification and the correction after it confused her; she said this had happened more than once. The gate exists to stop the repeat, not as ceremony.
+
+**Corollary:** any `register_items` entry whose numbers carry no input hash is **incomplete** and is marked as such.

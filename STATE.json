@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T20:03:00+02:00",
+  "last_update": "2026-12-22T20:05:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -177,7 +177,8 @@
       "status": "Failed",
       "numbers": "ZL D=+0.016757 (عتبة العدم 0.030236) · IT D=+0.636142 (عتبة 0.023658) · ٩٩٩ تبديلة",
       "source": "outputs/2026-12-22/4.14-nonreversibility/RESULT.md",
-      "prereg": "PREREG.md (commit a317719 قبل التشغيل)"
+      "prereg": "PREREG.md (commit a317719 قبل التشغيل)",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "4.3",
@@ -185,7 +186,8 @@
       "status": "Standing (بحدود الدقة)",
       "numbers": "٣ حلقات على كل لوحة؛ الأجسام 35/30/29/30/~30 بعدم يقين ±٢–٣؛ فرق ديبيريو ٢–٤ أصغر من خطأ القياس",
       "source": "outputs/2026-12-22/4.3-zodiac-count/RESULT.md",
-      "prereg": "PROTOCOL.md قبل العدّ"
+      "prereg": "PROTOCOL.md قبل العدّ",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "4.6",
@@ -193,7 +195,8 @@
       "status": "Standing للعمود البياني · العمود الوصفي مقفول في 4.6-وصفي (f21e84b)",
       "numbers": "٢٥ حرفًا + رمز شاذ «I» بعدد ١؛ ١٩٣٬٠٩١ حرفًا؛ ٣٨٬٢٠٦ كلمة؛ o 13.2678% · e 10.5779% · y 9.2594%",
       "source": "outputs/2026-12-22/4.6-letter-table/letters.csv",
-      "prereg": "تعريف الأعمدة قبل التشغيل في letter_inventory.py"
+      "prereg": "تعريف الأعمدة قبل التشغيل في letter_inventory.py",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "H1",
@@ -201,7 +204,8 @@
       "status": "Failed",
       "numbers": "A: M1 0.094737 (مدى 0.011661–0.036291) فشل · M2 0.388974 نجح · M3 0.105680 مقابل 0.064376 (+64.2%) فشل. B: M1 0.025470 فشل · M2 0.392931 مقابل 0.333680 فشل · M3 0.064496 مقابل 0.050915 (+26.7%) فشل. الضابط bootstrap 1000 على السطور المحجوزة، بذرة 20261222.",
       "source": "register/2026-12-22-H1-local-constraint.md",
-      "prereg": "التسامح والفترة مكتوبين في README قبل التشغيل"
+      "prereg": "التسامح والفترة مكتوبين في README قبل التشغيل",
+      "number_gate": "ناقص — هاش مبتور بس"
     },
     {
       "item": "H3",
@@ -210,7 +214,8 @@
       "numbers": "A: M1b 0.3365 مقابل وسيط عدم 0.2692 (ناجح) · M3 0.1132 مقابل [0.0237، 0.0930] (خارج لكن متداخل مع bootstrap) · B: M3 0.1409 مقابل 0.0669 (ناجح) · M1b فشل. مفيش مقياس ناجح في المجموعتين.",
       "source": "register/2026-12-22-H3-value-arithmetic.md",
       "prereg": "المقاييس والتسامح في README قبل التشغيل",
-      "note": "الحالة pending-replication اتحولت لـ«أثر طول» بعد ضابطي الطول — الحكم النهائي في H3-controls"
+      "note": "الحالة pending-replication اتحولت لـ«أثر طول» بعد ضابطي الطول — الحكم النهائي في H3-controls",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "H2",
@@ -218,7 +223,8 @@
       "status": "done — Standing",
       "numbers": "مفردات: A 0.125208 · B 0.098412 · أشكال: A 0.001460 · B 0.000471 · p = 0.004975 (200 خلطة) · ٣ أزواج في A و٦ في B",
       "source": "register/2026-12-22-H2-section-word-vs-shape.md",
-      "prereg": "PREREG.md + PREREG-AMENDMENT.md قبل التشغيل"
+      "prereg": "PREREG.md + PREREG-AMENDMENT.md قبل التشغيل",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "4.4",
@@ -226,7 +232,8 @@
       "status": "done — مفيش شبكة",
       "numbers": "٣ حلقات لكل لوحة (أنصاف أقطار مقاسة) · اختبار شبكة ١٠ خانات × ٣٦° مع ٣٦٠ إزاحة وضابط ٩٩٩: مفيش إزاحة أحسن من العشوائي (p 0.168–1.000، ١٢ شريط) ⇒ مفيش شبكة",
       "source": "outputs/2026-12-22/4.4-bodies-to-cells/RESULT-3.md + geometry-results.json",
-      "prereg": "PROTOCOL.md قبل أي تعيين"
+      "prereg": "PROTOCOL.md قبل أي تعيين",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "H3-controls",
@@ -234,7 +241,8 @@
       "status": "done — أثر طول",
       "numbers": "A: خام 0.1132 → جزئي 0.0262 (p=0.83958) · B: 0.1409 → −0.0147 (p=0.001) · الطول: A 0.1342، B 0.1854 (p=0.00100) · دانتي −0.0713/−0.0702 · أعلام القاعدة الأصلية كلها لا (خطأ إشارة في القاعدة)",
       "source": "register/2026-12-22-H3-controls.md",
-      "prereg": "القاعدة الأصلية + تصحيح الإشارة مكتوبين في README"
+      "prereg": "القاعدة الأصلية + تصحيح الإشارة مكتوبين في README",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "4.11",
@@ -242,7 +250,8 @@
       "status": "Failed — الأساس اتسقط",
       "numbers": "شرط القتل المسجل اتحقق: ١٢ كلمة شهر على ١٢ عجلة (المسار ١٢) مش ١١ · manifest Yale: ٨ canvases لقسم البروج، و٦ عجلات اتعدّت بصريًا في ٥ صور · عدد العجلات الكلي غير متحقق",
       "source": "outputs/2026-12-22/4.11-eleven-month/RESULT.md",
-      "prereg": "شرط القتل مسجل في السجل قبل التشغيل"
+      "prereg": "شرط القتل مسجل في السجل قبل التشغيل",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "4.5",
@@ -250,7 +259,8 @@
       "status": "Failed للترتيب على السطور · Standing للانتظام في التباعد",
       "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
       "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
-      "prereg": "PROTOCOL.md قبل التشغيل"
+      "prereg": "PROTOCOL.md قبل التشغيل",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "3.5",
@@ -258,7 +268,8 @@
       "status": "Failed للترتيب على السطور · Standing للانتظام في التباعد",
       "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
       "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
-      "prereg": "PROTOCOL.md قبل التشغيل"
+      "prereg": "PROTOCOL.md قبل التشغيل",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "4.9",
@@ -266,7 +277,8 @@
       "status": "done — 414 مكتمل",
       "numbers": "414 تعيين بلا خلية فاضية · 6 جداول × 23 حرفًا × 3 حالات · مطابقة ZL3b: unigram 136/138 (98.55%)، bigram_start 138/138، bigram_end 138/138 · 48 رمزًا على أكتر من ثلاثية، 0 ثلاثية بأكتر من رمز",
       "source": "register/2026-12-22-4.9-naibbe.md",
-      "prereg": "PREREG.md قبل التشغيل"
+      "prereg": "PREREG.md قبل التشغيل",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "3.2",
@@ -274,7 +286,8 @@
       "status": "مقفول — مفيش نسخة مصورة كاملة بعد ٤ مصادر",
       "numbers": "فهرس BL + Wikimedia Commons + Medieval Bestiary + PICRYL",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
-      "prereg": "—"
+      "prereg": "—",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "4.7",
@@ -282,7 +295,8 @@
       "status": "متوقف بقرار نورا، يفتح بكلمة منها",
       "numbers": "—",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
-      "prereg": "—"
+      "prereg": "—",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "3.3",
@@ -290,7 +304,8 @@
       "status": "متوقف بقرار نورا، يفتح بكلمة منها",
       "numbers": "—",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
-      "prereg": "—"
+      "prereg": "—",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "3.4",
@@ -298,7 +313,8 @@
       "status": "متوقف بقرار نورا، يفتح بكلمة منها",
       "numbers": "—",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
-      "prereg": "—"
+      "prereg": "—",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "4.12",
@@ -306,7 +322,8 @@
       "status": "مقفول باللي متاح — الترتيب مش قابل للحسم من غير معمل",
       "numbers": "McCrone 2009 (EDS) + Zyats 2012",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
-      "prereg": "—"
+      "prereg": "—",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "3.6",
@@ -314,7 +331,8 @@
       "status": "مقفول بالمنشور — الرق 1404–1438 باحتمال 95%",
       "numbers": "Yale radiocarbon letter + UA/EurekAlert + voynich.nu",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
-      "prereg": "—"
+      "prereg": "—",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "H5",
@@ -322,7 +340,8 @@
       "status": "done — ٢ من ٣ صالحة",
       "numbers": "تحقق مستقل: الهاشات مطابقة، المقاطع مطابقة (38,139/2,216/241,139)، UTF-8 سليم، 0 رموز غريبة · cypriot 594 كلمة ⇒ غير صالح",
       "source": "register/2026-12-22-H5-control-corpora.md",
-      "prereg": "معيار مكتوب في QUEUE.json"
+      "prereg": "معيار مكتوب في QUEUE.json",
+      "number_gate": "ناقص — بيذكر هاش بلا قيمة"
     },
     {
       "item": "3.1",
@@ -330,7 +349,8 @@
       "status": "مقفول — ٣ من ٣ لغات صالحة",
       "numbers": "linearb 13,734 كلمة/38,139 مقطعًا/94 مخزون (CC BY-NC-SA 4.0) · akkadian 107,749/241,139/822 (CC0) · cypriot 1,209/4,122/57 (CC BY 4.0) · كل الهاشات متحققة مستقلاً",
       "source": "register/2026-12-22-H5-control-corpora.md + register/2026-12-22-3.1-cypriot.md",
-      "prereg": "معيار H5 في QUEUE.json + PREREG في مجلد 3.1"
+      "prereg": "معيار H5 في QUEUE.json + PREREG في مجلد 3.1",
+      "number_gate": "ناقص — بيذكر هاش بلا قيمة"
     },
     {
       "item": "4.6-وصفي",
@@ -338,7 +358,8 @@
       "status": "مقفول",
       "numbers": "26 شكلًا · 10 خصائص · 0 تصادم · أقرب زوج n/b بمسافة 6 (عند مقارنة تامة؛ عند 0.01 تنزل لـ5 I/c) · العمود البياني 5,376 سطرًا/38,206 كلمة/193,091 حرفًا/26 رمزًا/0 فروق",
       "source": "outputs/2026-12-22-4.6-descriptive/ (VERIFICATION.md)",
-      "prereg": "— (بند بناء جدول، مش اختبار فرضية)"
+      "prereg": "— (بند بناء جدول، مش اختبار فرضية)",
+      "number_gate": "ناقص — مفيش هاش خالص"
     },
     {
       "item": "adjacent-repetition",
@@ -346,7 +367,8 @@
       "status": "نتيجة مسجلة — مش خط مفتوح",
       "numbers": "المعتمد (inputs/ZL3b-n.txt sha256 bf5b6d4a…): 5,376 سطرًا · 39,048 كلمة · 7,947 نوع · 297 تسلسلًا أقصى متكررًا · متوقع 109.1 · 2.72× · أطوال 286/10/1 وصفر 5+ · A 11,666/96/1.92× · B 27,382/201/2.30× · الموضع 256/25/16 · 290 سطرًا فيها تكرار. الاختبار المضاد الرسمي: 1000 سحب عشوائي متوسط 108.4 ± 10.3 (مدى 77–145) ⇒ z = 18.26. غير معتمد: نسخة ملف تانية (7b351ee4) 38,843/304/126.1/2.41. الضابط العربي مرفوض ومش في السجل.",
       "source": "outputs/2026-12-22-adjacent-repetition/ (null-and-split.py + results.json بهاش الدخل)",
-      "prereg": "— (تسجيل نتيجة، مش اختبار جديد)"
+      "prereg": "— (تسجيل نتيجة، مش اختبار جديد)",
+      "number_gate": "ناقص — هاش مبتور بس"
     }
   ],
   "lanes": [
@@ -383,5 +405,17 @@
   ],
   "open_items": [
     "4.10"
-  ]
+  ],
+  "number_gate": {
+    "rule": "أي رقم بيتبعت لنورا أو يتسجل كبند مقفول لازم: هاش ملف الدخل + أمر إعادة التشغيل من الريبو + تأكيد من كلون نضيف بنفس الأرقام. اللي ما يستوفيش التلاتة ما يتبعتش كرقم.",
+    "where": "DISPATCH.md §٧ (عربي) + §7 (English) · README.md",
+    "applies_to": [
+      "main",
+      "instinct (هذا الوكيل)",
+      "analysis",
+      "gpt",
+      "muse",
+      "claude"
+    ]
+  }
 }

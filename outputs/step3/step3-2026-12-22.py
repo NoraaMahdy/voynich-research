@@ -5,17 +5,48 @@ step3-2026-12-22.py — مقارنة الـ52 وحدة (مخزون البار ا
 مخرجات: 52units.csv · m2_140.csv · intersection.csv · step3-numbers.json
 لا يعيد حساب 0.2266 ولا يغيّر الـ52 ولا الـ140.
 """
-import collections, csv, importlib.util, json, math, os, sys
+import argparse, collections, csv, importlib.util, json, math, os, sys
+
+# ---------------------------------------------------------------- مسارات محمولة
+def find_manuscript(arg=None):
+    """مسار المخطوط: من --manuscript، وإلا inputs/ZL3b-n.txt صعودًا من مكان السكربت."""
+    if arg:
+        return arg
+    d = os.path.dirname(os.path.abspath(__file__))
+    while True:
+        cand = os.path.join(d, 'inputs', 'ZL3b-n.txt')
+        if os.path.exists(cand):
+            return cand
+        parent = os.path.dirname(d)
+        if parent == d:
+            break
+        d = parent
+    cand = os.path.join(os.getcwd(), 'inputs', 'ZL3b-n.txt')
+    if os.path.exists(cand):
+        return cand
+    raise SystemExit('manuscript not found: pass --manuscript PATH (default: inputs/ZL3b-n.txt)')
+
+
+def find_module(filename):
+    """مسار سكربت مساعد: مجلد السكربت أولًا، ثم ../step2/."""
+    d = os.path.dirname(os.path.abspath(__file__))
+    for cand in (os.path.join(d, filename),
+                 os.path.join(d, '..', 'step2', filename),
+                 os.path.join(d, '..', '..', 'step2', filename)):
+        if os.path.exists(cand):
+            return os.path.abspath(cand)
+    raise SystemExit('helper not found: %s (looked in script dir and ../step2/)' % filename)
+
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 def load_bar5(path=None):
-    path = path or os.path.join(HERE, 'bar5-reimpl-2026-12-22.py')
+    path = path or find_module('bar5-reimpl-2026-12-22.py')
     spec = importlib.util.spec_from_file_location('bar5_reimpl', path)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 
 def load_cls(path=None):
-    path = path or os.path.join(HERE, 'step2-classify-2026-12-22.py')
+    path = path or find_module('step2-classify-2026-12-22.py')
     spec = importlib.util.spec_from_file_location('cls', path)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 
@@ -97,9 +128,11 @@ def roots_elements(s, coreset, ctset):
             break
     return out
 
-def main():
+def main(manuscript=None, outdir=None):
     b5 = load_bar5(); cl = load_cls()
-    words = b5.load_manuscript('/downloads/ZL3b-n-7b351ee4.txt')
+    manuscript = find_manuscript(manuscript)
+    outdir = outdir or HERE
+    words = b5.load_manuscript(manuscript)
 
     # ١) الـ29 رمزًا من مخزون الكود نفسه
     shapes = collections.Counter(u for w in words for u in b5.tokenize(w))
@@ -172,7 +205,7 @@ def main():
     rows140 += [(e,'{c}' if e not in ctset else '{ct}', n) for e,n in root_count.most_common()]
     rows140 += [(e,'{f}', n) for e,n in final_count.most_common()]
 
-    with open('/downloads/m2_140.csv','w',newline='',encoding='utf-8') as f:
+    with open(os.path.join(outdir, 'm2_140.csv'),'w',newline='',encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(['element','pattern','count_in_zl3b','set'])
         for e,p,n in rows140:
             w.writerow([e,p,n,'root' if p in ('{c}','{ct}') else ('prefix' if p=='{q}' else 'final')])
@@ -229,12 +262,12 @@ def main():
         unit_rows.append({'unit':u,'count':cnt,'origin':origin,'from':src,'m2_class':cls,'m2_detail':detail,
                           'reason':reason,'in_140':u in m2_set})
 
-    with open('/downloads/52units.csv','w',newline='',encoding='utf-8') as f:
+    with open(os.path.join(outdir, '52units.csv'),'w',newline='',encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(['unit','count','origin','merged_from','m2_class','m2_detail','reason','in_140'])
         for r in unit_rows:
             w.writerow([r['unit'],r['count'],r['origin'],r['from'],r['m2_class'],r['m2_detail'],r['reason'],r['in_140']])
 
-    with open('/downloads/intersection.csv','w',newline='',encoding='utf-8') as f:
+    with open(os.path.join(outdir, 'intersection.csv'),'w',newline='',encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(['unit','count','in_140','m2_class','m2_detail','reason'])
         for r in unit_rows:
             w.writerow([r['unit'],r['count'],r['in_140'],r['m2_class'],r['m2_detail'],r['reason']])
@@ -265,7 +298,7 @@ def main():
                'single_tokens':cnt_single,'composition_tokens':cnt_comp,'invalid_tokens':cnt_inv,
                'total_tokens':total_cnt},
     }
-    json.dump(out, open('/downloads/step3-numbers.json','w',encoding='utf-8'), indent=1, ensure_ascii=False)
+    json.dump(out, open(os.path.join(outdir, 'step3-numbers.json'),'w',encoding='utf-8'), indent=1, ensure_ascii=False)
 
     print('29 symbols:', ', '.join('%s=%d' % (u,n) for u,n in shapes.most_common()))
     print('merges:', len([m for m in merges if m.get('unit')]))
@@ -275,4 +308,8 @@ def main():
     for r in unit_rows: print('   ', r['unit'], r['count'], r['origin'], r['from'], r['m2_class'], r['m2_detail'], r['reason'])
 
 if __name__ == '__main__':
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--manuscript')
+    ap.add_argument('--outdir', default=HERE)
+    a = ap.parse_args()
+    main(a.manuscript, a.outdir)

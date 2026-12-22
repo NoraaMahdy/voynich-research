@@ -28,15 +28,48 @@ bar5-reimpl-2026-12-22.py
   الخوارزمية أو المعاملات لكي «يطلع» الرقم المسجّل.
 
 التشغيل:
-    python3 bar5-reimpl-2026-12-22.py --manuscript /downloads/ZL3b-n-7b351ee4.txt
-    python3 bar5-reimpl-2026-12-22.py --manuscript ... --json
+    python3 bar5-reimpl-2026-12-22.py --manuscript inputs/ZL3b-n.txt
+    python3 bar5-reimpl-2026-12-22.py --json
 """
 import argparse
 import collections
 import json
 import math
+import os
 import re
 import sys
+
+
+# ---------------------------------------------------------------- مسارات محمولة
+def find_manuscript(arg=None):
+    """مسار المخطوط: من --manuscript، وإلا inputs/ZL3b-n.txt صعودًا من مكان السكربت."""
+    if arg:
+        return arg
+    d = os.path.dirname(os.path.abspath(__file__))
+    while True:
+        cand = os.path.join(d, 'inputs', 'ZL3b-n.txt')
+        if os.path.exists(cand):
+            return cand
+        parent = os.path.dirname(d)
+        if parent == d:
+            break
+        d = parent
+    cand = os.path.join(os.getcwd(), 'inputs', 'ZL3b-n.txt')
+    if os.path.exists(cand):
+        return cand
+    raise SystemExit('manuscript not found: pass --manuscript PATH (default: inputs/ZL3b-n.txt)')
+
+
+def find_module(filename):
+    """مسار سكربت مساعد: مجلد السكربت أولًا، ثم ../step2/."""
+    d = os.path.dirname(os.path.abspath(__file__))
+    for cand in (os.path.join(d, filename),
+                 os.path.join(d, '..', 'step2', filename),
+                 os.path.join(d, '..', '..', 'step2', filename)):
+        if os.path.exists(cand):
+            return os.path.abspath(cand)
+    raise SystemExit('helper not found: %s (looked in script dir and ../step2/)' % filename)
+
 
 COMPOUNDS = ['ch', 'sh', 'ee', 'ii']          # المواصفة، البند ٢: هذه المقاطع شكل واحد
 MAX_UNIT_LEN = 6                              # أقصى طول وحدة (أشكال)
@@ -182,10 +215,11 @@ COLS = ['shapes', 'shape_stock', 'H_shape', 'units', 'unit_stock',
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description='إعادة بناء البار الخامس من المواصفة')
-    ap.add_argument('--manuscript', required=True, help='مسار ZL3b-n.txt')
+    ap.add_argument('--manuscript', help='مسار ZL3b-n.txt (افتراضيًا inputs/ZL3b-n.txt صعودًا من السكربت)')
     ap.add_argument('--json', action='store_true')
     a = ap.parse_args(argv)
 
+    a.manuscript = find_manuscript(a.manuscript)
     words = load_manuscript(a.manuscript)
     r = measure(words)
     r['words'] = len(words)

@@ -6,7 +6,7 @@ m2-coverage-2026-12-22.py
 اختبار تغطية نموذج M2 (زانتبرجن، voynich.nu/wmod) لكلمات المخطوط، ثم حساب «البار الخامس»
 على ثلاث مجموعات: المغطى، غير المغطى، والأصل كاملًا.
 
-مواصفة M2 المفروغة: /downloads/m2-spec-transcribed.md
+مواصفة M2 المفروغة: m2-spec-transcribed.md
 نموذج M2 كما طُبّق هنا:
   * الكلمة = 1 إلى 5 بلوكات.
   * البلوك الصحيح = [q]? (core tail?){0..3} نهائي، والنهائي إلزامي.
@@ -21,8 +21,8 @@ m2-coverage-2026-12-22.py
 قياس البار الخامس يُستورد من bar5-reimpl-2026-12-22.py (نفس الملف المجاور)، لا يُعاد كتابته هنا.
 
 التشغيل:
-    python3 m2-coverage-2026-12-22.py --manuscript /downloads/ZL3b-n-7b351ee4.txt
-    python3 m2-coverage-2026-12-22.py --manuscript ... --json
+    python3 m2-coverage-2026-12-22.py --manuscript inputs/ZL3b-n.txt
+    python3 m2-coverage-2026-12-22.py --json
 """
 import argparse
 import collections
@@ -33,11 +33,44 @@ import os
 import re
 import sys
 
+
+# ---------------------------------------------------------------- مسارات محمولة
+def find_manuscript(arg=None):
+    """مسار المخطوط: من --manuscript، وإلا inputs/ZL3b-n.txt صعودًا من مكان السكربت."""
+    if arg:
+        return arg
+    d = os.path.dirname(os.path.abspath(__file__))
+    while True:
+        cand = os.path.join(d, 'inputs', 'ZL3b-n.txt')
+        if os.path.exists(cand):
+            return cand
+        parent = os.path.dirname(d)
+        if parent == d:
+            break
+        d = parent
+    cand = os.path.join(os.getcwd(), 'inputs', 'ZL3b-n.txt')
+    if os.path.exists(cand):
+        return cand
+    raise SystemExit('manuscript not found: pass --manuscript PATH (default: inputs/ZL3b-n.txt)')
+
+
+def find_module(filename):
+    """مسار سكربت مساعد: مجلد السكربت أولًا، ثم ../step2/."""
+    d = os.path.dirname(os.path.abspath(__file__))
+    for cand in (os.path.join(d, filename),
+                 os.path.join(d, '..', 'step2', filename),
+                 os.path.join(d, '..', '..', 'step2', filename)):
+        if os.path.exists(cand):
+            return os.path.abspath(cand)
+    raise SystemExit('helper not found: %s (looked in script dir and ../step2/)' % filename)
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 BAR5_PATH = os.path.join(HERE, 'bar5-reimpl-2026-12-22.py')
 
 
-def load_bar5(path=BAR5_PATH):
+def load_bar5(path=None):
+    path = path or find_module('bar5-reimpl-2026-12-22.py')
     spec = importlib.util.spec_from_file_location('bar5_reimpl', path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
@@ -163,10 +196,10 @@ def run(path):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description='تغطية M2 + البار الخامس على المغطى/غير المغطى/الأصل')
-    ap.add_argument('--manuscript', required=True)
+    ap.add_argument('--manuscript')
     ap.add_argument('--json', action='store_true')
     a = ap.parse_args(argv)
-    r = run(a.manuscript)
+    r = run(find_manuscript(a.manuscript))
 
     if a.json:
         print(json.dumps(r, indent=1, ensure_ascii=False))

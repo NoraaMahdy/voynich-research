@@ -1,0 +1,47 @@
+{
+ "image": "/tmp/zhi/f115v.jpg",
+ "size": [
+  2676,
+  3697
+ ],
+ "pitch": 64,
+ "n_lines": 53,
+ "first_line": 163,
+ "last_line": 3491,
+ "all13": {
+  "n": 13,
+  "statistic": -0.31,
+  "mean_d_line": 16.15,
+  "null_median": 0.12,
+  "null_q025": -9.64,
+  "null_q975": 10.58,
+  "p_upper": 0.5405,
+  "p_lower": 0.4595
+ },
+ "red7": {
+  "n": 7,
+  "statistic": -0.86,
+  "mean_d_line": 16.43,
+  "null_median": -0.03,
+  "null_q025": -13.17,
+  "null_q975": 13.49,
+  "p_upper": 0.5536,
+  "p_lower": 0.4464
+ },
+ "spacing_all13": {
+  "n": 13,
+  "mean_gap": 201.2,
+  "sd_gap": 35.2,
+  "cv": 0.1751,
+  "null_cv_median": 0.8646,
+  "p_regular": 0.0
+ },
+ "spacing_red7": {
+  "n": 7,
+  "mean_gap": 402.5,
+  "sd_gap": 23.2,
+  "cv": 0.0577,
+  "null_cv_median": 0.7815,
+  "p_regular": 0.0
+ }
+}

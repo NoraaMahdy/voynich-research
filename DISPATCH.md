@@ -8,6 +8,11 @@
 ## ٢) قاعدة الـ٣٠ دقيقة
 أي خط بيخلص مهمته وماوصلوش أمر جديد خلال **٣٠ دقيقة**، ياخد أول بند `queued` في `QUEUE.json` بمعياره المكتوب ويكمّل. يسجل في `LOG.md` إنه أخده بالقاعدة دي (وقت + البند + السبب).
 
+
+## ٢-ب) الملكية (قاعدة صريحة)
+**الخط ميعملش غير البنود اللي `owner` بتاعها اسمه، أو البنود اللي `owner: any`.**
+لو مفيش بند باسمه، **يقف ويبلغ** — مش ياخد شغل حد تاني. أي بند جديد يتكتب ومعاه مالكه من الأول؛ البند من غير مالك يبقى `any`، وده استثناء مش قاعدة.
+
 ## ٣) ممنوع
 - حد ياخد بند حالته `done` أو `pending-replication`.
 - حد يعيد تشغيل بند `Failed` (إعادة الفشل بتتكتب كبند جديد بمعيار جديد).
@@ -31,6 +36,9 @@
 **1. The queue is the reference.** `QUEUE.json` holds every hypothesis with its criterion written before the run. The next item = the first `queued` entry by `priority`.
 
 **2. The 30-minute rule.** Any lane that finishes its task and receives no new order within **30 minutes** takes the first `queued` item in `QUEUE.json` under its written criterion and continues. It records in `LOG.md` that it took the item under this rule (time, item, reason).
+
+
+**2b. Ownership.** A lane works **only** items whose `owner` is its own name, or items with `owner: any`. If it has no item of its own, it **stops and reports** — it does not take another lane's work. Every new item is written with its owner from the start; an item with no owner becomes `any`, which is an exception, not the rule.
 
 **3. Forbidden.** Taking a `done` or `pending-replication` item. Re-running a `Failed` item (a re-test is a new item with a new criterion).
 

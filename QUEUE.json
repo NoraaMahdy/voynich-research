@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:30:00+02:00",
+  "last_update": "2026-12-22T17:44:00+02:00",
   "queue": [
     {
       "id": "H1",
@@ -14,7 +14,8 @@
       ],
       "data_in_repo": true,
       "result": "Failed",
-      "source": "register/2026-12-22-H1-local-constraint.md"
+      "source": "register/2026-12-22-H1-local-constraint.md",
+      "owner": "analysis"
     },
     {
       "id": "H2",
@@ -28,7 +29,8 @@
       ],
       "data_in_repo": true,
       "result": "Standing",
-      "source": "register/2026-12-22-H2-section-word-vs-shape.md"
+      "source": "register/2026-12-22-H2-section-word-vs-shape.md",
+      "owner": "gpt"
     },
     {
       "id": "H3",
@@ -42,7 +44,8 @@
       ],
       "data_in_repo": true,
       "source": "register/2026-12-22-H3-controls.md",
-      "result": "أثر طول (M3 مش بنية)"
+      "result": "أثر طول (M3 مش بنية)",
+      "owner": "analysis"
     },
     {
       "id": "H4",
@@ -54,10 +57,12 @@
       "corpora": [
         "inputs/ZL3b-n.txt"
       ],
-      "data_in_repo": true
+      "data_in_repo": true,
+      "owner": "claude"
     }
   ],
   "next_up": [
     "H4"
-  ]
+  ],
+  "ownership_rule": "كل بند له owner. الخط يشتغل بس على بنود owner بتاعها اسمه أو 'any'. بند من غير مالك = any، وده استثناء مش قاعدة."
 }

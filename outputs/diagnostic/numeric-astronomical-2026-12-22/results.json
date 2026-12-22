@@ -1,0 +1,305 @@
+{
+ "alphabet_A": {
+  "a": 1,
+  "ch": 3,
+  "d": 0,
+  "e": 4,
+  "i": 2,
+  "o": 6,
+  "y": 5
+ },
+ "k_A": 7,
+ "rule": "additive",
+ "astronomical_pages": [
+  "f67r1",
+  "f67r2",
+  "f67v1",
+  "f68r1",
+  "f68r2",
+  "f68r3",
+  "f68v2"
+ ],
+ "page_hands": {
+  "f67r1": null,
+  "f67r2": null,
+  "f67v1": null,
+  "f68r1": null,
+  "f68r2": null,
+  "f68r3": null,
+  "f68v2": null
+ },
+ "kept_lines": 20,
+ "words": 181,
+ "raw_words_on_pages": 778,
+ "words_with_value": 168,
+ "words_without_value": 13,
+ "distribution": {
+  "1": 14,
+  "2": 1,
+  "3": 3,
+  "4": 1,
+  "5": 9,
+  "6": 10,
+  "7": 2,
+  "8": 5,
+  "9": 17,
+  "10": 7,
+  "11": 6,
+  "12": 4,
+  "13": 11,
+  "14": 6,
+  "15": 8,
+  "16": 10,
+  "17": 7,
+  "18": 6,
+  "19": 7,
+  "20": 7,
+  "21": 5,
+  "22": 5,
+  "23": 4,
+  "24": 3,
+  "25": 5,
+  "26": 1,
+  "28": 1,
+  "29": 1,
+  "30": 1,
+  "31": 1
+ },
+ "max_value": 31,
+ "min_value": 1,
+ "top_value": [
+  9,
+  17
+ ],
+ "words_by_value": {
+  "1": [
+   "sar",
+   "ar",
+   "am",
+   "dam",
+   "ar",
+   "ar",
+   "dar",
+   "ar",
+   "ar",
+   "dar",
+   "dal",
+   "dam",
+   "sal",
+   "ar"
+  ],
+  "2": [
+   "daram"
+  ],
+  "3": [
+   "air",
+   "dair",
+   "air"
+  ],
+  "4": [
+   "iim"
+  ],
+  "5": [
+   "aiin",
+   "daiir",
+   "aiin",
+   "sy",
+   "aiin",
+   "sheal",
+   "shdy",
+   "dy",
+   "cthy"
+  ],
+  "6": [
+   "o",
+   "o",
+   "dalaiin",
+   "o",
+   "aldaiin",
+   "ay",
+   "cphol",
+   "ror",
+   "shot",
+   "daldy"
+  ],
+  "7": [
+   "olar",
+   "oram"
+  ],
+  "8": [
+   "shees",
+   "ypair",
+   "shees",
+   "dchy",
+   "dchaiin"
+  ],
+  "9": [
+   "shey",
+   "shey",
+   "epaiin",
+   "cthey",
+   "qofair",
+   "chos",
+   "odain",
+   "otchl",
+   "chpor",
+   "chod",
+   "shey",
+   "eckhear",
+   "chor",
+   "chor",
+   "shey",
+   "shey",
+   "chol"
+  ],
+  "10": [
+   "keo",
+   "ydaiin",
+   "ydaiin",
+   "sheol",
+   "qokchdar",
+   "dcholal",
+   "keol"
+  ],
+  "11": [
+   "osaiin",
+   "oly",
+   "oaiin",
+   "qockhy",
+   "ykor",
+   "shocthy"
+  ],
+  "12": [
+   "okol",
+   "otor",
+   "okol",
+   "chesy"
+  ],
+  "13": [
+   "keey",
+   "cheos",
+   "cheos",
+   "cheor",
+   "dchyky",
+   "cheor",
+   "tcheos",
+   "ytchy",
+   "alchey",
+   "scheos",
+   "cheo"
+  ],
+  "14": [
+   "yshey",
+   "shokchy",
+   "rcheodal",
+   "sheeor",
+   "oreed",
+   "cheoal"
+  ],
+  "15": [
+   "keeodal",
+   "ytalchos",
+   "okey",
+   "tochso",
+   "okchol",
+   "sheoy",
+   "qokey",
+   "okey"
+  ],
+  "16": [
+   "cheey",
+   "ykoaiin",
+   "ydoly",
+   "chteey",
+   "okchoal",
+   "cheey",
+   "qockheol",
+   "qokeol",
+   "chykchy",
+   "dcheedy"
+  ],
+  "17": [
+   "ykchey",
+   "ykchey",
+   "qokoaiin",
+   "chodchy",
+   "sheetey",
+   "shekeey",
+   "seekey"
+  ],
+  "18": [
+   "epairody",
+   "ycheo",
+   "cheodaiin",
+   "opchey",
+   "dokechy",
+   "chekody"
+  ],
+  "19": [
+   "teeodaiin",
+   "oteey",
+   "oeecthy",
+   "qoeeckhy",
+   "teeody",
+   "qokeey",
+   "okeey"
+  ],
+  "20": [
+   "okesoe",
+   "chekeey",
+   "oeeos",
+   "yteody",
+   "otchoky",
+   "ykeody",
+   "ykeody"
+  ],
+  "21": [
+   "okeody",
+   "ykeechy",
+   "cheodysain",
+   "ycheety",
+   "okeody"
+  ],
+  "22": [
+   "qeykeey",
+   "choteey",
+   "qocheey",
+   "chokeey",
+   "kcheoey"
+  ],
+  "23": [
+   "qoekeey",
+   "opcheeol",
+   "qokeeedy",
+   "qoeeey"
+  ],
+  "24": [
+   "qokeochy",
+   "cheeteey",
+   "otcheoly"
+  ],
+  "25": [
+   "oeteody",
+   "qokeeody",
+   "okeeody",
+   "okeeody",
+   "qoteeody"
+  ],
+  "26": [
+   "choctheeey"
+  ],
+  "28": [
+   "yteeoey"
+  ],
+  "29": [
+   "chokalokeey"
+  ],
+  "30": [
+   "chodyokeos"
+  ],
+  "31": [
+   "cheokorchey"
+  ]
+ },
+ "A_astronomical_words": 0
+}

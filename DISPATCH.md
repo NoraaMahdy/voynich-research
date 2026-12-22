@@ -16,6 +16,9 @@
 ## ٢-ج) بند اتنفذ بالخطأ من خط تاني
 أي بند اتنفذ بالخطأ من خط تاني، نتيجته تتشال من الاعتبار وتتسجل كتشغيل غير معتمد — **مش تتقبل عشان الوقت اتحرق**.
 
+## ٢-د) مفيش توقف بسبب مصدر خارجي
+**مفيش بند يتوقف بسبب إن مصدر برّه مقفول أو مستني رد.** المصدر المقفول = طريق تاني أو بناء، مش توقف. لو مفيش بديل بعد بحث مسجّل، البند يتقفل بحالة «مفيش نسخة/مصدر متاح بعد البحث في N مصدر» — مش «مستني».
+
 ## ٣) ممنوع
 - حد ياخد بند حالته `done` أو `pending-replication`.
 - حد يعيد تشغيل بند `Failed` (إعادة الفشل بتتكتب كبند جديد بمعيار جديد).
@@ -44,6 +47,8 @@
 **2b. Ownership.** A lane works **only** items whose `owner` is its own name, or items with `owner: any`. If it has no item of its own, it **stops and reports** — it does not take another lane's work. Every new item is written with its owner from the start; an item with no owner becomes `any`, which is an exception, not the rule.
 
 **2c. Work done by the wrong lane.** If an item was run by a lane that does not own it, its result is removed from consideration and recorded as an unapproved run — it is **not** accepted because the time was already spent.
+
+**2d. No stopping on an external source.** No item halts because an outside source is closed or a reply is pending. A closed source means another route or build it — not a stop. If no alternative exists after a recorded search, the item closes as "no copy/source available after searching N sources", not as "waiting".
 
 **3. Forbidden.** Taking a `done` or `pending-replication` item. Re-running a `Failed` item (a re-test is a new item with a new criterion).
 

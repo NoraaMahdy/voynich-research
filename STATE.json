@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:58:00+02:00",
+  "last_update": "2026-12-22T17:59:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -261,6 +261,54 @@
       "numbers": "414 تعيين بلا خلية فاضية · 6 جداول × 23 حرفًا × 3 حالات · مطابقة ZL3b: unigram 136/138 (98.55%)، bigram_start 138/138، bigram_end 138/138 · 48 رمزًا على أكتر من ثلاثية، 0 ثلاثية بأكتر من رمز",
       "source": "register/2026-12-22-4.9-naibbe.md",
       "prereg": "PREREG.md قبل التشغيل"
+    },
+    {
+      "item": "3.2",
+      "title": "هارلي 1585",
+      "status": "مقفول — مفيش نسخة مصورة كاملة بعد ٤ مصادر",
+      "numbers": "فهرس BL + Wikimedia Commons + Medieval Bestiary + PICRYL",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—"
+    },
+    {
+      "item": "4.7",
+      "title": "ترجمة إينوخ",
+      "status": "متوقف بقرار نورا، يفتح بكلمة منها",
+      "numbers": "—",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—"
+    },
+    {
+      "item": "3.3",
+      "title": "صيد الليدات (خطة 24)",
+      "status": "متوقف بقرار نورا، يفتح بكلمة منها",
+      "numbers": "—",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—"
+    },
+    {
+      "item": "3.4",
+      "title": "Lettres divines",
+      "status": "متوقف بقرار نورا، يفتح بكلمة منها",
+      "numbers": "—",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—"
+    },
+    {
+      "item": "4.12",
+      "title": "الطلاء فوق الحبر ولا تحته",
+      "status": "مقفول باللي متاح — الترتيب مش قابل للحسم من غير معمل",
+      "numbers": "McCrone 2009 (EDS) + Zyats 2012",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—"
+    },
+    {
+      "item": "3.6",
+      "title": "التأريخ",
+      "status": "مقفول بالمنشور — الرق 1404–1438 باحتمال 95%",
+      "numbers": "Yale radiocarbon letter + UA/EurekAlert + voynich.nu",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—"
     }
   ],
   "lanes": [
@@ -268,7 +316,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:58:00+02:00"
+      "last_activity": "2026-12-22T17:59:00+02:00"
     },
     {
       "id": "analysis",

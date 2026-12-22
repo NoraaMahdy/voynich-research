@@ -1,0 +1,3 @@
+record_scope,attempt,definition_in_one_line,positive_control_result,decision,reason
+DIAGNOSTIC_ONLY_NOT_OFFICIAL_ATTEMPT,1,"Inventory80 match rate at every position; open and closed positions both scored","234/612 = 0.38235294117647056; threshold >0.80; FAIL","REJECTED","It fails the positive control because naturally open/variable positions are included in the score."
+DIAGNOSTIC_ONLY_NOT_OFFICIAL_ATTEMPT,2,"Closed positions only; ignore open positions; require at least 2 closed positions","204/204 = 1.0; threshold >0.80; PASS","ACCEPTED_ON_POSITIVE_CONTROL; STOP","Both closed positions (account, month) matched in all 102 selection rows; 4 open positions did not enter numerator or denominator."

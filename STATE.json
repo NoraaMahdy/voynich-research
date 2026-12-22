@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T18:41:00+02:00",
+  "last_update": "2026-12-22T18:42:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -323,6 +323,14 @@
       "numbers": "تحقق مستقل: الهاشات مطابقة، المقاطع مطابقة (38,139/2,216/241,139)، UTF-8 سليم، 0 رموز غريبة · cypriot 594 كلمة ⇒ غير صالح",
       "source": "register/2026-12-22-H5-control-corpora.md",
       "prereg": "معيار مكتوب في QUEUE.json"
+    },
+    {
+      "item": "3.1",
+      "title": "«كل علامة مقطع» — كوربسات ضابطة مقطعية",
+      "status": "مقفول — ٣ من ٣ لغات صالحة",
+      "numbers": "linearb 13,734 كلمة/38,139 مقطعًا/94 مخزون (CC BY-NC-SA 4.0) · akkadian 107,749/241,139/822 (CC0) · cypriot 1,209/4,122/57 (CC BY 4.0) · كل الهاشات متحققة مستقلاً",
+      "source": "register/2026-12-22-H5-control-corpora.md + register/2026-12-22-3.1-cypriot.md",
+      "prereg": "معيار H5 في QUEUE.json + PREREG في مجلد 3.1"
     }
   ],
   "lanes": [

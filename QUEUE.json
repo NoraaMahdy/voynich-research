@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:45:00+02:00",
+  "last_update": "2026-12-22T17:46:00+02:00",
   "queue": [
     {
       "id": "H1",
@@ -58,7 +58,8 @@
         "inputs/ZL3b-n.txt"
       ],
       "data_in_repo": true,
-      "owner": "claude"
+      "owner": "claude",
+      "note": "تشغيل محلي غير معتمد من muse — لا يُستخدم كنتيجة؛ كلود هو المالك، ويعيد التشغيل للاعتماد."
     },
     {
       "id": "H5",

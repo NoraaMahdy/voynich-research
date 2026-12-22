@@ -13,6 +13,9 @@
 **الخط ميعملش غير البنود اللي `owner` بتاعها اسمه، أو البنود اللي `owner: any`.**
 لو مفيش بند باسمه، **يقف ويبلغ** — مش ياخد شغل حد تاني. أي بند جديد يتكتب ومعاه مالكه من الأول؛ البند من غير مالك يبقى `any`، وده استثناء مش قاعدة.
 
+## ٢-ج) بند اتنفذ بالخطأ من خط تاني
+أي بند اتنفذ بالخطأ من خط تاني، نتيجته تتشال من الاعتبار وتتسجل كتشغيل غير معتمد — **مش تتقبل عشان الوقت اتحرق**.
+
 ## ٣) ممنوع
 - حد ياخد بند حالته `done` أو `pending-replication`.
 - حد يعيد تشغيل بند `Failed` (إعادة الفشل بتتكتب كبند جديد بمعيار جديد).
@@ -39,6 +42,8 @@
 
 
 **2b. Ownership.** A lane works **only** items whose `owner` is its own name, or items with `owner: any`. If it has no item of its own, it **stops and reports** — it does not take another lane's work. Every new item is written with its owner from the start; an item with no owner becomes `any`, which is an exception, not the rule.
+
+**2c. Work done by the wrong lane.** If an item was run by a lane that does not own it, its result is removed from consideration and recorded as an unapproved run — it is **not** accepted because the time was already spent.
 
 **3. Forbidden.** Taking a `done` or `pending-replication` item. Re-running a `Failed` item (a re-test is a new item with a new criterion).
 

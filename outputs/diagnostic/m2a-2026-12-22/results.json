@@ -1,0 +1,522 @@
+{
+ "tokens": 34190,
+ "types": 7423,
+ "recorded_bar5": {
+  "shapes": 151247,
+  "shape_stock": 29,
+  "H_shape": 4.050227,
+  "units": 91913,
+  "unit_stock": 52,
+  "H_unit": 5.154455,
+  "ell": 1.645545,
+  "bits_per_shape": 3.132369,
+  "delta_frac": 0.226619,
+  "merges": 23
+ },
+ "versions": {
+  "current": {
+   "types_by_class": {
+    "acceptable": 738,
+    "correct": 5978,
+    "invalid": 707
+   },
+   "tokens_by_class": {
+    "acceptable": 1638,
+    "correct": 31550,
+    "invalid": 1002
+   },
+   "subsets": {
+    "CORRECT": {
+     "shapes": 140202,
+     "shape_stock": 22,
+     "H_shape": 4.012443858345109,
+     "units": 84789,
+     "unit_stock": 43,
+     "H_unit": 5.075306808222098,
+     "ell": 1.653539963910413,
+     "bits_per_shape": 3.0693584182989073,
+     "delta": 0.9430854400462017,
+     "delta_frac": 0.23504015840240752,
+     "merges": 21,
+     "top_units": [
+      "y",
+      "ch",
+      "ol",
+      "o",
+      "k",
+      "d",
+      "qok",
+      "ar",
+      "al",
+      "t",
+      "che",
+      "or"
+     ],
+     "n_words": 31550,
+     "n_types": 5978
+    },
+    "CORRECT+ACCEPTABLE": {
+     "shapes": 146621,
+     "shape_stock": 22,
+     "H_shape": 4.029642788648857,
+     "units": 90045,
+     "unit_stock": 43,
+     "H_unit": 5.077960639830726,
+     "ell": 1.6283080681881281,
+     "bits_per_shape": 3.1185503155315932,
+     "delta": 0.911092473117264,
+     "delta_frac": 0.22609757760259294,
+     "merges": 21,
+     "top_units": [
+      "y",
+      "ch",
+      "ol",
+      "o",
+      "k",
+      "d",
+      "qok",
+      "ar",
+      "che",
+      "t",
+      "al",
+      "or"
+     ],
+     "n_words": 33188,
+     "n_types": 6716
+    },
+    "INVALID": {
+     "shapes": 4630,
+     "shape_stock": 29,
+     "H_shape": 4.2711885909523035,
+     "units": 3324,
+     "unit_stock": 52,
+     "H_unit": 5.28035337961285,
+     "ell": 1.3929001203369435,
+     "bits_per_shape": 3.790905968430478,
+     "delta": 0.4802826225218255,
+     "delta_frac": 0.1124470653295929,
+     "merges": 23,
+     "top_units": [
+      "o",
+      "y",
+      "ch",
+      "ee",
+      "e",
+      "k",
+      "g",
+      "t",
+      "sh",
+      "h",
+      "d",
+      "ol"
+     ],
+     "n_words": 1002,
+     "n_types": 707
+    },
+    "ALL": {
+     "shapes": 151251,
+     "shape_stock": 29,
+     "H_shape": 4.0500447943424405,
+     "units": 91928,
+     "unit_stock": 52,
+     "H_unit": 5.154096088406067,
+     "ell": 1.6453202506309286,
+     "bits_per_shape": 3.1325792570957742,
+     "delta": 0.9174655372466662,
+     "delta_frac": 0.22653219503356745,
+     "merges": 23,
+     "top_units": [
+      "y",
+      "ch",
+      "ol",
+      "o",
+      "k",
+      "d",
+      "qok",
+      "ar",
+      "che",
+      "al",
+      "or",
+      "ok"
+     ],
+     "n_words": 34190,
+     "n_types": 7423
+    }
+   }
+  },
+  "m2a": {
+   "types_by_class": {
+    "acceptable": 743,
+    "correct": 6201,
+    "invalid": 479
+   },
+   "tokens_by_class": {
+    "acceptable": 1643,
+    "correct": 31825,
+    "invalid": 722
+   },
+   "subsets": {
+    "CORRECT": {
+     "shapes": 141889,
+     "shape_stock": 22,
+     "H_shape": 4.01912353268316,
+     "units": 85300,
+     "unit_stock": 44,
+     "H_unit": 5.116133747990667,
+     "ell": 1.663411488862837,
+     "bits_per_shape": 3.075687394397056,
+     "delta": 0.9434361382861041,
+     "delta_frac": 0.23473678542452456,
+     "merges": 22,
+     "top_units": [
+      "y",
+      "ch",
+      "ol",
+      "k",
+      "o",
+      "d",
+      "qok",
+      "ar",
+      "t",
+      "al",
+      "che",
+      "or"
+     ],
+     "n_words": 31825,
+     "n_types": 6201
+    },
+    "CORRECT+ACCEPTABLE": {
+     "shapes": 148313,
+     "shape_stock": 22,
+     "H_shape": 4.036042449612311,
+     "units": 90560,
+     "unit_stock": 44,
+     "H_unit": 5.11682091331141,
+     "ell": 1.6377318904593638,
+     "bits_per_shape": 3.1243336855803694,
+     "delta": 0.9117087640319417,
+     "delta_frac": 0.22589176784290696,
+     "merges": 22,
+     "top_units": [
+      "y",
+      "ch",
+      "ol",
+      "o",
+      "k",
+      "d",
+      "qok",
+      "ar",
+      "che",
+      "t",
+      "al",
+      "or"
+     ],
+     "n_words": 33468,
+     "n_types": 6944
+    },
+    "INVALID": {
+     "shapes": 2938,
+     "shape_stock": 29,
+     "H_shape": 4.263779942131034,
+     "units": 2295,
+     "unit_stock": 44,
+     "H_unit": 5.0557048677085925,
+     "ell": 1.2801742919389978,
+     "bits_per_shape": 3.9492316784857793,
+     "delta": 0.3145482636452548,
+     "delta_frac": 0.07377216177062923,
+     "merges": 15,
+     "top_units": [
+      "o",
+      "y",
+      "e",
+      "ch",
+      "g",
+      "k",
+      "ee",
+      "t",
+      "a",
+      "s",
+      "ol",
+      "she"
+     ],
+     "n_words": 722,
+     "n_types": 479
+    },
+    "ALL": {
+     "shapes": 151251,
+     "shape_stock": 29,
+     "H_shape": 4.0500447943424405,
+     "units": 91928,
+     "unit_stock": 52,
+     "H_unit": 5.154096088406067,
+     "ell": 1.6453202506309286,
+     "bits_per_shape": 3.1325792570957742,
+     "delta": 0.9174655372466662,
+     "delta_frac": 0.22653219503356745,
+     "merges": 23,
+     "top_units": [
+      "y",
+      "ch",
+      "ol",
+      "o",
+      "k",
+      "d",
+      "qok",
+      "ar",
+      "che",
+      "al",
+      "or",
+      "ok"
+     ],
+     "n_words": 34190,
+     "n_types": 7423
+    }
+   }
+  }
+ },
+ "changed_types": 233,
+ "changed_tokens": 285,
+ "changed_examples": [
+  [
+   "cy",
+   "oy",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ckeo",
+   "okeo",
+   "invalid",
+   "correct"
+  ],
+  [
+   "daictoy",
+   "daiotoy",
+   "invalid",
+   "correct"
+  ],
+  [
+   "dlocto",
+   "dlooto",
+   "invalid",
+   "correct"
+  ],
+  [
+   "cto",
+   "oto",
+   "invalid",
+   "correct"
+  ],
+  [
+   "chckoms",
+   "chokoms",
+   "invalid",
+   "acceptable"
+  ],
+  [
+   "chckchopchol",
+   "chokchopchol",
+   "invalid",
+   "correct"
+  ],
+  [
+   "choithy",
+   "choitey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "chocthhy",
+   "chooteey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ithor",
+   "iteor",
+   "invalid",
+   "correct"
+  ],
+  [
+   "chcphhy",
+   "chopeey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ckooaiin",
+   "okooaiin",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ckcheey",
+   "okcheey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "kccschy",
+   "kooschy",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ctodaiin",
+   "otodaiin",
+   "invalid",
+   "correct"
+  ],
+  [
+   "cky",
+   "oky",
+   "invalid",
+   "correct"
+  ],
+  [
+   "cldaiin",
+   "oldaiin",
+   "invalid",
+   "correct"
+  ],
+  [
+   "cty",
+   "oty",
+   "invalid",
+   "correct"
+  ],
+  [
+   "chckychor",
+   "chokychor",
+   "invalid",
+   "correct"
+  ],
+  [
+   "choctoy",
+   "chootoy",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ctchy",
+   "otchy",
+   "invalid",
+   "correct"
+  ],
+  [
+   "shcthhy",
+   "seoteey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "chhy",
+   "chey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "chololcr",
+   "chololor",
+   "invalid",
+   "correct"
+  ],
+  [
+   "qokhy",
+   "qokey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "qocky",
+   "qooky",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ykhhy",
+   "ykeey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "chckhhy",
+   "chokeey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "itharytol",
+   "itearytol",
+   "invalid",
+   "correct"
+  ],
+  [
+   "coy",
+   "ooy",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ypchocfy",
+   "ypchoofy",
+   "invalid",
+   "correct"
+  ],
+  [
+   "qokohor",
+   "qokoeor",
+   "invalid",
+   "correct"
+  ],
+  [
+   "pchocty",
+   "pchooty",
+   "invalid",
+   "correct"
+  ],
+  [
+   "chcfhhy",
+   "chofeey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "cpy",
+   "opy",
+   "invalid",
+   "correct"
+  ],
+  [
+   "cheoikhy",
+   "cheoikey",
+   "invalid",
+   "correct"
+  ],
+  [
+   "ithaiin",
+   "iteaiin",
+   "invalid",
+   "correct"
+  ],
+  [
+   "phol",
+   "peol",
+   "invalid",
+   "correct"
+  ],
+  [
+   "c",
+   "o",
+   "invalid",
+   "correct"
+  ],
+  [
+   "qotcotor",
+   "qotootor",
+   "invalid",
+   "correct"
+  ]
+ ]
+}

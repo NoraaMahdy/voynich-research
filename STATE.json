@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:54:00+02:00",
+  "last_update": "2026-12-22T17:55:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -278,7 +278,6 @@
   "open_items": [
     "4.10",
     "4.6-وصفي",
-    "4.9",
     "3.1"
   ]
 }

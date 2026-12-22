@@ -1,0 +1,513 @@
+{
+  "source": {
+    "repository": "https://github.com/greshko/naibbe-cipher",
+    "commit": "5145f526b52741a6dca14201147f687e62c7162e",
+    "path": "references/naibbe_tables.csv",
+    "sha256": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+    "bytes": 8913,
+    "doi": "10.1080/01611194.2025.2566408",
+    "note": "This is the associated author repository CSV fallback, not a CSV downloaded from the publisher's Download CSV button."
+  },
+  "rebuilt": {
+    "assignments": 414,
+    "unique_slots": 414,
+    "tables": [
+      "alpha",
+      "beta1",
+      "beta2",
+      "beta3",
+      "gamma1",
+      "gamma2"
+    ],
+    "table_count": 6,
+    "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "letter_count": 23,
+    "states": [
+      "unigram",
+      "bigram_start",
+      "bigram_end"
+    ],
+    "assignments_per_table": {
+      "alpha": 69,
+      "beta1": 69,
+      "beta2": 69,
+      "beta3": 69,
+      "gamma1": 69,
+      "gamma2": 69
+    },
+    "assignments_per_state": {
+      "unigram": 138,
+      "bigram_start": 138,
+      "bigram_end": 138
+    }
+  },
+  "comparison": {
+    "recorded_file": "outputs/2026-12-22-4.9-naibbe-tables/data/naibbe_414.csv",
+    "recorded_rows": 414,
+    "recorded_unique_slots": 414,
+    "identical": 414,
+    "different": 0,
+    "missing_in_recorded": 0,
+    "extra_in_recorded": 0,
+    "differences": [],
+    "missing_slots": [],
+    "extra_slots": []
+  },
+  "reuse": {
+    "unique_symbols_reused": 48,
+    "details": [
+      {
+        "symbol": "dar",
+        "count": 4,
+        "positions": [
+          "beta2/E/unigram",
+          "beta3/D/bigram_start",
+          "beta3/E/unigram",
+          "gamma2/E/bigram_end"
+        ]
+      },
+      {
+        "symbol": "air",
+        "count": 3,
+        "positions": [
+          "beta2/A/bigram_end",
+          "gamma1/O/unigram",
+          "gamma1/Q/bigram_start"
+        ]
+      },
+      {
+        "symbol": "al",
+        "count": 3,
+        "positions": [
+          "alpha/N/bigram_end",
+          "beta1/O/unigram",
+          "gamma2/A/bigram_start"
+        ]
+      },
+      {
+        "symbol": "ar",
+        "count": 3,
+        "positions": [
+          "alpha/S/bigram_end",
+          "beta1/E/unigram",
+          "beta3/T/bigram_start"
+        ]
+      },
+      {
+        "symbol": "dair",
+        "count": 3,
+        "positions": [
+          "gamma1/N/unigram",
+          "gamma1/O/bigram_end",
+          "gamma2/F/bigram_start"
+        ]
+      },
+      {
+        "symbol": "dal",
+        "count": 3,
+        "positions": [
+          "beta1/D/bigram_start",
+          "beta1/N/unigram",
+          "gamma1/A/bigram_end"
+        ]
+      },
+      {
+        "symbol": "ol",
+        "count": 3,
+        "positions": [
+          "alpha/A/unigram",
+          "beta2/E/bigram_start",
+          "beta2/E/bigram_end"
+        ]
+      },
+      {
+        "symbol": "or",
+        "count": 3,
+        "positions": [
+          "alpha/O/bigram_end",
+          "beta1/A/unigram",
+          "beta1/S/bigram_start"
+        ]
+      },
+      {
+        "symbol": "y",
+        "count": 3,
+        "positions": [
+          "alpha/T/bigram_end",
+          "beta2/C/bigram_start",
+          "beta3/O/unigram"
+        ]
+      },
+      {
+        "symbol": "aiiin",
+        "count": 2,
+        "positions": [
+          "beta2/C/bigram_end",
+          "beta3/M/bigram_start"
+        ]
+      },
+      {
+        "symbol": "aiin",
+        "count": 2,
+        "positions": [
+          "alpha/A/bigram_end",
+          "alpha/O/unigram"
+        ]
+      },
+      {
+        "symbol": "aiir",
+        "count": 2,
+        "positions": [
+          "beta3/C/bigram_end",
+          "gamma1/N/bigram_start"
+        ]
+      },
+      {
+        "symbol": "ail",
+        "count": 2,
+        "positions": [
+          "gamma1/C/bigram_end",
+          "gamma2/Y/bigram_start"
+        ]
+      },
+      {
+        "symbol": "ain",
+        "count": 2,
+        "positions": [
+          "beta2/O/unigram",
+          "beta3/E/bigram_end"
+        ]
+      },
+      {
+        "symbol": "aly",
+        "count": 2,
+        "positions": [
+          "beta2/H/bigram_start",
+          "gamma2/A/bigram_end"
+        ]
+      },
+      {
+        "symbol": "am",
+        "count": 2,
+        "positions": [
+          "beta1/T/bigram_end",
+          "gamma2/O/unigram"
+        ]
+      },
+      {
+        "symbol": "ary",
+        "count": 2,
+        "positions": [
+          "gamma1/T/bigram_end",
+          "gamma2/B/bigram_start"
+        ]
+      },
+      {
+        "symbol": "ch",
+        "count": 2,
+        "positions": [
+          "alpha/E/bigram_start",
+          "beta3/X/bigram_end"
+        ]
+      },
+      {
+        "symbol": "d",
+        "count": 2,
+        "positions": [
+          "beta1/N/bigram_end",
+          "gamma2/M/bigram_start"
+        ]
+      },
+      {
+        "symbol": "daiin",
+        "count": 2,
+        "positions": [
+          "alpha/N/unigram",
+          "beta1/R/bigram_end"
+        ]
+      },
+      {
+        "symbol": "dain",
+        "count": 2,
+        "positions": [
+          "beta2/M/bigram_end",
+          "beta2/N/unigram"
+        ]
+      },
+      {
+        "symbol": "daly",
+        "count": 2,
+        "positions": [
+          "beta1/V/bigram_start",
+          "gamma1/L/bigram_end"
+        ]
+      },
+      {
+        "symbol": "dam",
+        "count": 2,
+        "positions": [
+          "gamma1/R/bigram_end",
+          "gamma2/N/unigram"
+        ]
+      },
+      {
+        "symbol": "dl",
+        "count": 2,
+        "positions": [
+          "alpha/Q/bigram_start",
+          "gamma1/X/bigram_end"
+        ]
+      },
+      {
+        "symbol": "do",
+        "count": 2,
+        "positions": [
+          "beta2/X/bigram_start",
+          "beta3/F/bigram_end"
+        ]
+      },
+      {
+        "symbol": "dol",
+        "count": 2,
+        "positions": [
+          "alpha/B/bigram_start",
+          "beta2/D/bigram_end"
+        ]
+      },
+      {
+        "symbol": "dor",
+        "count": 2,
+        "positions": [
+          "beta2/B/bigram_start",
+          "gamma1/M/bigram_end"
+        ]
+      },
+      {
+        "symbol": "dy",
+        "count": 2,
+        "positions": [
+          "alpha/I/bigram_end",
+          "beta3/N/unigram"
+        ]
+      },
+      {
+        "symbol": "es",
+        "count": 2,
+        "positions": [
+          "alpha/L/bigram_end",
+          "beta3/Q/bigram_start"
+        ]
+      },
+      {
+        "symbol": "l",
+        "count": 2,
+        "positions": [
+          "alpha/B/bigram_end",
+          "alpha/M/bigram_start"
+        ]
+      },
+      {
+        "symbol": "o",
+        "count": 2,
+        "positions": [
+          "alpha/D/bigram_start",
+          "beta3/I/bigram_end"
+        ]
+      },
+      {
+        "symbol": "od",
+        "count": 2,
+        "positions": [
+          "beta2/T/bigram_start",
+          "gamma1/I/bigram_end"
+        ]
+      },
+      {
+        "symbol": "ody",
+        "count": 2,
+        "positions": [
+          "alpha/M/bigram_end",
+          "beta3/O/bigram_start"
+        ]
+      },
+      {
+        "symbol": "oiiin",
+        "count": 2,
+        "positions": [
+          "gamma2/Q/bigram_start",
+          "gamma2/Q/bigram_end"
+        ]
+      },
+      {
+        "symbol": "oiin",
+        "count": 2,
+        "positions": [
+          "beta1/H/bigram_start",
+          "beta2/N/bigram_end"
+        ]
+      },
+      {
+        "symbol": "ok",
+        "count": 2,
+        "positions": [
+          "beta1/E/bigram_start",
+          "gamma1/G/bigram_end"
+        ]
+      },
+      {
+        "symbol": "ols",
+        "count": 2,
+        "positions": [
+          "alpha/Z/bigram_start",
+          "beta3/Q/bigram_end"
+        ]
+      },
+      {
+        "symbol": "oly",
+        "count": 2,
+        "positions": [
+          "beta3/D/bigram_end",
+          "beta3/N/bigram_start"
+        ]
+      },
+      {
+        "symbol": "om",
+        "count": 2,
+        "positions": [
+          "beta2/Z/bigram_start",
+          "gamma2/T/bigram_end"
+        ]
+      },
+      {
+        "symbol": "ory",
+        "count": 2,
+        "positions": [
+          "beta1/B/bigram_end",
+          "gamma1/H/bigram_start"
+        ]
+      },
+      {
+        "symbol": "os",
+        "count": 2,
+        "positions": [
+          "gamma2/N/bigram_start",
+          "gamma2/S/bigram_end"
+        ]
+      },
+      {
+        "symbol": "qol",
+        "count": 2,
+        "positions": [
+          "beta2/A/unigram",
+          "gamma1/D/bigram_start"
+        ]
+      },
+      {
+        "symbol": "r",
+        "count": 2,
+        "positions": [
+          "alpha/O/bigram_start",
+          "beta1/C/bigram_end"
+        ]
+      },
+      {
+        "symbol": "ry",
+        "count": 2,
+        "positions": [
+          "alpha/Y/bigram_start",
+          "gamma1/Y/bigram_end"
+        ]
+      },
+      {
+        "symbol": "s",
+        "count": 2,
+        "positions": [
+          "beta1/M/bigram_start",
+          "beta2/R/bigram_end"
+        ]
+      },
+      {
+        "symbol": "saiin",
+        "count": 2,
+        "positions": [
+          "beta2/G/bigram_end",
+          "beta3/L/unigram"
+        ]
+      },
+      {
+        "symbol": "sar",
+        "count": 2,
+        "positions": [
+          "beta2/V/bigram_start",
+          "gamma1/C/unigram"
+        ]
+      },
+      {
+        "symbol": "sy",
+        "count": 2,
+        "positions": [
+          "beta1/V/bigram_end",
+          "gamma1/G/bigram_start"
+        ]
+      }
+    ]
+  },
+  "ZL3b": {
+    "source": "inputs/ZL3b-n.txt",
+    "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "H1_token_count": 34371,
+    "H1_type_count": 7484,
+    "BPS1_token_count": 34298,
+    "BPS1_type_count": 7301,
+    "registered_claim_checks": {
+      "qotdy": {
+        "H1_exact_count": 0,
+        "H1_substring_count": 0,
+        "H1_locations": [],
+        "BPS1_exact_count": 1,
+        "BPS1_substring_count": 1,
+        "BPS1_locations": [
+          {
+            "line": 5178,
+            "locus": "f85r1.9,+P0",
+            "raw": "tsheed.lchey.qokeshy.da[ir:in].shedar.sheol.qo,[ar:iir].chofchdy.qotd{c@178;}y.ofar",
+            "token": "qotdy"
+          }
+        ]
+      },
+      "olkdy": {
+        "H1_exact_count": 0,
+        "H1_substring_count": 0,
+        "H1_locations": [],
+        "BPS1_exact_count": 0,
+        "BPS1_substring_count": 0,
+        "BPS1_locations": []
+      }
+    }
+  },
+  "verdict": "معتمد"
+}

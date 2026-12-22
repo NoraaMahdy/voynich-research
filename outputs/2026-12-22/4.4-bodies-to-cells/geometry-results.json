@@ -1,0 +1,682 @@
+[
+ {
+  "page": "f73r",
+  "shape": [
+   2000,
+   2654
+  ],
+  "centre": [
+   941.0,
+   1335.1
+  ],
+  "rmax": 939,
+  "ring_radii": [
+   331,
+   438,
+   571
+  ],
+  "bands": [
+   {
+    "band": 1,
+    "r0": 277.5,
+    "r1": 384.5,
+    "n_bodies": 12,
+    "angles": [
+     83.0,
+     112.5,
+     132.5,
+     150.0,
+     163.5,
+     187.0,
+     223.0,
+     239.0,
+     256.0,
+     271.0,
+     298.5,
+     311.0
+    ],
+    "best": {
+     "offset": 21,
+     "on_boundary": 0,
+     "occupied": 8,
+     "crowded": 2,
+     "empty": 2,
+     "counts": [
+      0,
+      1,
+      1,
+      3,
+      1,
+      1,
+      3,
+      1,
+      1,
+      0
+     ]
+    },
+    "grid": {
+     "offset": 21,
+     "ideal": 6,
+     "crowded": 2,
+     "on_boundary": 0,
+     "score": 10,
+     "score_median": -1.0,
+     "null_median": 8.0,
+     "null_q95": 13.0,
+     "p_better": 0.3613613613613614
+    }
+   },
+   {
+    "band": 2,
+    "r0": 384.5,
+    "r1": 504.5,
+    "n_bodies": 15,
+    "angles": [
+     8.0,
+     38.0,
+     54.0,
+     80.5,
+     113.0,
+     137.0,
+     176.5,
+     190.0,
+     206.5,
+     230.5,
+     248.5,
+     277.5,
+     296.5,
+     323.5,
+     338.5
+    ],
+    "best": {
+     "offset": 28,
+     "on_boundary": 0,
+     "occupied": 10,
+     "crowded": 4,
+     "empty": 0,
+     "counts": [
+      2,
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      2,
+      1
+     ]
+    },
+    "grid": {
+     "offset": 28,
+     "ideal": 6,
+     "crowded": 4,
+     "on_boundary": 0,
+     "score": 8,
+     "score_median": 4.0,
+     "null_median": 6.0,
+     "null_q95": 11.0,
+     "p_better": 0.34934934934934936
+    }
+   },
+   {
+    "band": 3,
+    "r0": 504.5,
+    "r1": 637.5,
+    "n_bodies": 15,
+    "angles": [
+     64.5,
+     78.0,
+     103.0,
+     118.5,
+     132.5,
+     145.5,
+     167.0,
+     186.5,
+     209.5,
+     224.5,
+     245.0,
+     258.5,
+     274.0,
+     298.0,
+     322.0
+    ],
+    "best": {
+     "offset": 32,
+     "on_boundary": 0,
+     "occupied": 9,
+     "crowded": 6,
+     "empty": 1,
+     "counts": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0
+     ]
+    },
+    "grid": {
+     "offset": 26,
+     "ideal": 3,
+     "crowded": 5,
+     "on_boundary": 0,
+     "score": 1,
+     "score_median": -5.0,
+     "null_median": 6.0,
+     "null_q95": 11.0,
+     "p_better": 0.990990990990991
+    }
+   }
+  ]
+ },
+ {
+  "page": "f73v",
+  "shape": [
+   2000,
+   2500
+  ],
+  "centre": [
+   1008.5,
+   1218.6
+  ],
+  "rmax": 989,
+  "ring_radii": [
+   503,
+   715,
+   878
+  ],
+  "bands": [
+   {
+    "band": 1,
+    "r0": 397.0,
+    "r1": 609.0,
+    "n_bodies": 19,
+    "angles": [
+     6.0,
+     28.5,
+     41.0,
+     53.5,
+     71.0,
+     85.5,
+     104.5,
+     118.0,
+     140.5,
+     165.5,
+     190.5,
+     205.0,
+     224.0,
+     247.5,
+     263.5,
+     285.0,
+     300.5,
+     321.5,
+     337.5
+    ],
+    "best": {
+     "offset": 0,
+     "on_boundary": 0,
+     "occupied": 10,
+     "crowded": 8,
+     "empty": 0,
+     "counts": [
+      2,
+      3,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ]
+    },
+    "grid": {
+     "offset": 0,
+     "ideal": 2,
+     "crowded": 8,
+     "on_boundary": 0,
+     "score": -4,
+     "score_median": -104.0,
+     "null_median": 3.0,
+     "null_q95": 8.0,
+     "p_better": 1.0
+    }
+   },
+   {
+    "band": 2,
+    "r0": 609.0,
+    "r1": 796.5,
+    "n_bodies": 8,
+    "angles": [
+     2.0,
+     31.0,
+     75.5,
+     93.0,
+     245.0,
+     268.0,
+     284.0,
+     342.5
+    ],
+    "best": {
+     "offset": 20,
+     "on_boundary": 0,
+     "occupied": 7,
+     "crowded": 1,
+     "empty": 3,
+     "counts": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1
+     ]
+    },
+    "grid": {
+     "offset": 20,
+     "ideal": 6,
+     "crowded": 1,
+     "on_boundary": 0,
+     "score": 11,
+     "score_median": 6.0,
+     "null_median": 9.0,
+     "null_q95": 16.0,
+     "p_better": 0.4954954954954955
+    }
+   },
+   {
+    "band": 3,
+    "r0": 796.5,
+    "r1": 959.5,
+    "n_bodies": 2,
+    "angles": [
+     91.0,
+     267.5
+    ],
+    "best": {
+     "offset": 0,
+     "on_boundary": 0,
+     "occupied": 2,
+     "crowded": 0,
+     "empty": 8,
+     "counts": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "grid": {
+     "offset": 0,
+     "ideal": 2,
+     "crowded": 0,
+     "on_boundary": 0,
+     "score": 4,
+     "score_median": 4.0,
+     "null_median": 4.0,
+     "null_q95": 4.0,
+     "p_better": 0.993993993993994
+    }
+   }
+  ]
+ },
+ {
+  "page": "f72v2",
+  "shape": [
+   2000,
+   2492
+  ],
+  "centre": [
+   1067.9,
+   1246.8
+  ],
+  "rmax": 930,
+  "ring_radii": [
+   383,
+   534,
+   683
+  ],
+  "bands": [
+   {
+    "band": 1,
+    "r0": 307.5,
+    "r1": 458.5,
+    "n_bodies": 10,
+    "angles": [
+     39.0,
+     71.5,
+     110.5,
+     127.0,
+     143.5,
+     156.5,
+     172.5,
+     252.5,
+     296.5,
+     324.5
+    ],
+    "best": {
+     "offset": 14,
+     "on_boundary": 0,
+     "occupied": 8,
+     "crowded": 1,
+     "empty": 2,
+     "counts": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    "grid": {
+     "offset": 14,
+     "ideal": 7,
+     "crowded": 1,
+     "on_boundary": 0,
+     "score": 13,
+     "score_median": 8.0,
+     "null_median": 8.0,
+     "null_q95": 15.0,
+     "p_better": 0.16816816816816818
+    }
+   },
+   {
+    "band": 2,
+    "r0": 458.5,
+    "r1": 608.5,
+    "n_bodies": 9,
+    "angles": [
+     18.5,
+     47.0,
+     69.5,
+     104.5,
+     125.5,
+     149.0,
+     166.5,
+     184.0,
+     233.0
+    ],
+    "best": {
+     "offset": 0,
+     "on_boundary": 0,
+     "occupied": 7,
+     "crowded": 2,
+     "empty": 3,
+     "counts": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "grid": {
+     "offset": 0,
+     "ideal": 5,
+     "crowded": 2,
+     "on_boundary": 0,
+     "score": 8,
+     "score_median": 3.0,
+     "null_median": 8.0,
+     "null_q95": 13.0,
+     "p_better": 0.7467467467467468
+    }
+   },
+   {
+    "band": 3,
+    "r0": 608.5,
+    "r1": 757.5,
+    "n_bodies": 17,
+    "angles": [
+     13.5,
+     28.5,
+     45.0,
+     59.5,
+     78.0,
+     92.0,
+     117.0,
+     131.5,
+     145.5,
+     172.5,
+     190.5,
+     214.5,
+     237.0,
+     259.5,
+     283.0,
+     298.5,
+     314.0
+    ],
+    "best": {
+     "offset": 22,
+     "on_boundary": 0,
+     "occupied": 10,
+     "crowded": 6,
+     "empty": 0,
+     "counts": [
+      2,
+      3,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ]
+    },
+    "grid": {
+     "offset": 22,
+     "ideal": 4,
+     "crowded": 6,
+     "on_boundary": 0,
+     "score": 2,
+     "score_median": -99.0,
+     "null_median": 5.0,
+     "null_q95": 9.0,
+     "p_better": 0.8958958958958959
+    }
+   }
+  ]
+ },
+ {
+  "page": "f72v1",
+  "shape": [
+   3000,
+   1905
+  ],
+  "centre": [
+   1357.4,
+   995.8
+  ],
+  "rmax": 907,
+  "ring_radii": [
+   323,
+   363,
+   413
+  ],
+  "bands": [
+   {
+    "band": 1,
+    "r0": 303.0,
+    "r1": 343.0,
+    "n_bodies": 16,
+    "angles": [
+     5.0,
+     43.5,
+     73.0,
+     93.0,
+     106.0,
+     136.0,
+     152.5,
+     189.0,
+     204.5,
+     217.0,
+     236.0,
+     248.5,
+     262.5,
+     275.0,
+     288.5,
+     303.5
+    ],
+    "best": {
+     "offset": 12,
+     "on_boundary": 0,
+     "occupied": 10,
+     "crowded": 5,
+     "empty": 0,
+     "counts": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      3,
+      2,
+      1,
+      1
+     ]
+    },
+    "grid": {
+     "offset": 12,
+     "ideal": 5,
+     "crowded": 5,
+     "on_boundary": 0,
+     "score": 5,
+     "score_median": -95.0,
+     "null_median": 6.0,
+     "null_q95": 11.0,
+     "p_better": 0.6556556556556556
+    }
+   },
+   {
+    "band": 2,
+    "r0": 343.0,
+    "r1": 388.0,
+    "n_bodies": 18,
+    "angles": [
+     4.0,
+     31.0,
+     53.5,
+     79.0,
+     94.5,
+     129.0,
+     143.0,
+     162.0,
+     178.0,
+     191.5,
+     204.0,
+     223.0,
+     237.5,
+     274.5,
+     287.5,
+     300.0,
+     321.0,
+     348.0
+    ],
+    "best": {
+     "offset": 13,
+     "on_boundary": 0,
+     "occupied": 10,
+     "crowded": 6,
+     "empty": 0,
+     "counts": [
+      1,
+      2,
+      1,
+      2,
+      3,
+      2,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    "grid": {
+     "offset": 13,
+     "ideal": 4,
+     "crowded": 6,
+     "on_boundary": 0,
+     "score": 2,
+     "score_median": -4.0,
+     "null_median": 5.0,
+     "null_q95": 9.0,
+     "p_better": 0.8778778778778779
+    }
+   },
+   {
+    "band": 3,
+    "r0": 388.0,
+    "r1": 438.0,
+    "n_bodies": 7,
+    "angles": [
+     71.0,
+     84.5,
+     108.5,
+     145.0,
+     176.0,
+     217.0,
+     235.5
+    ],
+    "best": {
+     "offset": 2,
+     "on_boundary": 0,
+     "occupied": 6,
+     "crowded": 1,
+     "empty": 4,
+     "counts": [
+      0,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "grid": {
+     "offset": 2,
+     "ideal": 5,
+     "crowded": 1,
+     "on_boundary": 0,
+     "score": 9,
+     "score_median": 4.0,
+     "null_median": 9.0,
+     "null_q95": 14.0,
+     "p_better": 0.7007007007007007
+    }
+   }
+  ]
+ }
+]

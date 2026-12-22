@@ -1,0 +1,53 @@
+unit,count,origin,merged_from,m2_class,m2_detail,reason,in_140
+y,7144,original,,single,final {f},,True
+ch,6187,original,,single,root {c},,True
+ol,5142,merged,o+l,single,final {f},,True
+o,4987,original,,single,final {f},,True
+k,4506,original,,single,root {c},,True
+d,4106,original,,single,root {c},,True
+qok,3092,merged,q+ok,composition,q{q}+ok{c},تركيب سليم داخل بلوك,False
+ar,2858,merged,a+r,single,final {f},,True
+che,2771,merged,ch+e,single,root {ct},,True
+al,2646,merged,a+l,single,final {f},,True
+or,2478,merged,o+r,single,final {f},,True
+ok,2466,merged,o+k,single,root {c},,True
+e,2463,original,,invalid,,ذيل بلا core (إحدى حالات البطلان الثلاث في M2),False
+aiin,2336,merged,aii+n,single,final {f},,True
+sh,2276,original,,single,root {c},,True
+s,2258,original,,single,root {c},,True
+ot,2112,merged,o+t,single,root {c},,True
+dy,2007,merged,d+y,composition,d{c}+y{f},تركيب سليم داخل بلوك,False
+she,1978,merged,sh+e,single,root {ct},,True
+t,1891,original,,single,root {c},,True
+l,1707,original,,single,final {f},,True
+ain,1643,merged,ai+n,single,final {f},,True
+eey,1596,merged,ee+y,invalid,,يبدأ بذيل (ee) ثم y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة,False
+ee,1588,original,,invalid,,ذيل بلا core (إحدى حالات البطلان الثلاث في M2),False
+p,1498,original,,single,root {c},,True
+daiin,1341,merged,d+aiin,composition,d{c}+aiin{f},تركيب سليم داخل بلوك,False
+h,1262,original,,invalid,,حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e),False
+chedy,1226,merged,che+dy,composition,che{ct}+d{c}+y{f},تركيب سليم داخل بلوك,False
+r,1216,original,,single,final {f},,True
+c,1201,original,,invalid,,حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e),False
+q,1158,original,,single,prefix {q},,True
+eedy,1127,merged,ee+dy,invalid,,يبدأ بذيل (ee) ثم d{c}+y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة,False
+qot,1099,merged,q+ot,composition,q{q}+ot{c},تركيب سليم داخل بلوك,False
+a,1093,original,,single,final {f},,True
+edy,1059,merged,e+dy,invalid,,يبدأ بذيل (e) ثم d{c}+y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة,False
+ody,998,merged,o+dy,invalid,,نهائي (o) ثم بلوك جديد: يمر على حد بلوك,False
+hy,966,merged,h+y,invalid,,حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e),False
+m,936,original,,single,final {f},,True
+ct,925,merged,c+t,invalid,,حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e),False
+ai,664,merged,a+i,single,final {f},,True
+n,487,original,,single,final {f},,True
+f,420,original,,single,root {c},,True
+aii,305,merged,a+ii,single,final {f},,True
+i,272,original,,single,final {f},,True
+ii,258,original,,single,final {f},,False
+g,120,original,,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z),False
+x,22,original,,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z),False
+b,15,original,,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z),False
+j,10,original,,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z),False
+u,7,original,,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z),False
+z,4,original,,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z),False
+v,1,original,,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z),False

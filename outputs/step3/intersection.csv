@@ -1,0 +1,53 @@
+unit,count,in_140,m2_class,m2_detail,reason
+y,7144,True,single,final {f},
+ch,6187,True,single,root {c},
+ol,5142,True,single,final {f},
+o,4987,True,single,final {f},
+k,4506,True,single,root {c},
+d,4106,True,single,root {c},
+qok,3092,False,composition,q{q}+ok{c},تركيب سليم داخل بلوك
+ar,2858,True,single,final {f},
+che,2771,True,single,root {ct},
+al,2646,True,single,final {f},
+or,2478,True,single,final {f},
+ok,2466,True,single,root {c},
+e,2463,False,invalid,,ذيل بلا core (إحدى حالات البطلان الثلاث في M2)
+aiin,2336,True,single,final {f},
+sh,2276,True,single,root {c},
+s,2258,True,single,root {c},
+ot,2112,True,single,root {c},
+dy,2007,False,composition,d{c}+y{f},تركيب سليم داخل بلوك
+she,1978,True,single,root {ct},
+t,1891,True,single,root {c},
+l,1707,True,single,final {f},
+ain,1643,True,single,final {f},
+eey,1596,False,invalid,,يبدأ بذيل (ee) ثم y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة
+ee,1588,False,invalid,,ذيل بلا core (إحدى حالات البطلان الثلاث في M2)
+p,1498,True,single,root {c},
+daiin,1341,False,composition,d{c}+aiin{f},تركيب سليم داخل بلوك
+h,1262,False,invalid,,حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e)
+chedy,1226,False,composition,che{ct}+d{c}+y{f},تركيب سليم داخل بلوك
+r,1216,True,single,final {f},
+c,1201,False,invalid,,حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e)
+q,1158,True,single,prefix {q},
+eedy,1127,False,invalid,,يبدأ بذيل (ee) ثم d{c}+y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة
+qot,1099,False,composition,q{q}+ot{c},تركيب سليم داخل بلوك
+a,1093,True,single,final {f},
+edy,1059,False,invalid,,يبدأ بذيل (e) ثم d{c}+y{f}: سليم داخل بلوك، غير صالح كوحدة مستقلة
+ody,998,False,invalid,,نهائي (o) ثم بلوك جديد: يمر على حد بلوك
+hy,966,False,invalid,,حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e)
+m,936,True,single,final {f},
+ct,925,False,invalid,,حروف c/h خارج عناصر M2 (بقايا المشنقة غير المنتظمة؛ M2a يحوّلها c→o و h→e)
+ai,664,True,single,final {f},
+n,487,True,single,final {f},
+f,420,True,single,root {c},
+aii,305,True,single,final {f},
+i,272,True,single,final {f},
+ii,258,False,single,final {f},
+g,120,False,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z)
+x,22,False,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z)
+b,15,False,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z)
+j,10,False,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z)
+u,7,False,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z)
+z,4,False,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z)
+v,1,False,invalid,,حرف خارج أبجدية M2 (g/x/j/b/u/v/z)

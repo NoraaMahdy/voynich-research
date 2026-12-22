@@ -3,9 +3,9 @@
   "last_update": "2026-12-22T20:05:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
-    "item_in_progress": "4.10 ink-block attribution",
+    "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
     "branch": "open-items-audit",
-    "main_commit": "4aca4ff",
+    "main_commit": "22adf00",
     "branch_commit": "ad99697"
   },
   "hypotheses_queue": [
@@ -146,6 +146,20 @@
       "id": "F-04",
       "text": "علامات هامش f115v: ١٣، منها ٧ بمركز أحمر، ومتباعدين بانتظام (CV 0.175؛ والسبعة 0.058 بفاصل مضاعف)",
       "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md"
+    },
+    {
+      "id": "4.10-count-f71r-f71v",
+      "date": "2026-12-22",
+      "commit": "22adf00",
+      "claim": "Visual count at 1:1 on native IIIF crops: f71r 14-15 bodies (all clothed) + four f71v circles 14/15/26/21 = 76 (16 clothed, 60 naked). Total 90-92 bodies, 30-31 clothed, 60 naked, 0 cover, 1 ambiguous.",
+      "register": "155 bodies / 34 clothed / 120 naked / 1 unreadable / 18 cover (range 139-155)",
+      "discrepancy": "clothed close (30-31 vs 34); naked roughly half (60 vs 120); zero covers vs 18",
+      "limits": "visual count, +-2 per circle, +-1 f71r; per-body CSV pending",
+      "input_hashes": {
+        "f71r.jpg": "6405841a75a8fa24...",
+        "f71v.jpg": "45f7caf4b58744fd..."
+      },
+      "file": "outputs/2026-12-22/4.10-ink-attribution/RESULT.md"
     }
   ],
   "blockers": [

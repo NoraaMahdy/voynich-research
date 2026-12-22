@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T19:51:00+02:00",
+  "last_update": "2026-12-22T20:00:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution",
@@ -190,7 +190,7 @@
     {
       "item": "4.6",
       "title": "جدول الحروف",
-      "status": "Standing للعمود البياني · العمود الوصفي مؤجل على الدقة",
+      "status": "Standing للعمود البياني · العمود الوصفي مقفول في 4.6-وصفي (f21e84b)",
       "numbers": "٢٥ حرفًا + رمز شاذ «I» بعدد ١؛ ١٩٣٬٠٩١ حرفًا؛ ٣٨٬٢٠٦ كلمة؛ o 13.2678% · e 10.5779% · y 9.2594%",
       "source": "outputs/2026-12-22/4.6-letter-table/letters.csv",
       "prereg": "تعريف الأعمدة قبل التشغيل في letter_inventory.py"
@@ -339,6 +339,14 @@
       "numbers": "26 شكلًا · 10 خصائص · 0 تصادم · أقرب زوج n/b بمسافة 6 (عند مقارنة تامة؛ عند 0.01 تنزل لـ5 I/c) · العمود البياني 5,376 سطرًا/38,206 كلمة/193,091 حرفًا/26 رمزًا/0 فروق",
       "source": "outputs/2026-12-22-4.6-descriptive/ (VERIFICATION.md)",
       "prereg": "— (بند بناء جدول، مش اختبار فرضية)"
+    },
+    {
+      "item": "adjacent-repetition",
+      "title": "التكرار الموضعي (كلمة جنب نفسها)",
+      "status": "نتيجة مسجلة — مش خط مفتوح",
+      "numbers": "المُبلَّغ: 38,843 كلمة · 7,901 نوع · 304 زوج · متوقع 126.1 · 2.41× · صفر تسلسل 5+ (أطول 4 مرة واحدة). إعادة تشغيلي على inputs/ZL3b-n.txt (bf5b6d4a): 39,048 · 7,947 · 297 · 109.1 · 2.72× · z=18.26 على 1000 سحب شفل (متوسط 108.4، انحراف 10.3). الفرق سببه ملف دخل مختلف (7b351ee4) غير موجود في الريبو.",
+      "source": "outputs/2026-12-22-adjacent-repetition/ (adjacent-repetition-test.py sha256 2cf0e092… + null-and-split.py + results.json)",
+      "prereg": "— (تسجيل نتيجة، مش اختبار جديد)"
     }
   ],
   "lanes": [

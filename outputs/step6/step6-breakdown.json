@@ -1,0 +1,143 @@
+{
+ "manuscript": "/downloads/ZL3b-n-7b351ee4.txt",
+ "language_source": "page headers in ZL3b-n.txt: <f1r> ... $L=A|B",
+ "table": {
+  "A": {
+   "shapes": 46465,
+   "shape_stock": 28,
+   "H_shape": 4.028295743790308,
+   "units": 33927,
+   "unit_stock": 40,
+   "H_unit": 4.778537221882887,
+   "ell": 1.369558169009933,
+   "bits_per_shape": 3.4891086264246365,
+   "delta": 0.5391871173656719,
+   "delta_frac": 0.13384993348535512,
+   "merges": 12,
+   "top_units": [
+    "y",
+    "ch",
+    "o",
+    "ol",
+    "a",
+    "sh",
+    "k",
+    "or",
+    "ok",
+    "e",
+    "q",
+    "h"
+   ],
+   "n_words": 10765,
+   "n_types": 3442
+  },
+  "B": {
+   "shapes": 102346,
+   "shape_stock": 28,
+   "H_shape": 4.033751245745405,
+   "units": 51966,
+   "unit_stock": 67,
+   "H_unit": 5.569278300326951,
+   "ell": 1.9694800446445753,
+   "bits_per_shape": 2.827791180454442,
+   "delta": 1.205960065290963,
+   "delta_frac": 0.2989673858949404,
+   "merges": 39,
+   "top_units": [
+    "qok",
+    "ol",
+    "ch",
+    "y",
+    "o",
+    "aiin",
+    "ar",
+    "ok",
+    "d",
+    "ot",
+    "al",
+    "ain"
+   ],
+   "n_words": 22854,
+   "n_types": 4914
+  },
+  "unspecified": {
+   "shapes": 2440,
+   "shape_stock": 23,
+   "H_shape": 4.054776765797729,
+   "units": 1710,
+   "unit_stock": 39,
+   "H_unit": 4.890474210348803,
+   "ell": 1.4269005847953216,
+   "bits_per_shape": 3.427340532662481,
+   "delta": 0.6274362331352479,
+   "delta_frac": 0.15474001884091573,
+   "merges": 16,
+   "top_units": [
+    "y",
+    "o",
+    "ch",
+    "e",
+    "sh",
+    "s",
+    "al",
+    "d",
+    "t",
+    "ol",
+    "ok",
+    "k"
+   ],
+   "n_words": 571,
+   "n_types": 407
+  },
+  "ALL": {
+   "shapes": 151251,
+   "shape_stock": 29,
+   "H_shape": 4.0500447943424405,
+   "units": 91928,
+   "unit_stock": 52,
+   "H_unit": 5.154096088406067,
+   "ell": 1.6453202506309286,
+   "bits_per_shape": 3.1325792570957742,
+   "delta": 0.9174655372466662,
+   "delta_frac": 0.22653219503356745,
+   "merges": 23,
+   "top_units": [
+    "y",
+    "ch",
+    "ol",
+    "o",
+    "k",
+    "d",
+    "qok",
+    "ar",
+    "che",
+    "al",
+    "or",
+    "ok"
+   ],
+   "n_words": 34190,
+   "n_types": 7423
+  }
+ },
+ "shapes_check": {
+  "A+B+unspecified": 151251,
+  "ALL": 151251,
+  "ok": true
+ },
+ "comparison": {
+  "delta_frac_diff": -0.16511745240958525,
+  "H_shape_diff": -0.005455501955096587,
+  "unit_stock_diff": -27,
+  "merges_diff": -27,
+  "H_unit_diff": -0.7907410784440634,
+  "ell_diff": -0.5999218756346423,
+  "bits_per_shape_diff": 0.6613174459701945,
+  "shape_stock_diff": 0,
+  "decomposition": {
+   "delta_A": 0.13384993348535512,
+   "delta_B": 0.2989673858949404,
+   "from_H_shape": -0.005455501955096587,
+   "from_bits_per_shape": -0.6613174459701945
+  }
+ }
+}

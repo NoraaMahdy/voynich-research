@@ -551,5 +551,11 @@
       "muse",
       "claude"
     ]
+  },
+  "number_gate_summary": {
+    "has_input_hash": 16,
+    "not_applicable": 6,
+    "unresolved": 0,
+    "note": "22 بند: 16 بهاش دخل مسجل، 6 لا تنطبق (مفيش رقم تشغيل). إعادة التشغيل على كلون نضيف لسه مطلوبة للـ16."
   }
 }

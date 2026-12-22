@@ -1,9 +1,9 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:47:00+02:00",
+  "last_update": "2026-12-22T17:48:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
-    "item_in_progress": "3.1 syllabic control corpora (lane muse, H5) / next repo item",
+    "item_in_progress": "4.10 ink-boundary attribution at native resolution",
     "branch": "open-items-audit",
     "main_commit": "4aca4ff",
     "branch_commit": "ad99697"
@@ -210,17 +210,17 @@
     {
       "item": "4.5",
       "title": "النجوم في هامش f115v مقابل السطور",
-      "status": "Failed",
-      "numbers": "pitch 48 بكسل، 52 سطرًا، 11 علامة في الهامش · إحصائية +2.36 بكسل مقابل مدى عشوائي [−7.65، +8.78] · p = 0.2953 ⇒ مفيش ترتيب على السطور · العدد 7 غير مؤكد (الكشف طلّع 11)",
-      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT.md",
+      "status": "Failed (ترتيب السطور) · العدد مصحح: ١٣ نجمة منها ٧ حمراء المركز",
+      "numbers": "pitch 48، 52 سطرًا، إحصائية +2.36 بكسل مقابل [−7.65، +8.78]، p=0.2953 · الدقة الأصلية 2676×3697: ١٣ نجمة، ٧ منهم مركزها أحمر ⇒ «السبعة» = الحمراء",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT.md + RESULT-NATIVE.md",
       "prereg": "PROTOCOL.md قبل التشغيل"
     },
     {
       "item": "3.5",
       "title": "النجوم في هامش f115v مقابل السطور",
-      "status": "Failed",
-      "numbers": "pitch 48 بكسل، 52 سطرًا، 11 علامة في الهامش · إحصائية +2.36 بكسل مقابل مدى عشوائي [−7.65، +8.78] · p = 0.2953 ⇒ مفيش ترتيب على السطور · العدد 7 غير مؤكد (الكشف طلّع 11)",
-      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT.md",
+      "status": "Failed (ترتيب السطور) · العدد مصحح: ١٣ نجمة منها ٧ حمراء المركز",
+      "numbers": "pitch 48، 52 سطرًا، إحصائية +2.36 بكسل مقابل [−7.65، +8.78]، p=0.2953 · الدقة الأصلية 2676×3697: ١٣ نجمة، ٧ منهم مركزها أحمر ⇒ «السبعة» = الحمراء",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT.md + RESULT-NATIVE.md",
       "prereg": "PROTOCOL.md قبل التشغيل"
     }
   ],
@@ -229,7 +229,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:47:00+02:00"
+      "last_activity": "2026-12-22T17:48:00+02:00"
     },
     {
       "id": "analysis",

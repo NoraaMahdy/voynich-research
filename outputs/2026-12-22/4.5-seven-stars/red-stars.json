@@ -1,0 +1,21 @@
+{
+ "image": "/tmp/zhi/f115v.jpg",
+ "size": [
+  2676,
+  3697
+ ],
+ "x_band": [
+  149,
+  615
+ ],
+ "red_pixels_total": 986553,
+ "n_red_clusters": 1,
+ "clusters": [
+  {
+   "y0": 49,
+   "y1": 3608,
+   "y": 1828,
+   "pixels": 986552
+  }
+ ]
+}

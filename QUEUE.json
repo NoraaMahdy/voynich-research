@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:27:00+02:00",
+  "last_update": "2026-12-22T17:30:00+02:00",
   "queue": [
     {
       "id": "H1",
@@ -34,14 +34,15 @@
       "id": "H3",
       "title": "علاقة حسابية بين القيم المتتالية",
       "priority": 3,
-      "status": "pending-replication",
+      "status": "done",
       "method": "ارتباط القيم الرقمية المتجاورة في السطر، ومقارنته بتوزيع الخلط.",
       "criterion": "تمرير = الارتباط بره مدى ٩٥٪ من ٢٠٠ خلط. فشل = داخل المدى. يُكتب قبل التشغيل.",
       "corpora": [
         "inputs/ZL3b-n.txt"
       ],
       "data_in_repo": true,
-      "source": "register/2026-12-22-H3-value-arithmetic.md"
+      "source": "register/2026-12-22-H3-controls.md",
+      "result": "أثر طول (M3 مش بنية)"
     },
     {
       "id": "H4",

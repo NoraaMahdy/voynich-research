@@ -1,12 +1,12 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:12:00+02:00",
+  "last_update": "2026-12-22T17:15:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
-    "item_in_progress": "4.6 letter table (data column done, glyph column pending)",
+    "item_in_progress": "4.4 bodies-to-cells assignment (protocol first)",
     "branch": "open-items-audit",
     "main_commit": "4aca4ff",
-    "branch_commit": "c8cd374"
+    "branch_commit": "ad99697"
   },
   "hypotheses_queue": [
     {
@@ -101,7 +101,7 @@
     },
     {
       "id": "F-03",
-      "text": "جدول الحروف من ZL3b: ٢٦ حرفًا مختلفًا، ١٩٣٬٠٩١ حرفًا، o أعلى تكرارًا 13.27%",
+      "text": "جدول الحروف من ZL3b: ٢٥ حرفًا + رمز كبير شاذ «I» بعدد ١ (مش ٢٦ حرفًا)، ١٩٣٬٠٩١ حرفًا، o أعلى تكرارًا 13.27%",
       "source": "outputs/2026-12-22/4.6-letter-table/letters.csv"
     }
   ],
@@ -125,6 +125,32 @@
       "id": "B-04",
       "text": "4.3 حسم فرق ديبيريو",
       "reason": "الفرق ٢–٤ أجسام أصغر من خطأ القياس ±٢–٣ عند الدقة المتاحة"
+    }
+  ],
+  "register_items": [
+    {
+      "item": "4.14",
+      "title": "اختبار الاتجاه (عدم الرجوع)",
+      "status": "Failed",
+      "numbers": "ZL D=+0.016757 (عتبة العدم 0.030236) · IT D=+0.636142 (عتبة 0.023658) · ٩٩٩ تبديلة",
+      "source": "outputs/2026-12-22/4.14-nonreversibility/RESULT.md",
+      "prereg": "PREREG.md (commit a317719 قبل التشغيل)"
+    },
+    {
+      "item": "4.3",
+      "title": "عدّ الحلقات والأجسام على لوحات البروج",
+      "status": "Standing (بحدود الدقة)",
+      "numbers": "٣ حلقات على كل لوحة؛ الأجسام 35/30/29/30/~30 بعدم يقين ±٢–٣؛ فرق ديبيريو ٢–٤ أصغر من خطأ القياس",
+      "source": "outputs/2026-12-22/4.3-zodiac-count/RESULT.md",
+      "prereg": "PROTOCOL.md قبل العدّ"
+    },
+    {
+      "item": "4.6",
+      "title": "جدول الحروف",
+      "status": "Standing للعمود البياني · العمود الوصفي مؤجل على الدقة",
+      "numbers": "٢٥ حرفًا + رمز شاذ «I» بعدد ١؛ ١٩٣٬٠٩١ حرفًا؛ ٣٨٬٢٠٦ كلمة؛ o 13.2678% · e 10.5779% · y 9.2594%",
+      "source": "outputs/2026-12-22/4.6-letter-table/letters.csv",
+      "prereg": "تعريف الأعمدة قبل التشغيل في letter_inventory.py"
     }
   ]
 }

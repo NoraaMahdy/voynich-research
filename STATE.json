@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:18:00+02:00",
+  "last_update": "2026-12-22T17:19:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.4 bodies-to-cells assignment (protocol first)",
@@ -29,8 +29,9 @@
       "id": "H3",
       "title": "علاقة حسابية بين القيم المتتالية",
       "priority": 3,
-      "status": "queued",
-      "criterion_ref": "QUEUE.json#H3"
+      "status": "pending-replication",
+      "criterion_ref": "QUEUE.json#H3",
+      "note": "A: M1b ناجح (0.3365) · B: M3 ناجح (0.1409) — إشارتين مختلفتين، ٨ اختبارات ⇒ التكرار يحكم (بونفيروني 0.05/8)"
     },
     {
       "id": "H4",
@@ -161,6 +162,14 @@
       "numbers": "A: M1 0.094737 (مدى 0.011661–0.036291) فشل · M2 0.388974 نجح · M3 0.105680 مقابل 0.064376 (+64.2%) فشل. B: M1 0.025470 فشل · M2 0.392931 مقابل 0.333680 فشل · M3 0.064496 مقابل 0.050915 (+26.7%) فشل. الضابط bootstrap 1000 على السطور المحجوزة، بذرة 20261222.",
       "source": "register/2026-12-22-H1-local-constraint.md",
       "prereg": "التسامح والفترة مكتوبين في README قبل التشغيل"
+    },
+    {
+      "item": "H3",
+      "title": "علاقة حسابية بين القيم المتتالية",
+      "status": "pending-replication",
+      "numbers": "A: M1b 0.3365 مقابل وسيط عدم 0.2692 (ناجح) · M3 0.1132 مقابل [0.0237، 0.0930] (خارج لكن متداخل مع bootstrap) · B: M3 0.1409 مقابل 0.0669 (ناجح) · M1b فشل. مفيش مقياس ناجح في المجموعتين.",
+      "source": "register/2026-12-22-H3-value-arithmetic.md",
+      "prereg": "المقاييس والتسامح في README قبل التشغيل"
     }
   ]
 }

@@ -72,3 +72,5 @@
 `data/external/` داتا جاية من ميوز: `codes.txt` (خريطة فئات الرسم، ٢١٣ صفحة) و`analyze.log` (لوج تحليل ميوز).
 
 كسر التماثل على الحرف الواحد: 20.93% أعمى و54.42% بمعلومة الجدول، العتبة 70% ⇒ مفيش أداة تنزل على ZL3b.
+
+- 2026-12-22 concept-split-ab + numeric spec/decisions: commit 238ab8a3a1d0beb4658709e7fc30b5b24c937e48; sha256 run.py b23aebd8a11cdc699ee47fad2795273ac70c13a1551f2f4df46bb78290c97d37, lock.md 947f201b72cdac83ab78361961e6177b696719a50746f3818ed35d90953eca19, result.md 1139f58328c75c92c6c8f7acbd0484e4ac33c23f523a38d9a46b2cbb2e36a88b, raw_results.csv 65edca1882d8f3eb2fed67667a9f874a89e5a3147a16460066934eaec92efb83, summary.json 0620a096744a55d185046a11a83d70298ac4ef3f9f5bdc6492e5aac7779064e0, run.log fadeb931ec86c4702f9632164695bc595ed5b240c1fbcbc9e59e9411d5456170, spec-sys-numeric-v3-20261220.md 4935675c2556a9d22c80e41f37775141d364440eae4fb33f15cd317651a404d7, supervisor-decisions-17plus-20261220.md 3e145c91594a4be11c49c7a334dcb48e6b0d6b6b10031a7aac781b986b29f22e, decisions-33-35.md 187627c28cf5af73ea3a1a61dce30213a64acb5966e43a2c5c992979b5dd31cc.

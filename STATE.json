@@ -1,9 +1,9 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:28:00+02:00",
+  "last_update": "2026-12-22T17:29:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
-    "item_in_progress": "4.4 bodies-to-cells assignment (protocol first)",
+    "item_in_progress": "H3 controls (length effect)",
     "branch": "open-items-audit",
     "main_commit": "4aca4ff",
     "branch_commit": "ad99697"
@@ -128,8 +128,8 @@
     },
     {
       "id": "B-04",
-      "text": "4.3 حسم فرق ديبيريو",
-      "reason": "الفرق ٢–٤ أجسام أصغر من خطأ القياس ±٢–٣ عند الدقة المتاحة"
+      "text": "4.4 التعيين جسم-بخانة",
+      "reason": "الفواصل الشعاعية مش مرسومة على طول الحلقة؛ التعيين بقطاع ١٢° بخطأ = خانة كاملة عند الدقة المتاحة"
     }
   ],
   "register_items": [
@@ -180,6 +180,14 @@
       "numbers": "مفردات: A 0.125208 · B 0.098412 · أشكال: A 0.001460 · B 0.000471 · p = 0.004975 (200 خلطة) · ٣ أزواج في A و٦ في B",
       "source": "register/2026-12-22-H2-section-word-vs-shape.md",
       "prereg": "PREREG.md + PREREG-AMENDMENT.md قبل التشغيل"
+    },
+    {
+      "item": "4.4",
+      "title": "ربط الأجسام بخانات الـ٣٠",
+      "status": "Blocked-مسمّى (دقة الصور)",
+      "numbers": "٣ حلقات محسومة · ٣٦ خانة نظرية منها ٣٠ مستخدمة (٣٦٠÷٢٨ = ١٢.٨ ⇒ ١٣ جسمًا كحد أقصى للحلقة) · التعيين جسم-بخانة غير محسوم: الخطأ = خانة كاملة",
+      "source": "outputs/2026-12-22/4.4-bodies-to-cells/RESULT.md + RESULT-2.md",
+      "prereg": "PROTOCOL.md قبل أي تعيين"
     }
   ],
   "lanes": [
@@ -187,7 +195,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:28:00+02:00"
+      "last_activity": "2026-12-22T17:29:00+02:00"
     },
     {
       "id": "analysis",

@@ -1,0 +1,7 @@
+group,metric,book_test,generator,boot_p2.5,boot_median,boot_p97.5,inside_95,gap,gap_within_tolerance,matched
+A,M1_length_tvd_vs_test,0.0,0.094737,0.011661,0.02166,0.036291,False,0.094737,False,False
+A,M2_top50_type_coverage,0.367461,0.388974,0.354348,0.378399,0.401543,True,0.021513,True,True
+A,M3_top50_bigram_coverage,0.064376,0.10568,0.080991,0.089983,0.102387,False,0.041304,False,False
+B,M1_length_tvd_vs_test,0.0,0.02547,0.007094,0.014388,0.024861,False,0.02547,True,False
+B,M2_top50_type_coverage,0.33368,0.392931,0.325659,0.340157,0.355039,False,0.059251,False,False
+B,M3_top50_bigram_coverage,0.050915,0.064496,0.058325,0.063782,0.070048,True,0.013582,False,False

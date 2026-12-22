@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T20:24:00+02:00",
+  "last_update": "2026-12-22T20:36:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
@@ -195,7 +195,15 @@
       "numbers": "ZL D=+0.016757 (عتبة العدم 0.030236) · IT D=+0.636142 (عتبة 0.023658) · ٩٩٩ تبديلة",
       "source": "outputs/2026-12-22/4.14-nonreversibility/RESULT.md",
       "prereg": "PREREG.md (commit a317719 قبل التشغيل)",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+        "inputs/it_50k.txt": "bb96cdcb56d28342c1e909db6b2525448b7767136b7e86a2ccc649a1be66fc19"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt",
+        "inputs/it_50k.txt"
+      ]
     },
     {
       "item": "4.3",
@@ -204,7 +212,14 @@
       "numbers": "٣ حلقات على كل لوحة؛ الأجسام 35/30/29/30/~30 بعدم يقين ±٢–٣؛ فرق ديبيريو ٢–٤ أصغر من خطأ القياس",
       "source": "outputs/2026-12-22/4.3-zodiac-count/RESULT.md",
       "prereg": "PROTOCOL.md قبل العدّ",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "IMAGES.sha256": "(15 صورة، الهاشات جوّه الملف)"
+      },
+      "input_files": [
+        "outputs/2026-12-22/4.3-zodiac-count/IMAGES.sha256"
+      ],
+      "gate_note": "الهاشات في IMAGES.sha256؛ صورة f71v المستخدمة هناك 7eaf3115… (دقة مختلفة عن الأصلية 45f7caf4…)"
     },
     {
       "item": "4.6",
@@ -213,7 +228,13 @@
       "numbers": "٢٥ حرفًا + رمز شاذ «I» بعدد ١؛ ١٩٣٬٠٩١ حرفًا؛ ٣٨٬٢٠٦ كلمة؛ o 13.2678% · e 10.5779% · y 9.2594%",
       "source": "outputs/2026-12-22/4.6-letter-table/letters.csv",
       "prereg": "تعريف الأعمدة قبل التشغيل في letter_inventory.py",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt"
+      ]
     },
     {
       "item": "H1",
@@ -238,7 +259,17 @@
       "source": "register/2026-12-22-H3-value-arithmetic.md",
       "prereg": "المقاييس والتسامح في README قبل التشغيل",
       "note": "الحالة pending-replication اتحولت لـ«أثر طول» بعد ضابطي الطول — الحكم النهائي في H3-controls",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+        "inputs/it_50k.txt": "bb96cdcb56d28342c1e909db6b2525448b7767136b7e86a2ccc649a1be66fc19",
+        "inputs/dante_clean_v1.txt": "45dc87abfc338b8d25056777e77d835ddcd8a35d99049701beaffcfca219f3a8"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt",
+        "inputs/it_50k.txt",
+        "inputs/dante_clean_v1.txt"
+      ]
     },
     {
       "item": "H2",
@@ -247,7 +278,13 @@
       "numbers": "مفردات: A 0.125208 · B 0.098412 · أشكال: A 0.001460 · B 0.000471 · p = 0.004975 (200 خلطة) · ٣ أزواج في A و٦ في B",
       "source": "register/2026-12-22-H2-section-word-vs-shape.md",
       "prereg": "PREREG.md + PREREG-AMENDMENT.md قبل التشغيل",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt"
+      ]
     },
     {
       "item": "4.4",
@@ -256,7 +293,15 @@
       "numbers": "٣ حلقات لكل لوحة (أنصاف أقطار مقاسة) · اختبار شبكة ١٠ خانات × ٣٦° مع ٣٦٠ إزاحة وضابط ٩٩٩: مفيش إزاحة أحسن من العشوائي (p 0.168–1.000، ١٢ شريط) ⇒ مفيش شبكة",
       "source": "outputs/2026-12-22/4.4-bodies-to-cells/RESULT-3.md + geometry-results.json",
       "prereg": "PROTOCOL.md قبل أي تعيين",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "geometry-results.json": "0e1cf0cef557dd012230b613071daa6678fc69c9b699b53cb62f68e1fc1e3586",
+        "IMAGES.sha256": "(15 صورة، الهاشات جوّه الملف)"
+      },
+      "input_files": [
+        "outputs/2026-12-22/4.3-zodiac-count/IMAGES.sha256",
+        "outputs/2026-12-22/4.4-bodies-to-cells/geometry-results.json"
+      ]
     },
     {
       "item": "H3-controls",
@@ -265,7 +310,17 @@
       "numbers": "A: خام 0.1132 → جزئي 0.0262 (p=0.83958) · B: 0.1409 → −0.0147 (p=0.001) · الطول: A 0.1342، B 0.1854 (p=0.00100) · دانتي −0.0713/−0.0702 · أعلام القاعدة الأصلية كلها لا (خطأ إشارة في القاعدة)",
       "source": "register/2026-12-22-H3-controls.md",
       "prereg": "القاعدة الأصلية + تصحيح الإشارة مكتوبين في README",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+        "inputs/it_50k.txt": "bb96cdcb56d28342c1e909db6b2525448b7767136b7e86a2ccc649a1be66fc19",
+        "inputs/dante_clean_v1.txt": "45dc87abfc338b8d25056777e77d835ddcd8a35d99049701beaffcfca219f3a8"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt",
+        "inputs/it_50k.txt",
+        "inputs/dante_clean_v1.txt"
+      ]
     },
     {
       "item": "4.11",
@@ -274,7 +329,12 @@
       "numbers": "شرط القتل المسجل اتحقق: ١٢ كلمة شهر على ١٢ عجلة (المسار ١٢) مش ١١ · manifest Yale: ٨ canvases لقسم البروج، و٦ عجلات اتعدّت بصريًا في ٥ صور · عدد العجلات الكلي غير متحقق",
       "source": "outputs/2026-12-22/4.11-eleven-month/RESULT.md",
       "prereg": "شرط القتل مسجل في السجل قبل التشغيل",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": "external-source",
+      "input_files": [
+        "https://collections.library.yale.edu/manifests/2002046"
+      ],
+      "gate_note": "المصدر manifest خارجي (URL) — مفيش ملف دخل محلي؛ مفيش رقم تشغيل"
     },
     {
       "item": "4.5",
@@ -283,7 +343,13 @@
       "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
       "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
       "prereg": "PROTOCOL.md قبل التشغيل",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "f115v.jpg": "5700486404459fe1abfc11f6347aa0171bd651e39bcf71d594beecfb170ed8a3"
+      },
+      "input_files": [
+        "IIIF 1006275 (f115v) 2676×3697"
+      ]
     },
     {
       "item": "3.5",
@@ -292,7 +358,13 @@
       "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
       "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
       "prereg": "PROTOCOL.md قبل التشغيل",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "f115v.jpg": "5700486404459fe1abfc11f6347aa0171bd651e39bcf71d594beecfb170ed8a3"
+      },
+      "input_files": [
+        "IIIF 1006275 (f115v) 2676×3697"
+      ]
     },
     {
       "item": "4.9",
@@ -301,7 +373,13 @@
       "numbers": "414 تعيين بلا خلية فاضية · 6 جداول × 23 حرفًا × 3 حالات · مطابقة ZL3b: unigram 136/138 (98.55%)، bigram_start 138/138، bigram_end 138/138 · 48 رمزًا على أكتر من ثلاثية، 0 ثلاثية بأكتر من رمز",
       "source": "register/2026-12-22-4.9-naibbe.md",
       "prereg": "PREREG.md قبل التشغيل",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "input_hash": {
+        "naibbe_414.csv": "b9c677e7c6006ed4e7207c8f5250fd69adbe168db72d9ff34b29cc4c64639997"
+      },
+      "input_files": [
+        "outputs/2026-12-22-4.9-naibbe-tables/data/naibbe_414.csv"
+      ]
     },
     {
       "item": "3.2",
@@ -310,7 +388,8 @@
       "numbers": "فهرس BL + Wikimedia Commons + Medieval Bestiary + PICRYL",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
       "prereg": "—",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "لا تنطبق — مفيش رقم تشغيل — نتيجة بحث مصادر (٤ مصادر، مفيش نسخة مصورة). بوابة الأرقام لا تنطبق؛ المصدر مذكور في register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "input_hash": null
     },
     {
       "item": "4.7",
@@ -319,7 +398,8 @@
       "numbers": "—",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
       "prereg": "—",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "لا تنطبق — متوقف بقرار نورا — مفيش رقم ولا تشغيل. لا تنطبق",
+      "input_hash": null
     },
     {
       "item": "3.3",
@@ -328,7 +408,8 @@
       "numbers": "—",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
       "prereg": "—",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "لا تنطبق — متوقف بقرار نورا — مفيش رقم ولا تشغيل. لا تنطبق",
+      "input_hash": null
     },
     {
       "item": "3.4",
@@ -337,7 +418,8 @@
       "numbers": "—",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
       "prereg": "—",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "لا تنطبق — متوقف بقرار نورا — مفيش رقم ولا تشغيل. لا تنطبق",
+      "input_hash": null
     },
     {
       "item": "4.12",
@@ -346,7 +428,8 @@
       "numbers": "McCrone 2009 (EDS) + Zyats 2012",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
       "prereg": "—",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "لا تنطبق — مفيش رقم تشغيل — حكم مبني على منشور (McCrone 2009 · Zyats 2012). لا تنطبق",
+      "input_hash": null
     },
     {
       "item": "3.6",
@@ -355,7 +438,8 @@
       "numbers": "Yale radiocarbon letter + UA/EurekAlert + voynich.nu",
       "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
       "prereg": "—",
-      "number_gate": "ناقص — مفيش هاش خالص"
+      "number_gate": "لا تنطبق — مفيش رقم تشغيل — حكم مبني على منشور (Yale radiocarbon). لا تنطبق",
+      "input_hash": null
     },
     {
       "item": "H5",

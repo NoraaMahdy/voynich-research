@@ -1,9 +1,9 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:48:00+02:00",
+  "last_update": "2026-12-22T17:49:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
-    "item_in_progress": "4.10 ink-boundary attribution at native resolution",
+    "item_in_progress": "4.10 ink-boundary attribution (native images ready)",
     "branch": "open-items-audit",
     "main_commit": "4aca4ff",
     "branch_commit": "ad99697"
@@ -109,6 +109,11 @@
       "id": "F-03",
       "text": "جدول الحروف من ZL3b: ٢٥ حرفًا + رمز كبير شاذ «I» بعدد ١ (مش ٢٦ حرفًا)، ١٩٣٬٠٩١ حرفًا، o أعلى تكرارًا 13.27%",
       "source": "outputs/2026-12-22/4.6-letter-table/letters.csv"
+    },
+    {
+      "id": "F-04",
+      "text": "علامات هامش f115v: ١٣، منها ٧ بمركز أحمر، ومتباعدين بانتظام (CV 0.175؛ والسبعة 0.058 بفاصل مضاعف)",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md"
     }
   ],
   "blockers": [
@@ -210,17 +215,17 @@
     {
       "item": "4.5",
       "title": "النجوم في هامش f115v مقابل السطور",
-      "status": "Failed (ترتيب السطور) · العدد مصحح: ١٣ نجمة منها ٧ حمراء المركز",
-      "numbers": "pitch 48، 52 سطرًا، إحصائية +2.36 بكسل مقابل [−7.65، +8.78]، p=0.2953 · الدقة الأصلية 2676×3697: ١٣ نجمة، ٧ منهم مركزها أحمر ⇒ «السبعة» = الحمراء",
-      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT.md + RESULT-NATIVE.md",
+      "status": "Failed للترتيب على السطور · Standing للانتظام في التباعد",
+      "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
       "prereg": "PROTOCOL.md قبل التشغيل"
     },
     {
       "item": "3.5",
       "title": "النجوم في هامش f115v مقابل السطور",
-      "status": "Failed (ترتيب السطور) · العدد مصحح: ١٣ نجمة منها ٧ حمراء المركز",
-      "numbers": "pitch 48، 52 سطرًا، إحصائية +2.36 بكسل مقابل [−7.65، +8.78]، p=0.2953 · الدقة الأصلية 2676×3697: ١٣ نجمة، ٧ منهم مركزها أحمر ⇒ «السبعة» = الحمراء",
-      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT.md + RESULT-NATIVE.md",
+      "status": "Failed للترتيب على السطور · Standing للانتظام في التباعد",
+      "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
       "prereg": "PROTOCOL.md قبل التشغيل"
     }
   ],
@@ -229,7 +234,7 @@
       "id": "repo",
       "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
       "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
-      "last_activity": "2026-12-22T17:48:00+02:00"
+      "last_activity": "2026-12-22T17:49:00+02:00"
     },
     {
       "id": "analysis",

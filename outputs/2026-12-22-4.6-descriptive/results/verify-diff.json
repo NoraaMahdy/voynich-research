@@ -1,0 +1,14 @@
+{
+ "chars_total": 193091,
+ "differences": [],
+ "distinct": 26,
+ "lines": 5376,
+ "n_differences": 0,
+ "repo_distinct": 26,
+ "repo_symbols": "Iabcdefghijklmnopqrstuvxyz",
+ "repo_total": 193091,
+ "symbols": "Iabcdefghijklmnopqrstuvxyz",
+ "symbols_only_in_mine": [],
+ "symbols_only_in_repo": [],
+ "words": 38206
+}

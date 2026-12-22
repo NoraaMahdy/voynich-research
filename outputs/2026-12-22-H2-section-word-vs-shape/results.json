@@ -1,0 +1,320 @@
+{
+  "diagnostic_only": true,
+  "preregistered": true,
+  "preregistration": {
+    "path": "outputs/diagnostic/section-word-vs-shape-prereg-2026-12-22.md",
+    "commit": "0af64ff7c63cc6b31ecd6fd62c5a4e72a900f1c3",
+    "amendment": "outputs/diagnostic/section-word-vs-shape-prereg-amendment-2026-12-22.md",
+    "amendment_commit": "2701f2fd2b4444d0a0c0e7e5ecced5e4c5d08cc5"
+  },
+  "sources": {
+    "corpus_branch": "diagnostic/records-split-ab-2026-12-22",
+    "corpus_branch_head": "d9491992672da39555bbd9e663d148b10885d9f2",
+    "data_source_commit": "9cb840da1b13698b15d649271d69b4a5f2ab5147",
+    "input": "inputs/ZL3b-n.txt",
+    "input_bytes": 411671,
+    "input_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "saved_shapes": "outputs/2026-12-22-line-template/results/line-shapes.csv",
+    "saved_shapes_sha256": "4de8ebd193be8ffc3ee8eb692213aedd94f71577133bcfdef283bef22dbc67fc"
+  },
+  "checks": {
+    "lines": 3690,
+    "shape_records": 4130,
+    "exact_locus_matches": 3690,
+    "missing_or_mismatched_shapes": 0,
+    "groups": {
+      "A": {
+        "lines": 1380,
+        "words": 10195,
+        "unassigned_section_lines": 0,
+        "unassigned_section_words": 0
+      },
+      "B": {
+        "lines": 2277,
+        "words": 21905,
+        "unassigned_section_lines": 0,
+        "unassigned_section_words": 0
+      },
+      "UNKNOWN": {
+        "lines": 33,
+        "words": 296,
+        "excluded": true
+      }
+    }
+  },
+  "method": {
+    "section_labels": "comments-based SECMAP/ZODIAC from line-template script",
+    "metric": "pairwise Jaccard = intersection / union",
+    "words": "sets of distinct cleaned word types",
+    "shapes": "sets of saved line-shape strings joined by exact locus; shape classes not recalculated",
+    "shuffle": "200 token-occurrence mixes within each Currier, preserving each section's word-token count",
+    "seed": 20261222,
+    "kill_rule": "KILL unless observed mean word Jaccard is strictly below the minimum of all 200 null means"
+  },
+  "historical_shape_reference_not_remeasured": {
+    "line_share_global": 0.086683,
+    "shuffle_median": 0.108959,
+    "shuffle_p95": 0.113317,
+    "p_low": 0.004975,
+    "mean_pairwise_jaccard": 0.007182,
+    "mean_pairwise_jaccard_shuffle_median": 0.009127,
+    "mean_pairwise_jaccard_shuffle_p95": 0.01085
+  },
+  "groups": {
+    "A": {
+      "sections": [
+        {
+          "section": "herbal",
+          "lines": 1062,
+          "word_tokens": 6978,
+          "word_types": 2386,
+          "shape_types": 976
+        },
+        {
+          "section": "pharmaceutical",
+          "lines": 219,
+          "word_tokens": 2294,
+          "word_types": 944,
+          "shape_types": 219
+        },
+        {
+          "section": "text-only",
+          "lines": 99,
+          "word_tokens": 923,
+          "word_types": 542,
+          "shape_types": 99
+        }
+      ],
+      "pair_count": 3,
+      "pairs": [
+        {
+          "pair": "herbal|pharmaceutical",
+          "word_types": [
+            2386,
+            944
+          ],
+          "word_intersection": 420,
+          "word_union": 2910,
+          "word_jaccard": 0.14432989690721648,
+          "shape_types": [
+            976,
+            219
+          ],
+          "shape_intersection": 3,
+          "shape_union": 1192,
+          "shape_jaccard": 0.0025167785234899327
+        },
+        {
+          "pair": "herbal|text-only",
+          "word_types": [
+            2386,
+            542
+          ],
+          "word_intersection": 246,
+          "word_union": 2682,
+          "word_jaccard": 0.09172259507829977,
+          "shape_types": [
+            976,
+            99
+          ],
+          "shape_intersection": 2,
+          "shape_union": 1073,
+          "shape_jaccard": 0.001863932898415657
+        },
+        {
+          "pair": "pharmaceutical|text-only",
+          "word_types": [
+            944,
+            542
+          ],
+          "word_intersection": 182,
+          "word_union": 1304,
+          "word_jaccard": 0.13957055214723926,
+          "shape_types": [
+            219,
+            99
+          ],
+          "shape_intersection": 0,
+          "shape_union": 318,
+          "shape_jaccard": 0
+        }
+      ],
+      "word_mean_pairwise_jaccard": 0.12520768137758517,
+      "shape_mean_pairwise_jaccard": 0.0014602371406351965,
+      "stronger_separation": "shapes",
+      "same_pair_order": false,
+      "pearson": -0.18798735991461618,
+      "spearman": 0.5,
+      "shuffle": {
+        "reps": 200,
+        "seed": 20261222,
+        "observed": 0.12520768137758517,
+        "min": 0.14473799645625798,
+        "p5": 0.1490193792994152,
+        "median": 0.15368443774183363,
+        "p95": 0.1596055839927197,
+        "max": 0.16298763356014245,
+        "p_low": 0.004975124378109453,
+        "p_high": 1,
+        "kill": false
+      }
+    },
+    "B": {
+      "sections": [
+        {
+          "section": "biological",
+          "lines": 663,
+          "word_tokens": 5825,
+          "word_types": 1361,
+          "shape_types": 663
+        },
+        {
+          "section": "cosmological",
+          "lines": 12,
+          "word_tokens": 100,
+          "word_types": 82,
+          "shape_types": 12
+        },
+        {
+          "section": "herbal",
+          "lines": 354,
+          "word_tokens": 3232,
+          "word_types": 1314,
+          "shape_types": 352
+        },
+        {
+          "section": "text-only",
+          "lines": 1248,
+          "word_tokens": 12748,
+          "word_types": 3380,
+          "shape_types": 1246
+        }
+      ],
+      "pair_count": 6,
+      "pairs": [
+        {
+          "pair": "biological|cosmological",
+          "word_types": [
+            1361,
+            82
+          ],
+          "word_intersection": 44,
+          "word_union": 1399,
+          "word_jaccard": 0.031451036454610434,
+          "shape_types": [
+            663,
+            12
+          ],
+          "shape_intersection": 0,
+          "shape_union": 675,
+          "shape_jaccard": 0
+        },
+        {
+          "pair": "biological|herbal",
+          "word_types": [
+            1361,
+            1314
+          ],
+          "word_intersection": 410,
+          "word_union": 2265,
+          "word_jaccard": 0.18101545253863136,
+          "shape_types": [
+            663,
+            352
+          ],
+          "shape_intersection": 0,
+          "shape_union": 1015,
+          "shape_jaccard": 0
+        },
+        {
+          "pair": "biological|text-only",
+          "word_types": [
+            1361,
+            3380
+          ],
+          "word_intersection": 679,
+          "word_union": 4062,
+          "word_jaccard": 0.16715903495814868,
+          "shape_types": [
+            663,
+            1246
+          ],
+          "shape_intersection": 3,
+          "shape_union": 1906,
+          "shape_jaccard": 0.0015739769150052466
+        },
+        {
+          "pair": "cosmological|herbal",
+          "word_types": [
+            82,
+            1314
+          ],
+          "word_intersection": 51,
+          "word_union": 1345,
+          "word_jaccard": 0.0379182156133829,
+          "shape_types": [
+            12,
+            352
+          ],
+          "shape_intersection": 0,
+          "shape_union": 364,
+          "shape_jaccard": 0
+        },
+        {
+          "pair": "cosmological|text-only",
+          "word_types": [
+            82,
+            3380
+          ],
+          "word_intersection": 59,
+          "word_union": 3403,
+          "word_jaccard": 0.017337643255950632,
+          "shape_types": [
+            12,
+            1246
+          ],
+          "shape_intersection": 0,
+          "shape_union": 1258,
+          "shape_jaccard": 0
+        },
+        {
+          "pair": "herbal|text-only",
+          "word_types": [
+            1314,
+            3380
+          ],
+          "word_intersection": 632,
+          "word_union": 4062,
+          "word_jaccard": 0.15558838010832102,
+          "shape_types": [
+            352,
+            1246
+          ],
+          "shape_intersection": 2,
+          "shape_union": 1596,
+          "shape_jaccard": 0.0012531328320802004
+        }
+      ],
+      "word_mean_pairwise_jaccard": 0.09841162715484082,
+      "shape_mean_pairwise_jaccard": 0.00047118495784757446,
+      "stronger_separation": "shapes",
+      "same_pair_order": false,
+      "pearson": 0.6350703549504528,
+      "spearman": 0.4394802124588286,
+      "shuffle": {
+        "reps": 200,
+        "seed": 20261222,
+        "observed": 0.09841162715484082,
+        "min": 0.11604664426440019,
+        "p5": 0.11756150020651647,
+        "median": 0.1200845665594608,
+        "p95": 0.12282357310141313,
+        "max": 0.12444260412774266,
+        "p_low": 0.004975124378109453,
+        "p_high": 1,
+        "kill": false
+      }
+    }
+  },
+  "shuffle_draws": "200-replicate null draws are regenerable with the committed script; this JSON stores distribution summaries rather than the full draw arrays."
+}

@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T17:22:00+02:00",
+  "last_update": "2026-12-22T17:27:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.4 bodies-to-cells assignment (protocol first)",
@@ -22,8 +22,10 @@
       "id": "H2",
       "title": "مصدر فصل الأقسام",
       "priority": 2,
-      "status": "queued",
-      "criterion_ref": "QUEUE.json#H2"
+      "status": "done",
+      "criterion_ref": "QUEUE.json#H2",
+      "result": "Standing",
+      "note": "الفصل موجود في المفردات والأشكال، شرط القتل ما اتحققش؛ ادعاء «الشكل أقوى» مش مدعوم (مقياسين مختلفين)"
     },
     {
       "id": "H3",
@@ -170,6 +172,14 @@
       "numbers": "A: M1b 0.3365 مقابل وسيط عدم 0.2692 (ناجح) · M3 0.1132 مقابل [0.0237، 0.0930] (خارج لكن متداخل مع bootstrap) · B: M3 0.1409 مقابل 0.0669 (ناجح) · M1b فشل. مفيش مقياس ناجح في المجموعتين.",
       "source": "register/2026-12-22-H3-value-arithmetic.md",
       "prereg": "المقاييس والتسامح في README قبل التشغيل"
+    },
+    {
+      "item": "H2",
+      "title": "مصدر فصل الأقسام (كلمات مقابل شكل)",
+      "status": "done — Standing",
+      "numbers": "مفردات: A 0.125208 · B 0.098412 · أشكال: A 0.001460 · B 0.000471 · p = 0.004975 (200 خلطة) · ٣ أزواج في A و٦ في B",
+      "source": "register/2026-12-22-H2-section-word-vs-shape.md",
+      "prereg": "PREREG.md + PREREG-AMENDMENT.md قبل التشغيل"
     }
   ],
   "lanes": [
@@ -189,7 +199,7 @@
       "id": "gpt",
       "owner": "agent-01MACWVWY7NZ5GHEZHVF94JRR7",
       "scope": "H2 فصل الأقسام",
-      "last_activity": null
+      "last_activity": "2026-12-22T17:27:00+02:00"
     },
     {
       "id": "muse",

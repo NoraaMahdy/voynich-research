@@ -1,0 +1,434 @@
+{
+ "branch": "diagnostic/numeric-official-split-2026-12-22",
+ "date": "2026-12-22",
+ "delta_A_minus_B": {
+  "a3": {
+   "A": true,
+   "B": false
+  },
+  "bar_q_numeric_gain": -0.9207486717255433,
+  "coverage_selection": 0.07496235814527497,
+  "coverage_whole": 0.0840855995293357,
+  "k3_within_0_05": 0,
+  "margin_over_bar": 0.17154708775775074,
+  "numeric_gain": -0.7492015839677926
+ },
+ "python": "3.10.12",
+ "runs": {
+  "A": {
+   "S": [
+    0,
+    1,
+    -1,
+    -3,
+    4,
+    3,
+    -5,
+    -4,
+    2
+   ],
+   "a3": {
+    "all_three": true,
+    "column": 3,
+    "relative_deviation": 0.045528888562187564,
+    "sections": {
+     "herbal": {
+      "coverage": 0.9461015948021264,
+      "words": 6978
+     },
+     "pharmaceutical": {
+      "coverage": 0.9596774193548387,
+      "words": 2294
+     }
+    }
+   },
+   "bar_coverage_pass": true,
+   "bar_coverage_threshold": 0.9,
+   "bar_q_numeric_gain": 1.4415450451577376,
+   "bar_raw_max_numeric_gain": 1.5173399963603562,
+   "column_score": 1.0,
+   "column_score_bar_q": 1.0,
+   "column_score_degenerate": true,
+   "coverage_selection": 0.9426229508196722,
+   "coverage_selection_ok": 2415,
+   "coverage_selection_total": 2562,
+   "coverage_whole": 0.9492687846696923,
+   "coverage_whole_ok": 9412,
+   "coverage_whole_total": 9915,
+   "decisions_17_32_sha256": "3e145c91594a4be11c49c7a334dcb48e6b0d6b6b10031a7aac781b986b29f22e",
+   "decisions_33_35_sha256": "187627c28cf5af73ea3a1a61dce30213a64acb5966e43a2c5c992979b5dd31cc",
+   "digit_values": {
+    "a": 1,
+    "ch": 3,
+    "d": 0,
+    "e": 4,
+    "i": 2,
+    "o": 6,
+    "y": 5
+   },
+   "eligible_columns": 21,
+   "excluded_columns": 3,
+   "files": {
+    "SHA256SUMS": {
+     "bytes": 235,
+     "sha256": "e8109ba30253af5756a57429b5d3581a7e1b21604d46cb86141d666f3d44a685"
+    },
+    "manifest.json": {
+     "bytes": 981,
+     "sha256": "91895851278f1091864f60ffe72dad735ba742061851d2ff9689d4e69d9072ac"
+    },
+    "report.md": {
+     "bytes": 2627,
+     "sha256": "1d8f70216e27c696b425571bf1c0cbc3e9a69aba25a8879fce2b09da4ac3825f"
+    },
+    "results.json": {
+     "bytes": 212169,
+     "sha256": "8b823f8d0ed67ae82e01be2c16b677b8fa601d7b8ba7d39732c8efa880a21f9f"
+    },
+    "stdout.log": {
+     "bytes": 83172,
+     "sha256": "1eea1ea0d8bada3f9192ce559fbbec237f607b7ee03acc36fb2899bbe7a5cb7f"
+    }
+   },
+   "k": 7,
+   "k1_gate_passed": true,
+   "k1_manuscript_coverage": 0.9492687846696923,
+   "k2_compared_metrics": [
+    "numeric_gain"
+   ],
+   "k2_fired": false,
+   "k3_fired": false,
+   "k3_of": 100,
+   "k3_within_0_05": 0,
+   "learn_pairs": 451,
+   "margin_over_bar": 0.6029736299632735,
+   "mismatch_count": 120,
+   "mismatch_items": [
+    "zl_bytes",
+    "zl_sha256",
+    "cleaning_lines",
+    "cleaning_words",
+    "cleaning_units",
+    "cleaning_pairs",
+    "cleaning_alphabet",
+    "split_lines_learn",
+    "split_words_learn",
+    "membership_hash_learn",
+    "reserved15_csv_membership_learn",
+    "split_lines_selection",
+    "split_words_selection",
+    "membership_hash_selection",
+    "reserved15_csv_membership_selection",
+    "split_lines_heldout",
+    "split_words_heldout",
+    "membership_hash_heldout",
+    "reserved15_csv_membership_heldout",
+    "total_rotations"
+   ],
+   "n_controls": 95,
+   "numeric_gain": 2.044518675121011,
+   "rule": "additive",
+   "selection_pairs": 78,
+   "size": {
+    "alphabet": 29,
+    "lines": 1380,
+    "pages_with_eligible_lines": 113,
+    "pairs": 33474,
+    "split_lines": {
+     "heldout": 204,
+     "learn": 823,
+     "selection": 353
+    },
+    "split_words": {
+     "heldout": 1502,
+     "learn": 6056,
+     "selection": 2637
+    },
+    "units": 43669,
+    "words": 10195
+   },
+   "spec_sha256": "4935675c2556a9d22c80e41f37775141d364440eae4fb33f15cd317651a404d7",
+   "total_rotations": 104855,
+   "verdict": "numeric system — conditional"
+  },
+  "B": {
+   "S": [
+    0,
+    1,
+    2,
+    -2,
+    -1,
+    5,
+    -5,
+    -3,
+    4
+   ],
+   "a3": {
+    "all_three": false,
+    "column": 2,
+    "relative_deviation": 0.0471447543160691,
+    "sections": {
+     "biological": {
+      "coverage": 0.8539482879105521,
+      "words": 5825
+     },
+     "recipes": {
+      "coverage": 0.8716881150643452,
+      "words": 10806
+     }
+    }
+   },
+   "bar_coverage_pass": false,
+   "bar_coverage_threshold": 0.9,
+   "bar_q_numeric_gain": 2.362293716883281,
+   "bar_raw_max_numeric_gain": 2.3939824305879593,
+   "column_score": 1.0,
+   "column_score_bar_q": 1.0,
+   "column_score_degenerate": true,
+   "coverage_selection": 0.8676605926743972,
+   "coverage_selection_ok": 4714,
+   "coverage_selection_total": 5433,
+   "coverage_whole": 0.8651831851403566,
+   "coverage_whole_ok": 18585,
+   "coverage_whole_total": 21481,
+   "decisions_17_32_sha256": "3e145c91594a4be11c49c7a334dcb48e6b0d6b6b10031a7aac781b986b29f22e",
+   "decisions_33_35_sha256": "187627c28cf5af73ea3a1a61dce30213a64acb5966e43a2c5c992979b5dd31cc",
+   "digit_values": {
+    "a": 3,
+    "d": 2,
+    "e": 6,
+    "i": 1,
+    "k": 0,
+    "o": 5,
+    "y": 4
+   },
+   "eligible_columns": 14,
+   "excluded_columns": 0,
+   "files": {
+    "SHA256SUMS": {
+     "bytes": 235,
+     "sha256": "55c021fcaad2b766c5ddb9aca9a3ac09eabd3320c079844b0b8c4569aa3d6ab9"
+    },
+    "manifest.json": {
+     "bytes": 960,
+     "sha256": "45525b6085754041b93c3b96dc01a5046e89965d1a89f8b554ca502384d11735"
+    },
+    "report.md": {
+     "bytes": 2603,
+     "sha256": "b79ae5d28306eb013cba6f6825afdb6da7236d07675fa648a5e930187eb6e252"
+    },
+    "results.json": {
+     "bytes": 227834,
+     "sha256": "a7584ff1a7b347e6e8faef142b1f9d747b95f0b117cd83bec5df1d4bd4346d74"
+    },
+    "stdout.log": {
+     "bytes": 94423,
+     "sha256": "399e0ccb5e76120c50c4c0c067f879a54433cc61cad48dce40b5a3996a251253"
+    }
+   },
+   "k": 7,
+   "k1_gate_passed": true,
+   "k1_manuscript_coverage": 0.8651831851403566,
+   "k2_compared_metrics": [
+    "numeric_gain"
+   ],
+   "k2_fired": false,
+   "k3_fired": false,
+   "k3_of": 100,
+   "k3_within_0_05": 0,
+   "learn_pairs": 775,
+   "margin_over_bar": 0.4314265422055228,
+   "mismatch_count": 120,
+   "mismatch_items": [
+    "zl_bytes",
+    "zl_sha256",
+    "cleaning_lines",
+    "cleaning_words",
+    "cleaning_units",
+    "cleaning_pairs",
+    "cleaning_alphabet",
+    "split_lines_learn",
+    "split_words_learn",
+    "membership_hash_learn",
+    "reserved15_csv_membership_learn",
+    "split_lines_selection",
+    "split_words_selection",
+    "membership_hash_selection",
+    "reserved15_csv_membership_selection",
+    "split_lines_heldout",
+    "split_words_heldout",
+    "membership_hash_heldout",
+    "reserved15_csv_membership_heldout",
+    "total_rotations"
+   ],
+   "n_controls": 95,
+   "numeric_gain": 2.7937202590888037,
+   "rule": "additive",
+   "selection_pairs": 136,
+   "size": {
+    "alphabet": 29,
+    "lines": 2277,
+    "pages_with_eligible_lines": 81,
+    "pairs": 79795,
+    "split_lines": {
+     "heldout": 340,
+     "learn": 1356,
+     "selection": 581
+    },
+    "split_words": {
+     "heldout": 3249,
+     "learn": 13114,
+     "selection": 5542
+    },
+    "units": 101700,
+    "words": 21905
+   },
+   "spec_sha256": "4935675c2556a9d22c80e41f37775141d364440eae4fb33f15cd317651a404d7",
+   "total_rotations": 170566,
+   "verdict": "no-signal"
+  },
+  "full": {
+   "S": [
+    0,
+    2,
+    1,
+    -2,
+    -1,
+    -3,
+    5,
+    3,
+    6
+   ],
+   "a3": {
+    "all_three": true,
+    "column": 2,
+    "relative_deviation": 0.042626328667518566,
+    "sections": {
+     "herbal": {
+      "coverage": 0.9412707957506514,
+      "words": 10249
+     },
+     "recipes": {
+      "coverage": 0.9095401994528285,
+      "words": 11548
+     }
+    }
+   },
+   "bar_coverage_pass": true,
+   "bar_coverage_threshold": 0.9,
+   "bar_q_numeric_gain": 1.8814418209000947,
+   "bar_raw_max_numeric_gain": 1.9437940377577538,
+   "column_score": 1.0,
+   "column_score_bar_q": 1.0,
+   "column_score_degenerate": true,
+   "coverage_selection": 0.9214135672803657,
+   "coverage_selection_ok": 7457,
+   "coverage_selection_total": 8093,
+   "coverage_whole": 0.9204198052255035,
+   "coverage_whole_ok": 29204,
+   "coverage_whole_total": 31729,
+   "decisions_17_32_sha256": "3e145c91594a4be11c49c7a334dcb48e6b0d6b6b10031a7aac781b986b29f22e",
+   "decisions_33_35_sha256": "187627c28cf5af73ea3a1a61dce30213a64acb5966e43a2c5c992979b5dd31cc",
+   "digit_values": {
+    "a": 3,
+    "ch": 0,
+    "d": 2,
+    "e": 5,
+    "i": 1,
+    "o": 6,
+    "y": 4
+   },
+   "eligible_columns": 21,
+   "excluded_columns": 3,
+   "files": {
+    "SHA256SUMS": {
+     "bytes": 235,
+     "sha256": "8a35040ed9e9dd5be0e6915db62a75ca1f657640f27f1c089cb60a591bbdff33"
+    },
+    "manifest.json": {
+     "bytes": 981,
+     "sha256": "08054af9d29a09326bbabe8224a1111c0547a338b978f0702b654c8bd6574ff7"
+    },
+    "report.md": {
+     "bytes": 2620,
+     "sha256": "257a371e225a1fcb55f61a67e232cff951bc539acfaed765f84c7dfa4074f228"
+    },
+    "results.json": {
+     "bytes": 121265,
+     "sha256": "01f9f1bdc93ab77140515ed524d2a65af234eb9124639b2ac922c09551d977d1"
+    },
+    "stdout.log": {
+     "bytes": 8288,
+     "sha256": "6b71ce5cfed1ee0ecd4aceae2c58c6e3414d9764b8b820e3c265828d2a077572"
+    }
+   },
+   "k": 7,
+   "k1_gate_passed": true,
+   "k1_manuscript_coverage": 0.9204198052255035,
+   "k2_compared_metrics": [
+    "numeric_gain"
+   ],
+   "k2_fired": false,
+   "k3_fired": false,
+   "k3_of": 100,
+   "k3_within_0_05": 0,
+   "learn_pairs": 1235,
+   "margin_over_bar": 0.658716439079365,
+   "mismatch_count": 0,
+   "mismatch_items": [],
+   "n_controls": 95,
+   "numeric_gain": 2.5401582599794597,
+   "rule": "additive",
+   "selection_pairs": 218,
+   "size": {
+    "alphabet": 31,
+    "lines": 3690,
+    "pages_with_eligible_lines": 202,
+    "pairs": 114345,
+    "split_lines": {
+     "heldout": 547,
+     "learn": 2200,
+     "selection": 943
+    },
+    "split_words": {
+     "heldout": 4782,
+     "learn": 19341,
+     "selection": 8273
+    },
+    "units": 146741,
+    "words": 32396
+   },
+   "spec_sha256": "4935675c2556a9d22c80e41f37775141d364440eae4fb33f15cd317651a404d7",
+   "total_rotations": 278010,
+   "verdict": "numeric system — conditional"
+  }
+ },
+ "script": {
+  "bytes": 56646,
+  "modified": false,
+  "path": "plans/2026-12-21/numeric/script/numeric_v34.py",
+  "sha256": "38f6ecc60228bc9e77c35f1f9d5ca8b505c96353c9d0b05c3220dad5ade27803"
+ },
+ "verdicts": {
+  "A": "numeric system — conditional",
+  "B": "no-signal",
+  "full": "numeric system — conditional"
+ },
+ "zl_inputs": {
+  "A": {
+   "bytes": 141993,
+   "path_note": "Currier A only: repo ZL3b-n.txt filtered to the 1380 loci in zl-lines-currier-A.txt",
+   "sha256": "306a89e43a1e1a4f8df27d9a5db0c90a2bad82e79c463cb0c41dd5d6b99b2f87"
+  },
+  "B": {
+   "bytes": 232377,
+   "path_note": "Currier B only: repo ZL3b-n.txt filtered to the 2277 loci in zl-lines-currier-B.txt",
+   "sha256": "8245fa41b8a7a72fc1d5a93f22c43eee87d07abad5f56aed8f0f7320c000fc82"
+  },
+  "full": {
+   "bytes": 411671,
+   "path_note": "full manuscript, repo inputs/ZL3b-n.txt verbatim",
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  }
+ }
+}

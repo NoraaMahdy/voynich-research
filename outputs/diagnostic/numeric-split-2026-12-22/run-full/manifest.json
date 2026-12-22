@@ -1,0 +1,22 @@
+{
+ "date_utc": "2026-12-21",
+ "definition_frozen_at": "2026-12-21",
+ "frozen_by": "Noraa",
+ "inputs": {
+  "bps1_hash": "e109803e67aa5f7e1e74d0a0216054dbb49e32cc2ef7d0854ee3434189e4de6a",
+  "membership_hash": {
+   "heldout": "0ac0864a7dce50ed603ce197b3ec00aa256f8e698fea2249c6f3ac865a3eaba5",
+   "learn": "417c7dbaff748da0cb51cac85bb6c346771dbb14cc01b2f807fb7dccd583f416",
+   "selection": "a703a8a0e898066c4229e9391af1201418f30cde11f8715d9357c78351bc1fab"
+  }
+ },
+ "report_sha256": "257a371e225a1fcb55f61a67e232cff951bc539acfaed765f84c7dfa4074f228",
+ "results_bytes": 121265,
+ "results_sha256": "01f9f1bdc93ab77140515ed524d2a65af234eb9124639b2ac922c09551d977d1",
+ "rule_id": "SYS-NUMERIC-1",
+ "rule_version": "3.0",
+ "run_id": "sys-numeric-1-v3-official-20261221",
+ "script_sha256": "38f6ecc60228bc9e77c35f1f9d5ca8b505c96353c9d0b05c3220dad5ade27803",
+ "spec_sha256": "4935675c2556a9d22c80e41f37775141d364440eae4fb33f15cd317651a404d7",
+ "verdict": "numeric system — conditional"
+}

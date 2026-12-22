@@ -1,0 +1,7 @@
+language,phase,n_words,correct,acceptable,correct_acceptable,pct_correct_acceptable,invalid,pct_invalid
+A,before,10765,9654,652,10306,95.736,459,4.264
+A,after,10765,9739,655,10394,96.554,371,3.446
+B,before,22854,21405,946,22351,97.799,503,2.201
+B,after,22854,21471,953,22424,98.118,430,1.882
+unspecified,before,571,491,40,531,92.995,40,7.005
+unspecified,after,571,498,40,538,94.221,33,5.779

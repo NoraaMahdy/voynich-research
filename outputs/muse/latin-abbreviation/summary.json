@@ -1,0 +1,14 @@
+{
+ "words": 36607,
+ "inventory": 31,
+ "legal_rate_full": 0.997951211516923,
+ "legal_rate_sample": 0.9980332705072523,
+ "shuffle_p95": 0.9932803408997788,
+ "shuffle_max": 0.9990985823158239,
+ "verdict": "FAIL",
+ "inputs": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "cappelli_djvu.txt": "cb83086ae8b5b68c963c02020672be19e7d6aa374c4e06241663d870eea57eac"
+ },
+ "rerun": "python3 run.py"
+}

@@ -1,0 +1,2775 @@
+{
+ "akkadian": {
+  "grid": null,
+  "grid_note": "sign grid not built: ORACC tokenisation is not reliably sign-separated",
+  "path": "outputs/2026-12-22-H5-control-corpora/data/akkadian.txt",
+  "resyllab": {
+   "label": "akkadian",
+   "mean_syllables_per_word": 2.3115,
+   "recovery": null,
+   "syllables": 249062,
+   "top10": [
+    "a",
+    "i",
+    "na",
+    "Za",
+    "u",
+    "li",
+    "ma",
+    "ni",
+    "e",
+    "Zu"
+   ],
+   "top52_coverage": 0.8008,
+   "types": 1818,
+   "types_for_95pct": 278,
+   "words": 107749
+  },
+  "sha256": "33fa92b50f1a1126f558277f19ae386a2c6d19410f7a57d0282a65310015afaa",
+  "stream": {
+   "cc_pair_rate": 0.1046,
+   "cc_pairs": 38737,
+   "final_consonant_rate": 0.2073,
+   "inventory": 24,
+   "label": "akkadian",
+   "mean_shapes_per_word": 4.4359,
+   "pairs": 370213,
+   "shapes": 477962,
+   "top4_final_share": 0.8124,
+   "top_final_shapes": [
+    [
+     "a",
+     46724
+    ],
+    [
+     "u",
+     19339
+    ],
+    [
+     "i",
+     16468
+    ],
+    [
+     "x",
+     4999
+    ],
+    [
+     "r",
+     3281
+    ],
+    [
+     "e",
+     2883
+    ],
+    [
+     "Z",
+     2313
+    ],
+    [
+     "n",
+     2311
+    ],
+    [
+     "l",
+     1895
+    ],
+    [
+     "b",
+     1657
+    ]
+   ],
+   "words": 107749
+  }
+ },
+ "cypriot": {
+  "dropped_top": [],
+  "grid": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "d",
+     "e"
+    ],
+    [
+     "f",
+     "o"
+    ],
+    [
+     "j",
+     "a"
+    ],
+    [
+     "j",
+     "o"
+    ],
+    [
+     "k",
+     "a"
+    ],
+    [
+     "k",
+     "e"
+    ],
+    [
+     "k",
+     "i"
+    ],
+    [
+     "k",
+     "o"
+    ],
+    [
+     "k",
+     "u"
+    ],
+    [
+     "l",
+     "a"
+    ],
+    [
+     "l",
+     "e"
+    ],
+    [
+     "l",
+     "i"
+    ],
+    [
+     "l",
+     "o"
+    ],
+    [
+     "l",
+     "u"
+    ],
+    [
+     "m",
+     "a"
+    ],
+    [
+     "m",
+     "e"
+    ],
+    [
+     "m",
+     "i"
+    ],
+    [
+     "m",
+     "o"
+    ],
+    [
+     "m",
+     "u"
+    ],
+    [
+     "n",
+     "a"
+    ],
+    [
+     "n",
+     "e"
+    ],
+    [
+     "n",
+     "i"
+    ],
+    [
+     "n",
+     "o"
+    ],
+    [
+     "n",
+     "u"
+    ],
+    [
+     "p",
+     "a"
+    ],
+    [
+     "p",
+     "e"
+    ],
+    [
+     "p",
+     "i"
+    ],
+    [
+     "p",
+     "o"
+    ],
+    [
+     "p",
+     "u"
+    ],
+    [
+     "r",
+     "a"
+    ],
+    [
+     "r",
+     "e"
+    ],
+    [
+     "r",
+     "i"
+    ],
+    [
+     "r",
+     "o"
+    ],
+    [
+     "r",
+     "u"
+    ],
+    [
+     "s",
+     "a"
+    ],
+    [
+     "s",
+     "e"
+    ],
+    [
+     "s",
+     "i"
+    ],
+    [
+     "s",
+     "o"
+    ],
+    [
+     "s",
+     "u"
+    ],
+    [
+     "t",
+     "a"
+    ],
+    [
+     "t",
+     "e"
+    ],
+    [
+     "t",
+     "i"
+    ],
+    [
+     "t",
+     "o"
+    ],
+    [
+     "t",
+     "u"
+    ],
+    [
+     "w",
+     "a"
+    ],
+    [
+     "w",
+     "e"
+    ],
+    [
+     "w",
+     "i"
+    ],
+    [
+     "w",
+     "o"
+    ],
+    [
+     "x",
+     "e"
+    ],
+    [
+     "y",
+     "u"
+    ],
+    [
+     "z",
+     "a"
+    ],
+    [
+     "z",
+     "o"
+    ]
+   ],
+   "complex_onset_list": [],
+   "complex_onset_types": 0,
+   "gaps": [
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.5395,
+     "nucleus": "a",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.4318,
+     "nucleus": "i",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.5342,
+     "nucleus": "o",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.1213,
+     "nucleus": "u",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2698,
+     "nucleus": "a",
+     "onset": "f"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.1866,
+     "nucleus": "e",
+     "onset": "f"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2159,
+     "nucleus": "i",
+     "onset": "f"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.0607,
+     "nucleus": "u",
+     "onset": "f"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 5.2237,
+     "nucleus": "e",
+     "onset": "j"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 6.0456,
+     "nucleus": "i",
+     "onset": "j"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 1.6982,
+     "nucleus": "u",
+     "onset": "j"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 12.7365,
+     "nucleus": "u",
+     "onset": "w"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.8093,
+     "nucleus": "a",
+     "onset": "x"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.6477,
+     "nucleus": "i",
+     "onset": "x"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.8013,
+     "nucleus": "o",
+     "onset": "x"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.182,
+     "nucleus": "u",
+     "onset": "x"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2698,
+     "nucleus": "a",
+     "onset": "y"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.1866,
+     "nucleus": "e",
+     "onset": "y"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2159,
+     "nucleus": "i",
+     "onset": "y"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2671,
+     "nucleus": "o",
+     "onset": "y"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 5.9699,
+     "nucleus": "e",
+     "onset": "z"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 6.9093,
+     "nucleus": "i",
+     "onset": "z"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 1.9408,
+     "nucleus": "u",
+     "onset": "z"
+    }
+   ],
+   "gaps_with_expected_ge_1": 7,
+   "grid_cells_filled": 57,
+   "grid_cells_total": 80,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "grid_fill": 0.7125,
+   "grid_rows": [
+    "",
+    "d",
+    "f",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "p",
+    "r",
+    "s",
+    "t",
+    "w",
+    "x",
+    "y",
+    "z"
+   ],
+   "ill_formed_list": [],
+   "ill_formed_multi_vowel_types": 0,
+   "ill_formed_no_vowel_types": 0,
+   "ill_formed_token_share": 0.0,
+   "ill_formed_types": 0,
+   "label": "cypriot",
+   "n_perm": 1000,
+   "null_fill_max": 0.6,
+   "null_fill_mean": 0.5154,
+   "null_fill_p_ge_observed": 0.0,
+   "seed": 20261223,
+   "sign_tokens": 4122,
+   "sign_types": 57,
+   "syllable_valid_token_share": 1.0,
+   "syllable_valid_type_share": 1.0,
+   "syllable_valid_types": 57,
+   "with_coda_token_share": 0.0,
+   "with_coda_types": 0
+  },
+  "known": {
+   "corpus_values": 57,
+   "corpus_values_outside_known": [
+    "de",
+    "fo",
+    "yu"
+   ],
+   "grid_on_corpus": {
+    "cells": [
+     [
+      "",
+      "a"
+     ],
+     [
+      "",
+      "e"
+     ],
+     [
+      "",
+      "i"
+     ],
+     [
+      "",
+      "o"
+     ],
+     [
+      "",
+      "u"
+     ],
+     [
+      "d",
+      "e"
+     ],
+     [
+      "f",
+      "o"
+     ],
+     [
+      "j",
+      "a"
+     ],
+     [
+      "j",
+      "o"
+     ],
+     [
+      "k",
+      "a"
+     ],
+     [
+      "k",
+      "e"
+     ],
+     [
+      "k",
+      "i"
+     ],
+     [
+      "k",
+      "o"
+     ],
+     [
+      "k",
+      "u"
+     ],
+     [
+      "l",
+      "a"
+     ],
+     [
+      "l",
+      "e"
+     ],
+     [
+      "l",
+      "i"
+     ],
+     [
+      "l",
+      "o"
+     ],
+     [
+      "l",
+      "u"
+     ],
+     [
+      "m",
+      "a"
+     ],
+     [
+      "m",
+      "e"
+     ],
+     [
+      "m",
+      "i"
+     ],
+     [
+      "m",
+      "o"
+     ],
+     [
+      "m",
+      "u"
+     ],
+     [
+      "n",
+      "a"
+     ],
+     [
+      "n",
+      "e"
+     ],
+     [
+      "n",
+      "i"
+     ],
+     [
+      "n",
+      "o"
+     ],
+     [
+      "n",
+      "u"
+     ],
+     [
+      "p",
+      "a"
+     ],
+     [
+      "p",
+      "e"
+     ],
+     [
+      "p",
+      "i"
+     ],
+     [
+      "p",
+      "o"
+     ],
+     [
+      "p",
+      "u"
+     ],
+     [
+      "r",
+      "a"
+     ],
+     [
+      "r",
+      "e"
+     ],
+     [
+      "r",
+      "i"
+     ],
+     [
+      "r",
+      "o"
+     ],
+     [
+      "r",
+      "u"
+     ],
+     [
+      "s",
+      "a"
+     ],
+     [
+      "s",
+      "e"
+     ],
+     [
+      "s",
+      "i"
+     ],
+     [
+      "s",
+      "o"
+     ],
+     [
+      "s",
+      "u"
+     ],
+     [
+      "t",
+      "a"
+     ],
+     [
+      "t",
+      "e"
+     ],
+     [
+      "t",
+      "i"
+     ],
+     [
+      "t",
+      "o"
+     ],
+     [
+      "t",
+      "u"
+     ],
+     [
+      "w",
+      "a"
+     ],
+     [
+      "w",
+      "e"
+     ],
+     [
+      "w",
+      "i"
+     ],
+     [
+      "w",
+      "o"
+     ],
+     [
+      "x",
+      "e"
+     ],
+     [
+      "y",
+      "u"
+     ],
+     [
+      "z",
+      "a"
+     ],
+     [
+      "z",
+      "o"
+     ]
+    ],
+    "complex_onset_list": [],
+    "complex_onset_types": 0,
+    "gaps": [
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.5395,
+      "nucleus": "a",
+      "onset": "d"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.4318,
+      "nucleus": "i",
+      "onset": "d"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.5342,
+      "nucleus": "o",
+      "onset": "d"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.1213,
+      "nucleus": "u",
+      "onset": "d"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.2698,
+      "nucleus": "a",
+      "onset": "f"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.1866,
+      "nucleus": "e",
+      "onset": "f"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.2159,
+      "nucleus": "i",
+      "onset": "f"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.0607,
+      "nucleus": "u",
+      "onset": "f"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 5.2237,
+      "nucleus": "e",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 6.0456,
+      "nucleus": "i",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 1.6982,
+      "nucleus": "u",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 12.7365,
+      "nucleus": "u",
+      "onset": "w"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.8093,
+      "nucleus": "a",
+      "onset": "x"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.6477,
+      "nucleus": "i",
+      "onset": "x"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.8013,
+      "nucleus": "o",
+      "onset": "x"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.182,
+      "nucleus": "u",
+      "onset": "x"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.2698,
+      "nucleus": "a",
+      "onset": "y"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.1866,
+      "nucleus": "e",
+      "onset": "y"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.2159,
+      "nucleus": "i",
+      "onset": "y"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.2671,
+      "nucleus": "o",
+      "onset": "y"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 5.9699,
+      "nucleus": "e",
+      "onset": "z"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 6.9093,
+      "nucleus": "i",
+      "onset": "z"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 1.9408,
+      "nucleus": "u",
+      "onset": "z"
+     }
+    ],
+    "gaps_with_expected_ge_1": 7,
+    "grid_cells_filled": 57,
+    "grid_cells_total": 80,
+    "grid_cols": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "grid_fill": 0.7125,
+    "grid_rows": [
+     "",
+     "d",
+     "f",
+     "j",
+     "k",
+     "l",
+     "m",
+     "n",
+     "p",
+     "r",
+     "s",
+     "t",
+     "w",
+     "x",
+     "y",
+     "z"
+    ],
+    "ill_formed_list": [],
+    "ill_formed_multi_vowel_types": 0,
+    "ill_formed_no_vowel_types": 0,
+    "ill_formed_token_share": 0.0,
+    "ill_formed_types": 0,
+    "label": "corpus",
+    "n_perm": 1000,
+    "null_fill_max": 0.6,
+    "null_fill_mean": 0.5154,
+    "null_fill_p_ge_observed": 0.0,
+    "seed": 20261223,
+    "sign_tokens": 4122,
+    "sign_types": 57,
+    "syllable_valid_token_share": 1.0,
+    "syllable_valid_type_share": 1.0,
+    "syllable_valid_types": 57,
+    "with_coda_token_share": 0.0,
+    "with_coda_types": 0
+   },
+   "grid_on_standard_only": {
+    "cells": [
+     [
+      "",
+      "a"
+     ],
+     [
+      "",
+      "e"
+     ],
+     [
+      "",
+      "i"
+     ],
+     [
+      "",
+      "o"
+     ],
+     [
+      "",
+      "u"
+     ],
+     [
+      "j",
+      "a"
+     ],
+     [
+      "j",
+      "o"
+     ],
+     [
+      "k",
+      "a"
+     ],
+     [
+      "k",
+      "e"
+     ],
+     [
+      "k",
+      "i"
+     ],
+     [
+      "k",
+      "o"
+     ],
+     [
+      "k",
+      "u"
+     ],
+     [
+      "l",
+      "a"
+     ],
+     [
+      "l",
+      "e"
+     ],
+     [
+      "l",
+      "i"
+     ],
+     [
+      "l",
+      "o"
+     ],
+     [
+      "l",
+      "u"
+     ],
+     [
+      "m",
+      "a"
+     ],
+     [
+      "m",
+      "e"
+     ],
+     [
+      "m",
+      "i"
+     ],
+     [
+      "m",
+      "o"
+     ],
+     [
+      "m",
+      "u"
+     ],
+     [
+      "n",
+      "a"
+     ],
+     [
+      "n",
+      "e"
+     ],
+     [
+      "n",
+      "i"
+     ],
+     [
+      "n",
+      "o"
+     ],
+     [
+      "n",
+      "u"
+     ],
+     [
+      "p",
+      "a"
+     ],
+     [
+      "p",
+      "e"
+     ],
+     [
+      "p",
+      "i"
+     ],
+     [
+      "p",
+      "o"
+     ],
+     [
+      "p",
+      "u"
+     ],
+     [
+      "r",
+      "a"
+     ],
+     [
+      "r",
+      "e"
+     ],
+     [
+      "r",
+      "i"
+     ],
+     [
+      "r",
+      "o"
+     ],
+     [
+      "r",
+      "u"
+     ],
+     [
+      "s",
+      "a"
+     ],
+     [
+      "s",
+      "e"
+     ],
+     [
+      "s",
+      "i"
+     ],
+     [
+      "s",
+      "o"
+     ],
+     [
+      "s",
+      "u"
+     ],
+     [
+      "t",
+      "a"
+     ],
+     [
+      "t",
+      "e"
+     ],
+     [
+      "t",
+      "i"
+     ],
+     [
+      "t",
+      "o"
+     ],
+     [
+      "t",
+      "u"
+     ],
+     [
+      "w",
+      "a"
+     ],
+     [
+      "w",
+      "e"
+     ],
+     [
+      "w",
+      "i"
+     ],
+     [
+      "w",
+      "o"
+     ],
+     [
+      "x",
+      "e"
+     ],
+     [
+      "z",
+      "a"
+     ],
+     [
+      "z",
+      "o"
+     ]
+    ],
+    "complex_onset_list": [],
+    "complex_onset_types": 0,
+    "gaps": [
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 5.2152,
+      "nucleus": "e",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 6.0515,
+      "nucleus": "i",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 1.6931,
+      "nucleus": "u",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 12.6979,
+      "nucleus": "u",
+      "onset": "w"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.8101,
+      "nucleus": "a",
+      "onset": "x"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.6484,
+      "nucleus": "i",
+      "onset": "x"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.8014,
+      "nucleus": "o",
+      "onset": "x"
+     },
+     {
+      "expected_ge_1": false,
+      "expected_tokens": 0.1814,
+      "nucleus": "u",
+      "onset": "x"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 5.9602,
+      "nucleus": "e",
+      "onset": "z"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 6.916,
+      "nucleus": "i",
+      "onset": "z"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 1.9349,
+      "nucleus": "u",
+      "onset": "z"
+     }
+    ],
+    "gaps_with_expected_ge_1": 7,
+    "grid_cells_filled": 54,
+    "grid_cells_total": 65,
+    "grid_cols": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "grid_fill": 0.8308,
+    "grid_rows": [
+     "",
+     "j",
+     "k",
+     "l",
+     "m",
+     "n",
+     "p",
+     "r",
+     "s",
+     "t",
+     "w",
+     "x",
+     "z"
+    ],
+    "ill_formed_list": [],
+    "ill_formed_multi_vowel_types": 0,
+    "ill_formed_no_vowel_types": 0,
+    "ill_formed_token_share": 0.0,
+    "ill_formed_types": 0,
+    "label": "standard-only",
+    "n_perm": 1000,
+    "null_fill_max": 0.7077,
+    "null_fill_mean": 0.5909,
+    "null_fill_p_ge_observed": 0.0,
+    "seed": 20261223,
+    "sign_tokens": 4118,
+    "sign_types": 54,
+    "syllable_valid_token_share": 1.0,
+    "syllable_valid_type_share": 1.0,
+    "syllable_valid_types": 54,
+    "with_coda_token_share": 0.0,
+    "with_coda_types": 0
+   },
+   "known_inventory_size": 55,
+   "known_values_not_in_corpus": [
+    "xa"
+   ]
+  },
+  "path": "outputs/2026-12-22-3.1-cypriot/data/cypriot-syllabic-normalized.txt",
+  "resyllab": {
+   "label": "cypriot",
+   "mean_syllables_per_word": 3.4094,
+   "recovery": {
+    "recovered_in_reference": 57,
+    "recovered_not_in_reference": [],
+    "reference_not_recovered": [],
+    "reference_types": 57
+   },
+   "syllables": 4122,
+   "top10": [
+    "se",
+    "i",
+    "ti",
+    "ta",
+    "o",
+    "to",
+    "ko",
+    "a",
+    "ka",
+    "na"
+   ],
+   "top52_coverage": 0.9966,
+   "types": 57,
+   "types_for_95pct": 41,
+   "words": 1209
+  },
+  "sha256": "73937a6a1aa1b7345e03a1b6776fd88dcc897aafd7eb843925de8247361dc3a9",
+  "sign_tokens_kept": 4122,
+  "sign_types_kept": 57,
+  "stream": {
+   "cc_pair_rate": 0.0,
+   "cc_pairs": 0,
+   "final_consonant_rate": 0.0,
+   "inventory": 20,
+   "label": "cypriot",
+   "mean_shapes_per_word": 6.1762,
+   "pairs": 6258,
+   "shapes": 7467,
+   "top4_final_share": 0.938,
+   "top_final_shapes": [
+    [
+     "e",
+     334
+    ],
+    [
+     "o",
+     308
+    ],
+    [
+     "i",
+     305
+    ],
+    [
+     "a",
+     187
+    ],
+    [
+     "u",
+     75
+    ]
+   ],
+   "words": 1209
+  },
+  "words": 1209
+ },
+ "latin": {
+  "grid": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ]
+   ],
+   "complex_onset_list": [],
+   "complex_onset_types": 0,
+   "gaps": [],
+   "gaps_with_expected_ge_1": 0,
+   "grid_cells_filled": 5,
+   "grid_cells_total": 5,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "grid_fill": 1.0,
+   "grid_rows": [
+    ""
+   ],
+   "ill_formed_list": [
+    [
+     "b",
+     1944,
+     0
+    ],
+    [
+     "c",
+     8228,
+     0
+    ],
+    [
+     "d",
+     3691,
+     0
+    ],
+    [
+     "f",
+     2190,
+     0
+    ],
+    [
+     "g",
+     1727,
+     0
+    ],
+    [
+     "h",
+     1241,
+     0
+    ],
+    [
+     "j",
+     4,
+     0
+    ],
+    [
+     "k",
+     29,
+     0
+    ],
+    [
+     "l",
+     6772,
+     0
+    ],
+    [
+     "m",
+     9068,
+     0
+    ],
+    [
+     "n",
+     7561,
+     0
+    ],
+    [
+     "p",
+     4987,
+     0
+    ],
+    [
+     "q",
+     1111,
+     0
+    ],
+    [
+     "r",
+     8390,
+     0
+    ],
+    [
+     "s",
+     10732,
+     0
+    ],
+    [
+     "t",
+     9316,
+     0
+    ],
+    [
+     "v",
+     2846,
+     0
+    ],
+    [
+     "w",
+     34,
+     0
+    ],
+    [
+     "x",
+     1155,
+     0
+    ],
+    [
+     "y",
+     341,
+     0
+    ],
+    [
+     "z",
+     82,
+     0
+    ]
+   ],
+   "ill_formed_multi_vowel_types": 0,
+   "ill_formed_no_vowel_types": 21,
+   "ill_formed_token_share": 0.5608,
+   "ill_formed_types": 21,
+   "label": "latin",
+   "n_perm": 1000,
+   "null_fill_max": 1.0,
+   "null_fill_mean": 1.0,
+   "null_fill_p_ge_observed": 1.0,
+   "seed": 20261223,
+   "sign_tokens": 145242,
+   "sign_types": 26,
+   "syllable_valid_token_share": 0.4392,
+   "syllable_valid_type_share": 0.1923,
+   "syllable_valid_types": 5,
+   "with_coda_token_share": 0.0,
+   "with_coda_types": 0
+  },
+  "path": "corpora/lat_vulgate_16439.txt",
+  "sha256": "57c830b0f829c799d8a657f6cee768c146f87f5cffe906e7e4f674fda6a22798",
+  "stream": {
+   "cc_pair_rate": 0.1206,
+   "cc_pairs": 14229,
+   "final_consonant_rate": 0.7432,
+   "inventory": 26,
+   "label": "latin",
+   "mean_shapes_per_word": 5.3372,
+   "pairs": 118029,
+   "shapes": 145242,
+   "top4_final_share": 0.5789,
+   "top_final_shapes": [
+    [
+     "s",
+     5569
+    ],
+    [
+     "m",
+     5424
+    ],
+    [
+     "t",
+     2756
+    ],
+    [
+     "e",
+     2004
+    ],
+    [
+     "a",
+     1815
+    ],
+    [
+     "n",
+     1567
+    ],
+    [
+     "i",
+     1552
+    ],
+    [
+     "o",
+     1496
+    ],
+    [
+     "r",
+     1316
+    ],
+    [
+     "v",
+     1129
+    ]
+   ],
+   "words": 27213
+  },
+  "words": 27213
+ },
+ "linearb": {
+  "dropped_top": [
+   [
+    "vest",
+    530
+   ],
+   [
+    "b",
+    409
+   ],
+   [
+    "supra",
+    92
+   ],
+   [
+    "qs",
+    61
+   ],
+   [
+    "v",
+    56
+   ],
+   [
+    "sigillum",
+    54
+   ],
+   [
+    "vestigia",
+    27
+   ],
+   [
+    "regulis",
+    26
+   ],
+   [
+    "fragmentum",
+    25
+   ],
+   [
+    "angustum",
+    8
+   ]
+  ],
+  "grid": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "d",
+     "a"
+    ],
+    [
+     "d",
+     "e"
+    ],
+    [
+     "d",
+     "i"
+    ],
+    [
+     "d",
+     "o"
+    ],
+    [
+     "d",
+     "u"
+    ],
+    [
+     "j",
+     "a"
+    ],
+    [
+     "j",
+     "e"
+    ],
+    [
+     "j",
+     "o"
+    ],
+    [
+     "k",
+     "a"
+    ],
+    [
+     "k",
+     "e"
+    ],
+    [
+     "k",
+     "i"
+    ],
+    [
+     "k",
+     "o"
+    ],
+    [
+     "k",
+     "u"
+    ],
+    [
+     "m",
+     "a"
+    ],
+    [
+     "m",
+     "e"
+    ],
+    [
+     "m",
+     "i"
+    ],
+    [
+     "m",
+     "o"
+    ],
+    [
+     "m",
+     "u"
+    ],
+    [
+     "n",
+     "a"
+    ],
+    [
+     "n",
+     "e"
+    ],
+    [
+     "n",
+     "i"
+    ],
+    [
+     "n",
+     "o"
+    ],
+    [
+     "n",
+     "u"
+    ],
+    [
+     "p",
+     "a"
+    ],
+    [
+     "p",
+     "e"
+    ],
+    [
+     "p",
+     "i"
+    ],
+    [
+     "p",
+     "o"
+    ],
+    [
+     "p",
+     "u"
+    ],
+    [
+     "q",
+     "a"
+    ],
+    [
+     "q",
+     "e"
+    ],
+    [
+     "q",
+     "i"
+    ],
+    [
+     "q",
+     "o"
+    ],
+    [
+     "r",
+     "a"
+    ],
+    [
+     "r",
+     "e"
+    ],
+    [
+     "r",
+     "i"
+    ],
+    [
+     "r",
+     "o"
+    ],
+    [
+     "r",
+     "u"
+    ],
+    [
+     "s",
+     "a"
+    ],
+    [
+     "s",
+     "e"
+    ],
+    [
+     "s",
+     "i"
+    ],
+    [
+     "s",
+     "o"
+    ],
+    [
+     "s",
+     "u"
+    ],
+    [
+     "t",
+     "a"
+    ],
+    [
+     "t",
+     "e"
+    ],
+    [
+     "t",
+     "i"
+    ],
+    [
+     "t",
+     "o"
+    ],
+    [
+     "t",
+     "u"
+    ],
+    [
+     "w",
+     "a"
+    ],
+    [
+     "w",
+     "e"
+    ],
+    [
+     "w",
+     "i"
+    ],
+    [
+     "w",
+     "o"
+    ],
+    [
+     "z",
+     "a"
+    ],
+    [
+     "z",
+     "e"
+    ],
+    [
+     "z",
+     "o"
+    ]
+   ],
+   "complex_onset_list": [
+    [
+     "dwe",
+     "dw",
+     "e"
+    ],
+    [
+     "dwo",
+     "dw",
+     "o"
+    ],
+    [
+     "nwa",
+     "nw",
+     "a"
+    ],
+    [
+     "pte",
+     "pt",
+     "e"
+    ],
+    [
+     "twe",
+     "tw",
+     "e"
+    ],
+    [
+     "two",
+     "tw",
+     "o"
+    ]
+   ],
+   "complex_onset_types": 6,
+   "gaps": [
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 339.022,
+     "nucleus": "i",
+     "onset": "j"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 173.0563,
+     "nucleus": "u",
+     "onset": "j"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 65.0958,
+     "nucleus": "u",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 173.759,
+     "nucleus": "u",
+     "onset": "w"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 35.6668,
+     "nucleus": "i",
+     "onset": "z"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 18.2064,
+     "nucleus": "u",
+     "onset": "z"
+    }
+   ],
+   "gaps_with_expected_ge_1": 6,
+   "grid_cells_filled": 59,
+   "grid_cells_total": 65,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "grid_fill": 0.9077,
+   "grid_rows": [
+    "",
+    "d",
+    "j",
+    "k",
+    "m",
+    "n",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "w",
+    "z"
+   ],
+   "ill_formed_list": [
+    [
+     "au",
+     39,
+     2
+    ]
+   ],
+   "ill_formed_multi_vowel_types": 1,
+   "ill_formed_no_vowel_types": 0,
+   "ill_formed_token_share": 0.0011,
+   "ill_formed_types": 1,
+   "label": "linearb",
+   "n_perm": 1000,
+   "null_fill_max": 0.7692,
+   "null_fill_mean": 0.6342,
+   "null_fill_p_ge_observed": 0.0,
+   "seed": 20261223,
+   "sign_tokens": 36816,
+   "sign_types": 66,
+   "syllable_valid_token_share": 0.9989,
+   "syllable_valid_type_share": 0.9848,
+   "syllable_valid_types": 65,
+   "with_coda_token_share": 0.0,
+   "with_coda_types": 0
+  },
+  "known": {
+   "corpus_values": 66,
+   "corpus_values_outside_known": [],
+   "grid_on_corpus": {
+    "cells": [
+     [
+      "",
+      "a"
+     ],
+     [
+      "",
+      "e"
+     ],
+     [
+      "",
+      "i"
+     ],
+     [
+      "",
+      "o"
+     ],
+     [
+      "",
+      "u"
+     ],
+     [
+      "d",
+      "a"
+     ],
+     [
+      "d",
+      "e"
+     ],
+     [
+      "d",
+      "i"
+     ],
+     [
+      "d",
+      "o"
+     ],
+     [
+      "d",
+      "u"
+     ],
+     [
+      "j",
+      "a"
+     ],
+     [
+      "j",
+      "e"
+     ],
+     [
+      "j",
+      "o"
+     ],
+     [
+      "k",
+      "a"
+     ],
+     [
+      "k",
+      "e"
+     ],
+     [
+      "k",
+      "i"
+     ],
+     [
+      "k",
+      "o"
+     ],
+     [
+      "k",
+      "u"
+     ],
+     [
+      "m",
+      "a"
+     ],
+     [
+      "m",
+      "e"
+     ],
+     [
+      "m",
+      "i"
+     ],
+     [
+      "m",
+      "o"
+     ],
+     [
+      "m",
+      "u"
+     ],
+     [
+      "n",
+      "a"
+     ],
+     [
+      "n",
+      "e"
+     ],
+     [
+      "n",
+      "i"
+     ],
+     [
+      "n",
+      "o"
+     ],
+     [
+      "n",
+      "u"
+     ],
+     [
+      "p",
+      "a"
+     ],
+     [
+      "p",
+      "e"
+     ],
+     [
+      "p",
+      "i"
+     ],
+     [
+      "p",
+      "o"
+     ],
+     [
+      "p",
+      "u"
+     ],
+     [
+      "q",
+      "a"
+     ],
+     [
+      "q",
+      "e"
+     ],
+     [
+      "q",
+      "i"
+     ],
+     [
+      "q",
+      "o"
+     ],
+     [
+      "r",
+      "a"
+     ],
+     [
+      "r",
+      "e"
+     ],
+     [
+      "r",
+      "i"
+     ],
+     [
+      "r",
+      "o"
+     ],
+     [
+      "r",
+      "u"
+     ],
+     [
+      "s",
+      "a"
+     ],
+     [
+      "s",
+      "e"
+     ],
+     [
+      "s",
+      "i"
+     ],
+     [
+      "s",
+      "o"
+     ],
+     [
+      "s",
+      "u"
+     ],
+     [
+      "t",
+      "a"
+     ],
+     [
+      "t",
+      "e"
+     ],
+     [
+      "t",
+      "i"
+     ],
+     [
+      "t",
+      "o"
+     ],
+     [
+      "t",
+      "u"
+     ],
+     [
+      "w",
+      "a"
+     ],
+     [
+      "w",
+      "e"
+     ],
+     [
+      "w",
+      "i"
+     ],
+     [
+      "w",
+      "o"
+     ],
+     [
+      "z",
+      "a"
+     ],
+     [
+      "z",
+      "e"
+     ],
+     [
+      "z",
+      "o"
+     ]
+    ],
+    "complex_onset_list": [
+     [
+      "dwe",
+      "dw",
+      "e"
+     ],
+     [
+      "dwo",
+      "dw",
+      "o"
+     ],
+     [
+      "nwa",
+      "nw",
+      "a"
+     ],
+     [
+      "pte",
+      "pt",
+      "e"
+     ],
+     [
+      "twe",
+      "tw",
+      "e"
+     ],
+     [
+      "two",
+      "tw",
+      "o"
+     ]
+    ],
+    "complex_onset_types": 6,
+    "gaps": [
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 339.022,
+      "nucleus": "i",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 173.0563,
+      "nucleus": "u",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 65.0958,
+      "nucleus": "u",
+      "onset": "q"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 173.759,
+      "nucleus": "u",
+      "onset": "w"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 35.6668,
+      "nucleus": "i",
+      "onset": "z"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 18.2064,
+      "nucleus": "u",
+      "onset": "z"
+     }
+    ],
+    "gaps_with_expected_ge_1": 6,
+    "grid_cells_filled": 59,
+    "grid_cells_total": 65,
+    "grid_cols": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "grid_fill": 0.9077,
+    "grid_rows": [
+     "",
+     "d",
+     "j",
+     "k",
+     "m",
+     "n",
+     "p",
+     "q",
+     "r",
+     "s",
+     "t",
+     "w",
+     "z"
+    ],
+    "ill_formed_list": [
+     [
+      "au",
+      39,
+      2
+     ]
+    ],
+    "ill_formed_multi_vowel_types": 1,
+    "ill_formed_no_vowel_types": 0,
+    "ill_formed_token_share": 0.0011,
+    "ill_formed_types": 1,
+    "label": "corpus",
+    "n_perm": 1000,
+    "null_fill_max": 0.7692,
+    "null_fill_mean": 0.6342,
+    "null_fill_p_ge_observed": 0.0,
+    "seed": 20261223,
+    "sign_tokens": 36816,
+    "sign_types": 66,
+    "syllable_valid_token_share": 0.9989,
+    "syllable_valid_type_share": 0.9848,
+    "syllable_valid_types": 65,
+    "with_coda_token_share": 0.0,
+    "with_coda_types": 0
+   },
+   "grid_on_standard_only": {
+    "cells": [
+     [
+      "",
+      "a"
+     ],
+     [
+      "",
+      "e"
+     ],
+     [
+      "",
+      "i"
+     ],
+     [
+      "",
+      "o"
+     ],
+     [
+      "",
+      "u"
+     ],
+     [
+      "d",
+      "a"
+     ],
+     [
+      "d",
+      "e"
+     ],
+     [
+      "d",
+      "i"
+     ],
+     [
+      "d",
+      "o"
+     ],
+     [
+      "d",
+      "u"
+     ],
+     [
+      "j",
+      "a"
+     ],
+     [
+      "j",
+      "e"
+     ],
+     [
+      "j",
+      "o"
+     ],
+     [
+      "k",
+      "a"
+     ],
+     [
+      "k",
+      "e"
+     ],
+     [
+      "k",
+      "i"
+     ],
+     [
+      "k",
+      "o"
+     ],
+     [
+      "k",
+      "u"
+     ],
+     [
+      "m",
+      "a"
+     ],
+     [
+      "m",
+      "e"
+     ],
+     [
+      "m",
+      "i"
+     ],
+     [
+      "m",
+      "o"
+     ],
+     [
+      "m",
+      "u"
+     ],
+     [
+      "n",
+      "a"
+     ],
+     [
+      "n",
+      "e"
+     ],
+     [
+      "n",
+      "i"
+     ],
+     [
+      "n",
+      "o"
+     ],
+     [
+      "n",
+      "u"
+     ],
+     [
+      "p",
+      "a"
+     ],
+     [
+      "p",
+      "e"
+     ],
+     [
+      "p",
+      "i"
+     ],
+     [
+      "p",
+      "o"
+     ],
+     [
+      "p",
+      "u"
+     ],
+     [
+      "q",
+      "a"
+     ],
+     [
+      "q",
+      "e"
+     ],
+     [
+      "q",
+      "i"
+     ],
+     [
+      "q",
+      "o"
+     ],
+     [
+      "r",
+      "a"
+     ],
+     [
+      "r",
+      "e"
+     ],
+     [
+      "r",
+      "i"
+     ],
+     [
+      "r",
+      "o"
+     ],
+     [
+      "r",
+      "u"
+     ],
+     [
+      "s",
+      "a"
+     ],
+     [
+      "s",
+      "e"
+     ],
+     [
+      "s",
+      "i"
+     ],
+     [
+      "s",
+      "o"
+     ],
+     [
+      "s",
+      "u"
+     ],
+     [
+      "t",
+      "a"
+     ],
+     [
+      "t",
+      "e"
+     ],
+     [
+      "t",
+      "i"
+     ],
+     [
+      "t",
+      "o"
+     ],
+     [
+      "t",
+      "u"
+     ],
+     [
+      "w",
+      "a"
+     ],
+     [
+      "w",
+      "e"
+     ],
+     [
+      "w",
+      "i"
+     ],
+     [
+      "w",
+      "o"
+     ],
+     [
+      "z",
+      "a"
+     ],
+     [
+      "z",
+      "e"
+     ],
+     [
+      "z",
+      "o"
+     ]
+    ],
+    "complex_onset_list": [
+     [
+      "dwe",
+      "dw",
+      "e"
+     ],
+     [
+      "dwo",
+      "dw",
+      "o"
+     ],
+     [
+      "nwa",
+      "nw",
+      "a"
+     ],
+     [
+      "pte",
+      "pt",
+      "e"
+     ],
+     [
+      "twe",
+      "tw",
+      "e"
+     ],
+     [
+      "two",
+      "tw",
+      "o"
+     ]
+    ],
+    "complex_onset_types": 6,
+    "gaps": [
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 339.022,
+      "nucleus": "i",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 173.0563,
+      "nucleus": "u",
+      "onset": "j"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 65.0958,
+      "nucleus": "u",
+      "onset": "q"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 173.759,
+      "nucleus": "u",
+      "onset": "w"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 35.6668,
+      "nucleus": "i",
+      "onset": "z"
+     },
+     {
+      "expected_ge_1": true,
+      "expected_tokens": 18.2064,
+      "nucleus": "u",
+      "onset": "z"
+     }
+    ],
+    "gaps_with_expected_ge_1": 6,
+    "grid_cells_filled": 59,
+    "grid_cells_total": 65,
+    "grid_cols": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "grid_fill": 0.9077,
+    "grid_rows": [
+     "",
+     "d",
+     "j",
+     "k",
+     "m",
+     "n",
+     "p",
+     "q",
+     "r",
+     "s",
+     "t",
+     "w",
+     "z"
+    ],
+    "ill_formed_list": [
+     [
+      "au",
+      39,
+      2
+     ]
+    ],
+    "ill_formed_multi_vowel_types": 1,
+    "ill_formed_no_vowel_types": 0,
+    "ill_formed_token_share": 0.0011,
+    "ill_formed_types": 1,
+    "label": "standard-only",
+    "n_perm": 1000,
+    "null_fill_max": 0.7692,
+    "null_fill_mean": 0.635,
+    "null_fill_p_ge_observed": 0.0,
+    "seed": 20261223,
+    "sign_tokens": 36816,
+    "sign_types": 66,
+    "syllable_valid_token_share": 0.9989,
+    "syllable_valid_type_share": 0.9848,
+    "syllable_valid_types": 65,
+    "with_coda_token_share": 0.0,
+    "with_coda_types": 0
+   },
+   "known_inventory_size": 74,
+   "known_values_not_in_corpus": [
+    "a2",
+    "a3",
+    "ju",
+    "pu2",
+    "ra2",
+    "ra3",
+    "ro2",
+    "ta2"
+   ]
+  },
+  "path": "outputs/2026-12-22-H5-control-corpora/data/linearb.txt",
+  "resyllab": {
+   "label": "linearb",
+   "mean_syllables_per_word": 2.9695,
+   "recovery": {
+    "recovered_in_reference": 65,
+    "recovered_not_in_reference": [],
+    "reference_not_recovered": [
+     "au"
+    ],
+    "reference_types": 66
+   },
+   "syllables": 36855,
+   "top10": [
+    "a",
+    "to",
+    "jo",
+    "e",
+    "ko",
+    "o",
+    "ro",
+    "ra",
+    "ke",
+    "ja"
+   ],
+   "top52_coverage": 0.9799,
+   "types": 65,
+   "types_for_95pct": 47,
+   "words": 12411
+  },
+  "sha256": "4ce7d6c7d9ae70d79fe376df9781874a60911411a3415dd40cab02732bb76cfd",
+  "sign_tokens_kept": 36816,
+  "sign_types_kept": 66,
+  "stream": {
+   "cc_pair_rate": 0.0018,
+   "cc_pairs": 100,
+   "final_consonant_rate": 0.0,
+   "inventory": 17,
+   "label": "linearb",
+   "mean_shapes_per_word": 5.4535,
+   "pairs": 55272,
+   "shapes": 67683,
+   "top4_final_share": 0.9685,
+   "top_final_shapes": [
+    [
+     "o",
+     5684
+    ],
+    [
+     "a",
+     3445
+    ],
+    [
+     "e",
+     2095
+    ],
+    [
+     "i",
+     796
+    ],
+    [
+     "u",
+     391
+    ]
+   ],
+   "words": 12411
+  },
+  "words": 13734
+ }
+}

@@ -1,0 +1,19 @@
+controls.json sha256 377e7a5df93d5e6c4e55541dcbb7e3b164bcb65ebed81600da797d2b474fc728
+linearb   words 13734  grid_fill 0.9077 rows 13 cols 5  valid_types 65  ill_formed 1   final_cons 0.0    cc 0.0018
+cypriot   words 1209   grid_fill 0.7125 rows 16 cols 5  valid_types 57  ill_formed 0   final_cons 0.0    cc 0.0   
+latin     words 27213  grid_fill 1.0    rows 1  cols 5  valid_types 5   ill_formed 21  final_cons 0.7432 cc 0.1206
+akkadian  words None   grid_fill -      rows -  cols -  valid_types -   ill_formed -   final_cons 0.2073 cc 0.1046
+voynich.json sha256 6a380a4d86edbd39a0b8ba7719c82e548b1dbc7cade6afcc92a07d3e483673e1
+ALL grid_y_vowel    units 52  valid 20  ill 32  fill 0.3056 cells 11/36 gaps(exp>=1) 20 p 0.909 
+ALL grid_y_consonant units 52  valid 22  ill 30  fill 0.4    cells 8/20 gaps(exp>=1) 9  p 0.992 
+ALL stream final_cons 0.5554 cc 0.1188 mean_len 4.4238 share_ynrl 0.8779
+A   grid_y_vowel    units 40  valid 17  ill 23  fill 0.5556 cells 10/18 gaps(exp>=1) 6  p 0.438 
+A   grid_y_consonant units 40  valid 15  ill 25  fill 0.5333 cells 8/15 gaps(exp>=1) 5  p 0.603 
+A   stream final_cons 0.6229 cc 0.1396 mean_len 4.3163 share_ynrl 0.8291
+B   grid_y_vowel    units 67  valid 29  ill 38  fill 0.3611 cells 13/36 gaps(exp>=1) 18 p 0.962 
+B   grid_y_consonant units 67  valid 31  ill 36  fill 0.36   cells 9/25 gaps(exp>=1) 12 p 1.0   
+B   stream final_cons 0.5231 cc 0.1098 mean_len 4.4783 share_ynrl 0.9024
+ALL road2 syllables 72889   types 1808  types@95% 246   top52 0.7897 mean/word 2.1319
+A   road2 syllables 21578   types 1041  types@95% 284   top52 0.7539 mean/word 2.0045
+B   road2 syllables 50074   types 1274  types@95% 186   top52 0.829  mean/word 2.191
+crosscheck 52units.csv: {'csv': 'outputs/step3/52units.csv', 'sha256': '5a37c5eb394b60f94d7e7e218e15a0f24c51a9cfbde13f53e8421a79a6c09432', 'csv_types': 52, 'computed_types': 52, 'names_equal': True, 'counts_equal': True, 'differences': []}

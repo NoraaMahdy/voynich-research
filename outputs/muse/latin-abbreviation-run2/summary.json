@@ -1,0 +1,42 @@
+{
+ "run": 2,
+ "final": true,
+ "words": 36607,
+ "segmentable": 36607,
+ "coverage_segmentable": 1.0,
+ "vocab_size": 12702,
+ "legal_rate_full": 0.5338869615100937,
+ "legal_rate_sample": 0.5381463574530853,
+ "shuffle_p95": 0.19896746701630746,
+ "shuffle_max": 0.29099401786445955,
+ "shuffle_mean": 0.12428468409407523,
+ "design_saturated": false,
+ "verdict": "SUCCESS",
+ "by_currier": {
+  "A": {
+   "words": 10801,
+   "legal_rate": 0.46032774743079347,
+   "coverage": 1.0
+  },
+  "B": {
+   "words": 25806,
+   "legal_rate": 0.5646748818104317,
+   "coverage": 1.0
+  }
+ },
+ "inputs": {
+  "52units.csv": "5a37c5eb394b60f94d7e7e218e15a0f24c51a9cfbde13f53e8421a79a6c09432",
+  "README-idea01.md": "44f48132caa584e72047482dedcf83ac3629cb42c1f0a8760e3c27fe43ccc801",
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "cappelli_djvu.txt": "cb83086ae8b5b68c963c02020672be19e7d6aa374c4e06241663d870eea57eac",
+  "lat_vulgate_16439.txt": "57c830b0f829c799d8a657f6cee768c146f87f5cffe906e7e4f674fda6a22798",
+  "lat_vulgate_4317.txt": "d29e05b34b2d363619ced22ab5abe40da005e02de563215cd35093ba509dcbfd",
+  "lat_vulgate_57615.txt": "8fee7bae2f01c4cf1bf9bd720915ccea0ededae944c74f028d9e5b800bce34a9",
+  "lat_vulgate_826.txt": "f9c5959d2d2c66386c2aee192f74c58852420894d181c3a9e29e42d6e61bc93b",
+  "lat_vulgate_827.txt": "8254ba238701a11f22cd89c9c88348485017c68dc20d898ac8d2191751948afe",
+  "lock-run2.md": "5791b4f66d50e321af01797684ec9658aeb9b058945a7aa783176318ce34ef04"
+ },
+ "main_commit": "924b2d1147ca3b79d946ae985058c2cfa456ba5b",
+ "seed": 20261223,
+ "rerun": "python3 run2.py"
+}

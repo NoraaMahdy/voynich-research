@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-23T19:44:00+02:00",
+  "last_update": "2026-12-23T20:52:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
@@ -11,7 +11,7 @@
   "ideas_2026-12-23": {
     "note": "طبقة أفكار مستقلة عن register_items: مفيش بند قائم بتتغير حالته، ومفيش رقم هنا بيتحول لبند سجل.",
     "layer": "ideas/2026-12-23/",
-    "as_of": "2026-12-23T19:44:00+02:00",
+    "as_of": "2026-12-23T20:52:00+02:00",
     "ideas": [
       {
         "id": "01-latin-abbreviation",
@@ -38,8 +38,12 @@
       {
         "id": "03-page-describes-drawing",
         "owner": "instinct",
-        "status": "مفتوح — صفر نتائج على المخطوط، والسؤال لسه قايم",
-        "prev_status": "شغالة — PREREG مسجّل قبل أي حساب، مفيش نتايج",
+        "status": "مقفولة — حد في المادة",
+        "prev_status": "مفتوح — صفر نتائج على المخطوط، والسؤال لسه قايم",
+        "status_history": ["شغالة — PREREG مسجّل قبل أي حساب، مفيش نتايج (٢٣ ديسمبر ١٩:١٦)", "مفتوح — صفر نتائج على المخطوط، والسؤال لسه قايم (٢٣ ديسمبر ١٩:٤٢)", "مقفولة — حد في المادة (٢٣ ديسمبر ٢٠:٥٢)"],
+        "verdict_reason": "حد في المادة مش فشل تنفيذ: أداتين — خصائص الشكل فشلت اتفاق المُقيّمين (٧٧.٨٪ · ٧٧.٨٪ · ٧٠.٤٪ مقابل عتبة ٨٥٪)، واللون الأداة اتحققت لكن التغطية ٧ من ١٤",
+        "valid_data": "data/page_clusters.json (اللون الصالح) · data/FEATURES.csv · locks/ · code/ · results/ · PREREG-color-v1/v2",
+        "historic_artifact": "data/bodl_colors.json — قياسات القناع القديم، أثر تاريخي للتصحيح مش بيانات صالحة",
         "path": "ideas/2026-12-23/03-page-describes-drawing/PREREG.md",
         "prereg_sha256": "8f7f2c41e7e1dc24b0e5eda1e9d404ca1d0573ca9d1ab02e8337ba55c1df1e13",
         "prereg_version": "النسخة ٥ (٢٣ ديسمبر) — الوحدة بقت رسمة/شابتر، قاعدة تقسيم كتلة المتن مكتوبة قبل أي قياس، وإعادة السحب اتفعّلت بالرقم ٣٧.٥٪ (٩ حيوان من ٢٤)؛ ولا رقم اتحسب على المخطوط",

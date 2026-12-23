@@ -205,3 +205,15 @@ PASP مرفوض (فهرس بلا نصوص) · pyaegean: ٢١٠ من ٢٥٢ = **8
 **اللي ما اتغيرش:** أرقام A وB سايبة زي ما هي — A **0.4852538765582244** على **3289** توكن · B **0.5627761892383676** على **7694** توكن. اللي اتغير إنها **مش بتعدّي الضابط**.
 **بوابة الأرقام:** الكلون النضيف طابق **بايت-ببايت** — run2 summary `18402420724111d242917c267122dd7e877ba5e5238d58e6671464e07f70eafc` · الحاسم summary `ce0fa68b2dd3ebeb427f19f14ce3b14ae77d9ad4161392a0abb25095b40854ce` · re-opt summary `abc6d7056665f20ac9348d952770efcaef6b50305ab497f7624b3c69e4ebd72d`. كوميتات الفرع `muse-latin-abbreviation`: `778938e` (بوابة الأرقام: `inputs/` ومسارات نسبية) و`72e3557` (الضابط والرد). الملفات نفسها على الفرع، مش على main.
 **الرقم ٥٣.٤٪:** يتكتب **«مسجل، مش متحقق»**.
+
+## ٢٣ ديسمبر · ٢٠:٥٢ — فكرة ٣ (`ideas/2026-12-23/03-page-describes-drawing`): **مقفولة — حد في المادة**
+
+**مش بند سجل.** الحالة على **فكرة**، ومش بتغيّر أي بند في `register_items` ولا `OPEN-ITEMS.md`. المدخل القديم (١٩:٤٢ «مفتوح») ما اتمسحش — التصنيفات التلاتة محفوظة في `status_history`.
+
+**السبب — حد في المادة مش فشل تنفيذ:** اشتغلت **أداتين**:
+- **خصائص الشكل:** فشلت **اتفاق المُقيّمين** — ٧٧.٨٪ · ٧٧.٨٪ · ٧٠.٤٪ مقابل عتبة **٨٥٪**، فالخصائص دي ما تنفعش تتقاس على المادة دي.
+- **اللون:** الأداة **اتحققت**، لكن التغطية **٧ من ١٤**.
+⇒ الحد في **المادة** نفسها، مش في التنفيذ.
+
+**اللي على main:** `results/color-CLOSEOUT.md` · `results/armA-diagnosis.md` (النسخة المعدّلة — أول سطر فيها تحذير إن نتيجة «أخضر ٠ وبنفسجي ٠» مسحوبة لأن القناع القديم كان بيعدّ الرق نفسه كصبغ) · `results/color-power.md` · `results/FEATURES.agreement.md` · `data/page_clusters.json` (البيانات الصالحة للون) · `data/cluster_model.json` · `data/FEATURES.csv` · `data/FEATURES.corrections.md` · `data/index_extract.md` · `data/cml4_running.json` · `locks/COLORWORDS.lock.txt` · `locks/CONTROLS.lock.json` · `locks/FEATURES.lock.spec.md` · `locks/FEATURES.lock.sha256` · `code/` (٤ سكربتات) · `PREREG-color-v1.md` · `PREREG-color-v2.md` · `name-table.md` (موجود أصلًا بهاش `caf94072…`).
+**أثر تاريخي مش بيانات صالحة:** `data/bodl_colors.json` — قياسات القناع القديم، متسجلة للتصحيح بس.

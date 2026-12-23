@@ -1,0 +1,43 @@
+# قايمة كلمات اللون المقفولة — فكرة ٣ / خط اللون
+# المصدر: cml4.txt (Corpus Medicorum Latinorum IV, OCR)
+# التاريخ: ٢٣ ديسمبر ٢٠٢٦، ٨:٠٧ م
+# العدد = كل ظهور في الملف كله (مش في المتن بس)
+# التطابق: حالة الأحرف مش فارقة، والكلمة كلمة كاملة (\b)
+
+[rubeus] 21
+  rube(us|a|um|o|i|ae|is) | ruber | rubr(a|um|o|ae|is|i)
+[puniceus] 1
+  punice(us|a|um|o|ae|i) | phoenice(us|a|um)
+[sanguineus] 2
+  sanguine(us|a|um|o|ae|i)
+[viridis] 33
+  uirid(is|e|em|es|ia|ibus) | virid(is|e|em|es|ia|ibus)
+[purpureus] 12
+  purpur(eus|ea|eum|eo|ei|eae)
+[roseus] 10
+  rose(us|a|um|o|ae|i)
+[luteus] 3
+  lute(us|a|um|o|ae|i)
+[croceus] 3
+  croce(us|a|um|o|ae|i)
+[flavus] 1
+  flau(us|a|um|o|ae|i) | flav(us|a|um|o|ae|i)
+[aureus] 9
+  aure(us|a|um|o|ae|i)
+[caeruleus] 0
+  caerule(us|a|um|o|ae|i) | cerule(us|a|um)
+[albus] 69
+  alb(us|a|um|o|ae|is|i)
+[candidus] 2
+  candid(us|a|um|o|ae|i)
+[niger] 69
+  nig(er|ra|rum|ro|rae|ris|ri)
+
+# المجاميع حسب مجموعة اللون (المستخدمة في الاختبار)
+red    = rubeus 21 + puniceus 1 + sanguineus 2 = 24
+green  = viridis 33
+purple = purpureus 12 + roseus 10 = 22
+yellow = luteus 3 + croceus 3 + flavus 1 + aureus 9 = 16
+blue   = caeruleus 0  (يتشال: صفر ظهور)
+white  = albus 69 + candidus 2 = 71  (خارج الاختبار — السبب في الـPREREG)
+black  = niger 69                    (خارج الاختبار — السبب في الـPREREG)

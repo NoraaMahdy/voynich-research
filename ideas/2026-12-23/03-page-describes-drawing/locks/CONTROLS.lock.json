@@ -1,0 +1,310 @@
+{
+ "created": "2026-12-23T20:13+02:00",
+ "threshold_share": 0.15,
+ "pigment": {
+  "S_min": 0.35,
+  "V_min": 0.25,
+  "page_V_min": 0.55
+ },
+ "bins": {
+  "red": [
+   [
+    0,
+    20
+   ],
+   [
+    340,
+    360
+   ]
+  ],
+  "orange_untested": [
+   [
+    20,
+    45
+   ]
+  ],
+  "yellow": [
+   [
+    45,
+    70
+   ]
+  ],
+  "green": [
+   [
+    70,
+    170
+   ]
+  ],
+  "blue": [
+   [
+    170,
+    270
+   ]
+  ],
+  "purple": [
+   [
+    270,
+    340
+   ]
+  ]
+ },
+ "synthetic_patches": [
+  {
+   "file": "patch_01_red_h0_s85.jpg",
+   "sha256": "355b97589bc02948dc619ccec235275ba93b1604aa23987b518faaed5a7288fe",
+   "expected_bin": "red",
+   "hue": 0,
+   "sat": 0.85
+  },
+  {
+   "file": "patch_02_red2_h0_s55.jpg",
+   "sha256": "ce22a18b713202e23371df1664abde29a62ab6be56897752bcb339ec2deabf1e",
+   "expected_bin": "red",
+   "hue": 0,
+   "sat": 0.55
+  },
+  {
+   "file": "patch_03_yellow_h60_s85.jpg",
+   "sha256": "32a57b9bebfe4b7702566077ea75a7c3efd6699564c6774e5b6d75a5a44b4c37",
+   "expected_bin": "yellow",
+   "hue": 60,
+   "sat": 0.85
+  },
+  {
+   "file": "patch_04_yellow2_h60_s55.jpg",
+   "sha256": "6322a135cea20217355fbd577811e038fbad4708f0dc59cc6f597d0ab1300749",
+   "expected_bin": "yellow",
+   "hue": 60,
+   "sat": 0.55
+  },
+  {
+   "file": "patch_05_green_h120_s85.jpg",
+   "sha256": "6471fc4fbba1029af3161a96ec9bf3ac2778a4906118fd570e6c3fcbf2e559bf",
+   "expected_bin": "green",
+   "hue": 120,
+   "sat": 0.85
+  },
+  {
+   "file": "patch_06_green2_h120_s55.jpg",
+   "sha256": "38c17fc3ccc858a4a42658f7bec8fcfcec30ade5b2034e9ebc5513effed7eeb1",
+   "expected_bin": "green",
+   "hue": 120,
+   "sat": 0.55
+  },
+  {
+   "file": "patch_07_purple_h280_s85.jpg",
+   "sha256": "00a5ec0c3123aa0ddb24ca2cd04862eab42d390a73bc63f2d502b8d635f4d55f",
+   "expected_bin": "purple",
+   "hue": 280,
+   "sat": 0.85
+  },
+  {
+   "file": "patch_08_purple2_h280_s55.jpg",
+   "sha256": "ff62d49f8ad0a252a61552410f6a6e55e6ce920bde1bf2885525c2ab6e26abdd",
+   "expected_bin": "purple",
+   "hue": 280,
+   "sat": 0.55
+  },
+  {
+   "file": "patch_09_cyan_h180_s85.jpg",
+   "sha256": "a9ec8d7855b11e58edd97cbed49299145294bef31d5a51293af8e1583c743ce9",
+   "expected_bin": "blue",
+   "hue": 180,
+   "sat": 0.85
+  },
+  {
+   "file": "patch_10_cyan2_h180_s55.jpg",
+   "sha256": "846e77959fea337a877743dace3eb6cca3390c6c946b8647ffe679560058c879",
+   "expected_bin": "blue",
+   "hue": 180,
+   "sat": 0.55
+  },
+  {
+   "file": "patch_11_magenta_h320_s85.jpg",
+   "sha256": "c616ffff17bae5f95e27beaa360a7b5647e6c50e9c99fd67e18240f455cb4499",
+   "expected_bin": "purple",
+   "hue": 320,
+   "sat": 0.85
+  },
+  {
+   "file": "patch_12_magenta2_h320_s55.jpg",
+   "sha256": "9e77957b69e08174f425ae5a05d317adbd5f88504ae86f7165b38709ee15f09c",
+   "expected_bin": "purple",
+   "hue": 320,
+   "sat": 0.55
+  }
+ ],
+ "real_photo_bars": {
+  "file": "bars_2000.jpg",
+  "sha256": "8a38f2536da08e16dcc736be11cca9bb321f700c5d5b215d3e77750d1833be5b",
+  "patches": [
+   {
+    "label": "yellow",
+    "box": [
+     17,
+     265,
+     204,
+     459
+    ],
+    "rgb": [
+     0.929,
+     0.784,
+     0.118
+    ],
+    "hue": 49.3,
+    "sat": 0.873,
+    "val": 0.929,
+    "expected_bin": "yellow"
+   },
+   {
+    "label": "magenta",
+    "box": [
+     240,
+     265,
+     426,
+     459
+    ],
+    "rgb": [
+     0.816,
+     0.008,
+     0.357
+    ],
+    "hue": 334.1,
+    "sat": 0.99,
+    "val": 0.816,
+    "expected_bin": "purple"
+   },
+   {
+    "label": "cyan",
+    "box": [
+     462,
+     265,
+     648,
+     459
+    ],
+    "rgb": [
+     0.0,
+     0.6,
+     0.902
+    ],
+    "hue": 200.1,
+    "sat": 1.0,
+    "val": 0.902,
+    "expected_bin": "blue"
+   },
+   {
+    "label": "red",
+    "box": [
+     684,
+     265,
+     871,
+     459
+    ],
+    "rgb": [
+     0.78,
+     0.0,
+     0.106
+    ],
+    "hue": 351.9,
+    "sat": 1.0,
+    "val": 0.78,
+    "expected_bin": "red"
+   },
+   {
+    "label": "green",
+    "box": [
+     906,
+     265,
+     1093,
+     459
+    ],
+    "rgb": [
+     0.004,
+     0.447,
+     0.204
+    ],
+    "hue": 147.1,
+    "sat": 0.991,
+    "val": 0.447,
+    "expected_bin": "green"
+   },
+   {
+    "label": "blue",
+    "box": [
+     1128,
+     265,
+     1315,
+     459
+    ],
+    "rgb": [
+     0.094,
+     0.071,
+     0.345
+    ],
+    "hue": 245.1,
+    "sat": 0.795,
+    "val": 0.345,
+    "expected_bin": "blue"
+   },
+   {
+    "label": "white",
+    "box": [
+     1351,
+     265,
+     1537,
+     459
+    ],
+    "rgb": [
+     0.871,
+     0.867,
+     0.902
+    ],
+    "hue": 246.7,
+    "sat": 0.039,
+    "val": 0.902,
+    "expected_bin": "excluded_achromatic"
+   },
+   {
+    "label": "black",
+    "box": [
+     1573,
+     265,
+     1760,
+     459
+    ],
+    "rgb": [
+     0.137,
+     0.129,
+     0.169
+    ],
+    "hue": 252.0,
+    "sat": 0.233,
+    "val": 0.169,
+    "expected_bin": "excluded_achromatic"
+   },
+   {
+    "label": "black2",
+    "box": [
+     1795,
+     265,
+     1982,
+     459
+    ],
+    "rgb": [
+     0.129,
+     0.075,
+     0.129
+    ],
+    "hue": 300.0,
+    "sat": 0.424,
+    "val": 0.129,
+    "expected_bin": "excluded_achromatic"
+   }
+  ]
+ },
+ "real_photo_it8": {
+  "file": "it8_2000.jpg",
+  "sha256": "73efb71b0832debd87a641338e2b9459cdd74c76080419c443bef01511b73a61",
+  "criterion": "at least 3 distinct tested hue bins with share >= 0.15"
+ }
+}

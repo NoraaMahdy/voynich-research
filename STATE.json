@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-23T19:16:00+02:00",
+  "last_update": "2026-12-23T19:20:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
@@ -11,7 +11,7 @@
   "ideas_2026-12-23": {
     "note": "طبقة أفكار مستقلة عن register_items: مفيش بند قائم بتتغير حالته، ومفيش رقم هنا بيتحول لبند سجل.",
     "layer": "ideas/2026-12-23/",
-    "as_of": "2026-12-23T19:16:00+02:00",
+    "as_of": "2026-12-23T19:20:00+02:00",
     "ideas": [
       {
         "id": "01-latin-abbreviation",
@@ -38,7 +38,9 @@
         "path": "ideas/2026-12-23/03-page-describes-drawing/PREREG.md",
         "prereg_sha256": "8f7f2c41e7e1dc24b0e5eda1e9d404ca1d0573ca9d1ab02e8337ba55c1df1e13",
         "prereg_version": "النسخة ٥ (٢٣ ديسمبر) — الوحدة بقت رسمة/شابتر، قاعدة تقسيم كتلة المتن مكتوبة قبل أي قياس، وإعادة السحب اتفعّلت بالرقم ٣٧.٥٪ (٩ حيوان من ٢٤)؛ ولا رقم اتحسب على المخطوط",
-        "name_table": "ideas/2026-12-23/03-page-describes-drawing/name-table.md sha256 fb72e8345aa60bc0daf6ae45a8e1a25165b9e1b58f0812483994af6acd697daa",
+        "name_table": "ideas/2026-12-23/03-page-describes-drawing/name-table.md sha256 caf940727ffb70e1b3b6d83786a652cc9fd7d0f9ed6e0a151f247adf98e07948",
+        "name_table_note": "العيّنة اتعادت: ٢٤ صفحة نبات · ٢٧ رسمة · ٢٢ اسم مؤكد · ٥ مش متعرف (١٨.٥٪، تحت حد الـ٢٥٪ فمسار Herbarius ما اتفعّلش)",
+        "prev_name_table_sha256": "fb72e8345aa60bc0daf6ae45a8e1a25165b9e1b58f0812483994af6acd697daa",
         "prev_prereg_sha256": ["b6d8237dc65d341188cd6cd1c7e21dee48362eec889701d48e06b082de767e6f", "f20e0bf6c23214d8a755a8fb1dec6df36d3e71307fc7e8f00c9228403d3a9a1f", "51a9893f80882d36e2ccd432c019735719f30c9455d71f86659917e1176e2f2c"]
       },
       {

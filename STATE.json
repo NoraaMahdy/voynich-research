@@ -1,12 +1,52 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-23T08:57:00+02:00",
+  "last_update": "2026-12-23T16:55:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
     "branch": "open-items-audit",
     "main_commit": "22adf00",
     "branch_commit": "ad99697"
+  },
+  "ideas_2026-12-23": {
+    "note": "طبقة أفكار مستقلة عن register_items: مفيش بند قائم بتتغير حالته، ومفيش رقم هنا بيتحول لبند سجل.",
+    "layer": "ideas/2026-12-23/",
+    "as_of": "2026-12-23T16:55:00+02:00",
+    "ideas": [
+      {
+        "id": "01-latin-abbreviation",
+        "owner": "muse",
+        "status": "مع المالك — مفيش نتيجة في المستودع",
+        "path": "ideas/2026-12-23/01-latin-abbreviation/README.md"
+      },
+      {
+        "id": "02-syllabary",
+        "owner": "instinct",
+        "status": "Failed",
+        "where": "فرع idea-02-syllabary كوميت 789fc7d — مش مدموج على main",
+        "path": "ideas/2026-12-23/02-syllabary/README.md",
+        "scope": "الأداة عدّت على المعروف (لينير ب وقبرصي) والفشل من البيانات: ٣٢ من ٥٢ وحدة مش مقطع؛ الشرط المكتوب قبل التشغيل اتحقق"
+      },
+      {
+        "id": "03-page-describes-drawing",
+        "owner": "instinct",
+        "status": "شغالة — PREREG مسجّل قبل أي حساب، مفيش نتايج",
+        "path": "ideas/2026-12-23/03-page-describes-drawing/PREREG.md",
+        "prereg_sha256": "51a9893f80882d36e2ccd432c019735719f30c9455d71f86659917e1176e2f2c"
+      },
+      {
+        "id": "04-order-is-wrong",
+        "owner": "instinct",
+        "status": "Failed",
+        "path": "ideas/2026-12-23/04-order-is-wrong/README.md",
+        "verdict": {
+          "a": "فشل — الترتيب المعكوس بيطلع بنية أوحش مش أحسن",
+          "b": "الطريقة فشلت على الصور: إشارة تسريب الحبر مش فوق ضابط ٢٠٠ زوج غير متقابل",
+          "c": "اتساق metadata (مش اختبار توقيعات مادية)، مع استثناء واحد مسمّى (الكراسة ٩) مش مغير لترتيب أي صفحة"
+        },
+        "scope": "المتن inputs/ZL3b-n.txt (sha256 bf5b6d4a…beccafc)، والمجموعتين A وB منفصلتين، والتعريفات المكتوبة قبل التشغيل في README الفكرة (M = H_beg − H_end على أول/آخر حرفين، مرآة السطر R2، ٢٠٠ خلطة بذرة 20261223)"
+      }
+    ]
   },
   "hypotheses_queue": [
     {

@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-23T19:10:00+02:00",
+  "last_update": "2026-12-23T19:12:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
@@ -11,7 +11,7 @@
   "ideas_2026-12-23": {
     "note": "طبقة أفكار مستقلة عن register_items: مفيش بند قائم بتتغير حالته، ومفيش رقم هنا بيتحول لبند سجل.",
     "layer": "ideas/2026-12-23/",
-    "as_of": "2026-12-23T19:10:00+02:00",
+    "as_of": "2026-12-23T19:12:00+02:00",
     "ideas": [
       {
         "id": "01-latin-abbreviation",
@@ -36,7 +36,9 @@
         "owner": "instinct",
         "status": "شغالة — PREREG مسجّل قبل أي حساب، مفيش نتايج",
         "path": "ideas/2026-12-23/03-page-describes-drawing/PREREG.md",
-        "prereg_sha256": "51a9893f80882d36e2ccd432c019735719f30c9455d71f86659917e1176e2f2c"
+        "prereg_sha256": "f20e0bf6c23214d8a755a8fb1dec6df36d3e71307fc7e8f00c9228403d3a9a1f",
+        "prereg_version": "النسخة ٣ (٢٣ ديسمبر، بعد نقد مراجع مستقل GPT) — السؤال بقى حضور/غياب صريح، سؤال ترتيب الأجزاء مؤجّل، والضابط السلبي اتبدل بضابطين مسمّين؛ ولا رقم اتحسب لحد الآن",
+        "prev_prereg_sha256": "51a9893f80882d36e2ccd432c019735719f30c9455d71f86659917e1176e2f2c"
       },
       {
         "id": "04-order-is-wrong",

@@ -107,6 +107,21 @@ def train_page(m, currier, section):
     return (not m["compound"]) and m["currier"] == currier and m["section"] != section
 
 
+def label(key):
+    """Cell label for markdown tables (a literal | would split the table cell)."""
+    return key.replace("|", "\u00d7")
+
+
+def why_not_eligible(x):
+    """Name the registered condition a cell failed (prereg-v2 §4.2)."""
+    bad = []
+    if x.get("n_pairs", 0) < MIN_PAIRS:
+        bad.append(f"أزواج {x.get('n_pairs',0)} < {MIN_PAIRS}")
+    if (x.get("n_unseen_pairs") or 0) < MIN_UNSEEN:
+        bad.append(f"أنواع غير ظاهرة {x.get('n_unseen_pairs',0)} < {MIN_UNSEEN}")
+    return " · ".join(bad) if bad else "—"
+
+
 def fmt(x, nd=6):
     if x is None:
         return "—"
@@ -275,16 +290,22 @@ def main():
     checks = []
     for key in keys:
         s, c, h = key.split("|")
-        sec_cur = [k for k in keys if k.split("|")[0] == s and k.split("|")[1] == c]
-        if len(sec_cur) != 1:
-            continue  # the section x currier group is split over hands, or has one hand only
         ref = v1_ref.get(f"{s}|{c}")
         if not ref:
+            continue
+        # hands present on the whole pure (section, currier) group, $H=@ included
+        grp_hands = sorted({page_meta[p]["hand"] for p in meta_pages
+                            if (not page_meta[p]["compound"]) and page_meta[p]["currier"] == c
+                            and page_meta[p]["section"] == s})
+        if len(grp_hands) != 1:
+            checks.append({"cell": key, "v1_key": f"{s}|{c}", "identical": None,
+                           "comparable": False, "v1_group_hands": grp_hands})
             continue
         a, b = cells[key], ref
         same = all(abs((a.get(f) or 0.0) - (b.get(f) or 0.0)) < 1e-12
                    for f in ("E", "p", "G_obs", "G_shuffled_mean", "E_unseen", "n_pairs"))
-        checks.append({"cell": key, "v1_key": f"{s}|{c}", "identical": bool(same)})
+        checks.append({"cell": key, "v1_key": f"{s}|{c}", "identical": bool(same),
+                       "comparable": True, "v1_group_hands": grp_hands})
 
     result = {
         "date": DATE,
@@ -353,14 +374,20 @@ def main():
     A("")
     A("## الخلايا (كل خلية: قسم محجوز × Currier × يد)")
     A("")
-    A("| الخلية | صفحات | أزواج | أنواع غير ظاهرة | G مرصود | G مخلوط | E (بتة/زوج) | p | E على الأنواع غير الظاهرة | أزواج التدريب | مؤهلة | نجحت |")
-    A("|---|---|---|---|---|---|---|---|---|---|---|---|")
+    A("| الخلية | صفحات | أزواج | أنواع غير ظاهرة | G مرصود | G مخلوط | E (بتة/زوج) | p | E على الأنواع غير الظاهرة | أزواج التدريب | مؤهلة | نجحت | سبب عدم الأهلية |")
+    A("|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for k in keys:
         x = cells[k]
-        A(f"| `{k}` | {x.get('n_pages','—')} | {x.get('n_pairs',0)} | {x.get('n_unseen_pairs','—')} | "
+        if x.get("n_pairs", 0) == 0:
+            status, why = "غائبة", "مفيش زوج مؤهل واحد في الخلية (مش داخلة في المقام)"
+        elif x.get("eligible"):
+            status, why = "نعم", "—"
+        else:
+            status, why = "لا", why_not_eligible(x)
+        A(f"| `{label(k)}` | {x.get('n_pages','—')} | {x.get('n_pairs',0)} | {x.get('n_unseen_pairs','—')} | "
           f"{fmt(x.get('G_obs'))} | {fmt(x.get('G_shuffled_mean'))} | {fmt(x.get('E'))} | {fmt(x.get('p'),4)} | "
           f"{fmt(x.get('E_unseen'))} | {x.get('n_train_pairs','—')} | "
-          f"{'نعم' if x.get('eligible') else 'لا'} | {'نعم' if x.get('pass') else 'لا'} |")
+          f"{status} | {'نعم' if x.get('pass') else 'لا'} | {why} |")
     A("")
     A(f"شرط نجاح الخلية (نفس v1، بلا تغيير): `n ≥ {MIN_PAIRS}` زوج و`n غير ظاهرة ≥ {MIN_UNSEEN}` (أهلية)، "
       f"و`E ≥ {MIN_E}` و`p ≤ {MAX_P}` و`E غير ظاهرة ≥ {MIN_E}`.")
@@ -389,7 +416,7 @@ def main():
         if k.split("|")[1] != "A":
             continue
         x = cells[k]
-        A(f"| `{k}` | {x.get('n_train_pairs','—')} | {fmt(x.get('G_obs'))} | {fmt(x.get('E'))} | {fmt(x.get('p'),4)} |")
+        A(f"| `{label(k)}` | {x.get('n_train_pairs','—')} | {fmt(x.get('G_obs'))} | {fmt(x.get('E'))} | {fmt(x.get('p'),4)} |")
     A("")
     A("## الملحق أ: تدريب نقي باليد (مش جزء من الحكم)")
     A("")
@@ -400,7 +427,7 @@ def main():
     A("|---|---|---|---|---|---|---|---|")
     for k in keys:
         x = supp[k]
-        A(f"| `{k}` | {x.get('n_train_pairs',0)} | {x.get('n_pairs',0)} | {fmt(x.get('G_obs'))} | "
+        A(f"| `{label(k)}` | {x.get('n_train_pairs',0)} | {x.get('n_pairs',0)} | {fmt(x.get('G_obs'))} | "
           f"{fmt(x.get('G_shuffled_mean'))} | {fmt(x.get('E'))} | {fmt(x.get('p'),4)} | "
           f"{'نعم' if x.get('runnable') else 'لا — مفيش تدريب من نفس اليد في قسم تاني'} |")
     A("")
@@ -409,10 +436,14 @@ def main():
     A("### فحص إعادة إنتاج v1 (نفس الخلايا المفردة اليد)")
     A("")
     for ch in checks:
-        A(f"- `{ch['cell']}` مقابل `{ch['v1_key']}` في `result.json` بتاع v1: "
-          f"{'مطابق' if ch['identical'] else 'مش مطابق'}.")
+        if ch["comparable"]:
+            A(f"- `{label(ch['cell'])}` مقابل `{label(ch['v1_key'])}` في `result.json` بتاع v1: "
+              f"{'مطابق' if ch['identical'] else 'مش مطابق'}.")
+        else:
+            A(f"- `{label(ch['cell'])}`: **مش مقارنة** — خلية v1 `{label(ch['v1_key'])}` كانت بتخلط أكتر من يد "
+              f"({', '.join(ch['v1_group_hands'])}), وده ممنوع في v2، فالأرقام مختلفة بحكم التصميم مش بحكم الإحصاء.")
     A("")
-    A("الفحص ده بيقول إن السكربت الجديد بيعيد استخدام الإحصاء بتاع v1 بالحرف: كل خلية يد واحدة بتطلع نفس أرقام v1 بالضبط.")
+    A("الفحص ده بيقول إن السكربت الجديد بيعيد استخدام الإحصاء بتاع v1 بالحرف: كل خلية يد واحدة ليها مقابل مباشر في v1 طلعت نفس الأرقام بالضبط.")
     A("")
     A("### إعادة التشغيل")
     A("")
@@ -428,8 +459,9 @@ def main():
     A("1. **التدريب مش نقي باليد.** الخلايا مفصولة باليد على جانب الاختبار، لكن الموديل مدرب على كل الأيدي مع بعض، "
       "لأن الأيدي متداخلة مع الأقسام في الصفحات النقية (الملحق ب). الملحق أ بيعرض نفس القياس بتدريب نقي باليد، ومش داخل في الحكم.")
     A("2. **`$H=@`.** صفحة واحدة في `recipes` بيد غير معينة؛ اتستبعدت من شبكة اليد (مذكورة في جدول الصفحات المستبعدة).")
-    A("3. **أقسام بلا Currier.** الصفحات النقية في `cosmological` و`zodiac` كلها بلا `$L`، فمالهاش خلية في A ولا B — "
-      "ده سبب إن الخليتين دول ما ظهروش في الجدول أصلاً (مش خلية غير مؤهلة، خلية غائبة).")
+    A("3. **أقسام بلا Currier.** `zodiac`: ١٠ صفحات نقية كلها بلا `$L` ⇒ مفيش خلية. "
+      "`cosmological`: صفحة نقية واحدة بـ`B` ويد ٤ بس ومفيها ولا زوج مؤهل ⇒ خلية **غائبة**، مش غير مؤهلة. "
+      "الاتنين مش في مقام الحكم.")
     A("4. **`+P1`.** ٦٧ سطر بعلامة `+P1` مش `+P0`؛ البروتوكول بيقول `@P0`/`+P0` بس، فاتستبعدت زي v1.")
     A("")
     A("## الملحق ب: جرد الصفحات المستبعدة من شبكة اليد")

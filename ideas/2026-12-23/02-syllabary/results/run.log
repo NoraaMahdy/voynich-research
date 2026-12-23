@@ -1,0 +1,15 @@
+controls.json sha256 189fd01b9e2b94b480927a6332eeacbe896bb6f698f0a425b6d68392a674e10a
+linearb   words 13734  grid_fill 1.0    rows 1  cols 5  valid_types 5   ill_formed 61  final_cons 0.0998 cc 0.0204
+cypriot   words 1209   grid_fill 1.0    rows 1  cols 5  valid_types 5   ill_formed 52  final_cons 0.0    cc 0.0   
+latin     words 1033   grid_fill 1.0    rows 1  cols 5  valid_types 5   ill_formed 21  final_cons 0.6409 cc 0.1533
+akkadian  words None   grid_fill -      rows -  cols -  valid_types -   ill_formed -   final_cons 0.2073 cc 0.1046
+controls.json sha256 c191987867ea6b67d53eb640e0515e02a3fbed576442a22b9d9a6aeadcea9be6
+linearb   words 13734  grid_fill 0.9077 rows 13 cols 5  valid_types 65  ill_formed 1   final_cons 0.0139 cc 0.0059
+cypriot   words 1209   grid_fill 0.7125 rows 16 cols 5  valid_types 57  ill_formed 0   final_cons 0.0    cc 0.0   
+latin     words 27213  grid_fill 1.0    rows 1  cols 5  valid_types 5   ill_formed 21  final_cons 0.7432 cc 0.1206
+akkadian  words None   grid_fill -      rows -  cols -  valid_types -   ill_formed -   final_cons 0.2073 cc 0.1046
+controls.json sha256 5eeb6fb66ae0682360bee2bbe5434553ec14c1dff9430b6d2bacda037dde156e
+linearb   words 13734  grid_fill 0.9077 rows 13 cols 5  valid_types 65  ill_formed 1   final_cons 0.0139 cc 0.0059
+cypriot   words 1209   grid_fill 0.7125 rows 16 cols 5  valid_types 57  ill_formed 0   final_cons 0.0    cc 0.0   
+latin     words 27213  grid_fill 1.0    rows 1  cols 5  valid_types 5   ill_formed 21  final_cons 0.7432 cc 0.1206
+akkadian  words None   grid_fill -      rows -  cols -  valid_types -   ill_formed -   final_cons 0.2073 cc 0.1046

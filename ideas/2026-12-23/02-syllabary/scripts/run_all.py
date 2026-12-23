@@ -93,6 +93,34 @@ def units_from_words(bar5, words):
             'delta_frac': (h_shape - H / n) / h_shape, 'top': c.most_common(12)}
 
 
+def known_check(counts, known, vowels):
+    """Compare the corpus sign inventory with the Unicode (published) inventory."""
+    corpus = set(counts)
+    outside = sorted(corpus - set(known))
+    missing = sorted(set(known) - corpus)
+    inside = {v: counts[v] for v in corpus if v in known}
+    grid_all = cg.grid_report({tuple(v): n for v, n in counts.items()}, vowels, label='corpus')
+    grid_std = cg.grid_report({tuple(v): n for v, n in inside.items()}, vowels, label='standard-only')
+    return {
+        'known_inventory_size': len(known),
+        'corpus_values': len(corpus),
+        'corpus_values_outside_known': outside,
+        'known_values_not_in_corpus': missing,
+        'grid_on_standard_only': grid_std,
+        'grid_on_corpus': grid_all,
+    }
+
+
+def filter_syllabic(words):
+    """Keep only words whose every sign passes the syllabogram filter (ت٢)."""
+    out = []
+    for w in words:
+        signs = w.split('-')
+        if signs and all(cg.syllabogram_value(s) is not None for s in signs):
+            out.append(w)
+    return out
+
+
 # ------------------------------------------------------------------ controls
 def controls(root):
     out = {}
@@ -102,29 +130,33 @@ def controls(root):
     p = os.path.join(root, 'outputs/2026-12-22-H5-control-corpora/data/linearb.txt')
     words = cg.load_hyphen_words(p)
     counts, dropped = cg.sign_counts_from_words(words)
-    signs = {tuple([v]): n for v, n in counts.items()}
+    signs = {tuple(v): n for v, n in counts.items()}
     out['linearb'] = {
         'path': os.path.relpath(p, root), 'sha256': cg.sha256_file(p),
         'words': len(words), 'sign_types_kept': len(counts),
         'sign_tokens_kept': sum(counts.values()),
         'dropped_top': dropped.most_common(10),
         'grid': cg.grid_report(signs, vowels, label='linearb'),
-        'stream': cg.stream_report(cg.word_shapes_from_hyphen(words), vowels, label='linearb'),
+        'stream': cg.stream_report(cg.word_shapes_from_hyphen(filter_syllabic(words)), vowels, label='linearb'),
     }
+    known = cg.unicode_syllabary(0x10000, 0x10080)
+    out['linearb']['known'] = known_check(counts, known, vowels)
 
     # Cypriot (IG XV, the registered 1,209-word normalized corpus)
     p = os.path.join(root, 'outputs/2026-12-22-3.1-cypriot/data/cypriot-syllabic-normalized.txt')
     words = [w for line in open(p, encoding='utf-8') for w in line.split() if '-' in w]
     counts, dropped = cg.sign_counts_from_words(words)
-    signs = {tuple([v]): n for v, n in counts.items()}
+    signs = {tuple(v): n for v, n in counts.items()}
     out['cypriot'] = {
         'path': os.path.relpath(p, root), 'sha256': cg.sha256_file(p),
         'words': len(words), 'sign_types_kept': len(counts),
         'sign_tokens_kept': sum(counts.values()),
         'dropped_top': dropped.most_common(10),
         'grid': cg.grid_report(signs, vowels, label='cypriot'),
-        'stream': cg.stream_report(cg.word_shapes_from_hyphen(words), vowels, label='cypriot'),
+        'stream': cg.stream_report(cg.word_shapes_from_hyphen(filter_syllabic(words)), vowels, label='cypriot'),
     }
+    known = cg.unicode_syllabary(0x10800, 0x10840)
+    out['cypriot']['known'] = known_check(counts, known, vowels)
 
     # Akkadian (ORACC) — closed-syllable syllabary, stream only (its tokenisation
     # is not reliably sign-separated, so no sign grid is built from it)
@@ -146,7 +178,7 @@ def controls(root):
                        'stream': cg.stream_report(akk, set('aeiu'), label='akkadian')}
 
     # Latin (Gutenberg Vulgate) — alphabet, negative control
-    p = os.path.join(root, 'corpora/lat_vulgate_825.txt')
+    p = os.path.join(root, 'corpora/lat_vulgate_16439.txt')
     text = open(p, encoding='utf-8', errors='replace').read()
     i, j = text.find('*** START OF'), text.find('*** END OF')
     if i >= 0 and j > i:

@@ -14,6 +14,7 @@ import collections
 import hashlib
 import random
 import re
+import unicodedata
 
 DEFAULT_COMPOUNDS = ('ch', 'sh', 'ee', 'ii')
 
@@ -177,6 +178,24 @@ def stream_report(words_shapes, vowel_shapes, label=''):
         'top_final_shapes': finals.most_common(10),
         'top4_final_share': round(sum(c for _, c in finals.most_common(4)) / float(n), 4) if n else None,
     }
+
+
+def unicode_syllabary(lo, hi):
+    """Known sign inventory from the Unicode character names (no network).
+
+    LINEAR B SYLLABLE B008 A -> 'a' ; CYPRIOT SYLLABLE KA -> 'ka'.
+    Used as the known-answer list for the two control syllabaries.
+    """
+    out = {}
+    for cp in range(lo, hi):
+        try:
+            name = unicodedata.name(chr(cp))
+        except ValueError:
+            continue
+        if 'SYLLABLE' not in name:
+            continue
+        out[name.split()[-1].lower()] = chr(cp)
+    return out
 
 
 def load_hyphen_words(path):

@@ -90,7 +90,56 @@ def units_from_words(bar5, words):
                          % ({'stock': len(c), 'merges': merges, 'units': n, 'shapes': n_shapes}, ref))
     return {'counter': c, 'merges': merges, 'units': n, 'shapes': n_shapes,
             'shape_stock': stock, 'H_shape': h_shape, 'H_unit': H,
-            'delta_frac': (h_shape - H / n) / h_shape, 'top': c.most_common(12)}
+            'delta_frac': (h_shape - H * n / float(n_shapes)) / h_shape, 'top': c.most_common(12)}
+
+
+def syllabify(shapes, vowels):
+    """Road 2 rule (fixed before this run): maximal onset, no internal codas.
+
+    Every vowel shape opens a syllable; the consonants since the previous vowel
+    form its onset; consonants after the last vowel are the word-final coda.
+    """
+    out, cur = [], []
+    for s in shapes:
+        cur.append(s)
+        if s in vowels:
+            out.append(''.join(cur))
+            cur = []
+    if cur:
+        if out:
+            out[-1] += ''.join(cur)
+        else:
+            out.append(''.join(cur))
+    return out
+
+
+def resyllab_report(words_shapes, vowels, label, reference=None):
+    syl = [syllabify(w, vowels) for w in words_shapes]
+    cnt = collections.Counter(s for w in syl for s in w)
+    toks = sum(cnt.values())
+    order = cnt.most_common()
+    cum = 0
+    need95 = None
+    top52 = None
+    for i, (s, c) in enumerate(order, 1):
+        cum += c
+        if need95 is None and cum / float(toks) >= 0.95:
+            need95 = i
+        if i == 52:
+            top52 = round(cum / float(toks), 4)
+    rec = None
+    if reference is not None:
+        got = set(cnt)
+        rec = {'reference_types': len(reference),
+               'recovered_in_reference': len(got & reference),
+               'recovered_not_in_reference': sorted(got - reference)[:20],
+               'reference_not_recovered': sorted(reference - got)[:20]}
+    return {'label': label, 'words': len(syl), 'syllables': toks,
+            'types': len(cnt), 'types_for_95pct': need95,
+            'top52_coverage': top52,
+            'mean_syllables_per_word': round(toks / float(len(syl)), 4),
+            'top10': [s for s, _ in order[:10]],
+            'recovery': rec}
 
 
 def known_check(counts, known, vowels):
@@ -141,6 +190,8 @@ def controls(root):
     }
     known = cg.unicode_syllabary(0x10000, 0x10080)
     out['linearb']['known'] = known_check(counts, known, vowels)
+    out['linearb']['resyllab'] = resyllab_report(
+        cg.word_shapes_from_hyphen(filter_syllabic(words)), vowels, 'linearb', reference=set(counts))
 
     # Cypriot (IG XV, the registered 1,209-word normalized corpus)
     p = os.path.join(root, 'outputs/2026-12-22-3.1-cypriot/data/cypriot-syllabic-normalized.txt')
@@ -157,6 +208,8 @@ def controls(root):
     }
     known = cg.unicode_syllabary(0x10800, 0x10840)
     out['cypriot']['known'] = known_check(counts, known, vowels)
+    out['cypriot']['resyllab'] = resyllab_report(
+        cg.word_shapes_from_hyphen(filter_syllabic(words)), vowels, 'cypriot', reference=set(counts))
 
     # Akkadian (ORACC) — closed-syllable syllabary, stream only (its tokenisation
     # is not reliably sign-separated, so no sign grid is built from it)
@@ -173,6 +226,7 @@ def controls(root):
         if shapes:
             akk.append(shapes)
     out['akkadian'] = {'path': os.path.relpath(p, root), 'sha256': cg.sha256_file(p),
+                       'resyllab': resyllab_report(akk, set('aeiu'), 'akkadian'),
                        'grid': None,
                        'grid_note': 'sign grid not built: ORACC tokenisation is not reliably sign-separated',
                        'stream': cg.stream_report(akk, set('aeiu'), label='akkadian')}
@@ -233,6 +287,8 @@ def manuscript(root):
             'grid_y_consonant': cg.grid_report(signs, VOW_NO_Y, VARIANT, label='%s (y=consonant)' % g),
             'stream_y_vowel': cg.stream_report(stream_words, VOW, label='%s (y=vowel)' % g),
             'stream_y_consonant': cg.stream_report(stream_words, VOW_NO_Y, label='%s (y=consonant)' % g),
+            'resyllab': resyllab_report(stream_words, VOW, '%s (y=vowel)' % g),
+            'resyllab_y_consonant': resyllab_report(stream_words, VOW_NO_Y, '%s (y=consonant)' % g),
             'finals': {'top': finals.most_common(12),
                        'share_ynrl': round(sum(c for s, c in finals.items() if s in ('y', 'n', 'r', 'l'))
                                            / float(len(stream_words)), 4)},
@@ -306,6 +362,10 @@ def main(argv=None):
             log.append('%-3s stream final_cons %s cc %s mean_len %s share_ynrl %s' % (
                 g, r['stream_y_vowel']['final_consonant_rate'], r['stream_y_vowel']['cc_pair_rate'],
                 r['stream_y_vowel']['mean_shapes_per_word'], r['finals']['share_ynrl']))
+        for g in ('ALL', 'A', 'B'):
+            r = v[g]['resyllab']
+            log.append('%-3s road2 syllables %-7s types %-5s types@95%% %-5s top52 %-6s mean/word %s' % (
+                g, r['syllables'], r['types'], r['types_for_95pct'], r['top52_coverage'], r['mean_syllables_per_word']))
         log.append('crosscheck 52units.csv: %r' % v['_crosscheck_52units'])
 
     logp = os.path.join(outdir, 'run.log')

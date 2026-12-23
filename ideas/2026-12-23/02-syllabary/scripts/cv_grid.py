@@ -231,7 +231,7 @@ def word_shapes_from_hyphen(words, compounds=()):
     for w in words:
         shapes = []
         for s in w.split('-'):
-            shapes.extend(tokenize_shapes(s.lower(), compounds))
+            shapes.extend(tokenize_shapes(re.sub(r'\d+$', '', s.lower()), compounds))
         if shapes:
             out.append(shapes)
     return out

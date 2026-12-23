@@ -1,0 +1,3304 @@
+{
+ "A": {
+  "finals": {
+   "share_ynrl": 0.8291,
+   "top": [
+    [
+     "y",
+     3385
+    ],
+    [
+     "l",
+     2014
+    ],
+    [
+     "r",
+     1841
+    ],
+    [
+     "n",
+     1685
+    ],
+    [
+     "o",
+     607
+    ],
+    [
+     "s",
+     496
+    ],
+    [
+     "m",
+     318
+    ],
+    [
+     "d",
+     169
+    ],
+    [
+     "g",
+     61
+    ],
+    [
+     "t",
+     32
+    ],
+    [
+     "e",
+     29
+    ],
+    [
+     "a",
+     27
+    ]
+   ]
+  },
+  "grid_y_consonant": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "ch",
+     "e"
+    ],
+    [
+     "ch",
+     "o"
+    ],
+    [
+     "d",
+     "a"
+    ]
+   ],
+   "complex_onset_list": [],
+   "complex_onset_types": 0,
+   "gaps": [
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 208.2868,
+     "nucleus": "a",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 70.5829,
+     "nucleus": "i",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.4808,
+     "nucleus": "u",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 159.5365,
+     "nucleus": "e",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 40.9154,
+     "nucleus": "i",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 471.5301,
+     "nucleus": "o",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2787,
+     "nucleus": "u",
+     "onset": "d"
+    }
+   ],
+   "gaps_with_expected_ge_1": 5,
+   "grid_cells_filled": 8,
+   "grid_cells_total": 15,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "grid_fill": 0.5333,
+   "grid_rows": [
+    "",
+    "ch",
+    "d"
+   ],
+   "ill_formed_list": [
+    [
+     "aiin",
+     599,
+     2
+    ],
+    [
+     "b",
+     13,
+     0
+    ],
+    [
+     "c",
+     519,
+     0
+    ],
+    [
+     "ch",
+     2509,
+     0
+    ],
+    [
+     "ct",
+     585,
+     0
+    ],
+    [
+     "d",
+     769,
+     0
+    ],
+    [
+     "daiin",
+     698,
+     2
+    ],
+    [
+     "dy",
+     775,
+     0
+    ],
+    [
+     "f",
+     137,
+     0
+    ],
+    [
+     "g",
+     66,
+     0
+    ],
+    [
+     "h",
+     1115,
+     0
+    ],
+    [
+     "j",
+     6,
+     0
+    ],
+    [
+     "k",
+     1323,
+     0
+    ],
+    [
+     "l",
+     809,
+     0
+    ],
+    [
+     "m",
+     341,
+     0
+    ],
+    [
+     "n",
+     365,
+     0
+    ],
+    [
+     "p",
+     417,
+     0
+    ],
+    [
+     "q",
+     1126,
+     0
+    ],
+    [
+     "r",
+     903,
+     0
+    ],
+    [
+     "s",
+     969,
+     0
+    ],
+    [
+     "sh",
+     1352,
+     0
+    ],
+    [
+     "t",
+     676,
+     0
+    ],
+    [
+     "v",
+     1,
+     0
+    ],
+    [
+     "y",
+     3625,
+     0
+    ],
+    [
+     "z",
+     3,
+     0
+    ]
+   ],
+   "ill_formed_multi_vowel_types": 2,
+   "ill_formed_no_vowel_types": 23,
+   "ill_formed_token_share": 0.5807,
+   "ill_formed_types": 25,
+   "label": "A (y=consonant)",
+   "n_perm": 1000,
+   "null_fill_max": 0.5333,
+   "null_fill_mean": 0.5047,
+   "null_fill_p_ge_observed": 0.603,
+   "seed": 20261223,
+   "sign_tokens": 33927,
+   "sign_types": 40,
+   "syllable_valid_token_share": 0.4193,
+   "syllable_valid_type_share": 0.375,
+   "syllable_valid_types": 15,
+   "with_coda_token_share": 0.1687,
+   "with_coda_types": 5
+  },
+  "grid_y_vowel": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "",
+     "y"
+    ],
+    [
+     "ch",
+     "e"
+    ],
+    [
+     "ch",
+     "o"
+    ],
+    [
+     "d",
+     "a"
+    ],
+    [
+     "d",
+     "y"
+    ]
+   ],
+   "complex_onset_list": [],
+   "complex_onset_types": 0,
+   "gaps": [
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 159.0834,
+     "nucleus": "a",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 53.9092,
+     "nucleus": "i",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.3672,
+     "nucleus": "u",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 323.1612,
+     "nucleus": "y",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 240.9329,
+     "nucleus": "e",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 61.7906,
+     "nucleus": "i",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 712.1074,
+     "nucleus": "o",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.4209,
+     "nucleus": "u",
+     "onset": "d"
+    }
+   ],
+   "gaps_with_expected_ge_1": 6,
+   "grid_cells_filled": 10,
+   "grid_cells_total": 18,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u",
+    "y"
+   ],
+   "grid_fill": 0.5556,
+   "grid_rows": [
+    "",
+    "ch",
+    "d"
+   ],
+   "ill_formed_list": [
+    [
+     "aiin",
+     599,
+     2
+    ],
+    [
+     "b",
+     13,
+     0
+    ],
+    [
+     "c",
+     519,
+     0
+    ],
+    [
+     "ch",
+     2509,
+     0
+    ],
+    [
+     "ct",
+     585,
+     0
+    ],
+    [
+     "d",
+     769,
+     0
+    ],
+    [
+     "daiin",
+     698,
+     2
+    ],
+    [
+     "f",
+     137,
+     0
+    ],
+    [
+     "g",
+     66,
+     0
+    ],
+    [
+     "h",
+     1115,
+     0
+    ],
+    [
+     "j",
+     6,
+     0
+    ],
+    [
+     "k",
+     1323,
+     0
+    ],
+    [
+     "l",
+     809,
+     0
+    ],
+    [
+     "m",
+     341,
+     0
+    ],
+    [
+     "n",
+     365,
+     0
+    ],
+    [
+     "p",
+     417,
+     0
+    ],
+    [
+     "q",
+     1126,
+     0
+    ],
+    [
+     "r",
+     903,
+     0
+    ],
+    [
+     "s",
+     969,
+     0
+    ],
+    [
+     "sh",
+     1352,
+     0
+    ],
+    [
+     "t",
+     676,
+     0
+    ],
+    [
+     "v",
+     1,
+     0
+    ],
+    [
+     "z",
+     3,
+     0
+    ]
+   ],
+   "ill_formed_multi_vowel_types": 2,
+   "ill_formed_no_vowel_types": 21,
+   "ill_formed_token_share": 0.451,
+   "ill_formed_types": 23,
+   "label": "A (y=vowel)",
+   "n_perm": 1000,
+   "null_fill_max": 0.5556,
+   "null_fill_mean": 0.5178,
+   "null_fill_p_ge_observed": 0.438,
+   "seed": 20261223,
+   "sign_tokens": 33927,
+   "sign_types": 40,
+   "syllable_valid_token_share": 0.549,
+   "syllable_valid_type_share": 0.425,
+   "syllable_valid_types": 17,
+   "with_coda_token_share": 0.1687,
+   "with_coda_types": 5
+  },
+  "resyllab": {
+   "label": "A (y=vowel)",
+   "mean_syllables_per_word": 2.0045,
+   "recovery": null,
+   "syllables": 21578,
+   "top10": [
+    "o",
+    "y",
+    "iin",
+    "qo",
+    "da",
+    "dy",
+    "cho",
+    "che",
+    "ol",
+    "ke"
+   ],
+   "top52_coverage": 0.7539,
+   "types": 1041,
+   "types_for_95pct": 284,
+   "words": 10765
+  },
+  "resyllab_y_consonant": {
+   "label": "A (y=consonant)",
+   "mean_syllables_per_word": 1.6747,
+   "recovery": null,
+   "syllables": 18028,
+   "top10": [
+    "o",
+    "iin",
+    "da",
+    "qo",
+    "ol",
+    "cho",
+    "che",
+    "or",
+    "a",
+    "in"
+   ],
+   "top52_coverage": 0.6309,
+   "types": 1873,
+   "types_for_95pct": 972,
+   "words": 10765
+  },
+  "stream_y_consonant": {
+   "cc_pair_rate": 0.2407,
+   "cc_pairs": 8592,
+   "final_consonant_rate": 0.9373,
+   "inventory": 28,
+   "label": "A (y=consonant)",
+   "mean_shapes_per_word": 4.3163,
+   "pairs": 35700,
+   "shapes": 46465,
+   "top4_final_share": 0.8291,
+   "top_final_shapes": [
+    [
+     "y",
+     3385
+    ],
+    [
+     "l",
+     2014
+    ],
+    [
+     "r",
+     1841
+    ],
+    [
+     "n",
+     1685
+    ],
+    [
+     "o",
+     607
+    ],
+    [
+     "s",
+     496
+    ],
+    [
+     "m",
+     318
+    ],
+    [
+     "d",
+     169
+    ],
+    [
+     "g",
+     61
+    ],
+    [
+     "t",
+     32
+    ]
+   ],
+   "words": 10765
+  },
+  "stream_y_vowel": {
+   "cc_pair_rate": 0.1396,
+   "cc_pairs": 4983,
+   "final_consonant_rate": 0.6229,
+   "inventory": 28,
+   "label": "A (y=vowel)",
+   "mean_shapes_per_word": 4.3163,
+   "pairs": 35700,
+   "shapes": 46465,
+   "top4_final_share": 0.8291,
+   "top_final_shapes": [
+    [
+     "y",
+     3385
+    ],
+    [
+     "l",
+     2014
+    ],
+    [
+     "r",
+     1841
+    ],
+    [
+     "n",
+     1685
+    ],
+    [
+     "o",
+     607
+    ],
+    [
+     "s",
+     496
+    ],
+    [
+     "m",
+     318
+    ],
+    [
+     "d",
+     169
+    ],
+    [
+     "g",
+     61
+    ],
+    [
+     "t",
+     32
+    ]
+   ],
+   "words": 10765
+  },
+  "units": {
+   "H_shape": 4.028296,
+   "H_unit": 4.778537,
+   "delta_frac": 0.13385,
+   "inventory": [
+    [
+     "y",
+     3625
+    ],
+    [
+     "ch",
+     2509
+    ],
+    [
+     "o",
+     2265
+    ],
+    [
+     "ol",
+     2095
+    ],
+    [
+     "a",
+     1373
+    ],
+    [
+     "sh",
+     1352
+    ],
+    [
+     "k",
+     1323
+    ],
+    [
+     "or",
+     1323
+    ],
+    [
+     "ok",
+     1313
+    ],
+    [
+     "e",
+     1273
+    ],
+    [
+     "q",
+     1126
+    ],
+    [
+     "h",
+     1115
+    ],
+    [
+     "s",
+     969
+    ],
+    [
+     "r",
+     903
+    ],
+    [
+     "ot",
+     879
+    ],
+    [
+     "l",
+     809
+    ],
+    [
+     "ee",
+     805
+    ],
+    [
+     "da",
+     793
+    ],
+    [
+     "che",
+     784
+    ],
+    [
+     "dy",
+     775
+    ],
+    [
+     "d",
+     769
+    ],
+    [
+     "daiin",
+     698
+    ],
+    [
+     "t",
+     676
+    ],
+    [
+     "aiin",
+     599
+    ],
+    [
+     "ct",
+     585
+    ],
+    [
+     "cho",
+     584
+    ],
+    [
+     "c",
+     519
+    ],
+    [
+     "i",
+     497
+    ],
+    [
+     "p",
+     417
+    ],
+    [
+     "n",
+     365
+    ],
+    [
+     "m",
+     341
+    ],
+    [
+     "f",
+     137
+    ],
+    [
+     "ii",
+     122
+    ],
+    [
+     "iin",
+     115
+    ],
+    [
+     "g",
+     66
+    ],
+    [
+     "b",
+     13
+    ],
+    [
+     "j",
+     6
+    ],
+    [
+     "u",
+     5
+    ],
+    [
+     "z",
+     3
+    ],
+    [
+     "v",
+     1
+    ]
+   ],
+   "merges": 12,
+   "shape_stock": 28,
+   "shapes": 46465,
+   "tokens": 33927,
+   "types": 40
+  },
+  "words": 10765
+ },
+ "ALL": {
+  "finals": {
+   "share_ynrl": 0.8779,
+   "top": [
+    [
+     "y",
+     13894
+    ],
+    [
+     "n",
+     5651
+    ],
+    [
+     "l",
+     5335
+    ],
+    [
+     "r",
+     5135
+    ],
+    [
+     "o",
+     1143
+    ],
+    [
+     "s",
+     1071
+    ],
+    [
+     "m",
+     888
+    ],
+    [
+     "d",
+     529
+    ],
+    [
+     "g",
+     110
+    ],
+    [
+     "k",
+     74
+    ],
+    [
+     "t",
+     61
+    ],
+    [
+     "e",
+     59
+    ]
+   ]
+  },
+  "grid_y_consonant": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "ch",
+     "e"
+    ],
+    [
+     "q",
+     "o"
+    ],
+    [
+     "sh",
+     "e"
+    ]
+   ],
+   "complex_onset_list": [],
+   "complex_onset_types": 0,
+   "gaps": [
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 608.7406,
+     "nucleus": "a",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 48.9059,
+     "nucleus": "i",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 2064.5692,
+     "nucleus": "o",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.6459,
+     "nucleus": "u",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 638.2867,
+     "nucleus": "a",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 1335.9804,
+     "nucleus": "e",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 51.2797,
+     "nucleus": "i",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.6773,
+     "nucleus": "u",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 301.2482,
+     "nucleus": "a",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 24.2021,
+     "nucleus": "i",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 1021.6957,
+     "nucleus": "o",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.3197,
+     "nucleus": "u",
+     "onset": "sh"
+    }
+   ],
+   "gaps_with_expected_ge_1": 9,
+   "grid_cells_filled": 8,
+   "grid_cells_total": 20,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "grid_fill": 0.4,
+   "grid_rows": [
+    "",
+    "ch",
+    "q",
+    "sh"
+   ],
+   "ill_formed_list": [
+    [
+     "ai",
+     664,
+     2
+    ],
+    [
+     "aii",
+     305,
+     2
+    ],
+    [
+     "aiin",
+     2336,
+     2
+    ],
+    [
+     "ain",
+     1643,
+     2
+    ],
+    [
+     "b",
+     15,
+     0
+    ],
+    [
+     "c",
+     1201,
+     0
+    ],
+    [
+     "ch",
+     6187,
+     0
+    ],
+    [
+     "ct",
+     925,
+     0
+    ],
+    [
+     "d",
+     4106,
+     0
+    ],
+    [
+     "daiin",
+     1341,
+     2
+    ],
+    [
+     "dy",
+     2007,
+     0
+    ],
+    [
+     "f",
+     420,
+     0
+    ],
+    [
+     "g",
+     120,
+     0
+    ],
+    [
+     "h",
+     1262,
+     0
+    ],
+    [
+     "hy",
+     966,
+     0
+    ],
+    [
+     "j",
+     10,
+     0
+    ],
+    [
+     "k",
+     4506,
+     0
+    ],
+    [
+     "l",
+     1707,
+     0
+    ],
+    [
+     "m",
+     936,
+     0
+    ],
+    [
+     "n",
+     487,
+     0
+    ],
+    [
+     "p",
+     1498,
+     0
+    ],
+    [
+     "q",
+     1158,
+     0
+    ],
+    [
+     "r",
+     1216,
+     0
+    ],
+    [
+     "s",
+     2258,
+     0
+    ],
+    [
+     "sh",
+     2276,
+     0
+    ],
+    [
+     "t",
+     1891,
+     0
+    ],
+    [
+     "v",
+     1,
+     0
+    ],
+    [
+     "x",
+     22,
+     0
+    ],
+    [
+     "y",
+     7144,
+     0
+    ],
+    [
+     "z",
+     4,
+     0
+    ]
+   ],
+   "ill_formed_multi_vowel_types": 5,
+   "ill_formed_no_vowel_types": 25,
+   "ill_formed_token_share": 0.5288,
+   "ill_formed_types": 30,
+   "label": "ALL (y=consonant)",
+   "n_perm": 1000,
+   "null_fill_max": 0.5,
+   "null_fill_mean": 0.4602,
+   "null_fill_p_ge_observed": 0.992,
+   "seed": 20261223,
+   "sign_tokens": 91928,
+   "sign_types": 52,
+   "syllable_valid_token_share": 0.4712,
+   "syllable_valid_type_share": 0.4231,
+   "syllable_valid_types": 22,
+   "with_coda_token_share": 0.3035,
+   "with_coda_types": 13
+  },
+  "grid_y_vowel": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "",
+     "y"
+    ],
+    [
+     "ch",
+     "e"
+    ],
+    [
+     "d",
+     "y"
+    ],
+    [
+     "h",
+     "y"
+    ],
+    [
+     "q",
+     "o"
+    ],
+    [
+     "sh",
+     "e"
+    ]
+   ],
+   "complex_onset_list": [],
+   "complex_onset_types": 0,
+   "gaps": [
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 385.4405,
+     "nucleus": "a",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 30.9661,
+     "nucleus": "i",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 1248.9277,
+     "nucleus": "o",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.409,
+     "nucleus": "u",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 591.1023,
+     "nucleus": "y",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 279.1697,
+     "nucleus": "a",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 372.3955,
+     "nucleus": "e",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 22.4284,
+     "nucleus": "i",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 904.5825,
+     "nucleus": "o",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2962,
+     "nucleus": "u",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 134.3687,
+     "nucleus": "a",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 179.2397,
+     "nucleus": "e",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 10.7951,
+     "nucleus": "i",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 435.3895,
+     "nucleus": "o",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.1426,
+     "nucleus": "u",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 582.9596,
+     "nucleus": "a",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 777.633,
+     "nucleus": "e",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 46.8347,
+     "nucleus": "i",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.6186,
+     "nucleus": "u",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 894.0128,
+     "nucleus": "y",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 275.1358,
+     "nucleus": "a",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 22.1043,
+     "nucleus": "i",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 891.5118,
+     "nucleus": "o",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2919,
+     "nucleus": "u",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 421.9416,
+     "nucleus": "y",
+     "onset": "sh"
+    }
+   ],
+   "gaps_with_expected_ge_1": 20,
+   "grid_cells_filled": 11,
+   "grid_cells_total": 36,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u",
+    "y"
+   ],
+   "grid_fill": 0.3056,
+   "grid_rows": [
+    "",
+    "ch",
+    "d",
+    "h",
+    "q",
+    "sh"
+   ],
+   "ill_formed_list": [
+    [
+     "ai",
+     664,
+     2
+    ],
+    [
+     "aii",
+     305,
+     2
+    ],
+    [
+     "aiin",
+     2336,
+     2
+    ],
+    [
+     "ain",
+     1643,
+     2
+    ],
+    [
+     "b",
+     15,
+     0
+    ],
+    [
+     "c",
+     1201,
+     0
+    ],
+    [
+     "ch",
+     6187,
+     0
+    ],
+    [
+     "chedy",
+     1226,
+     2
+    ],
+    [
+     "ct",
+     925,
+     0
+    ],
+    [
+     "d",
+     4106,
+     0
+    ],
+    [
+     "daiin",
+     1341,
+     2
+    ],
+    [
+     "edy",
+     1059,
+     2
+    ],
+    [
+     "eedy",
+     1127,
+     2
+    ],
+    [
+     "eey",
+     1596,
+     2
+    ],
+    [
+     "f",
+     420,
+     0
+    ],
+    [
+     "g",
+     120,
+     0
+    ],
+    [
+     "h",
+     1262,
+     0
+    ],
+    [
+     "j",
+     10,
+     0
+    ],
+    [
+     "k",
+     4506,
+     0
+    ],
+    [
+     "l",
+     1707,
+     0
+    ],
+    [
+     "m",
+     936,
+     0
+    ],
+    [
+     "n",
+     487,
+     0
+    ],
+    [
+     "ody",
+     998,
+     2
+    ],
+    [
+     "p",
+     1498,
+     0
+    ],
+    [
+     "q",
+     1158,
+     0
+    ],
+    [
+     "r",
+     1216,
+     0
+    ],
+    [
+     "s",
+     2258,
+     0
+    ],
+    [
+     "sh",
+     2276,
+     0
+    ],
+    [
+     "t",
+     1891,
+     0
+    ],
+    [
+     "v",
+     1,
+     0
+    ],
+    [
+     "x",
+     22,
+     0
+    ],
+    [
+     "z",
+     4,
+     0
+    ]
+   ],
+   "ill_formed_multi_vowel_types": 10,
+   "ill_formed_no_vowel_types": 22,
+   "ill_formed_token_share": 0.4841,
+   "ill_formed_types": 32,
+   "label": "ALL (y=vowel)",
+   "n_perm": 1000,
+   "null_fill_max": 0.3333,
+   "null_fill_mean": 0.3161,
+   "null_fill_p_ge_observed": 0.909,
+   "seed": 20261223,
+   "sign_tokens": 91928,
+   "sign_types": 52,
+   "syllable_valid_token_share": 0.5159,
+   "syllable_valid_type_share": 0.3846,
+   "syllable_valid_types": 20,
+   "with_coda_token_share": 0.2382,
+   "with_coda_types": 8
+  },
+  "resyllab": {
+   "label": "ALL (y=vowel)",
+   "mean_syllables_per_word": 2.1319,
+   "recovery": null,
+   "syllables": 72889,
+   "top10": [
+    "o",
+    "y",
+    "dy",
+    "qo",
+    "iin",
+    "che",
+    "da",
+    "in",
+    "kee",
+    "ka"
+   ],
+   "top52_coverage": 0.7897,
+   "types": 1808,
+   "types_for_95pct": 246,
+   "words": 34190
+  },
+  "resyllab_y_consonant": {
+   "label": "ALL (y=consonant)",
+   "mean_syllables_per_word": 1.7214,
+   "recovery": null,
+   "syllables": 58856,
+   "top10": [
+    "o",
+    "qo",
+    "iin",
+    "da",
+    "in",
+    "a",
+    "ka",
+    "ol",
+    "che",
+    "or"
+   ],
+   "top52_coverage": 0.654,
+   "types": 3381,
+   "types_for_95pct": 912,
+   "words": 34190
+  },
+  "stream_y_consonant": {
+   "cc_pair_rate": 0.2268,
+   "cc_pairs": 26554,
+   "final_consonant_rate": 0.9618,
+   "inventory": 29,
+   "label": "ALL (y=consonant)",
+   "mean_shapes_per_word": 4.4238,
+   "pairs": 117061,
+   "shapes": 151251,
+   "top4_final_share": 0.8779,
+   "top_final_shapes": [
+    [
+     "y",
+     13894
+    ],
+    [
+     "n",
+     5651
+    ],
+    [
+     "l",
+     5335
+    ],
+    [
+     "r",
+     5135
+    ],
+    [
+     "o",
+     1143
+    ],
+    [
+     "s",
+     1071
+    ],
+    [
+     "m",
+     888
+    ],
+    [
+     "d",
+     529
+    ],
+    [
+     "g",
+     110
+    ],
+    [
+     "k",
+     74
+    ]
+   ],
+   "words": 34190
+  },
+  "stream_y_vowel": {
+   "cc_pair_rate": 0.1188,
+   "cc_pairs": 13907,
+   "final_consonant_rate": 0.5554,
+   "inventory": 29,
+   "label": "ALL (y=vowel)",
+   "mean_shapes_per_word": 4.4238,
+   "pairs": 117061,
+   "shapes": 151251,
+   "top4_final_share": 0.8779,
+   "top_final_shapes": [
+    [
+     "y",
+     13894
+    ],
+    [
+     "n",
+     5651
+    ],
+    [
+     "l",
+     5335
+    ],
+    [
+     "r",
+     5135
+    ],
+    [
+     "o",
+     1143
+    ],
+    [
+     "s",
+     1071
+    ],
+    [
+     "m",
+     888
+    ],
+    [
+     "d",
+     529
+    ],
+    [
+     "g",
+     110
+    ],
+    [
+     "k",
+     74
+    ]
+   ],
+   "words": 34190
+  },
+  "units": {
+   "H_shape": 4.050045,
+   "H_unit": 5.154096,
+   "delta_frac": 0.226532,
+   "inventory": [
+    [
+     "y",
+     7144
+    ],
+    [
+     "ch",
+     6187
+    ],
+    [
+     "ol",
+     5142
+    ],
+    [
+     "o",
+     4987
+    ],
+    [
+     "k",
+     4506
+    ],
+    [
+     "d",
+     4106
+    ],
+    [
+     "qok",
+     3092
+    ],
+    [
+     "ar",
+     2858
+    ],
+    [
+     "che",
+     2771
+    ],
+    [
+     "al",
+     2646
+    ],
+    [
+     "or",
+     2478
+    ],
+    [
+     "ok",
+     2466
+    ],
+    [
+     "e",
+     2463
+    ],
+    [
+     "aiin",
+     2336
+    ],
+    [
+     "sh",
+     2276
+    ],
+    [
+     "s",
+     2258
+    ],
+    [
+     "ot",
+     2112
+    ],
+    [
+     "dy",
+     2007
+    ],
+    [
+     "she",
+     1978
+    ],
+    [
+     "t",
+     1891
+    ],
+    [
+     "l",
+     1707
+    ],
+    [
+     "ain",
+     1643
+    ],
+    [
+     "eey",
+     1596
+    ],
+    [
+     "ee",
+     1588
+    ],
+    [
+     "p",
+     1498
+    ],
+    [
+     "daiin",
+     1341
+    ],
+    [
+     "h",
+     1262
+    ],
+    [
+     "chedy",
+     1226
+    ],
+    [
+     "r",
+     1216
+    ],
+    [
+     "c",
+     1201
+    ],
+    [
+     "q",
+     1158
+    ],
+    [
+     "eedy",
+     1127
+    ],
+    [
+     "qot",
+     1099
+    ],
+    [
+     "a",
+     1093
+    ],
+    [
+     "edy",
+     1059
+    ],
+    [
+     "ody",
+     998
+    ],
+    [
+     "hy",
+     966
+    ],
+    [
+     "m",
+     936
+    ],
+    [
+     "ct",
+     925
+    ],
+    [
+     "ai",
+     664
+    ],
+    [
+     "n",
+     487
+    ],
+    [
+     "f",
+     420
+    ],
+    [
+     "aii",
+     305
+    ],
+    [
+     "i",
+     272
+    ],
+    [
+     "ii",
+     258
+    ],
+    [
+     "g",
+     120
+    ],
+    [
+     "x",
+     22
+    ],
+    [
+     "b",
+     15
+    ],
+    [
+     "j",
+     10
+    ],
+    [
+     "u",
+     7
+    ],
+    [
+     "z",
+     4
+    ],
+    [
+     "v",
+     1
+    ]
+   ],
+   "merges": 23,
+   "shape_stock": 29,
+   "shapes": 151251,
+   "tokens": 91928,
+   "types": 52
+  },
+  "words": 34190
+ },
+ "B": {
+  "finals": {
+   "share_ynrl": 0.9024,
+   "top": [
+    [
+     "y",
+     10293
+    ],
+    [
+     "n",
+     3897
+    ],
+    [
+     "l",
+     3223
+    ],
+    [
+     "r",
+     3211
+    ],
+    [
+     "m",
+     545
+    ],
+    [
+     "s",
+     539
+    ],
+    [
+     "o",
+     516
+    ],
+    [
+     "d",
+     355
+    ],
+    [
+     "k",
+     50
+    ],
+    [
+     "g",
+     43
+    ],
+    [
+     "a",
+     31
+    ],
+    [
+     "e",
+     25
+    ]
+   ]
+  },
+  "grid_y_consonant": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "ch",
+     "e"
+    ],
+    [
+     "d",
+     "a"
+    ],
+    [
+     "q",
+     "o"
+    ],
+    [
+     "sh",
+     "e"
+    ]
+   ],
+   "complex_onset_list": [],
+   "complex_onset_types": 0,
+   "gaps": [
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 513.9417,
+     "nucleus": "a",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 31.5031,
+     "nucleus": "i",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 1456.9924,
+     "nucleus": "o",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.215,
+     "nucleus": "u",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 342.5869,
+     "nucleus": "e",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 9.382,
+     "nucleus": "i",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 433.9093,
+     "nucleus": "o",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.064,
+     "nucleus": "u",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 622.5003,
+     "nucleus": "a",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 1393.3327,
+     "nucleus": "e",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 38.1574,
+     "nucleus": "i",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2605,
+     "nucleus": "u",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 262.7574,
+     "nucleus": "a",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 16.1063,
+     "nucleus": "i",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 744.9007,
+     "nucleus": "o",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.1099,
+     "nucleus": "u",
+     "onset": "sh"
+    }
+   ],
+   "gaps_with_expected_ge_1": 12,
+   "grid_cells_filled": 9,
+   "grid_cells_total": 25,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "grid_fill": 0.36,
+   "grid_rows": [
+    "",
+    "ch",
+    "d",
+    "q",
+    "sh"
+   ],
+   "ill_formed_list": [
+    [
+     "ai",
+     114,
+     2
+    ],
+    [
+     "aii",
+     201,
+     2
+    ],
+    [
+     "aiin",
+     1711,
+     2
+    ],
+    [
+     "ain",
+     1385,
+     2
+    ],
+    [
+     "air",
+     373,
+     2
+    ],
+    [
+     "b",
+     2,
+     0
+    ],
+    [
+     "c",
+     121,
+     0
+    ],
+    [
+     "ch",
+     2184,
+     0
+    ],
+    [
+     "chdy",
+     488,
+     0
+    ],
+    [
+     "chy",
+     323,
+     0
+    ],
+    [
+     "ck",
+     228,
+     0
+    ],
+    [
+     "ckhy",
+     312,
+     0
+    ],
+    [
+     "ct",
+     326,
+     0
+    ],
+    [
+     "d",
+     1532,
+     0
+    ],
+    [
+     "daiin",
+     619,
+     2
+    ],
+    [
+     "dy",
+     526,
+     0
+    ],
+    [
+     "f",
+     270,
+     0
+    ],
+    [
+     "g",
+     47,
+     0
+    ],
+    [
+     "h",
+     497,
+     0
+    ],
+    [
+     "hy",
+     265,
+     0
+    ],
+    [
+     "j",
+     4,
+     0
+    ],
+    [
+     "k",
+     1366,
+     0
+    ],
+    [
+     "l",
+     1146,
+     0
+    ],
+    [
+     "lk",
+     416,
+     0
+    ],
+    [
+     "m",
+     84,
+     0
+    ],
+    [
+     "n",
+     245,
+     0
+    ],
+    [
+     "p",
+     1054,
+     0
+    ],
+    [
+     "q",
+     363,
+     0
+    ],
+    [
+     "r",
+     546,
+     0
+    ],
+    [
+     "s",
+     1214,
+     0
+    ],
+    [
+     "sh",
+     1214,
+     0
+    ],
+    [
+     "t",
+     1159,
+     0
+    ],
+    [
+     "x",
+     22,
+     0
+    ],
+    [
+     "y",
+     1973,
+     0
+    ],
+    [
+     "yk",
+     310,
+     0
+    ],
+    [
+     "z",
+     1,
+     0
+    ]
+   ],
+   "ill_formed_multi_vowel_types": 6,
+   "ill_formed_no_vowel_types": 30,
+   "ill_formed_token_share": 0.4357,
+   "ill_formed_types": 36,
+   "label": "B (y=consonant)",
+   "n_perm": 1000,
+   "null_fill_max": 0.64,
+   "null_fill_mean": 0.521,
+   "null_fill_p_ge_observed": 1.0,
+   "seed": 20261223,
+   "sign_tokens": 51966,
+   "sign_types": 67,
+   "syllable_valid_token_share": 0.5643,
+   "syllable_valid_type_share": 0.4627,
+   "syllable_valid_types": 31,
+   "with_coda_token_share": 0.4308,
+   "with_coda_types": 21
+  },
+  "grid_y_vowel": {
+   "cells": [
+    [
+     "",
+     "a"
+    ],
+    [
+     "",
+     "e"
+    ],
+    [
+     "",
+     "i"
+    ],
+    [
+     "",
+     "o"
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "",
+     "y"
+    ],
+    [
+     "ch",
+     "e"
+    ],
+    [
+     "ch",
+     "y"
+    ],
+    [
+     "d",
+     "a"
+    ],
+    [
+     "d",
+     "y"
+    ],
+    [
+     "h",
+     "y"
+    ],
+    [
+     "q",
+     "o"
+    ],
+    [
+     "sh",
+     "e"
+    ]
+   ],
+   "complex_onset_list": [
+    [
+     "chdy",
+     "chd",
+     "y"
+    ],
+    [
+     "ckhy",
+     "ckh",
+     "y"
+    ]
+   ],
+   "complex_onset_types": 2,
+   "gaps": [
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 310.7357,
+     "nucleus": "a",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 19.0472,
+     "nucleus": "i",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 845.552,
+     "nucleus": "o",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.13,
+     "nucleus": "u",
+     "onset": "ch"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 229.7509,
+     "nucleus": "e",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 16.8503,
+     "nucleus": "i",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 748.0276,
+     "nucleus": "o",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.115,
+     "nucleus": "u",
+     "onset": "d"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 49.7252,
+     "nucleus": "a",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 41.559,
+     "nucleus": "e",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 3.048,
+     "nucleus": "i",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 135.3087,
+     "nucleus": "o",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.0208,
+     "nucleus": "u",
+     "onset": "h"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 716.606,
+     "nucleus": "a",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 598.9207,
+     "nucleus": "e",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 43.9258,
+     "nucleus": "i",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.2998,
+     "nucleus": "u",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 509.27,
+     "nucleus": "y",
+     "onset": "q"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 118.7776,
+     "nucleus": "a",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 7.2807,
+     "nucleus": "i",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 323.2092,
+     "nucleus": "o",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": false,
+     "expected_tokens": 0.0497,
+     "nucleus": "u",
+     "onset": "sh"
+    },
+    {
+     "expected_ge_1": true,
+     "expected_tokens": 84.4116,
+     "nucleus": "y",
+     "onset": "sh"
+    }
+   ],
+   "gaps_with_expected_ge_1": 18,
+   "grid_cells_filled": 13,
+   "grid_cells_total": 36,
+   "grid_cols": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u",
+    "y"
+   ],
+   "grid_fill": 0.3611,
+   "grid_rows": [
+    "",
+    "ch",
+    "d",
+    "h",
+    "q",
+    "sh"
+   ],
+   "ill_formed_list": [
+    [
+     "ai",
+     114,
+     2
+    ],
+    [
+     "aii",
+     201,
+     2
+    ],
+    [
+     "aiin",
+     1711,
+     2
+    ],
+    [
+     "ain",
+     1385,
+     2
+    ],
+    [
+     "air",
+     373,
+     2
+    ],
+    [
+     "b",
+     2,
+     0
+    ],
+    [
+     "c",
+     121,
+     0
+    ],
+    [
+     "ch",
+     2184,
+     0
+    ],
+    [
+     "chedy",
+     1216,
+     2
+    ],
+    [
+     "chey",
+     604,
+     2
+    ],
+    [
+     "ck",
+     228,
+     0
+    ],
+    [
+     "ct",
+     326,
+     0
+    ],
+    [
+     "d",
+     1532,
+     0
+    ],
+    [
+     "daiin",
+     619,
+     2
+    ],
+    [
+     "edy",
+     1050,
+     2
+    ],
+    [
+     "eedy",
+     1115,
+     2
+    ],
+    [
+     "eey",
+     1194,
+     2
+    ],
+    [
+     "ey",
+     546,
+     2
+    ],
+    [
+     "f",
+     270,
+     0
+    ],
+    [
+     "g",
+     47,
+     0
+    ],
+    [
+     "h",
+     497,
+     0
+    ],
+    [
+     "j",
+     4,
+     0
+    ],
+    [
+     "k",
+     1366,
+     0
+    ],
+    [
+     "l",
+     1146,
+     0
+    ],
+    [
+     "lk",
+     416,
+     0
+    ],
+    [
+     "m",
+     84,
+     0
+    ],
+    [
+     "n",
+     245,
+     0
+    ],
+    [
+     "ody",
+     544,
+     2
+    ],
+    [
+     "p",
+     1054,
+     0
+    ],
+    [
+     "q",
+     363,
+     0
+    ],
+    [
+     "r",
+     546,
+     0
+    ],
+    [
+     "s",
+     1214,
+     0
+    ],
+    [
+     "sh",
+     1214,
+     0
+    ],
+    [
+     "shedy",
+     640,
+     2
+    ],
+    [
+     "shey",
+     339,
+     2
+    ],
+    [
+     "t",
+     1159,
+     0
+    ],
+    [
+     "x",
+     22,
+     0
+    ],
+    [
+     "z",
+     1,
+     0
+    ]
+   ],
+   "ill_formed_multi_vowel_types": 15,
+   "ill_formed_no_vowel_types": 23,
+   "ill_formed_token_share": 0.4944,
+   "ill_formed_types": 38,
+   "label": "B (y=vowel)",
+   "n_perm": 1000,
+   "null_fill_max": 0.5,
+   "null_fill_mean": 0.3972,
+   "null_fill_p_ge_observed": 0.962,
+   "seed": 20261223,
+   "sign_tokens": 51966,
+   "sign_types": 67,
+   "syllable_valid_token_share": 0.5056,
+   "syllable_valid_type_share": 0.4328,
+   "syllable_valid_types": 29,
+   "with_coda_token_share": 0.2973,
+   "with_coda_types": 13
+  },
+  "resyllab": {
+   "label": "B (y=vowel)",
+   "mean_syllables_per_word": 2.191,
+   "recovery": null,
+   "syllables": 50074,
+   "top10": [
+    "o",
+    "dy",
+    "qo",
+    "y",
+    "iin",
+    "che",
+    "in",
+    "kee",
+    "ka",
+    "she"
+   ],
+   "top52_coverage": 0.829,
+   "types": 1274,
+   "types_for_95pct": 186,
+   "words": 22854
+  },
+  "resyllab_y_consonant": {
+   "label": "B (y=consonant)",
+   "mean_syllables_per_word": 1.7429,
+   "recovery": null,
+   "syllables": 39832,
+   "top10": [
+    "o",
+    "qo",
+    "iin",
+    "in",
+    "ka",
+    "da",
+    "a",
+    "ol",
+    "che",
+    "chedy"
+   ],
+   "top52_coverage": 0.6956,
+   "types": 2240,
+   "types_for_95pct": 623,
+   "words": 22854
+  },
+  "stream_y_consonant": {
+   "cc_pair_rate": 0.221,
+   "cc_pairs": 17569,
+   "final_consonant_rate": 0.9735,
+   "inventory": 28,
+   "label": "B (y=consonant)",
+   "mean_shapes_per_word": 4.4783,
+   "pairs": 79492,
+   "shapes": 102346,
+   "top4_final_share": 0.9024,
+   "top_final_shapes": [
+    [
+     "y",
+     10293
+    ],
+    [
+     "n",
+     3897
+    ],
+    [
+     "l",
+     3223
+    ],
+    [
+     "r",
+     3211
+    ],
+    [
+     "m",
+     545
+    ],
+    [
+     "s",
+     539
+    ],
+    [
+     "o",
+     516
+    ],
+    [
+     "d",
+     355
+    ],
+    [
+     "k",
+     50
+    ],
+    [
+     "g",
+     43
+    ]
+   ],
+   "words": 22854
+  },
+  "stream_y_vowel": {
+   "cc_pair_rate": 0.1098,
+   "cc_pairs": 8727,
+   "final_consonant_rate": 0.5231,
+   "inventory": 28,
+   "label": "B (y=vowel)",
+   "mean_shapes_per_word": 4.4783,
+   "pairs": 79492,
+   "shapes": 102346,
+   "top4_final_share": 0.9024,
+   "top_final_shapes": [
+    [
+     "y",
+     10293
+    ],
+    [
+     "n",
+     3897
+    ],
+    [
+     "l",
+     3223
+    ],
+    [
+     "r",
+     3211
+    ],
+    [
+     "m",
+     545
+    ],
+    [
+     "s",
+     539
+    ],
+    [
+     "o",
+     516
+    ],
+    [
+     "d",
+     355
+    ],
+    [
+     "k",
+     50
+    ],
+    [
+     "g",
+     43
+    ]
+   ],
+   "words": 22854
+  },
+  "units": {
+   "H_shape": 4.033751,
+   "H_unit": 5.569278,
+   "delta_frac": 0.298967,
+   "inventory": [
+    [
+     "qok",
+     2553
+    ],
+    [
+     "ol",
+     2491
+    ],
+    [
+     "ch",
+     2184
+    ],
+    [
+     "y",
+     1973
+    ],
+    [
+     "o",
+     1971
+    ],
+    [
+     "aiin",
+     1711
+    ],
+    [
+     "ar",
+     1664
+    ],
+    [
+     "ok",
+     1626
+    ],
+    [
+     "d",
+     1532
+    ],
+    [
+     "ot",
+     1490
+    ],
+    [
+     "al",
+     1480
+    ],
+    [
+     "ain",
+     1385
+    ],
+    [
+     "k",
+     1366
+    ],
+    [
+     "che",
+     1333
+    ],
+    [
+     "chedy",
+     1216
+    ],
+    [
+     "s",
+     1214
+    ],
+    [
+     "sh",
+     1214
+    ],
+    [
+     "eey",
+     1194
+    ],
+    [
+     "t",
+     1159
+    ],
+    [
+     "l",
+     1146
+    ],
+    [
+     "ee",
+     1124
+    ],
+    [
+     "or",
+     1123
+    ],
+    [
+     "eedy",
+     1115
+    ],
+    [
+     "p",
+     1054
+    ],
+    [
+     "edy",
+     1050
+    ],
+    [
+     "e",
+     905
+    ],
+    [
+     "qot",
+     803
+    ],
+    [
+     "shedy",
+     640
+    ],
+    [
+     "she",
+     633
+    ],
+    [
+     "daiin",
+     619
+    ],
+    [
+     "chey",
+     604
+    ],
+    [
+     "ey",
+     546
+    ],
+    [
+     "r",
+     546
+    ],
+    [
+     "ody",
+     544
+    ],
+    [
+     "dy",
+     526
+    ],
+    [
+     "dar",
+     518
+    ],
+    [
+     "h",
+     497
+    ],
+    [
+     "chdy",
+     488
+    ],
+    [
+     "olk",
+     487
+    ],
+    [
+     "am",
+     485
+    ],
+    [
+     "qo",
+     463
+    ],
+    [
+     "dal",
+     421
+    ],
+    [
+     "lk",
+     416
+    ],
+    [
+     "air",
+     373
+    ],
+    [
+     "q",
+     363
+    ],
+    [
+     "shey",
+     339
+    ],
+    [
+     "ct",
+     326
+    ],
+    [
+     "chy",
+     323
+    ],
+    [
+     "ckhy",
+     312
+    ],
+    [
+     "yk",
+     310
+    ],
+    [
+     "f",
+     270
+    ],
+    [
+     "hy",
+     265
+    ],
+    [
+     "n",
+     245
+    ],
+    [
+     "ck",
+     228
+    ],
+    [
+     "a",
+     212
+    ],
+    [
+     "aii",
+     201
+    ],
+    [
+     "i",
+     183
+    ],
+    [
+     "c",
+     121
+    ],
+    [
+     "ai",
+     114
+    ],
+    [
+     "ii",
+     110
+    ],
+    [
+     "m",
+     84
+    ],
+    [
+     "g",
+     47
+    ],
+    [
+     "x",
+     22
+    ],
+    [
+     "j",
+     4
+    ],
+    [
+     "b",
+     2
+    ],
+    [
+     "u",
+     2
+    ],
+    [
+     "z",
+     1
+    ]
+   ],
+   "merges": 39,
+   "shape_stock": 28,
+   "shapes": 102346,
+   "tokens": 51966,
+   "types": 67
+  },
+  "words": 22854
+ },
+ "_crosscheck_52units": {
+  "computed_types": 52,
+  "counts_equal": true,
+  "csv": "outputs/step3/52units.csv",
+  "csv_types": 52,
+  "differences": [],
+  "names_equal": true,
+  "sha256": "5a37c5eb394b60f94d7e7e218e15a0f24c51a9cfbde13f53e8421a79a6c09432"
+ },
+ "_inputs": {
+  "bar5_script": {
+   "path": "outputs/step2/bar5-reimpl-2026-12-22.py",
+   "sha256": "1a15a7e94d4aec4bfbcbdd7c9ff291e37f528fa60dbf0b3909a7c0b6228df72f"
+  },
+  "manuscript": {
+   "path": "inputs/ZL3b-n.txt",
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  },
+  "step6_script": {
+   "path": "outputs/step6/step6-2026-12-22.py",
+   "sha256": "c9026c5c0318971ce30bc4a4cf3d791d7f1a90d35a1dcb8f9be4b2c31ae07741"
+  }
+ }
+}

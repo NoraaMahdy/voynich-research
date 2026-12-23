@@ -3,6 +3,28 @@
   "grid": null,
   "grid_note": "sign grid not built: ORACC tokenisation is not reliably sign-separated",
   "path": "outputs/2026-12-22-H5-control-corpora/data/akkadian.txt",
+  "resyllab": {
+   "label": "akkadian",
+   "mean_syllables_per_word": 2.3115,
+   "recovery": null,
+   "syllables": 249062,
+   "top10": [
+    "a",
+    "i",
+    "na",
+    "Za",
+    "u",
+    "li",
+    "ma",
+    "ni",
+    "e",
+    "Zu"
+   ],
+   "top52_coverage": 0.8008,
+   "types": 1818,
+   "types_for_95pct": 278,
+   "words": 107749
+  },
   "sha256": "33fa92b50f1a1126f558277f19ae386a2c6d19410f7a57d0282a65310015afaa",
   "stream": {
    "cc_pair_rate": 0.1046,
@@ -1250,6 +1272,33 @@
    ]
   },
   "path": "outputs/2026-12-22-3.1-cypriot/data/cypriot-syllabic-normalized.txt",
+  "resyllab": {
+   "label": "cypriot",
+   "mean_syllables_per_word": 3.4094,
+   "recovery": {
+    "recovered_in_reference": 57,
+    "recovered_not_in_reference": [],
+    "reference_not_recovered": [],
+    "reference_types": 57
+   },
+   "syllables": 4122,
+   "top10": [
+    "se",
+    "i",
+    "ti",
+    "ta",
+    "o",
+    "to",
+    "ko",
+    "a",
+    "ka",
+    "na"
+   ],
+   "top52_coverage": 0.9966,
+   "types": 57,
+   "types_for_95pct": 41,
+   "words": 1209
+  },
   "sha256": "73937a6a1aa1b7345e03a1b6776fd88dcc897aafd7eb843925de8247361dc3a9",
   "sign_tokens_kept": 4122,
   "sign_types_kept": 57,
@@ -2655,27 +2704,56 @@
    ]
   },
   "path": "outputs/2026-12-22-H5-control-corpora/data/linearb.txt",
+  "resyllab": {
+   "label": "linearb",
+   "mean_syllables_per_word": 2.9695,
+   "recovery": {
+    "recovered_in_reference": 65,
+    "recovered_not_in_reference": [],
+    "reference_not_recovered": [
+     "au"
+    ],
+    "reference_types": 66
+   },
+   "syllables": 36855,
+   "top10": [
+    "a",
+    "to",
+    "jo",
+    "e",
+    "ko",
+    "o",
+    "ro",
+    "ra",
+    "ke",
+    "ja"
+   ],
+   "top52_coverage": 0.9799,
+   "types": 65,
+   "types_for_95pct": 47,
+   "words": 12411
+  },
   "sha256": "4ce7d6c7d9ae70d79fe376df9781874a60911411a3415dd40cab02732bb76cfd",
   "sign_tokens_kept": 36816,
   "sign_types_kept": 66,
   "stream": {
-   "cc_pair_rate": 0.0059,
-   "cc_pairs": 331,
-   "final_consonant_rate": 0.0139,
-   "inventory": 19,
+   "cc_pair_rate": 0.0018,
+   "cc_pairs": 100,
+   "final_consonant_rate": 0.0,
+   "inventory": 17,
    "label": "linearb",
-   "mean_shapes_per_word": 5.4876,
-   "pairs": 55696,
-   "shapes": 68107,
-   "top4_final_share": 0.9546,
+   "mean_shapes_per_word": 5.4535,
+   "pairs": 55272,
+   "shapes": 67683,
+   "top4_final_share": 0.9685,
    "top_final_shapes": [
     [
      "o",
-     5659
+     5684
     ],
     [
      "a",
-     3298
+     3445
     ],
     [
      "e",
@@ -2687,15 +2765,7 @@
     ],
     [
      "u",
-     390
-    ],
-    [
-     "2",
-     161
-    ],
-    [
-     "3",
-     12
+     391
     ]
    ],
    "words": 12411

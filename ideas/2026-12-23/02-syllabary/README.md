@@ -217,7 +217,7 @@ python3 ideas/2026-12-23/02-syllabary/scripts/run_all.py --repo-root .
 * **هاشات المدخلات:** في الجدول فوق (§٥ قبل التشغيل) + `sha256` لكل ملف في `results/controls.json` و`results/voynich.json`.
 * **أمر الإعادة:** `python3 ideas/2026-12-23/02-syllabary/scripts/run_all.py --repo-root .`
 * **تحقق مستقل:** الـ٥٢ المحسوبة هنا = `outputs/step3/52units.csv` بالاسم والعدد (٥٢ نوعًا، صفر فرق).
-* **تشغيل تاني من كلون نضيف:** `sha256` للمخرجين مطابق (مسجل في `results/run.log`).
+* **تشغيل تاني من كلون نضيف:** كلون من فرع `idea-02-syllabary` (كوميت `0210af9`) شغّل الأمر، وطلع نفس البايتات: `git status` بعد التشغيل فاضي، و`controls.json` = `377e7a5df93d5e6c4e55541dcbb7e3b164bcb65ebed81600da797d2b474fc728` و`voynich.json` = `6a380a4d86edbd39a0b8ba7719c82e548b1dbc7cade6afcc92a07d3e483673e1` — نفس هاشات الملفين المرفوعين.
 
 ### ٨. الملفات
 

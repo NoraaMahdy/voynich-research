@@ -70,10 +70,36 @@
       "method": "تجميع كوربس واحد لكل لغة من تلات: لينير بي، القبرصي المقطعي، الأكادي (ترجمة حرفية بمقاطع). لكل كوربس: ملف نصي UTF-8، رمز واحد لكل مقطع، فاصل كلمات واضح، وMANIFEST فيه المصدر والرابط وتاريخ التنزيل والترخيص وعدد الرموز وعدد الكلمات وsha256.",
       "criterion": "لكل لغة: ملف + MANIFEST مكتمل بمصدر مسجّل (ممنوع نسخة من موقع مجهول)، وتحقق بتوزيع أطوال الكلمات وحجم المخزون ومقارنتهم بالكتاب. الحكم لكل لغة: «صالح كضابط» أو «غير صالح + السبب».",
       "deliverable": "ملفات + MANIFEST + جدول مقارنة على فرع muse-control-corpora، وممنوع الدفع على main",
-      "corpora": [],
+      "corpora": [
+        {
+          "lang": "linearb",
+          "words": 13734,
+          "syllables": 38139,
+          "distinct": 94,
+          "verdict": "صالح كضابط"
+        },
+        {
+          "lang": "akkadian",
+          "words": 107749,
+          "syllables": 241139,
+          "distinct": 822,
+          "verdict": "صالح كضابط"
+        },
+        {
+          "lang": "cypriot",
+          "words": 1209,
+          "syllables": 4122,
+          "distinct": 107,
+          "organized": 57,
+          "verdict": "صالح كضابط",
+          "source": "Inscriptiones Graecae XV الرقمية — 390 نقش مقطعي من 1,509",
+          "license": "CC BY 4.0"
+        }
+      ],
       "data_in_repo": false,
-      "result": "٢ من ٣ صالحة",
-      "source": "register/2026-12-22-H5-control-corpora.md"
+      "result": "٣ من ٣ صالحة",
+      "source": "register/2026-12-22-H5-control-corpora.md",
+      "superseded_note": "التصحيح بعد إقفال 3.1: الكوربس القبرصي القديم (594 كلمة) اتستبعد لأنه أقل من عتبة 1000، واتبدل بكوربس 1,209 كلمة ⇒ الحصيلة ٣ من ٣، مش ٢ من ٣."
     },
     {
       "id": "H6",

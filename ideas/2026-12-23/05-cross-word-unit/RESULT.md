@@ -41,6 +41,10 @@ AUTHOR: Instinct
 | `pairs_eligible_total` | 19307 |
 | `train_pairs` | 11723 |
 | `test_pairs` | 5205 |
+| `train_pairs_A` | 1927 |
+| `train_pairs_B` | 9796 |
+| `test_pairs_A` | 3393 |
+| `test_pairs_B` | 1812 |
 | `pairs_dropped_compound_page` | 2340 |
 | `pairs_dropped_by_page_union` | 2379 |
 | `pairs_dropped_unlabelled_page` | 179 |

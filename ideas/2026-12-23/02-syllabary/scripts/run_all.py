@@ -18,6 +18,8 @@ import os
 import re
 import sys
 
+sys.dont_write_bytecode = True
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import cv_grid as cg  # noqa: E402
@@ -369,7 +371,7 @@ def main(argv=None):
         log.append('crosscheck 52units.csv: %r' % v['_crosscheck_52units'])
 
     logp = os.path.join(outdir, 'run.log')
-    with open(logp, 'a', encoding='utf-8') as f:
+    with open(logp, 'w', encoding='utf-8') as f:
         f.write('\n'.join(log) + '\n')
     print('\n'.join(log))
     return 0

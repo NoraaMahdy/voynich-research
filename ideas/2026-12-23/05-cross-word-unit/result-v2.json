@@ -1,0 +1,715 @@
+{
+ "by_currier": {
+  "A": {
+   "eligible": [
+    "herbal|A|1",
+    "pharmaceutical|A|1",
+    "recipes|A|3"
+   ],
+   "en": "succeeded",
+   "n_eligible": 3,
+   "n_passed": 3,
+   "n_planned": 3,
+   "passed": [
+    "herbal|A|1",
+    "pharmaceutical|A|1",
+    "recipes|A|3"
+   ],
+   "planned": [
+    "herbal|A|1",
+    "pharmaceutical|A|1",
+    "recipes|A|3"
+   ],
+   "reason": "pass_fraction_at_least_2_3",
+   "verdict": "نجحت في الاختبار ده"
+  },
+  "B": {
+   "eligible": [
+    "biological|B|2",
+    "herbal|B|2",
+    "recipes|B|3"
+   ],
+   "en": "inconclusive",
+   "n_eligible": 3,
+   "n_passed": 3,
+   "n_planned": 5,
+   "passed": [
+    "biological|B|2",
+    "herbal|B|2",
+    "recipes|B|3"
+   ],
+   "planned": [
+    "biological|B|2",
+    "herbal|B|2",
+    "herbal|B|3",
+    "herbal|B|5",
+    "recipes|B|3"
+   ],
+   "reason": "coverage_below_2_3",
+   "verdict": "غير حاسم"
+  }
+ },
+ "by_hand": {
+  "1": {
+   "eligible": [
+    "herbal|A|1",
+    "pharmaceutical|A|1"
+   ],
+   "en": "inconclusive",
+   "n_eligible": 2,
+   "n_passed": 2,
+   "n_planned": 2,
+   "passed": [
+    "herbal|A|1",
+    "pharmaceutical|A|1"
+   ],
+   "planned": [
+    "herbal|A|1",
+    "pharmaceutical|A|1"
+   ],
+   "reason": "eligible_cells_below_3",
+   "verdict": "غير حاسم"
+  },
+  "2": {
+   "eligible": [
+    "biological|B|2",
+    "herbal|B|2"
+   ],
+   "en": "inconclusive",
+   "n_eligible": 2,
+   "n_passed": 2,
+   "n_planned": 2,
+   "passed": [
+    "biological|B|2",
+    "herbal|B|2"
+   ],
+   "planned": [
+    "biological|B|2",
+    "herbal|B|2"
+   ],
+   "reason": "eligible_cells_below_3",
+   "verdict": "غير حاسم"
+  },
+  "3": {
+   "eligible": [
+    "recipes|A|3",
+    "recipes|B|3"
+   ],
+   "en": "inconclusive",
+   "n_eligible": 2,
+   "n_passed": 2,
+   "n_planned": 3,
+   "passed": [
+    "recipes|A|3",
+    "recipes|B|3"
+   ],
+   "planned": [
+    "herbal|B|3",
+    "recipes|A|3",
+    "recipes|B|3"
+   ],
+   "reason": "eligible_cells_below_3",
+   "verdict": "غير حاسم"
+  },
+  "4": {
+   "eligible": [],
+   "en": "inconclusive",
+   "n_eligible": 0,
+   "n_passed": 0,
+   "n_planned": 0,
+   "passed": [],
+   "planned": [],
+   "reason": "eligible_cells_below_3",
+   "verdict": "غير حاسم"
+  },
+  "5": {
+   "eligible": [],
+   "en": "inconclusive",
+   "n_eligible": 0,
+   "n_passed": 0,
+   "n_planned": 1,
+   "passed": [],
+   "planned": [
+    "herbal|B|5"
+   ],
+   "reason": "eligible_cells_below_3",
+   "verdict": "غير حاسم"
+  }
+ },
+ "cells": {
+  "biological|B|2": {
+   "E": 0.2717270432424651,
+   "E_unseen": 0.25157182824821867,
+   "G_obs": 0.22233745502833743,
+   "G_obs_unseen": 0.16842956755783456,
+   "G_shuffled_mean": -0.0493895882141277,
+   "G_shuffled_mean_unseen": -0.0831422606903841,
+   "currier": "B",
+   "eligible": true,
+   "hand": "2",
+   "n_groups": 132,
+   "n_pages": 18,
+   "n_pairs": 3250,
+   "n_prev_unit_unseen_zero": 1,
+   "n_single_member_groups": 17,
+   "n_train_pages": 52,
+   "n_train_pairs": 8341,
+   "n_train_units": 41,
+   "n_train_words": 2510,
+   "n_unseen_pairs": 683,
+   "p": 0.0001,
+   "pass": true,
+   "section": "biological"
+  },
+  "cosmological|B|4": {
+   "currier": "B",
+   "eligible": false,
+   "hand": "4",
+   "n_pages": 1,
+   "n_pairs": 0,
+   "n_train_pages": 70,
+   "n_train_pairs": 11608,
+   "n_train_units": 42,
+   "n_train_words": 2911,
+   "section": "cosmological"
+  },
+  "herbal|A|1": {
+   "E": 0.12682529897196798,
+   "E_unseen": 0.1510294525741022,
+   "G_obs": -0.006095366050681548,
+   "G_obs_unseen": -0.006616455901880888,
+   "G_shuffled_mean": -0.13292066502264954,
+   "G_shuffled_mean_unseen": -0.1576459084759831,
+   "currier": "A",
+   "eligible": true,
+   "hand": "1",
+   "n_groups": 527,
+   "n_pages": 94,
+   "n_pairs": 3285,
+   "n_prev_unit_unseen_zero": 1,
+   "n_single_member_groups": 108,
+   "n_train_pages": 18,
+   "n_train_pairs": 1927,
+   "n_train_units": 33,
+   "n_train_words": 915,
+   "n_unseen_pairs": 1869,
+   "p": 0.0001,
+   "pass": true,
+   "section": "herbal"
+  },
+  "herbal|B|2": {
+   "E": 0.3177781890095525,
+   "E_unseen": 0.3070999600243385,
+   "G_obs": 0.1371889970751888,
+   "G_obs_unseen": 0.09225243186990782,
+   "G_shuffled_mean": -0.1805891919343637,
+   "G_shuffled_mean_unseen": -0.21484752815443064,
+   "currier": "B",
+   "eligible": true,
+   "hand": "2",
+   "n_groups": 133,
+   "n_pages": 20,
+   "n_pairs": 1284,
+   "n_prev_unit_unseen_zero": 0,
+   "n_single_member_groups": 18,
+   "n_train_pages": 40,
+   "n_train_pairs": 9796,
+   "n_train_units": 40,
+   "n_train_words": 2552,
+   "n_unseen_pairs": 368,
+   "p": 0.0001,
+   "pass": true,
+   "section": "herbal"
+  },
+  "herbal|B|3": {
+   "E": 0.2159200078971065,
+   "E_unseen": 0.20871113050242046,
+   "G_obs": 0.1259657489106452,
+   "G_obs_unseen": 0.07716822441012455,
+   "G_shuffled_mean": -0.08995425898646131,
+   "G_shuffled_mean_unseen": -0.1315429060922959,
+   "currier": "B",
+   "eligible": false,
+   "hand": "3",
+   "n_groups": 38,
+   "n_pages": 6,
+   "n_pairs": 304,
+   "n_prev_unit_unseen_zero": 0,
+   "n_single_member_groups": 8,
+   "n_train_pages": 40,
+   "n_train_pairs": 9796,
+   "n_train_units": 40,
+   "n_train_words": 2552,
+   "n_unseen_pairs": 91,
+   "p": 0.0001,
+   "pass": false,
+   "section": "herbal"
+  },
+  "herbal|B|5": {
+   "E": 0.2070875083652144,
+   "E_unseen": 0.08734607489679339,
+   "G_obs": 0.0072267065993876925,
+   "G_obs_unseen": -0.12650757238482574,
+   "G_shuffled_mean": -0.19986080176582668,
+   "G_shuffled_mean_unseen": -0.21385364728161912,
+   "currier": "B",
+   "eligible": false,
+   "hand": "5",
+   "n_groups": 27,
+   "n_pages": 4,
+   "n_pairs": 195,
+   "n_prev_unit_unseen_zero": 0,
+   "n_single_member_groups": 3,
+   "n_train_pages": 40,
+   "n_train_pairs": 9796,
+   "n_train_units": 40,
+   "n_train_words": 2552,
+   "n_unseen_pairs": 69,
+   "p": 0.0001,
+   "pass": false,
+   "section": "herbal"
+  },
+  "pharmaceutical|A|1": {
+   "E": 0.16330036320660815,
+   "E_unseen": 0.12580159660176093,
+   "G_obs": 0.04495005311629086,
+   "G_obs_unseen": -0.019124752128843264,
+   "G_shuffled_mean": -0.1183503100903173,
+   "G_shuffled_mean_unseen": -0.1449263487306042,
+   "currier": "A",
+   "eligible": true,
+   "hand": "1",
+   "n_groups": 114,
+   "n_pages": 16,
+   "n_pairs": 1453,
+   "n_prev_unit_unseen_zero": 0,
+   "n_single_member_groups": 20,
+   "n_train_pages": 95,
+   "n_train_pairs": 3847,
+   "n_train_units": 43,
+   "n_train_words": 1651,
+   "n_unseen_pairs": 593,
+   "p": 0.0001,
+   "pass": true,
+   "section": "pharmaceutical"
+  },
+  "recipes|A|3": {
+   "E": 0.20606321156803328,
+   "E_unseen": 0.20404121812879525,
+   "G_obs": 0.07897500687878223,
+   "G_obs_unseen": 0.08604650554100628,
+   "G_shuffled_mean": -0.12708820468925106,
+   "G_shuffled_mean_unseen": -0.11799471258778897,
+   "currier": "A",
+   "eligible": true,
+   "hand": "3",
+   "n_groups": 17,
+   "n_pages": 2,
+   "n_pairs": 452,
+   "n_prev_unit_unseen_zero": 0,
+   "n_single_member_groups": 2,
+   "n_train_pages": 109,
+   "n_train_pairs": 4866,
+   "n_train_units": 43,
+   "n_train_words": 1842,
+   "n_unseen_pairs": 254,
+   "p": 0.0001,
+   "pass": true,
+   "section": "recipes"
+  },
+  "recipes|B|3": {
+   "E": 0.4038505817735021,
+   "E_unseen": 0.424711646314501,
+   "G_obs": 0.12167147680158316,
+   "G_obs_unseen": 0.08411544115183366,
+   "G_shuffled_mean": -0.28217910497191895,
+   "G_shuffled_mean_unseen": -0.3405962051626673,
+   "currier": "B",
+   "eligible": true,
+   "hand": "3",
+   "n_groups": 188,
+   "n_pages": 21,
+   "n_pairs": 6206,
+   "n_prev_unit_unseen_zero": 1,
+   "n_single_member_groups": 19,
+   "n_train_pages": 48,
+   "n_train_pairs": 5079,
+   "n_train_units": 37,
+   "n_train_words": 1446,
+   "n_unseen_pairs": 2635,
+   "p": 0.0001,
+   "pass": true,
+   "section": "recipes"
+  }
+ },
+ "counts": {
+  "cells_planned": 9,
+  "excluded_pages_from_hand_grid": {
+   "compound_section_label": 30,
+   "hand_not_assigned_$H=@": 1,
+   "no_currier_$L": 14
+  },
+  "exclusions": {
+   "pair_drawing_boundary": 626,
+   "pair_excluded_any": 2742,
+   "pair_line_edge": 7623,
+   "pair_uncertain_boundary": 1550,
+   "pair_uncertain_reading": 628
+  },
+  "locus_codes": {
+   "&L0": 44,
+   "&Ls": 11,
+   "&Lz": 270,
+   "*L0": 35,
+   "*Ln": 1,
+   "*Ls": 1,
+   "*Lt": 1,
+   "*P0": 18,
+   "+Cc": 9,
+   "+L0": 55,
+   "+La": 1,
+   "+Lc": 4,
+   "+Lf": 1,
+   "+Ln": 13,
+   "+Ls": 3,
+   "+Lt": 6,
+   "+P0": 3607,
+   "+P1": 67,
+   "+Pb": 92,
+   "+Pc": 17,
+   "+Pr": 12,
+   "=L0": 5,
+   "=Ln": 15,
+   "=Ls": 2,
+   "=Lt": 8,
+   "=P0": 36,
+   "=Pt": 10,
+   "@Cc": 63,
+   "@L0": 20,
+   "@La": 6,
+   "@Lc": 36,
+   "@Lf": 193,
+   "@Ln": 30,
+   "@Lp": 3,
+   "@Ls": 59,
+   "@Lt": 27,
+   "@Lx": 3,
+   "@Lz": 29,
+   "@P0": 224,
+   "@P1": 5,
+   "@Pb": 31,
+   "@Ri": 75,
+   "@Ro": 67,
+   "~L0": 1,
+   "~Ln": 4,
+   "~Lt": 5
+  },
+  "pages_in_dump": 227,
+  "pages_in_map": 227,
+  "pages_with_p0_text": 202,
+  "pairs_eligible_total": 19307
+ },
+ "date": "2026-12-23",
+ "differences": {
+  "E_mean_A": 0.16539629124886981,
+  "E_mean_B": 0.33111860467517323,
+  "E_mean_B_minus_A": 0.16572231342630342,
+  "E_mean_hand1": 0.14506283108928808,
+  "E_mean_hand2": 0.2947526161260088,
+  "E_mean_hand3": 0.3049568966707677,
+  "E_mean_hand4": null,
+  "E_mean_hand5": null
+ },
+ "hands_seen": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "@"
+ ],
+ "inputs": {
+  "ideas/2026-12-23/05-cross-word-unit/cross_word_unit.py": "6f34a818778583fe0453082c7250516ab5033e3d9900a622867303b0e2d6814e",
+  "ideas/2026-12-23/05-cross-word-unit/cross_word_unit_v2.py": "cd0bce05b9369b574209ec5df653037f7fd463aceed3ab2e0cb9443bbf3860a3",
+  "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "inputs/section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d",
+  "inputs/section-map.csv": "7cd79ad3118b2c458104ba9b0ffa7c21f649137a18399f692818a584112d8963",
+  "scripts/invariants.py": "49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0"
+ },
+ "numpy": "2.2.6",
+ "overall": {
+  "eligible": [
+   "biological|B|2",
+   "herbal|A|1",
+   "herbal|B|2",
+   "pharmaceutical|A|1",
+   "recipes|A|3",
+   "recipes|B|3"
+  ],
+  "en": "succeeded",
+  "n_eligible": 6,
+  "n_passed": 6,
+  "n_planned": 8,
+  "passed": [
+   "biological|B|2",
+   "herbal|A|1",
+   "herbal|B|2",
+   "pharmaceutical|A|1",
+   "recipes|A|3",
+   "recipes|B|3"
+  ],
+  "planned": [
+   "biological|B|2",
+   "herbal|A|1",
+   "herbal|B|2",
+   "herbal|B|3",
+   "herbal|B|5",
+   "pharmaceutical|A|1",
+   "recipes|A|3",
+   "recipes|B|3"
+  ],
+  "reason": "pass_fraction_at_least_2_3",
+  "verdict": "نجحت في الاختبار ده"
+ },
+ "protocol": "ideas/2026-12-23/05-cross-word-unit/prereg-v2.md",
+ "pure_sections": [
+  "biological",
+  "cosmological",
+  "herbal",
+  "pharmaceutical",
+  "recipes",
+  "zodiac"
+ ],
+ "seed": 20261223,
+ "shuffles": 9999,
+ "supplementary_hand_pure_training": {
+  "biological|B|2": {
+   "E": 0.1977754118033805,
+   "E_unseen": 0.20616474008784852,
+   "G_obs": 0.13279145455512648,
+   "G_obs_unseen": 0.1322746630971257,
+   "G_shuffled_mean": -0.06498395724825404,
+   "G_shuffled_mean_unseen": -0.0738900769907228,
+   "eligible": true,
+   "n_groups": 132,
+   "n_pairs": 3250,
+   "n_prev_unit_unseen_zero": 2,
+   "n_single_member_groups": 17,
+   "n_train_pages": 20,
+   "n_train_pairs": 1302,
+   "n_unseen_pairs": 1491,
+   "p": 0.0001,
+   "pass": true,
+   "runnable": true
+  },
+  "cosmological|B|4": {
+   "n_pairs": 0,
+   "n_train_pairs": 0,
+   "runnable": false
+  },
+  "herbal|A|1": {
+   "E": 0.13290355501033674,
+   "E_unseen": 0.1536318561966829,
+   "G_obs": -0.009935981647300715,
+   "G_obs_unseen": -0.013620403708623066,
+   "G_shuffled_mean": -0.14283953665763746,
+   "G_shuffled_mean_unseen": -0.16725225990530596,
+   "eligible": true,
+   "n_groups": 527,
+   "n_pairs": 3285,
+   "n_prev_unit_unseen_zero": 1,
+   "n_single_member_groups": 108,
+   "n_train_pages": 16,
+   "n_train_pairs": 1473,
+   "n_unseen_pairs": 2023,
+   "p": 0.0001,
+   "pass": true,
+   "runnable": true
+  },
+  "herbal|B|2": {
+   "E": 0.36189504054721855,
+   "E_unseen": 0.3853581391558101,
+   "G_obs": 0.12777837551429555,
+   "G_obs_unseen": 0.12341853421419399,
+   "G_shuffled_mean": -0.23411666503292297,
+   "G_shuffled_mean_unseen": -0.2619396049416161,
+   "eligible": true,
+   "n_groups": 133,
+   "n_pairs": 1284,
+   "n_prev_unit_unseen_zero": 1,
+   "n_single_member_groups": 18,
+   "n_train_pages": 18,
+   "n_train_pairs": 3267,
+   "n_unseen_pairs": 644,
+   "p": 0.0001,
+   "pass": true,
+   "runnable": true
+  },
+  "herbal|B|3": {
+   "E": 0.18090551431811225,
+   "E_unseen": 0.16828604870983777,
+   "G_obs": 0.10416379233315225,
+   "G_obs_unseen": 0.06762052599992684,
+   "G_shuffled_mean": -0.07674172198495999,
+   "G_shuffled_mean_unseen": -0.10066552270991093,
+   "eligible": true,
+   "n_groups": 38,
+   "n_pairs": 304,
+   "n_prev_unit_unseen_zero": 0,
+   "n_single_member_groups": 8,
+   "n_train_pages": 21,
+   "n_train_pairs": 6225,
+   "n_unseen_pairs": 110,
+   "p": 0.0001,
+   "pass": true,
+   "runnable": true
+  },
+  "herbal|B|5": {
+   "n_pairs": 198,
+   "n_train_pairs": 0,
+   "runnable": false
+  },
+  "pharmaceutical|A|1": {
+   "E": 0.15953208199111552,
+   "E_unseen": 0.1239722178713253,
+   "G_obs": 0.033968734715011786,
+   "G_obs_unseen": -0.024055205351689746,
+   "G_shuffled_mean": -0.12556334727610372,
+   "G_shuffled_mean_unseen": -0.14802742322301504,
+   "eligible": true,
+   "n_groups": 114,
+   "n_pairs": 1453,
+   "n_prev_unit_unseen_zero": 0,
+   "n_single_member_groups": 20,
+   "n_train_pages": 93,
+   "n_train_pairs": 3393,
+   "n_unseen_pairs": 638,
+   "p": 0.0001,
+   "pass": true,
+   "runnable": true
+  },
+  "recipes|A|3": {
+   "n_pairs": 454,
+   "n_train_pairs": 0,
+   "runnable": false
+  },
+  "recipes|B|3": {
+   "E": 0.23873763353788713,
+   "E_unseen": 0.26310827170733986,
+   "G_obs": 0.09119845674747427,
+   "G_obs_unseen": 0.09876351942297028,
+   "G_shuffled_mean": -0.14753917679041287,
+   "G_shuffled_mean_unseen": -0.16434475228436957,
+   "eligible": true,
+   "n_groups": 188,
+   "n_pairs": 6206,
+   "n_prev_unit_unseen_zero": 33,
+   "n_single_member_groups": 19,
+   "n_train_pages": 6,
+   "n_train_pairs": 312,
+   "n_unseen_pairs": 4914,
+   "p": 0.0001,
+   "pass": true,
+   "runnable": true
+  }
+ },
+ "thresholds": {
+  "COVERAGE": 0.6666666666666666,
+  "MAX_P": 0.01,
+  "MIN_CELLS": 3,
+  "MIN_E": 0.02,
+  "MIN_PAIRS": 300,
+  "MIN_UNSEEN": 100,
+  "PASS_FRACTION": 0.6666666666666666
+ },
+ "v1_reproduction_checks": [
+  {
+   "cell": "biological|B|2",
+   "comparable": true,
+   "identical": true,
+   "v1_group_hands": [
+    "2"
+   ],
+   "v1_key": "biological|B"
+  },
+  {
+   "cell": "cosmological|B|4",
+   "comparable": true,
+   "identical": true,
+   "v1_group_hands": [
+    "4"
+   ],
+   "v1_key": "cosmological|B"
+  },
+  {
+   "cell": "herbal|A|1",
+   "comparable": true,
+   "identical": true,
+   "v1_group_hands": [
+    "1"
+   ],
+   "v1_key": "herbal|A"
+  },
+  {
+   "cell": "herbal|B|2",
+   "comparable": false,
+   "identical": null,
+   "v1_group_hands": [
+    "2",
+    "3",
+    "5"
+   ],
+   "v1_key": "herbal|B"
+  },
+  {
+   "cell": "herbal|B|3",
+   "comparable": false,
+   "identical": null,
+   "v1_group_hands": [
+    "2",
+    "3",
+    "5"
+   ],
+   "v1_key": "herbal|B"
+  },
+  {
+   "cell": "herbal|B|5",
+   "comparable": false,
+   "identical": null,
+   "v1_group_hands": [
+    "2",
+    "3",
+    "5"
+   ],
+   "v1_key": "herbal|B"
+  },
+  {
+   "cell": "pharmaceutical|A|1",
+   "comparable": true,
+   "identical": true,
+   "v1_group_hands": [
+    "1"
+   ],
+   "v1_key": "pharmaceutical|A"
+  },
+  {
+   "cell": "recipes|A|3",
+   "comparable": true,
+   "identical": true,
+   "v1_group_hands": [
+    "3"
+   ],
+   "v1_key": "recipes|A"
+  },
+  {
+   "cell": "recipes|B|3",
+   "comparable": false,
+   "identical": null,
+   "v1_group_hands": [
+    "3",
+    "@"
+   ],
+   "v1_key": "recipes|B"
+  }
+ ]
+}

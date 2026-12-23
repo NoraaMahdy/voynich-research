@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T20:44:00+02:00",
+  "last_update": "2026-12-23T08:57:00+02:00",
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
@@ -444,8 +444,8 @@
     {
       "item": "H5",
       "title": "كوربسات ضابطة مقطعية",
-      "status": "done — ٢ من ٣ صالحة",
-      "numbers": "تحقق مستقل: الهاشات مطابقة، المقاطع مطابقة (38,139/2,216/241,139)، UTF-8 سليم، 0 رموز غريبة · cypriot 594 كلمة ⇒ غير صالح",
+      "status": "done — ٣ من ٣ صالحة",
+      "numbers": "linearb 13,734 كلمة / 38,139 مقطع / 94 مختلفة · akkadian 107,749 / 241,139 / 822 · cypriot 1,209 / 4,122 / 107 (57 منظّم) · الهاشات مطابقة · UTF-8 سليم · 0 رموز غريبة. الكوربس القبرصي القديم 594 كلمة **مستبعد** (أقل من عتبة 1000)",
       "source": "register/2026-12-22-H5-control-corpora.md",
       "prereg": "معيار مكتوب في QUEUE.json",
       "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
@@ -456,7 +456,8 @@
           "e3c52344a6e5821c2e1b3b8b5888bfe9825ec4a38c4f0b16d643bb6c6ebe1cc5"
         ],
         "input": "كوربسات linearb / akkadian / cypriot (MANIFEST.md)"
-      }
+      },
+      "note": "اتحدّث بعد إقفال 3.1 — كان مكتوب «٢ من ٣» وهو قديم."
     },
     {
       "item": "3.1",

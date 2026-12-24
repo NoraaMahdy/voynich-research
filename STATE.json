@@ -104,21 +104,24 @@
       "title": "القراءة بالعكس",
       "priority": 4,
       "status": "paused-by-order",
-      "criterion_ref": "QUEUE.json#H4"
+      "criterion_ref": "QUEUE.json#H4",
+      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (chatevent-01MAN4DP2D0000000000000000، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
     },
     {
       "id": "H6",
       "title": "تجانس الصفحة",
       "priority": 6,
       "status": "paused-by-order",
-      "criterion_ref": "NOTES-new-questions.md#H6"
+      "criterion_ref": "NOTES-new-questions.md#H6",
+      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (chatevent-01MAN4DP2D0000000000000000، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
     },
     {
       "id": "H7",
       "title": "هل المسطرة عامة",
       "priority": 7,
       "status": "paused-by-order",
-      "criterion_ref": "NOTES-new-questions.md#H7"
+      "criterion_ref": "NOTES-new-questions.md#H7",
+      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (chatevent-01MAN4DP2D0000000000000000، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
     }
   ],
   "observations": [

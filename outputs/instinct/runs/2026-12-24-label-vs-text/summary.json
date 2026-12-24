@@ -1,0 +1,668 @@
+{
+ "audit": {
+  "map_rows": 227,
+  "pages_in_map_not_in_transcription": [],
+  "pages_in_transcription_not_in_map": [],
+  "pages_with_locus": 227
+ },
+ "book_wide_types": {
+  "circular": 1117,
+  "label": 855,
+  "radial": 279,
+  "running": 7301
+ },
+ "code_counts": {
+  "&L0": 44,
+  "&Ls": 11,
+  "&Lz": 270,
+  "*L0": 35,
+  "*Ln": 1,
+  "*Ls": 1,
+  "*Lt": 1,
+  "*P0": 18,
+  "*Pb": 1,
+  "+Ca": 1,
+  "+Cc": 9,
+  "+L0": 74,
+  "+La": 1,
+  "+Lc": 4,
+  "+Lf": 1,
+  "+Ln": 13,
+  "+Ls": 3,
+  "+Lt": 6,
+  "+P0": 3607,
+  "+P1": 67,
+  "+Pb": 98,
+  "+Pc": 17,
+  "+Pr": 12,
+  "/L0": 1,
+  "=Cc": 1,
+  "=L0": 6,
+  "=Ln": 15,
+  "=Ls": 2,
+  "=Lt": 8,
+  "=P0": 36,
+  "=Pt": 10,
+  "@Cc": 73,
+  "@L0": 136,
+  "@La": 6,
+  "@Lc": 36,
+  "@Lf": 193,
+  "@Ln": 30,
+  "@Lp": 3,
+  "@Ls": 59,
+  "@Lt": 27,
+  "@Lx": 3,
+  "@Lz": 29,
+  "@P0": 224,
+  "@P1": 5,
+  "@Pb": 35,
+  "@Ri": 75,
+  "@Ro": 67,
+  "~L0": 1,
+  "~Ln": 4,
+  "~Lt": 5
+ },
+ "code_counts_by_family": {
+  "circular": {
+   "+Ca": 1,
+   "+Cc": 9,
+   "=Cc": 1,
+   "@Cc": 73
+  },
+  "label": {
+   "&L0": 44,
+   "&Ls": 11,
+   "&Lz": 270,
+   "*L0": 35,
+   "*Ln": 1,
+   "*Ls": 1,
+   "*Lt": 1,
+   "+L0": 74,
+   "+La": 1,
+   "+Lc": 4,
+   "+Lf": 1,
+   "+Ln": 13,
+   "+Ls": 3,
+   "+Lt": 6,
+   "/L0": 1,
+   "=L0": 6,
+   "=Ln": 15,
+   "=Ls": 2,
+   "=Lt": 8,
+   "@L0": 136,
+   "@La": 6,
+   "@Lc": 36,
+   "@Lf": 193,
+   "@Ln": 30,
+   "@Lp": 3,
+   "@Ls": 59,
+   "@Lt": 27,
+   "@Lx": 3,
+   "@Lz": 29,
+   "~L0": 1,
+   "~Ln": 4,
+   "~Lt": 5
+  },
+  "radial": {
+   "@Ri": 75,
+   "@Ro": 67
+  },
+  "running": {
+   "*P0": 18,
+   "*Pb": 1,
+   "+P0": 3607,
+   "+P1": 67,
+   "+Pb": 98,
+   "+Pc": 17,
+   "+Pr": 12,
+   "=P0": 36,
+   "=Pt": 10,
+   "@P0": 224,
+   "@P1": 5,
+   "@Pb": 35
+  }
+ },
+ "compare_claims": {
+  "herbal": {
+   "claimed": 27,
+   "label_lines": 32,
+   "label_lines_with_tokens": 26,
+   "label_tokens": 31,
+   "label_tokens_ge2chars": 11,
+   "label_types": 20,
+   "matches": []
+  },
+  "pharmaceutical": {
+   "claimed": 247,
+   "label_lines": 234,
+   "label_lines_with_tokens": 234,
+   "label_tokens": 247,
+   "label_tokens_ge2chars": 245,
+   "label_types": 234,
+   "matches": [
+    "label_tokens"
+   ]
+  }
+ },
+ "family_rule": "locus code letter after the prefix: P=running, L=label, C=circular, R=radial",
+ "first_example": {
+  "&L0": {
+   "line": 2868,
+   "locus": "f67r2.2"
+  },
+  "&Ls": {
+   "line": 2921,
+   "locus": "f67r2.53"
+  },
+  "&Lz": {
+   "line": 3473,
+   "locus": "f70v2.3"
+  },
+  "*L0": {
+   "line": 519,
+   "locus": "f11v.5"
+  },
+  "*Ln": {
+   "line": 4848,
+   "locus": "f82r.40"
+  },
+  "*Ls": {
+   "line": 3189,
+   "locus": "f68r3.21"
+  },
+  "*Lt": {
+   "line": 4110,
+   "locus": "f75v.53"
+  },
+  "*P0": {
+   "line": 31,
+   "locus": "f1r.7"
+  },
+  "*Pb": {
+   "line": 5421,
+   "locus": "fRos.138"
+  },
+  "+Ca": {
+   "line": 5393,
+   "locus": "fRos.114"
+  },
+  "+Cc": {
+   "line": 2521,
+   "locus": "f57v.3"
+  },
+  "+L0": {
+   "line": 2699,
+   "locus": "f66r.2"
+  },
+  "+La": {
+   "line": 3001,
+   "locus": "f67v2.20"
+  },
+  "+Lc": {
+   "line": 5860,
+   "locus": "f89r2.30"
+  },
+  "+Lf": {
+   "line": 6245,
+   "locus": "f99r.7"
+  },
+  "+Ln": {
+   "line": 4070,
+   "locus": "f75v.19"
+  },
+  "+Ls": {
+   "line": 3184,
+   "locus": "f68r3.16"
+  },
+  "+Lt": {
+   "line": 4111,
+   "locus": "f75v.54"
+  },
+  "+P0": {
+   "line": 25,
+   "locus": "f1r.2"
+  },
+  "+P1": {
+   "line": 1535,
+   "locus": "f36v.5"
+  },
+  "+Pb": {
+   "line": 2881,
+   "locus": "f67r2.14"
+  },
+  "+Pc": {
+   "line": 429,
+   "locus": "f9r.10"
+  },
+  "+Pr": {
+   "line": 829,
+   "locus": "f19v.14"
+  },
+  "/L0": {
+   "line": 5388,
+   "locus": "fRos.110"
+  },
+  "=Cc": {
+   "line": 5392,
+   "locus": "fRos.113"
+  },
+  "=L0": {
+   "line": 3226,
+   "locus": "f68v3.16"
+  },
+  "=Ln": {
+   "line": 4601,
+   "locus": "f80r.2"
+  },
+  "=Ls": {
+   "line": 3182,
+   "locus": "f68r3.14"
+  },
+  "=Lt": {
+   "line": 4108,
+   "locus": "f75v.51"
+  },
+  "=P0": {
+   "line": 520,
+   "locus": "f11v.6"
+  },
+  "=Pt": {
+   "line": 29,
+   "locus": "f1r.6"
+  },
+  "@Cc": {
+   "line": 2519,
+   "locus": "f57v.2"
+  },
+  "@L0": {
+   "line": 101,
+   "locus": "f2r.15"
+  },
+  "@La": {
+   "line": 2975,
+   "locus": "f67v2.1"
+  },
+  "@Lc": {
+   "line": 5695,
+   "locus": "f88r.1"
+  },
+  "@Lf": {
+   "line": 5696,
+   "locus": "f88r.2"
+  },
+  "@Ln": {
+   "line": 4069,
+   "locus": "f75v.18"
+  },
+  "@Lp": {
+   "line": 100,
+   "locus": "f2r.14"
+  },
+  "@Ls": {
+   "line": 2920,
+   "locus": "f67r2.52"
+  },
+  "@Lt": {
+   "line": 4107,
+   "locus": "f75v.50"
+  },
+  "@Lx": {
+   "line": 714,
+   "locus": "f17r.13"
+  },
+  "@Lz": {
+   "line": 3472,
+   "locus": "f70v2.2"
+  },
+  "@P0": {
+   "line": 24,
+   "locus": "f1r.1"
+  },
+  "@P1": {
+   "line": 3431,
+   "locus": "f70r2.1"
+  },
+  "@Pb": {
+   "line": 2880,
+   "locus": "f67r2.13"
+  },
+  "@Ri": {
+   "line": 2834,
+   "locus": "f67r1.8"
+  },
+  "@Ro": {
+   "line": 2528,
+   "locus": "f57v.10"
+  },
+  "~L0": {
+   "line": 4055,
+   "locus": "f75v.8"
+  },
+  "~Ln": {
+   "line": 4266,
+   "locus": "f77r.8"
+  },
+  "~Lt": {
+   "line": 4262,
+   "locus": "f77r.4"
+  }
+ },
+ "inputs": {
+  "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "inputs/section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d"
+ },
+ "label_lines_without_tokens": [
+  {
+   "code": "*L0",
+   "line": 2143,
+   "locus": "f49v.11"
+  },
+  {
+   "code": "*L0",
+   "line": 2153,
+   "locus": "f49v.21"
+  },
+  {
+   "code": "*L0",
+   "line": 2160,
+   "locus": "f49v.27"
+  },
+  {
+   "code": "*L0",
+   "line": 2162,
+   "locus": "f49v.29"
+  },
+  {
+   "code": "*L0",
+   "line": 2169,
+   "locus": "f49v.35"
+  },
+  {
+   "code": "*L0",
+   "line": 2175,
+   "locus": "f49v.41"
+  },
+  {
+   "code": "+L0",
+   "line": 2722,
+   "locus": "f66r.24"
+  },
+  {
+   "code": "+L0",
+   "line": 2736,
+   "locus": "f66r.38"
+  },
+  {
+   "code": "+L0",
+   "line": 2740,
+   "locus": "f66r.42"
+  }
+ ],
+ "locus_lines_parsed": 5385,
+ "normalization": "scripts/invariants.py::load_zl rules, applied to every locus line (no @P0/+P0 filter, no >=4-word condition)",
+ "reconciliation_with_previous_census": {
+  "computed": {
+   "astronomical": 778,
+   "biological": 6326,
+   "cosmological": 2324,
+   "herbal": 10905,
+   "pharmaceutical": 2561,
+   "recipes": 11642,
+   "text-only": 2354,
+   "unclassified": 2,
+   "zodiac": 1314
+  },
+  "expected": {
+   "astronomical": 778,
+   "biological": 6326,
+   "cosmological": 2324,
+   "herbal": 10905,
+   "pharmaceutical": 2561,
+   "recipes": 11642,
+   "text-only": 2354,
+   "unclassified": 2,
+   "zodiac": 1314
+  },
+  "mismatch": {},
+  "source": "outputs/instinct/section-census-2026-12-23.md (جدول أ، عمود التوكنات)"
+ },
+ "sections": [
+  {
+   "circular_lines": 9,
+   "circular_lines_with_tokens": 9,
+   "circular_tokens": 215,
+   "circular_tokens_ge2chars": 204,
+   "circular_types": 174,
+   "label_lines": 116,
+   "label_lines_with_tokens": 116,
+   "label_tokens": 150,
+   "label_tokens_ge2chars": 143,
+   "label_types": 142,
+   "radial_lines": 49,
+   "radial_lines_with_tokens": 49,
+   "radial_tokens": 137,
+   "radial_tokens_ge2chars": 132,
+   "radial_types": 127,
+   "running_lines": 56,
+   "running_lines_with_tokens": 56,
+   "running_tokens": 276,
+   "running_tokens_ge2chars": 266,
+   "running_types": 220,
+   "section": "astronomical"
+  },
+  {
+   "circular_lines": 0,
+   "circular_lines_with_tokens": 0,
+   "circular_tokens": 0,
+   "circular_tokens_ge2chars": 0,
+   "circular_types": 0,
+   "label_lines": 116,
+   "label_lines_with_tokens": 116,
+   "label_tokens": 126,
+   "label_tokens_ge2chars": 118,
+   "label_types": 113,
+   "radial_lines": 0,
+   "radial_lines_with_tokens": 0,
+   "radial_tokens": 0,
+   "radial_tokens_ge2chars": 0,
+   "radial_types": 0,
+   "running_lines": 745,
+   "running_lines_with_tokens": 745,
+   "running_tokens": 6200,
+   "running_tokens_ge2chars": 6058,
+   "running_types": 1414,
+   "section": "biological"
+  },
+  {
+   "circular_lines": 39,
+   "circular_lines_with_tokens": 39,
+   "circular_tokens": 1193,
+   "circular_tokens_ge2chars": 1034,
+   "circular_types": 614,
+   "label_lines": 172,
+   "label_lines_with_tokens": 172,
+   "label_tokens": 220,
+   "label_tokens_ge2chars": 212,
+   "label_types": 194,
+   "radial_lines": 93,
+   "radial_lines_with_tokens": 93,
+   "radial_tokens": 213,
+   "radial_tokens_ge2chars": 209,
+   "radial_types": 170,
+   "running_lines": 107,
+   "running_lines_with_tokens": 107,
+   "running_tokens": 698,
+   "running_tokens_ge2chars": 682,
+   "running_types": 422,
+   "section": "cosmological"
+  },
+  {
+   "circular_lines": 0,
+   "circular_lines_with_tokens": 0,
+   "circular_tokens": 0,
+   "circular_tokens_ge2chars": 0,
+   "circular_types": 0,
+   "label_lines": 32,
+   "label_lines_with_tokens": 26,
+   "label_tokens": 31,
+   "label_tokens_ge2chars": 11,
+   "label_types": 20,
+   "radial_lines": 0,
+   "radial_lines_with_tokens": 0,
+   "radial_tokens": 0,
+   "radial_tokens_ge2chars": 0,
+   "radial_types": 0,
+   "running_lines": 1608,
+   "running_lines_with_tokens": 1608,
+   "running_tokens": 10874,
+   "running_tokens_ge2chars": 10417,
+   "running_types": 3528,
+   "section": "herbal"
+  },
+  {
+   "circular_lines": 0,
+   "circular_lines_with_tokens": 0,
+   "circular_tokens": 0,
+   "circular_tokens_ge2chars": 0,
+   "circular_types": 0,
+   "label_lines": 234,
+   "label_lines_with_tokens": 234,
+   "label_tokens": 247,
+   "label_tokens_ge2chars": 245,
+   "label_types": 234,
+   "radial_lines": 0,
+   "radial_lines_with_tokens": 0,
+   "radial_tokens": 0,
+   "radial_tokens_ge2chars": 0,
+   "radial_types": 0,
+   "running_lines": 224,
+   "running_lines_with_tokens": 224,
+   "running_tokens": 2314,
+   "running_tokens_ge2chars": 2226,
+   "running_types": 949,
+   "section": "pharmaceutical"
+  },
+  {
+   "circular_lines": 0,
+   "circular_lines_with_tokens": 0,
+   "circular_tokens": 0,
+   "circular_tokens_ge2chars": 0,
+   "circular_types": 0,
+   "label_lines": 0,
+   "label_lines_with_tokens": 0,
+   "label_tokens": 0,
+   "label_tokens_ge2chars": 0,
+   "label_types": 0,
+   "radial_lines": 0,
+   "radial_lines_with_tokens": 0,
+   "radial_tokens": 0,
+   "radial_tokens_ge2chars": 0,
+   "radial_types": 0,
+   "running_lines": 1164,
+   "running_lines_with_tokens": 1164,
+   "running_tokens": 11642,
+   "running_tokens_ge2chars": 11320,
+   "running_types": 3277,
+   "section": "recipes"
+  },
+  {
+   "circular_lines": 0,
+   "circular_lines_with_tokens": 0,
+   "circular_tokens": 0,
+   "circular_tokens_ge2chars": 0,
+   "circular_types": 0,
+   "label_lines": 59,
+   "label_lines_with_tokens": 56,
+   "label_tokens": 60,
+   "label_tokens_ge2chars": 23,
+   "label_types": 35,
+   "radial_lines": 0,
+   "radial_lines_with_tokens": 0,
+   "radial_tokens": 0,
+   "radial_tokens_ge2chars": 0,
+   "radial_types": 0,
+   "running_lines": 226,
+   "running_lines_with_tokens": 226,
+   "running_tokens": 2294,
+   "running_tokens_ge2chars": 2242,
+   "running_types": 954,
+   "section": "text-only"
+  },
+  {
+   "circular_lines": 0,
+   "circular_lines_with_tokens": 0,
+   "circular_tokens": 0,
+   "circular_tokens_ge2chars": 0,
+   "circular_types": 0,
+   "label_lines": 1,
+   "label_lines_with_tokens": 1,
+   "label_tokens": 2,
+   "label_tokens_ge2chars": 2,
+   "label_types": 2,
+   "radial_lines": 0,
+   "radial_lines_with_tokens": 0,
+   "radial_tokens": 0,
+   "radial_tokens_ge2chars": 0,
+   "radial_types": 0,
+   "running_lines": 0,
+   "running_lines_with_tokens": 0,
+   "running_tokens": 0,
+   "running_tokens_ge2chars": 0,
+   "running_types": 0,
+   "section": "unclassified"
+  },
+  {
+   "circular_lines": 36,
+   "circular_lines_with_tokens": 36,
+   "circular_tokens": 964,
+   "circular_tokens_ge2chars": 927,
+   "circular_types": 558,
+   "label_lines": 299,
+   "label_lines_with_tokens": 299,
+   "label_tokens": 350,
+   "label_tokens_ge2chars": 348,
+   "label_types": 281,
+   "radial_lines": 0,
+   "radial_lines_with_tokens": 0,
+   "radial_tokens": 0,
+   "radial_tokens_ge2chars": 0,
+   "radial_types": 0,
+   "running_lines": 0,
+   "running_lines_with_tokens": 0,
+   "running_tokens": 0,
+   "running_tokens_ge2chars": 0,
+   "running_types": 0,
+   "section": "zodiac"
+  }
+ ],
+ "sections_below_30_labels": [
+  {
+   "label_lines": 0,
+   "section": "recipes"
+  },
+  {
+   "label_lines": 1,
+   "section": "unclassified"
+  }
+ ],
+ "totals": {
+  "circular_lines": 84,
+  "circular_lines_with_tokens": 84,
+  "circular_tokens": 2372,
+  "circular_tokens_ge2chars": 2165,
+  "label_lines": 1029,
+  "label_lines_with_tokens": 1020,
+  "label_tokens": 1186,
+  "label_tokens_ge2chars": 1102,
+  "radial_lines": 142,
+  "radial_lines_with_tokens": 142,
+  "radial_tokens": 350,
+  "radial_tokens_ge2chars": 341,
+  "running_lines": 4130,
+  "running_lines_with_tokens": 4130,
+  "running_tokens": 34298,
+  "running_tokens_ge2chars": 33211,
+  "section": "ALL"
+ }
+}

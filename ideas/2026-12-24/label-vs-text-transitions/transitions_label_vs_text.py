@@ -42,7 +42,7 @@ RE_DIGIT = re.compile(r"\d+")
 RE_SEP = re.compile(r"[.,\-]")
 RE_PUNCT = re.compile(r"[!?;:'\"()\[\]{}%$&*+=_/\\|~^#]")
 RE_CODE = re.compile(r"^[@+*=~&/]([A-Za-z])")
-RE_Q = re.compile(r"\$Q=([A-Za-z])")
+RE_L = re.compile(r"\$L=([A-Za-z])")
 
 FAMILY = {'P': 'running', 'L': 'label', 'C': 'circular', 'R': 'radial'}
 
@@ -90,8 +90,8 @@ def parse():
         for row in csv.DictReader(f):
             page_section[row['page'].strip()] = row['section'].strip()
 
-    page_q = {}
-    recs = []   # (page, family, q, units-tuple)
+    page_l = {}
+    recs = []   # (page, family, currier-language, units-tuple)
     with open(ZL, encoding='utf-8', errors='replace') as f:
         for line in f:
             m = RE_TAG.match(line.rstrip('\n'))
@@ -99,9 +99,9 @@ def parse():
                 continue
             tag, body = m.groups()
             if ',' not in tag:
-                mq = RE_Q.search(body)
-                if mq:
-                    page_q[tag.strip()] = mq.group(1).upper()
+                ml = RE_L.search(body)
+                if ml:
+                    page_l[tag.strip()] = ml.group(1).upper()
                 continue
             locus_id, code = tag.rsplit(',', 1)
             mc = RE_CODE.match(code.strip())
@@ -112,7 +112,7 @@ def parse():
                 continue
             page = locus_id.split('.')[0]
             for tok in norm_tokens(body):
-                recs.append((page, fam, page_q.get(page), su(tok)))
+                recs.append((page, fam, page_l.get(page), su(tok)))
     return page_section, recs
 
 
@@ -419,21 +419,28 @@ def main():
 
     # ---- قراءة ثانوية: قسم × لغة كورييه (قاعدة الفريق ٧) ----
     secondary = []
+    missing = []
     for sec in SECTIONS:
-        groups = sorted({q for (q, _u) in per_section[sec]['label'] + per_section[sec]['text']
-                         if q is not None})
+        groups = sorted({l for (l, _u) in per_section[sec]['label'] + per_section[sec]['text']
+                         if l is not None})
         by_group = {}
-        for q in groups:
-            by_group[q] = {
-                'label': [u for (qq, u) in per_section[sec]['label'] if qq == q],
-                'text': [u for (qq, u) in per_section[sec]['text'] if qq == q],
+        for l in groups:
+            by_group[l] = {
+                'label': [u for (ll, u) in per_section[sec]['label'] if ll == l],
+                'text': [u for (ll, u) in per_section[sec]['text'] if ll == l],
             }
-        for q in groups:
-            cid = '%s|Q=%s' % (sec, q)
-            c = analyse_cell(cid, by_group[q]['label'], by_group[q]['text'])
+        for l in groups:
+            cid = '%s|L=%s' % (sec, l)
+            c = analyse_cell(cid, by_group[l]['label'], by_group[l]['text'])
             c['section'] = sec
-            c['currier'] = q
+            c['currier'] = l
             secondary.append(c)
+        sec_missing = {
+            'section': sec,
+            'label_words_without_currier': sum(1 for (l, _u) in per_section[sec]['label'] if l is None),
+            'text_words_without_currier': sum(1 for (l, _u) in per_section[sec]['text'] if l is None),
+        }
+        missing.append(sec_missing)
 
     success_cells = [c['cell'] for c in cells if c.get('success')]
     eligible_cells = [c['cell'] for c in cells if c.get('status') == 'testable']
@@ -466,6 +473,7 @@ def main():
         },
         'cells': cells,
         'secondary_currier': secondary,
+        'secondary_words_without_currier': missing,
         'verdict': verdict,
         'success_cells': success_cells,
         'eligible_cells': eligible_cells,

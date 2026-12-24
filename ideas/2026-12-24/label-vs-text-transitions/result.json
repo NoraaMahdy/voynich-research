@@ -1,0 +1,847 @@
+{
+ "cells": [
+  {
+   "cell": "astronomical",
+   "check_null_vs_naive": true,
+   "check_observed_vs_naive": true,
+   "check_selection_matches_observed": true,
+   "circular_lines": 9,
+   "circular_words": 215,
+   "eligible": true,
+   "eligible_strata": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "js_distance": 0.364056,
+   "js_divergence_bits": 0.132537,
+   "label_transition_types": 113,
+   "label_transitions_excluded_length": 0,
+   "label_transitions_total": 583,
+   "label_transitions_used": 583,
+   "label_words": 150,
+   "label_words_excluded_length": 7,
+   "label_words_used": 143,
+   "n_permutations": 9999,
+   "null_ge_observed": 0,
+   "null_max": 0.358968,
+   "null_median": 0.295112,
+   "null_q99": 0.329063,
+   "p_denominator": 10000,
+   "p_numerator": 1,
+   "p_value": 0.0001,
+   "passes_p": true,
+   "passes_q99": true,
+   "radial_lines": 49,
+   "radial_words": 137,
+   "status": "testable",
+   "strata": [
+    {
+     "label_transitions": 8,
+     "label_words": 8,
+     "text_transitions": 24,
+     "text_words": 24,
+     "units": 2
+    },
+    {
+     "label_transitions": 32,
+     "label_words": 16,
+     "text_transitions": 84,
+     "text_words": 42,
+     "units": 3
+    },
+    {
+     "label_transitions": 93,
+     "label_words": 31,
+     "text_transitions": 186,
+     "text_words": 62,
+     "units": 4
+    },
+    {
+     "label_transitions": 120,
+     "label_words": 30,
+     "text_transitions": 204,
+     "text_words": 51,
+     "units": 5
+    },
+    {
+     "label_transitions": 150,
+     "label_words": 30,
+     "text_transitions": 225,
+     "text_words": 45,
+     "units": 6
+    },
+    {
+     "label_transitions": 114,
+     "label_words": 19,
+     "text_transitions": 174,
+     "text_words": 29,
+     "units": 7
+    },
+    {
+     "label_transitions": 49,
+     "label_words": 7,
+     "text_transitions": 49,
+     "text_words": 7,
+     "units": 8
+    },
+    {
+     "label_transitions": 8,
+     "label_words": 1,
+     "text_transitions": 40,
+     "text_words": 5,
+     "units": 9
+    },
+    {
+     "label_transitions": 9,
+     "label_words": 1,
+     "text_transitions": 9,
+     "text_words": 1,
+     "units": 10
+    }
+   ],
+   "success": true,
+   "text_transition_types": 128,
+   "text_transitions_excluded_length": 0,
+   "text_transitions_total": 995,
+   "text_transitions_used": 995,
+   "text_words": 276,
+   "text_words_excluded_length": 10,
+   "text_words_used": 266
+  },
+  {
+   "cell": "biological",
+   "check_null_vs_naive": true,
+   "check_observed_vs_naive": true,
+   "check_selection_matches_observed": true,
+   "circular_lines": 0,
+   "circular_words": 0,
+   "eligible": true,
+   "eligible_strata": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    14
+   ],
+   "js_distance": 0.442353,
+   "js_divergence_bits": 0.195677,
+   "label_transition_types": 78,
+   "label_transitions_excluded_length": 0,
+   "label_transitions_total": 501,
+   "label_transitions_used": 501,
+   "label_words": 126,
+   "label_words_excluded_length": 8,
+   "label_words_used": 118,
+   "n_permutations": 9999,
+   "null_ge_observed": 0,
+   "null_max": 0.290626,
+   "null_median": 0.239213,
+   "null_q99": 0.26919,
+   "p_denominator": 10000,
+   "p_numerator": 1,
+   "p_value": 0.0001,
+   "passes_p": true,
+   "passes_q99": true,
+   "radial_lines": 0,
+   "radial_words": 0,
+   "status": "testable",
+   "strata": [
+    {
+     "label_transitions": 2,
+     "label_words": 2,
+     "text_transitions": 475,
+     "text_words": 475,
+     "units": 2
+    },
+    {
+     "label_transitions": 20,
+     "label_words": 10,
+     "text_transitions": 2020,
+     "text_words": 1010,
+     "units": 3
+    },
+    {
+     "label_transitions": 63,
+     "label_words": 21,
+     "text_transitions": 4374,
+     "text_words": 1458,
+     "units": 4
+    },
+    {
+     "label_transitions": 164,
+     "label_words": 41,
+     "text_transitions": 5392,
+     "text_words": 1348,
+     "units": 5
+    },
+    {
+     "label_transitions": 135,
+     "label_words": 27,
+     "text_transitions": 5265,
+     "text_words": 1053,
+     "units": 6
+    },
+    {
+     "label_transitions": 48,
+     "label_words": 8,
+     "text_transitions": 3462,
+     "text_words": 577,
+     "units": 7
+    },
+    {
+     "label_transitions": 56,
+     "label_words": 8,
+     "text_transitions": 518,
+     "text_words": 74,
+     "units": 8
+    },
+    {
+     "label_transitions": 13,
+     "label_words": 1,
+     "text_transitions": 52,
+     "text_words": 4,
+     "units": 14
+    }
+   ],
+   "success": true,
+   "text_transition_types": 218,
+   "text_transitions_excluded_length": 492,
+   "text_transitions_total": 22050,
+   "text_transitions_used": 21558,
+   "text_words": 6200,
+   "text_words_excluded_length": 201,
+   "text_words_used": 5999
+  },
+  {
+   "cell": "cosmological",
+   "check_null_vs_naive": true,
+   "check_observed_vs_naive": true,
+   "check_selection_matches_observed": true,
+   "circular_lines": 39,
+   "circular_words": 1193,
+   "eligible": true,
+   "eligible_strata": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "js_distance": 0.422495,
+   "js_divergence_bits": 0.178502,
+   "label_transition_types": 125,
+   "label_transitions_excluded_length": 36,
+   "label_transitions_total": 858,
+   "label_transitions_used": 822,
+   "label_words": 220,
+   "label_words_excluded_length": 12,
+   "label_words_used": 208,
+   "n_permutations": 9999,
+   "null_ge_observed": 0,
+   "null_max": 0.285961,
+   "null_median": 0.24452,
+   "null_q99": 0.269559,
+   "p_denominator": 10000,
+   "p_numerator": 1,
+   "p_value": 0.0001,
+   "passes_p": true,
+   "passes_q99": true,
+   "radial_lines": 93,
+   "radial_words": 213,
+   "status": "testable",
+   "strata": [
+    {
+     "label_transitions": 13,
+     "label_words": 13,
+     "text_transitions": 77,
+     "text_words": 77,
+     "units": 2
+    },
+    {
+     "label_transitions": 70,
+     "label_words": 35,
+     "text_transitions": 210,
+     "text_words": 105,
+     "units": 3
+    },
+    {
+     "label_transitions": 84,
+     "label_words": 28,
+     "text_transitions": 426,
+     "text_words": 142,
+     "units": 4
+    },
+    {
+     "label_transitions": 224,
+     "label_words": 56,
+     "text_transitions": 704,
+     "text_words": 176,
+     "units": 5
+    },
+    {
+     "label_transitions": 215,
+     "label_words": 43,
+     "text_transitions": 515,
+     "text_words": 103,
+     "units": 6
+    },
+    {
+     "label_transitions": 108,
+     "label_words": 18,
+     "text_transitions": 312,
+     "text_words": 52,
+     "units": 7
+    },
+    {
+     "label_transitions": 84,
+     "label_words": 12,
+     "text_transitions": 133,
+     "text_words": 19,
+     "units": 8
+    },
+    {
+     "label_transitions": 24,
+     "label_words": 3,
+     "text_transitions": 40,
+     "text_words": 5,
+     "units": 9
+    }
+   ],
+   "success": true,
+   "text_transition_types": 151,
+   "text_transitions_excluded_length": 22,
+   "text_transitions_total": 2439,
+   "text_transitions_used": 2417,
+   "text_words": 698,
+   "text_words_excluded_length": 19,
+   "text_words_used": 679
+  },
+  {
+   "cell": "pharmaceutical",
+   "check_null_vs_naive": true,
+   "check_observed_vs_naive": true,
+   "check_selection_matches_observed": true,
+   "circular_lines": 0,
+   "circular_words": 0,
+   "eligible": true,
+   "eligible_strata": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "js_distance": 0.446331,
+   "js_divergence_bits": 0.199212,
+   "label_transition_types": 135,
+   "label_transitions_excluded_length": 0,
+   "label_transitions_total": 1114,
+   "label_transitions_used": 1114,
+   "label_words": 247,
+   "label_words_excluded_length": 2,
+   "label_words_used": 245,
+   "n_permutations": 9999,
+   "null_ge_observed": 0,
+   "null_max": 0.247054,
+   "null_median": 0.210927,
+   "null_q99": 0.233372,
+   "p_denominator": 10000,
+   "p_numerator": 1,
+   "p_value": 0.0001,
+   "passes_p": true,
+   "passes_q99": true,
+   "radial_lines": 0,
+   "radial_words": 0,
+   "status": "testable",
+   "strata": [
+    {
+     "label_transitions": 4,
+     "label_words": 4,
+     "text_transitions": 180,
+     "text_words": 180,
+     "units": 2
+    },
+    {
+     "label_transitions": 30,
+     "label_words": 15,
+     "text_transitions": 814,
+     "text_words": 407,
+     "units": 3
+    },
+    {
+     "label_transitions": 150,
+     "label_words": 50,
+     "text_transitions": 1635,
+     "text_words": 545,
+     "units": 4
+    },
+    {
+     "label_transitions": 244,
+     "label_words": 61,
+     "text_transitions": 2204,
+     "text_words": 551,
+     "units": 5
+    },
+    {
+     "label_transitions": 280,
+     "label_words": 56,
+     "text_transitions": 1630,
+     "text_words": 326,
+     "units": 6
+    },
+    {
+     "label_transitions": 174,
+     "label_words": 29,
+     "text_transitions": 750,
+     "text_words": 125,
+     "units": 7
+    },
+    {
+     "label_transitions": 105,
+     "label_words": 15,
+     "text_transitions": 378,
+     "text_words": 54,
+     "units": 8
+    },
+    {
+     "label_transitions": 80,
+     "label_words": 10,
+     "text_transitions": 104,
+     "text_words": 13,
+     "units": 9
+    },
+    {
+     "label_transitions": 27,
+     "label_words": 3,
+     "text_transitions": 72,
+     "text_words": 8,
+     "units": 10
+    },
+    {
+     "label_transitions": 20,
+     "label_words": 2,
+     "text_transitions": 50,
+     "text_words": 5,
+     "units": 11
+    }
+   ],
+   "success": true,
+   "text_transition_types": 200,
+   "text_transitions_excluded_length": 122,
+   "text_transitions_total": 7939,
+   "text_transitions_used": 7817,
+   "text_words": 2314,
+   "text_words_excluded_length": 100,
+   "text_words_used": 2214
+  }
+ ],
+ "design": "prereg.md in this folder (committed before the run)",
+ "eligible_cells": [
+  "astronomical",
+  "biological",
+  "cosmological",
+  "pharmaceutical"
+ ],
+ "inputs": {
+  "ideas/2026-12-24/label-vs-text-transitions/prereg.md": "fd3cedf72135058dd0d0cf930e5e74bfe3c4391388fa8f1f9bd367b23f123e02",
+  "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "inputs/section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d",
+  "scripts/invariants.py": "49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0"
+ },
+ "params": {
+  "alpha": 0.01,
+  "min_label_transitions": 200,
+  "n_permutations": 9999,
+  "q99_index": 9899,
+  "sections": [
+   "astronomical",
+   "biological",
+   "cosmological",
+   "pharmaceutical"
+  ],
+  "seed": 20261224,
+  "seed_derivation": "int(sha256(\"<seed>|<cell_id>\").hexdigest()[:16], 16)",
+  "statistic": "Jensen-Shannon distance in bits (sqrt of JSD), label vs length-matched running text",
+  "unit": "glyph unit from scripts/invariants.py::su; word = EVA token after norm_tokens"
+ },
+ "secondary_currier": [
+  {
+   "cell": "biological|L=B",
+   "check_null_vs_naive": true,
+   "check_observed_vs_naive": true,
+   "check_selection_matches_observed": true,
+   "currier": "B",
+   "eligible": true,
+   "eligible_strata": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    14
+   ],
+   "js_distance": 0.442353,
+   "js_divergence_bits": 0.195677,
+   "label_transition_types": 78,
+   "label_transitions_excluded_length": 0,
+   "label_transitions_total": 501,
+   "label_transitions_used": 501,
+   "label_words": 126,
+   "label_words_excluded_length": 8,
+   "label_words_used": 118,
+   "n_permutations": 9999,
+   "null_ge_observed": 0,
+   "null_max": 0.292397,
+   "null_median": 0.239576,
+   "null_q99": 0.269005,
+   "p_denominator": 10000,
+   "p_numerator": 1,
+   "p_value": 0.0001,
+   "passes_p": true,
+   "passes_q99": true,
+   "section": "biological",
+   "status": "testable",
+   "strata": [
+    {
+     "label_transitions": 2,
+     "label_words": 2,
+     "text_transitions": 475,
+     "text_words": 475,
+     "units": 2
+    },
+    {
+     "label_transitions": 20,
+     "label_words": 10,
+     "text_transitions": 2020,
+     "text_words": 1010,
+     "units": 3
+    },
+    {
+     "label_transitions": 63,
+     "label_words": 21,
+     "text_transitions": 4374,
+     "text_words": 1458,
+     "units": 4
+    },
+    {
+     "label_transitions": 164,
+     "label_words": 41,
+     "text_transitions": 5392,
+     "text_words": 1348,
+     "units": 5
+    },
+    {
+     "label_transitions": 135,
+     "label_words": 27,
+     "text_transitions": 5265,
+     "text_words": 1053,
+     "units": 6
+    },
+    {
+     "label_transitions": 48,
+     "label_words": 8,
+     "text_transitions": 3462,
+     "text_words": 577,
+     "units": 7
+    },
+    {
+     "label_transitions": 56,
+     "label_words": 8,
+     "text_transitions": 518,
+     "text_words": 74,
+     "units": 8
+    },
+    {
+     "label_transitions": 13,
+     "label_words": 1,
+     "text_transitions": 52,
+     "text_words": 4,
+     "units": 14
+    }
+   ],
+   "success": true,
+   "text_transition_types": 218,
+   "text_transitions_excluded_length": 492,
+   "text_transitions_total": 22050,
+   "text_transitions_used": 21558,
+   "text_words": 6200,
+   "text_words_excluded_length": 201,
+   "text_words_used": 5999
+  },
+  {
+   "cell": "cosmological|L=B",
+   "check_null_vs_naive": true,
+   "check_observed_vs_naive": true,
+   "check_selection_matches_observed": true,
+   "currier": "B",
+   "eligible": true,
+   "eligible_strata": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "js_distance": 0.474517,
+   "js_divergence_bits": 0.225166,
+   "label_transition_types": 119,
+   "label_transitions_excluded_length": 18,
+   "label_transitions_total": 652,
+   "label_transitions_used": 634,
+   "label_words": 157,
+   "label_words_excluded_length": 5,
+   "label_words_used": 152,
+   "n_permutations": 9999,
+   "null_ge_observed": 0,
+   "null_max": 0.319404,
+   "null_median": 0.269716,
+   "null_q99": 0.298357,
+   "p_denominator": 10000,
+   "p_numerator": 1,
+   "p_value": 0.0001,
+   "passes_p": true,
+   "passes_q99": true,
+   "section": "cosmological",
+   "status": "testable",
+   "strata": [
+    {
+     "label_transitions": 3,
+     "label_words": 3,
+     "text_transitions": 50,
+     "text_words": 50,
+     "units": 2
+    },
+    {
+     "label_transitions": 46,
+     "label_words": 23,
+     "text_transitions": 94,
+     "text_words": 47,
+     "units": 3
+    },
+    {
+     "label_transitions": 69,
+     "label_words": 23,
+     "text_transitions": 297,
+     "text_words": 99,
+     "units": 4
+    },
+    {
+     "label_transitions": 160,
+     "label_words": 40,
+     "text_transitions": 492,
+     "text_words": 123,
+     "units": 5
+    },
+    {
+     "label_transitions": 175,
+     "label_words": 35,
+     "text_transitions": 420,
+     "text_words": 84,
+     "units": 6
+    },
+    {
+     "label_transitions": 102,
+     "label_words": 17,
+     "text_transitions": 258,
+     "text_words": 43,
+     "units": 7
+    },
+    {
+     "label_transitions": 63,
+     "label_words": 9,
+     "text_transitions": 112,
+     "text_words": 16,
+     "units": 8
+    },
+    {
+     "label_transitions": 16,
+     "label_words": 2,
+     "text_transitions": 16,
+     "text_words": 2,
+     "units": 9
+    }
+   ],
+   "success": true,
+   "text_transition_types": 130,
+   "text_transitions_excluded_length": 22,
+   "text_transitions_total": 1761,
+   "text_transitions_used": 1739,
+   "text_words": 473,
+   "text_words_excluded_length": 9,
+   "text_words_used": 464
+  },
+  {
+   "cell": "pharmaceutical|L=A",
+   "check_null_vs_naive": true,
+   "check_observed_vs_naive": true,
+   "check_selection_matches_observed": true,
+   "currier": "A",
+   "eligible": true,
+   "eligible_strata": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "js_distance": 0.446331,
+   "js_divergence_bits": 0.199212,
+   "label_transition_types": 135,
+   "label_transitions_excluded_length": 0,
+   "label_transitions_total": 1114,
+   "label_transitions_used": 1114,
+   "label_words": 247,
+   "label_words_excluded_length": 2,
+   "label_words_used": 245,
+   "n_permutations": 9999,
+   "null_ge_observed": 0,
+   "null_max": 0.255511,
+   "null_median": 0.210836,
+   "null_q99": 0.233361,
+   "p_denominator": 10000,
+   "p_numerator": 1,
+   "p_value": 0.0001,
+   "passes_p": true,
+   "passes_q99": true,
+   "section": "pharmaceutical",
+   "status": "testable",
+   "strata": [
+    {
+     "label_transitions": 4,
+     "label_words": 4,
+     "text_transitions": 180,
+     "text_words": 180,
+     "units": 2
+    },
+    {
+     "label_transitions": 30,
+     "label_words": 15,
+     "text_transitions": 814,
+     "text_words": 407,
+     "units": 3
+    },
+    {
+     "label_transitions": 150,
+     "label_words": 50,
+     "text_transitions": 1635,
+     "text_words": 545,
+     "units": 4
+    },
+    {
+     "label_transitions": 244,
+     "label_words": 61,
+     "text_transitions": 2204,
+     "text_words": 551,
+     "units": 5
+    },
+    {
+     "label_transitions": 280,
+     "label_words": 56,
+     "text_transitions": 1630,
+     "text_words": 326,
+     "units": 6
+    },
+    {
+     "label_transitions": 174,
+     "label_words": 29,
+     "text_transitions": 750,
+     "text_words": 125,
+     "units": 7
+    },
+    {
+     "label_transitions": 105,
+     "label_words": 15,
+     "text_transitions": 378,
+     "text_words": 54,
+     "units": 8
+    },
+    {
+     "label_transitions": 80,
+     "label_words": 10,
+     "text_transitions": 104,
+     "text_words": 13,
+     "units": 9
+    },
+    {
+     "label_transitions": 27,
+     "label_words": 3,
+     "text_transitions": 72,
+     "text_words": 8,
+     "units": 10
+    },
+    {
+     "label_transitions": 20,
+     "label_words": 2,
+     "text_transitions": 50,
+     "text_words": 5,
+     "units": 11
+    }
+   ],
+   "success": true,
+   "text_transition_types": 200,
+   "text_transitions_excluded_length": 122,
+   "text_transitions_total": 7939,
+   "text_transitions_used": 7817,
+   "text_words": 2314,
+   "text_words_excluded_length": 100,
+   "text_words_used": 2214
+  }
+ ],
+ "secondary_words_without_currier": [
+  {
+   "label_words_without_currier": 150,
+   "section": "astronomical",
+   "text_words_without_currier": 276
+  },
+  {
+   "label_words_without_currier": 0,
+   "section": "biological",
+   "text_words_without_currier": 0
+  },
+  {
+   "label_words_without_currier": 63,
+   "section": "cosmological",
+   "text_words_without_currier": 225
+  },
+  {
+   "label_words_without_currier": 0,
+   "section": "pharmaceutical",
+   "text_words_without_currier": 0
+  }
+ ],
+ "success_cells": [
+  "astronomical",
+  "biological",
+  "cosmological",
+  "pharmaceutical"
+ ],
+ "verdict": "difference"
+}

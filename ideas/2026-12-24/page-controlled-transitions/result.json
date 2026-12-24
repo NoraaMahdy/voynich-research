@@ -1,0 +1,1336 @@
+{
+ "by_section": {
+  "astronomical": {
+   "eligible_pages": 3,
+   "observed_js_distance_weighted": 0.499195,
+   "weight_sum": 1168
+  },
+  "biological": {
+   "eligible_pages": 10,
+   "observed_js_distance_weighted": 0.643148,
+   "weight_sum": 12116
+  },
+  "cosmological": {
+   "eligible_pages": 3,
+   "observed_js_distance_weighted": 0.524752,
+   "weight_sum": 1176
+  },
+  "pharmaceutical": {
+   "eligible_pages": 15,
+   "observed_js_distance_weighted": 0.62968,
+   "weight_sum": 8357
+  },
+  "text-only": {
+   "eligible_pages": 1,
+   "observed_js_distance_weighted": 0.619602,
+   "weight_sum": 1153
+  }
+ },
+ "checks": {
+  "null_vs_independent_first3": true,
+  "observed_vs_independent": true,
+  "selection_matches_observed": true
+ },
+ "counts": {
+  "pages_eligible": 32,
+  "pages_excluded_with_label": 25,
+  "pages_total": 224,
+  "pages_with_label_words": 57,
+  "pages_without_label_words": 167
+ },
+ "design": "prereg.md in this folder (committed before the run)",
+ "excluded_pages_with_label": [
+  {
+   "label_transitions": 6,
+   "label_words": 2,
+   "page": "f116v",
+   "reason": "label_transitions_below_20+text_transitions_below_20",
+   "section": "unclassified",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 1,
+   "label_words": 1,
+   "page": "f11v",
+   "reason": "label_transitions_below_20",
+   "section": "herbal",
+   "text_transitions": 125,
+   "text_words": 44
+  },
+  {
+   "label_transitions": 9,
+   "label_words": 2,
+   "page": "f17r",
+   "reason": "label_transitions_below_20",
+   "section": "herbal",
+   "text_transitions": 235,
+   "text_words": 74
+  },
+  {
+   "label_transitions": 9,
+   "label_words": 4,
+   "page": "f2r",
+   "reason": "label_transitions_below_20",
+   "section": "herbal",
+   "text_transitions": 310,
+   "text_words": 79
+  },
+  {
+   "label_transitions": 7,
+   "label_words": 1,
+   "page": "f41v",
+   "reason": "label_transitions_below_20",
+   "section": "herbal",
+   "text_transitions": 263,
+   "text_words": 59
+  },
+  {
+   "label_transitions": 0,
+   "label_words": 20,
+   "page": "f49v",
+   "reason": "label_transitions_below_20",
+   "section": "herbal",
+   "text_transitions": 488,
+   "text_words": 131
+  },
+  {
+   "label_transitions": 35,
+   "label_words": 5,
+   "page": "f57v",
+   "reason": "text_transitions_below_20",
+   "section": "cosmological",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 9,
+   "label_words": 3,
+   "page": "f65r",
+   "reason": "label_transitions_below_20+text_transitions_below_20",
+   "section": "herbal",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 74,
+   "label_words": 16,
+   "page": "f67v1",
+   "reason": "text_transitions_below_20",
+   "section": "astronomical",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 48,
+   "label_words": 16,
+   "page": "f68r3",
+   "reason": "text_transitions_below_20",
+   "section": "astronomical",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 11,
+   "label_words": 2,
+   "page": "f68v3",
+   "reason": "label_transitions_below_20",
+   "section": "cosmological",
+   "text_transitions": 185,
+   "text_words": 54
+  },
+  {
+   "label_transitions": 109,
+   "label_words": 25,
+   "page": "f70v1",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 136,
+   "label_words": 35,
+   "page": "f70v2",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 92,
+   "label_words": 17,
+   "page": "f71r",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 81,
+   "label_words": 22,
+   "page": "f71v",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 100,
+   "label_words": 23,
+   "page": "f72r1",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 136,
+   "label_words": 31,
+   "page": "f72r2",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 198,
+   "label_words": 41,
+   "page": "f72r3",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 124,
+   "label_words": 30,
+   "page": "f72v1",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 154,
+   "label_words": 31,
+   "page": "f72v2",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 140,
+   "label_words": 34,
+   "page": "f72v3",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 126,
+   "label_words": 30,
+   "page": "f73r",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 125,
+   "label_words": 31,
+   "page": "f73v",
+   "reason": "text_transitions_below_20",
+   "section": "zodiac",
+   "text_transitions": 0,
+   "text_words": 0
+  },
+  {
+   "label_transitions": 0,
+   "label_words": 9,
+   "page": "f76r",
+   "reason": "label_transitions_below_20",
+   "section": "text-only",
+   "text_transitions": 1834,
+   "text_words": 560
+  },
+  {
+   "label_transitions": 8,
+   "label_words": 2,
+   "page": "f81v",
+   "reason": "label_transitions_below_20",
+   "section": "biological",
+   "text_transitions": 842,
+   "text_words": 253
+  }
+ ],
+ "inputs": {
+  "ideas/2026-12-24/page-controlled-transitions/prereg.md": "9f89d9f2e8ae89f5886b734a921fa6751e39b2febf70e2e379fa4d5f31c65d83",
+  "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "inputs/section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d",
+  "scripts/invariants.py": "49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0"
+ },
+ "pages": [
+  {
+   "js_distance": 0.603769,
+   "js_divergence_bits": 0.364536,
+   "label_transitions": 85,
+   "label_words": 18,
+   "page": "f100r",
+   "section": "pharmaceutical",
+   "text_transitions": 333,
+   "text_words": 91,
+   "weight": 418
+  },
+  {
+   "js_distance": 0.697007,
+   "js_divergence_bits": 0.485819,
+   "label_transitions": 59,
+   "label_words": 14,
+   "page": "f100v",
+   "section": "pharmaceutical",
+   "text_transitions": 263,
+   "text_words": 79,
+   "weight": 322
+  },
+  {
+   "js_distance": 0.726475,
+   "js_divergence_bits": 0.527766,
+   "label_transitions": 76,
+   "label_words": 18,
+   "page": "f101v",
+   "section": "pharmaceutical",
+   "text_transitions": 637,
+   "text_words": 193,
+   "weight": 713
+  },
+  {
+   "js_distance": 0.68599,
+   "js_divergence_bits": 0.470582,
+   "label_transitions": 25,
+   "label_words": 4,
+   "page": "f102r1",
+   "section": "pharmaceutical",
+   "text_transitions": 429,
+   "text_words": 98,
+   "weight": 454
+  },
+  {
+   "js_distance": 0.765903,
+   "js_divergence_bits": 0.586608,
+   "label_transitions": 42,
+   "label_words": 7,
+   "page": "f102r2",
+   "section": "pharmaceutical",
+   "text_transitions": 431,
+   "text_words": 137,
+   "weight": 473
+  },
+  {
+   "js_distance": 0.661196,
+   "js_divergence_bits": 0.43718,
+   "label_transitions": 56,
+   "label_words": 10,
+   "page": "f102v1",
+   "section": "pharmaceutical",
+   "text_transitions": 419,
+   "text_words": 117,
+   "weight": 475
+  },
+  {
+   "js_distance": 0.545829,
+   "js_divergence_bits": 0.29793,
+   "label_transitions": 86,
+   "label_words": 22,
+   "page": "f102v2",
+   "section": "pharmaceutical",
+   "text_transitions": 509,
+   "text_words": 168,
+   "weight": 595
+  },
+  {
+   "js_distance": 0.619602,
+   "js_divergence_bits": 0.383907,
+   "label_transitions": 70,
+   "label_words": 51,
+   "page": "f66r",
+   "section": "text-only",
+   "text_transitions": 1083,
+   "text_words": 293,
+   "weight": 1153
+  },
+  {
+   "js_distance": 0.463771,
+   "js_divergence_bits": 0.215083,
+   "label_transitions": 211,
+   "label_words": 64,
+   "page": "f67r2",
+   "section": "astronomical",
+   "text_transitions": 425,
+   "text_words": 126,
+   "weight": 636
+  },
+  {
+   "js_distance": 0.605276,
+   "js_divergence_bits": 0.36636,
+   "label_transitions": 36,
+   "label_words": 9,
+   "page": "f67v2",
+   "section": "cosmological",
+   "text_transitions": 110,
+   "text_words": 34,
+   "weight": 146
+  },
+  {
+   "js_distance": 0.548741,
+   "js_divergence_bits": 0.301117,
+   "label_transitions": 126,
+   "label_words": 29,
+   "page": "f68r1",
+   "section": "astronomical",
+   "text_transitions": 129,
+   "text_words": 30,
+   "weight": 255
+  },
+  {
+   "js_distance": 0.534917,
+   "js_divergence_bits": 0.286136,
+   "label_transitions": 124,
+   "label_words": 25,
+   "page": "f68r2",
+   "section": "astronomical",
+   "text_transitions": 153,
+   "text_words": 36,
+   "weight": 277
+  },
+  {
+   "js_distance": 0.547769,
+   "js_divergence_bits": 0.30005,
+   "label_transitions": 124,
+   "label_words": 47,
+   "page": "f69r",
+   "section": "cosmological",
+   "text_transitions": 113,
+   "text_words": 36,
+   "weight": 237
+  },
+  {
+   "js_distance": 0.536131,
+   "js_divergence_bits": 0.287437,
+   "label_transitions": 99,
+   "label_words": 36,
+   "page": "f75v",
+   "section": "biological",
+   "text_transitions": 1088,
+   "text_words": 313,
+   "weight": 1187
+  },
+  {
+   "js_distance": 0.693693,
+   "js_divergence_bits": 0.48121,
+   "label_transitions": 44,
+   "label_words": 11,
+   "page": "f77r",
+   "section": "biological",
+   "text_transitions": 1248,
+   "text_words": 321,
+   "weight": 1292
+  },
+  {
+   "js_distance": 0.548088,
+   "js_divergence_bits": 0.3004,
+   "label_transitions": 45,
+   "label_words": 11,
+   "page": "f77v",
+   "section": "biological",
+   "text_transitions": 1170,
+   "text_words": 321,
+   "weight": 1215
+  },
+  {
+   "js_distance": 0.74106,
+   "js_divergence_bits": 0.54917,
+   "label_transitions": 40,
+   "label_words": 7,
+   "page": "f78r",
+   "section": "biological",
+   "text_transitions": 990,
+   "text_words": 289,
+   "weight": 1030
+  },
+  {
+   "js_distance": 0.616463,
+   "js_divergence_bits": 0.380027,
+   "label_transitions": 40,
+   "label_words": 10,
+   "page": "f80r",
+   "section": "biological",
+   "text_transitions": 1513,
+   "text_words": 435,
+   "weight": 1553
+  },
+  {
+   "js_distance": 0.676498,
+   "js_divergence_bits": 0.45765,
+   "label_transitions": 63,
+   "label_words": 13,
+   "page": "f82r",
+   "section": "biological",
+   "text_transitions": 1069,
+   "text_words": 273,
+   "weight": 1132
+  },
+  {
+   "js_distance": 0.53017,
+   "js_divergence_bits": 0.28108,
+   "label_transitions": 68,
+   "label_words": 14,
+   "page": "f82v",
+   "section": "biological",
+   "text_transitions": 1120,
+   "text_words": 305,
+   "weight": 1188
+  },
+  {
+   "js_distance": 0.795719,
+   "js_divergence_bits": 0.633169,
+   "label_transitions": 24,
+   "label_words": 4,
+   "page": "f83r",
+   "section": "biological",
+   "text_transitions": 1270,
+   "text_words": 341,
+   "weight": 1294
+  },
+  {
+   "js_distance": 0.710979,
+   "js_divergence_bits": 0.505491,
+   "label_transitions": 20,
+   "label_words": 4,
+   "page": "f83v",
+   "section": "biological",
+   "text_transitions": 968,
+   "text_words": 256,
+   "weight": 988
+  },
+  {
+   "js_distance": 0.602593,
+   "js_divergence_bits": 0.363118,
+   "label_transitions": 50,
+   "label_words": 14,
+   "page": "f84r",
+   "section": "biological",
+   "text_transitions": 1187,
+   "text_words": 354,
+   "weight": 1237
+  },
+  {
+   "js_distance": 0.715944,
+   "js_divergence_bits": 0.512576,
+   "label_transitions": 66,
+   "label_words": 16,
+   "page": "f88r",
+   "section": "pharmaceutical",
+   "text_transitions": 426,
+   "text_words": 133,
+   "weight": 492
+  },
+  {
+   "js_distance": 0.627862,
+   "js_divergence_bits": 0.394211,
+   "label_transitions": 68,
+   "label_words": 14,
+   "page": "f88v",
+   "section": "pharmaceutical",
+   "text_transitions": 516,
+   "text_words": 130,
+   "weight": 584
+  },
+  {
+   "js_distance": 0.639567,
+   "js_divergence_bits": 0.409047,
+   "label_transitions": 65,
+   "label_words": 15,
+   "page": "f89r1",
+   "section": "pharmaceutical",
+   "text_transitions": 418,
+   "text_words": 124,
+   "weight": 483
+  },
+  {
+   "js_distance": 0.583861,
+   "js_divergence_bits": 0.340894,
+   "label_transitions": 106,
+   "label_words": 22,
+   "page": "f89r2",
+   "section": "pharmaceutical",
+   "text_transitions": 736,
+   "text_words": 212,
+   "weight": 842
+  },
+  {
+   "js_distance": 0.592632,
+   "js_divergence_bits": 0.351213,
+   "label_transitions": 50,
+   "label_words": 9,
+   "page": "f89v1",
+   "section": "pharmaceutical",
+   "text_transitions": 493,
+   "text_words": 145,
+   "weight": 543
+  },
+  {
+   "js_distance": 0.577358,
+   "js_divergence_bits": 0.333342,
+   "label_transitions": 74,
+   "label_words": 16,
+   "page": "f89v2",
+   "section": "pharmaceutical",
+   "text_transitions": 520,
+   "text_words": 165,
+   "weight": 594
+  },
+  {
+   "js_distance": 0.557028,
+   "js_divergence_bits": 0.31028,
+   "label_transitions": 132,
+   "label_words": 36,
+   "page": "f99r",
+   "section": "pharmaceutical",
+   "text_transitions": 531,
+   "text_words": 158,
+   "weight": 663
+  },
+  {
+   "js_distance": 0.568555,
+   "js_divergence_bits": 0.323255,
+   "label_transitions": 124,
+   "label_words": 26,
+   "page": "f99v",
+   "section": "pharmaceutical",
+   "text_transitions": 582,
+   "text_words": 137,
+   "weight": 706
+  },
+  {
+   "js_distance": 0.503048,
+   "js_divergence_bits": 0.253057,
+   "label_transitions": 652,
+   "label_words": 157,
+   "page": "fRos",
+   "section": "cosmological",
+   "text_transitions": 141,
+   "text_words": 39,
+   "weight": 793
+  }
+ ],
+ "params": {
+  "aggregate": "weighted mean of per-page JS distance, weight = label transitions + text transitions (observed)",
+  "alpha": 0.01,
+  "families": {
+   "excluded": [
+    "C",
+    "R"
+   ],
+   "label": "L",
+   "running_text": "P"
+  },
+  "min_eligible_pages": 5,
+  "min_transitions_per_side": 20,
+  "n_permutations": 9999,
+  "q99_index": 9899,
+  "seed": 20261224,
+  "seed_derivation": "int(sha256(\"<seed>|<page>\").hexdigest()[:16], 16)",
+  "statistic": "Jensen-Shannon distance in bits (sqrt of JSD), label vs running text inside the same page",
+  "unit": "glyph unit from scripts/invariants.py::su; word = EVA token after norm_tokens"
+ },
+ "primary": {
+  "decision_rule": "inconclusive if <5 eligible pages; else success iff p<=0.01 and observed>=q99",
+  "n_eligible_pages": 32,
+  "n_permutations": 9999,
+  "null_ge_observed": 0,
+  "null_max": 0.538334,
+  "null_median": 0.500492,
+  "null_min": 0.468855,
+  "null_q99": 0.524311,
+  "null_usable": 9999,
+  "observed_js_distance_equal_weight": 0.619484,
+  "observed_js_distance_weighted": 0.624497,
+  "p_denominator": 10000,
+  "p_numerator": 1,
+  "p_value": 0.0001,
+  "passes_p": true,
+  "passes_q99": true,
+  "success": true,
+  "verdict": "difference",
+  "weight_sum": 23970
+ },
+ "secondary_length_matched": {
+  "pages": [
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "js_distance": 0.638459,
+    "js_divergence_bits": 0.40763,
+    "label_transitions_used": 76,
+    "label_words_excluded_length": 1,
+    "label_words_used": 17,
+    "page": "f100r",
+    "section": "pharmaceutical",
+    "text_transitions_used": 288,
+    "text_words_excluded_length": 14,
+    "text_words_used": 77,
+    "weight": 364
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.705268,
+    "js_divergence_bits": 0.497403,
+    "label_transitions_used": 59,
+    "label_words_excluded_length": 0,
+    "label_words_used": 14,
+    "page": "f100v",
+    "section": "pharmaceutical",
+    "text_transitions_used": 247,
+    "text_words_excluded_length": 13,
+    "text_words_used": 66,
+    "weight": 306
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "js_distance": 0.75284,
+    "js_divergence_bits": 0.566768,
+    "label_transitions_used": 76,
+    "label_words_excluded_length": 0,
+    "label_words_used": 18,
+    "page": "f101v",
+    "section": "pharmaceutical",
+    "text_transitions_used": 471,
+    "text_words_excluded_length": 73,
+    "text_words_used": 120,
+    "weight": 547
+   },
+   {
+    "eligible_strata": [
+     6,
+     7,
+     10
+    ],
+    "js_distance": 0.707912,
+    "js_divergence_bits": 0.501139,
+    "label_transitions_used": 25,
+    "label_words_excluded_length": 0,
+    "label_words_used": 4,
+    "page": "f102r1",
+    "section": "pharmaceutical",
+    "text_transitions_used": 144,
+    "text_words_excluded_length": 72,
+    "text_words_used": 26,
+    "weight": 169
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "js_distance": 0.771914,
+    "js_divergence_bits": 0.595852,
+    "label_transitions_used": 26,
+    "label_words_excluded_length": 2,
+    "label_words_used": 5,
+    "page": "f102r2",
+    "section": "pharmaceutical",
+    "text_transitions_used": 266,
+    "text_words_excluded_length": 66,
+    "text_words_used": 71,
+    "weight": 292
+   },
+   {
+    "eligible_strata": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.684759,
+    "js_divergence_bits": 0.468895,
+    "label_transitions_used": 48,
+    "label_words_excluded_length": 1,
+    "label_words_used": 9,
+    "page": "f102v1",
+    "section": "pharmaceutical",
+    "text_transitions_used": 284,
+    "text_words_excluded_length": 57,
+    "text_words_used": 60,
+    "weight": 332
+   },
+   {
+    "eligible_strata": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.593549,
+    "js_divergence_bits": 0.3523,
+    "label_transitions_used": 77,
+    "label_words_excluded_length": 1,
+    "label_words_used": 21,
+    "page": "f102v2",
+    "section": "pharmaceutical",
+    "text_transitions_used": 509,
+    "text_words_excluded_length": 17,
+    "text_words_used": 151,
+    "weight": 586
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "js_distance": 0.633099,
+    "js_divergence_bits": 0.400814,
+    "label_transitions_used": 70,
+    "label_words_excluded_length": 30,
+    "label_words_used": 21,
+    "page": "f66r",
+    "section": "text-only",
+    "text_transitions_used": 809,
+    "text_words_excluded_length": 60,
+    "text_words_used": 233,
+    "weight": 879
+   },
+   {
+    "eligible_strata": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.466279,
+    "js_divergence_bits": 0.217416,
+    "label_transitions_used": 211,
+    "label_words_excluded_length": 5,
+    "label_words_used": 59,
+    "page": "f67r2",
+    "section": "astronomical",
+    "text_transitions_used": 417,
+    "text_words_excluded_length": 4,
+    "text_words_used": 122,
+    "weight": 628
+   },
+   {
+    "eligible_strata": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "js_distance": 0.625696,
+    "js_divergence_bits": 0.391496,
+    "label_transitions_used": 28,
+    "label_words_excluded_length": 1,
+    "label_words_used": 8,
+    "page": "f67v2",
+    "section": "cosmological",
+    "text_transitions_used": 78,
+    "text_words_excluded_length": 6,
+    "text_words_used": 28,
+    "weight": 106
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.555664,
+    "js_divergence_bits": 0.308762,
+    "label_transitions_used": 126,
+    "label_words_excluded_length": 0,
+    "label_words_used": 29,
+    "page": "f68r1",
+    "section": "astronomical",
+    "text_transitions_used": 112,
+    "text_words_excluded_length": 2,
+    "text_words_used": 28,
+    "weight": 238
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "js_distance": 0.600953,
+    "js_divergence_bits": 0.361144,
+    "label_transitions_used": 87,
+    "label_words_excluded_length": 5,
+    "label_words_used": 20,
+    "page": "f68r2",
+    "section": "astronomical",
+    "text_transitions_used": 145,
+    "text_words_excluded_length": 1,
+    "text_words_used": 35,
+    "weight": 232
+   },
+   {
+    "eligible_strata": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "js_distance": 0.565414,
+    "js_divergence_bits": 0.319693,
+    "label_transitions_used": 115,
+    "label_words_excluded_length": 6,
+    "label_words_used": 41,
+    "page": "f69r",
+    "section": "cosmological",
+    "text_transitions_used": 97,
+    "text_words_excluded_length": 2,
+    "text_words_used": 34,
+    "weight": 212
+   },
+   {
+    "eligible_strata": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "js_distance": 0.535822,
+    "js_divergence_bits": 0.287106,
+    "label_transitions_used": 99,
+    "label_words_excluded_length": 6,
+    "label_words_used": 30,
+    "page": "f75v",
+    "section": "biological",
+    "text_transitions_used": 927,
+    "text_words_excluded_length": 29,
+    "text_words_used": 284,
+    "weight": 1026
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.702796,
+    "js_divergence_bits": 0.493923,
+    "label_transitions_used": 44,
+    "label_words_excluded_length": 1,
+    "label_words_used": 10,
+    "page": "f77r",
+    "section": "biological",
+    "text_transitions_used": 1134,
+    "text_words_excluded_length": 72,
+    "text_words_used": 249,
+    "weight": 1178
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.554687,
+    "js_divergence_bits": 0.307678,
+    "label_transitions_used": 45,
+    "label_words_excluded_length": 1,
+    "label_words_used": 10,
+    "page": "f77v",
+    "section": "biological",
+    "text_transitions_used": 1119,
+    "text_words_excluded_length": 23,
+    "text_words_used": 298,
+    "weight": 1164
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.738754,
+    "js_divergence_bits": 0.545757,
+    "label_transitions_used": 27,
+    "label_words_excluded_length": 1,
+    "label_words_used": 6,
+    "page": "f78r",
+    "section": "biological",
+    "text_transitions_used": 952,
+    "text_words_excluded_length": 43,
+    "text_words_used": 246,
+    "weight": 979
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     6,
+     8
+    ],
+    "js_distance": 0.629281,
+    "js_divergence_bits": 0.395995,
+    "label_transitions_used": 40,
+    "label_words_excluded_length": 0,
+    "label_words_used": 10,
+    "page": "f80r",
+    "section": "biological",
+    "text_transitions_used": 1116,
+    "text_words_excluded_length": 149,
+    "text_words_used": 286,
+    "weight": 1156
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     6,
+     8
+    ],
+    "js_distance": 0.713278,
+    "js_divergence_bits": 0.508766,
+    "label_transitions_used": 63,
+    "label_words_excluded_length": 0,
+    "label_words_used": 13,
+    "page": "f82r",
+    "section": "biological",
+    "text_transitions_used": 691,
+    "text_words_excluded_length": 100,
+    "text_words_used": 173,
+    "weight": 754
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.523478,
+    "js_divergence_bits": 0.274029,
+    "label_transitions_used": 68,
+    "label_words_excluded_length": 0,
+    "label_words_used": 14,
+    "page": "f82v",
+    "section": "biological",
+    "text_transitions_used": 975,
+    "text_words_excluded_length": 81,
+    "text_words_used": 224,
+    "weight": 1043
+   },
+   {
+    "eligible_strata": [
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.831169,
+    "js_divergence_bits": 0.690842,
+    "label_transitions_used": 24,
+    "label_words_excluded_length": 0,
+    "label_words_used": 4,
+    "page": "f83r",
+    "section": "biological",
+    "text_transitions_used": 601,
+    "text_words_excluded_length": 231,
+    "text_words_used": 110,
+    "weight": 625
+   },
+   {
+    "eligible_strata": [
+     5,
+     6,
+     7
+    ],
+    "js_distance": 0.693335,
+    "js_divergence_bits": 0.480714,
+    "label_transitions_used": 20,
+    "label_words_excluded_length": 0,
+    "label_words_used": 4,
+    "page": "f83v",
+    "section": "biological",
+    "text_transitions_used": 635,
+    "text_words_excluded_length": 123,
+    "text_words_used": 133,
+    "weight": 655
+   },
+   {
+    "eligible_strata": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "js_distance": 0.592169,
+    "js_divergence_bits": 0.350665,
+    "label_transitions_used": 50,
+    "label_words_excluded_length": 0,
+    "label_words_used": 14,
+    "page": "f84r",
+    "section": "biological",
+    "text_transitions_used": 974,
+    "text_words_excluded_length": 43,
+    "text_words_used": 311,
+    "weight": 1024
+   },
+   {
+    "eligible_strata": [
+     2,
+     4,
+     5,
+     6,
+     9
+    ],
+    "js_distance": 0.761483,
+    "js_divergence_bits": 0.579857,
+    "label_transitions_used": 59,
+    "label_words_excluded_length": 1,
+    "label_words_used": 15,
+    "page": "f88r",
+    "section": "pharmaceutical",
+    "text_transitions_used": 322,
+    "text_words_excluded_length": 38,
+    "text_words_used": 95,
+    "weight": 381
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.635635,
+    "js_divergence_bits": 0.404032,
+    "label_transitions_used": 68,
+    "label_words_excluded_length": 0,
+    "label_words_used": 14,
+    "page": "f88v",
+    "section": "pharmaceutical",
+    "text_transitions_used": 442,
+    "text_words_excluded_length": 26,
+    "text_words_used": 104,
+    "weight": 510
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.667676,
+    "js_divergence_bits": 0.445791,
+    "label_transitions_used": 55,
+    "label_words_excluded_length": 1,
+    "label_words_used": 14,
+    "page": "f89r1",
+    "section": "pharmaceutical",
+    "text_transitions_used": 412,
+    "text_words_excluded_length": 10,
+    "text_words_used": 114,
+    "weight": 467
+   },
+   {
+    "eligible_strata": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.615851,
+    "js_divergence_bits": 0.379272,
+    "label_transitions_used": 88,
+    "label_words_excluded_length": 2,
+    "label_words_used": 20,
+    "page": "f89r2",
+    "section": "pharmaceutical",
+    "text_transitions_used": 727,
+    "text_words_excluded_length": 8,
+    "text_words_used": 204,
+    "weight": 815
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "js_distance": 0.60469,
+    "js_divergence_bits": 0.36565,
+    "label_transitions_used": 50,
+    "label_words_excluded_length": 0,
+    "label_words_used": 9,
+    "page": "f89v1",
+    "section": "pharmaceutical",
+    "text_transitions_used": 428,
+    "text_words_excluded_length": 40,
+    "text_words_used": 105,
+    "weight": 478
+   },
+   {
+    "eligible_strata": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.622327,
+    "js_divergence_bits": 0.387291,
+    "label_transitions_used": 66,
+    "label_words_excluded_length": 1,
+    "label_words_used": 15,
+    "page": "f89v2",
+    "section": "pharmaceutical",
+    "text_transitions_used": 422,
+    "text_words_excluded_length": 59,
+    "text_words_used": 106,
+    "weight": 488
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.55675,
+    "js_divergence_bits": 0.30997,
+    "label_transitions_used": 132,
+    "label_words_excluded_length": 2,
+    "label_words_used": 34,
+    "page": "f99r",
+    "section": "pharmaceutical",
+    "text_transitions_used": 520,
+    "text_words_excluded_length": 15,
+    "text_words_used": 143,
+    "weight": 652
+   },
+   {
+    "eligible_strata": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "js_distance": 0.581819,
+    "js_divergence_bits": 0.338513,
+    "label_transitions_used": 124,
+    "label_words_excluded_length": 0,
+    "label_words_used": 26,
+    "page": "f99v",
+    "section": "pharmaceutical",
+    "text_transitions_used": 495,
+    "text_words_excluded_length": 20,
+    "text_words_used": 117,
+    "weight": 619
+   },
+   {
+    "eligible_strata": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "js_distance": 0.509485,
+    "js_divergence_bits": 0.259575,
+    "label_transitions_used": 618,
+    "label_words_excluded_length": 7,
+    "label_words_used": 150,
+    "page": "fRos",
+    "section": "cosmological",
+    "text_transitions_used": 141,
+    "text_words_excluded_length": 2,
+    "text_words_used": 37,
+    "weight": 759
+   }
+  ],
+  "pages_excluded": [],
+  "summary": {
+   "n_pages": 32,
+   "n_pages_excluded": 0,
+   "note": "non-governing sensitivity reading: length-stratified matching inside each page",
+   "null_max": 0.518367,
+   "null_median": 0.48759,
+   "null_q99": 0.508037,
+   "observed_js_distance_weighted": 0.628345,
+   "p_denominator": 10000,
+   "p_numerator": 1,
+   "p_value": 0.0001,
+   "success": true,
+   "verdict": "difference",
+   "weight_sum": 19664
+  }
+ }
+}

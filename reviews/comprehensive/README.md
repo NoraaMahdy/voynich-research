@@ -8,7 +8,7 @@ AUTHOR: Instinct
 
 `<اسم المساعد>-review.md` — أمثلة: `cue-review.md`، `qwen-review.md`، `muse-review.md`، `claude-review.md`، `manus-review.md`.
 
-شغل إنستنكت: `instinct-wave1-pre2000.md` و`instinct-wave2-2000-2026.md`.
+شغل إنستنكت اتنقل لـ`outputs/instinct/`: `comprehensive-register-wave1-pre2000.md` و`comprehensive-register-wave2-2000-2026.md`. الملفين هنا (`instinct-wave1-pre2000.md` و`instinct-wave2-2000-2026.md`) بقوا **سطر إشارة بس** — مكان واحد للملف، والتاني بيقول اتنقل. النسخ الكاملة في تاريخ git مش ممسوحة.
 
 ## القواعد
 

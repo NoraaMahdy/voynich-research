@@ -171,3 +171,13 @@ AUTHOR: Instinct
 - أمر إعادة تشغيل القراءة الإضافية: `python3 ideas/2026-12-24/page-controlled-transitions/sensitivity_length_stratified_null.py`
 - المخرج: `sensitivity.json`  -  sha256 `662a03b6d0e6013f05153523f7257da399ca9103483b671322a878e7abd11677`
 
+## بوابة الأرقام - النتيجة
+
+- كلون نضيف من GitHub عند commit `b42bf9e` في مجلد فاضي، والأمرين اتشغلوا من جذر الكلون:
+  - `PYTHONDONTWRITEBYTECODE=1 python3 ideas/2026-12-24/page-controlled-transitions/page_controlled_transitions.py`
+  - `PYTHONDONTWRITEBYTECODE=1 python3 ideas/2026-12-24/page-controlled-transitions/sensitivity_length_stratified_null.py`
+- `git status --porcelain` بعد التشغيل: **فاضي** (صفر سطور).
+- sha256 للمخرجات في الكلون النضيف = نفسه في المستودع: `result.json` = `b44895d88a089d9d7499cfe5fdc2545dbd748b6b97d01c27d4c15257c49f0e3c`، و`sensitivity.json` = `662a03b6d0e6013f05153523f7257da399ca9103483b671322a878e7abd11677`.
+- التلاتة كاملة: هاش المدخلات (مسجّل في `result.json` تحت `inputs`) + أمر إعادة التشغيل + كلون نضيف بنفس البايتات. **الأرقام في التقرير ده متحققة، مش رقم سجل.**
+- القسم ده نفسه مكتوب في كوميت لاحق للمخرجات، ومش بيغيّر أي رقم.
+- ملاحظة على التشغيل: السكربت التاني بيستورد الأول، فبيولّد `__pycache__` لو `PYTHONDONTWRITEBYTECODE` مش متظبّط؛ عشان كده الأمرين فوق مكتوبين بالمتغيّر ده، والـ`git status` الفاضي متقاس معاه.

@@ -4,9 +4,10 @@
   "current": {
     "task": "close every open register item with a number or a named state",
     "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
-    "branch": "open-items-audit",
-    "main_commit": "22adf00",
-    "branch_commit": "ad99697"
+    "branch": "main — الشغل مباشر على main؛ فرع open-items-audit اتدمج خلاص (شوف git log)",
+    "main_ref": "main — آخر كوميت عليه في git log، مفيش sha محفوظ هنا",
+    "branch_ref": "open-items-audit — اتقفل بعد الدمج، كوميتاته في git log",
+    "note": "٢٥ ديسمبر ٢٠٢٦: الـsha اللي كان هنا (لـmain وللفرع) اتشال بقاعدة «مفيش sha كوميت جوه أي ملف» اللي اتطبقت في تنظيف ٢٤ ديسمبر. القيم القديمة موجودة في تاريخ git لـSTATE.json عند كوميتات ٢٢–٢٤ ديسمبر، مش ممسوحة من الريبو."
   },
   "ideas_2026-12-23": {
     "note": "طبقة أفكار مستقلة عن register_items: مفيش بند قائم بتتغير حالته، ومفيش رقم هنا بيتحول لبند سجل.",

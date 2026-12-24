@@ -256,17 +256,17 @@ AUTHOR: Instinct
 
 - **S1** René Zandbergen, «Voynich MS: History of research of the MS»، https://voynich.nu/solvers.html (مرجع وصفي).
 - **S2** René Zandbergen، ببليوغرافيا المخطوط، https://www.voynich.nu/refs.html (مرجع وصفي).
-- **S3** Josef Smolka & René Zandbergen (٢٠١٠)، خطاب كيرشر لموريتوس ١٢ مارس ١٦٣٩ (منقول في S1، حاشية ١٣).
+- **S3** Josef Smolka & René Zandbergen (٢٠١٠)، «Athanasius Kircher und seine ersten Prager Korrespondenten»، في *Bohemia Jesuitica 1556–2006*، تحرير Petronilla Cemus (Würzburg: Echter)، ص. 677–705 — وفيه أول نشر لخطاب كيرشر لموريتوس ١٢ مارس ١٦٣٩ (محفوظ في دفتر موريتوس، fol.73 من MS VI B 12b، المكتبة الوطنية التشيكية). **متحقق ٢٤ ديسمبر ٢٠٢٦**: https://www.voynich.nu/letters.html (حاشية ٦) وقايمة مراجع زاندبرجن https://www.voynich.nu/refs.html. المنشور بالألماني ومش متاح أونلاين، ومفيش DOI.
 - **S4** W. R. Newbold (١٩٢٨)، *The Cipher of Roger Bacon*، تحرير R. G. Kent، University of Pennsylvania Press.
-- **S5** J. M. Manly (١٩٢١)، «The Most Mysterious Manuscript in the World»، Harper's Monthly 143: 186–197.
+- **S5** J. M. Manly (١٩٢١)، «The Most Mysterious Manuscript in the World»، Harper's Monthly Magazine 143 (يوليو ١٩٢١): 186–197. **متحقق ٢٤ ديسمبر ٢٠٢٦**: المقال نفسه في أرشيف هاربرز https://harpers.org/archive/1921/07/the-most-mysterious-manuscript-in-the-world/ (يوليو ١٩٢١ مؤكد من الناشر). المجلد والصفحات من ببليوغرافيا Jim Reeds، بند ٦٥: https://voynich.net/reeds/bib.html — والببليوغرافيا نفسها بتقول إنها ما شافتش العدد، فأرقام الصفحات بدرجة تانية.
 - **S6** J. M. Manly (١٩٣١)، «Roger Bacon and the Voynich MS»، Speculum 6: 345–391.
-- **S7** J. M. Feely (١٩٤٣)، *Roger Bacon's Cipher: The Right Key Found*، Rochester, NY.
+- **S7** Joseph Martin Feely (١٩٤٣)، *Roger Bacon's Cipher: The Right Key Found*، Rochester, N.Y.، ٢+٥٠ ص.، ٢١ سم. **متحقق ٢٤ ديسمبر ٢٠٢٦**: سجل HathiTrust https://catalog.hathitrust.org/Record/102616367 (نسخة كاملة من University of California: https://hdl.handle.net/2027/uc1.b5401580) وسجل NYPL https://www.nypl.org/research/research-catalog/bib/b12416560.
 - **S8** L. C. Strong (١٩٤٥)، «Anthony Askham, the Author of the Voynich Manuscript»، Science 101(2633): 608–609، https://doi.org/10.1126/science.101.2633.608
 - **S9** J. H. Tiltman (١٩٦٧)، «The Voynich Manuscript, The Most Mysterious Manuscript in the World»، NSA Technical Journal 12: 41–85، https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/tech-journals/voynich-manuscript-mysterious.pdf
-- **S10** M. E. D'Imperio (١٩٧٨)، *The Voynich Manuscript: An Elegant Enigma*، Aegean Park Press، https://apps.dtic.mil/dtic/tr/fulltext/u2/a070618.pdf
-- **S11** M. E. D'Imperio (ed.) (١٩٧٦)، *New Research on the Voynich Manuscript: Proceedings of a seminar, 30 November 1976*.
-- **S12** R. S. Brumbaugh (ed.) (١٩٧٨)، *The World's Most Mysterious Manuscript*، Southern Illinois University Press.
-- **S13** J. Stojko (١٩٧٨)، *Letters to God's Eye*، Vantage Press.
+- **S10** M. E. D'Imperio (١٩٧٨)، *The Voynich Manuscript: An Elegant Enigma*، National Security Agency/Central Security Service، ١٤٠ ص. (تقرير DTIC AD-A070618) https://apps.dtic.mil/dtic/tr/fulltext/u2/a070618.pdf. **متحقق ٢٤ ديسمبر ٢٠٢٦**: الـPDF شغال، وسجل Google Books https://books.google.com/books/about/The_Voynich_Manuscript.html?id=k4DgAAAAMAAJ وYale LUX. **تصحيح:** القايمة كانت منسوبة لـAegean Park Press؛ النسخة اللي اتأكدت هي تقرير NSA ١٩٧٨ — أي طبعة لاحقة لسه غير متحققة.
+- **S11** M. E. D'Imperio (ed.) (١٩٧٦)، *New Research on the Voynich Manuscript: Proceedings of a Seminar, 30 November 1976*. **متحقق ٢٤ ديسمبر ٢٠٢٦**: PDF منشور من NSA https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/voynich/proceedings-of-a-seminar-30-november-1976.pdf وسجل Google Books https://books.google.com/books/about/New_Research_on_the_Voynich_Manuscript.html?id=dkwDzgEACAAJ.
+- **S12** Robert S. Brumbaugh (ed.) (١٩٧٨)، *The Most Mysterious Manuscript: The Voynich "Roger Bacon" Cipher Manuscript*، Carbondale: Southern Illinois University Press، xii + ١٧٥ ص.، ISBN 0809308088. **متحقق ٢٤ ديسمبر ٢٠٢٦**: سجل Stanford SearchWorks https://searchworks.stanford.edu/view/991725 وسجل Folger https://catalog.folger.edu/record/33332. **تصحيح:** العنوان اللي كان في القايمة («The World's Most Mysterious Manuscript») غلط.
+- **S13** John Stojko (١٩٧٨)، *Letters to God's Eye: The Voynich Manuscript for the First Time Deciphered and Translated into English*، New York: Vantage Press، ٩٠ ص.، ISBN 0533041813. **متحقق ٢٤ ديسمبر ٢٠٢٦**: فهرس مكتبة НТШ https://opac.ntsh.org/bib/12131 · نسخة رقمية https://diasporiana.org.ua/movoznavstvo/stojko-j-letters-to-gods-eye-the-voynich-manuscript-for-the-first-time-deciphered-and-translated-into-english/ · سجل ISBN https://www.books-by-isbn.com/0-533/0533041813-Letters-to-God-s-eye-The-Voynich-manuscript-for-the-first-time-deciphered-and-translated-into-English-0-533-04181-3.html
 - **S14** L. Levitov (١٩٨٧)، *Solution of the Voynich Manuscript: A Liturgical Manual for the Endura Rite of the Cathari Heresy*، Aegean Park Press.
 - **S15** W. R. Bennett (١٩٧٦)، *Scientific and Engineering Problem Solving with the Computer*، Prentice-Hall.
 - **S16** G. Rugg (٢٠٠٤)، «An Elegant Hoax? A Possible Solution to the Voynich Manuscript»، Cryptologia 28(1): 31–46، https://doi.org/10.1080/0161-110491892755
@@ -285,7 +285,7 @@ AUTHOR: Instinct
 - **S29** J. M. Herrmann (٢٠١٧)، «The Voynich Manuscript is Written in Natural Language: The Pahlavi Hypothesis»، arXiv:1709.01634، https://arxiv.org/abs/1709.01634
 - **S30** A. Ardıç & M. Asgarov، «Language of the "Voynich manuscript"»، Turkology، https://dergipark.anas.az/index.php/turkology/article/view/1625 (العدد مكتوب No. 1 (2022)، وتاريخ النشر ٣٠ سبتمبر ٢٠٢٤) ؛ والنسخة الكتابية: A. Ardıç & O. Ardıç، *Voynich Manuscript Revealed: Turkic Origin*، https://www.turkicresearch.com/files/articles/17.pdf
 - **S31** A. Gladyševa (٢٠٢٠)، «Voynich manuscript: Analysis of the codification algorithm with the encryption methods known in the medieval time»، Revista Científica Arbitrada de la Fundación MenteClara 5(128)، https://doi.org/10.32351/rca.v5.128
-- **S32** N. Pelling (٢٠٠٦)، *The Curse of the Voynich*، Compelling Press.
+- **S32** Nick Pelling (٢٠٠٦)، *The Curse of the Voynich: The Secret History of the World's Most Mysterious Manuscript*، Compelling Press، ISBN 0955316006 / 9780955316005. **متحقق ٢٤ ديسمبر ٢٠٢٦**: صفحة الناشر http://www.compellingpress.com/voynich/ · سجل ISBN https://www.books-by-isbn.com/0-9553160/0955316006-The-Curse-of-the-Voynich-The-Secret-History-of-the-World-s-Most-Mysterious-Manuscript-0-9553160-0-6.html
 - **S33** S. Reddy & K. Knight (٢٠١١)، «What We Know About The Voynich Manuscript»، وقائع ورشة ACL-HLT، https://aclanthology.org/W11-1511.pdf
 - **S34** M. A. Montemurro & D. H. Zanette (٢٠١٣)، PLoS ONE 8(6): e66344، https://doi.org/10.1371/journal.pone.0066344
 - **S35** D. R. Amancio, E. G. Altmann, D. Rybski, O. N. Oliveira Jr, L. da F. Costa (٢٠١٣)، PLoS ONE 8(7): e67310، https://doi.org/10.1371/journal.pone.0067310
@@ -317,4 +317,4 @@ AUTHOR: Instinct
 
 ---
 
-راجع مستقلاً في ٢٤ ديسمبر ٢٠٢٦؛ ٤٢ من ٥٠ مصدر اتأكدوا من عندهم، و٨ لسه محتاجين تشييك (S3، S5، S7، S10، S11، S12، S13، S32).
+راجع مستقلاً في ٢٤ ديسمبر ٢٠٢٦؛ ٤٢ من ٥٠ مصدر اتأكدوا من عندهم. الـ٨ الباقيين (S3، S5، S7، S10، S11، S12، S13، S32) اتشيكوا في المكتبات والـDOIs في ٢٤ ديسمبر ٢٠٢٦ — البيانات كاملة في بنودهم فوق، ومفيش واحد فيهم فضل «غير متحقق». ملاحظتان على الدقة: أرقام صفحات S5 جاية من ببليوغرافيا مش من العدد نفسه، وناشر S10 في القايمة القديمة (Aegean Park Press) مش هو اللي في السجل الرسمي (NSA).

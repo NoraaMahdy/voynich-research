@@ -213,7 +213,7 @@
       "date": "2026-12-22",
       "commit": "22adf00",
       "claim": "Visual count at 1:1 on native IIIF crops: f71r 14-15 bodies (all clothed) + four f71v circles 14/15/26/21 = 76 (16 clothed, 60 naked). Total 90-92 bodies, 30-31 clothed, 60 naked, 0 cover, 1 ambiguous.",
-      "register": "155 bodies / 34 clothed / 120 naked / 1 unreadable / 18 cover (range 139-155)",
+      "register": "155 bodies / 34 clothed / 120 naked / 1 unreadable / 18 cover (range 139-155) — the 155 is the total over SEVEN plates (f70v2, f70v1, f71r, f71v, f72r1, f72r2, f72r3), not over f71r/f71v; on the same scope the register gives 111 against our 110-112 (reviews/conflicts-resolved.md §2, row 4)",
       "discrepancy": "clothed close (30-31 vs 34); naked roughly half (60 vs 120); zero covers vs 18",
       "limits": "visual count, +-2 per circle, +-1 f71r; per-body CSV pending",
       "input_hashes": {
@@ -623,6 +623,7 @@
     "rerun_failed": 4,
     "rerun_not_possible": 2,
     "file": "outputs/2026-12-22/number-gate/RERUN.md",
-    "note": "إعادة التشغيل من كلون نضيف اتعملت للـ11 بند. 4 مطابقة بالهاش · 1 أرقام مطابقة بلا هاش مخرج · 4 فشلت بسبب مسمّى · 2 مش قابلة. مفيش ادعاء تأكيد مش حاصل."
+    "note": "إعادة التشغيل من كلون نضيف اتعملت للـ11 بند. 4 مطابقة بالهاش · 1 أرقام مطابقة بلا هاش مخرج · 4 فشلت بسبب مسمّى · 2 مش قابلة. مفيش ادعاء تأكيد مش حاصل.",
+    "conflict_note": "٢٤ ديسمبر ٢٠٢٦: سطر الحصيلة في RERUN.md بيعدّ 4.5 و3.5 فاشلين، وصفّهم في نفس الملف مكتوب فيهم نجحت بهاشين مطابقين بالبايت — الصفوف هي المرجع. كلمة «مكتمل» في number_gate جوه register_items معناها إن هاش الدخل مسجل بس. الأرقام هنا ما اتغيرتش؛ الحسم في reviews/conflicts-resolved.md §٥."
   }
 }

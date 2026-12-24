@@ -1,4 +1,8 @@
 AUTHOR: Instinct
+
+> **تحذير: نتيجة غير صالحة — لا تُقتبس.** السبب: جدول endconc2 (31,886) باطل: خريطة الفوليو المركبة + شرط «≥٣٠٠ كلمة» ضيّعوا ٣٣٤ كلمة. متجاوَز بـendconc3.json في نفس الفولدر (الشرح تحت). (المصدر: `reviews/internal-work-audit.md` §٤ — سطر إضافة: Instinct، ٢٤ ديسمبر ٢٠٢٦)
+
+
 # Which section map counts, and why this folder had two tables
 
 As of 2026-12-19 this folder held two different section tables:
@@ -10,6 +14,15 @@ As of 2026-12-19 this folder held two different section tables:
 
 `endconc3.json` is now the single section table. It sums to the 32220-word gate and it matches
 `tests.json` on every section.
+
+## Which word gate (added 2026-12-24)
+
+32,220 is the section-table token count under `endconc3.py`'s rule (split on `.` `,` `;` only, keep
+tokens that are entirely `a-z`). **The repository's word gate is 32,396 over 3,690 lines** —
+`outputs/2026-12-16/gate/gate.py` (`EXPECT` line) and `README.md` line 33. Both are reproducible on
+the same input file; they are two different token definitions, not two answers to one question.
+The phrase "the 32220-word gate" above therefore means this folder's gate, not the body word gate.
+Resolution recorded in `reviews/conflicts-resolved.md` §3.
 
 ## The authoritative map for section buckets
 

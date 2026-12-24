@@ -61,4 +61,12 @@ AUTHOR: Instinct
 - أمر إعادة التشغيل من جذر المستودع: `python3 ideas/2026-12-24/label-vs-text-transitions/transitions_label_vs_text.py`
 - المخرج الوحيد: `ideas/2026-12-24/label-vs-text-transitions/result.json` — sha256 `184d85fc2c31aba2a100f4b4abc7b4017c121a7566f182b8207cb8a630c9d0ac`
 - فحوص داخلية اتأكدت في التشغيل: الحساب السريع = الحساب المباشر على المرصود وعلى أول ٣ تباديل لكل خلية؛ الاختيار المرصود = عدّ الـlabel الفعلي. كلها `true` في `result.json`.
-- بوابة الكلون النضيف: مكتوبة تحت بعد ما تتنفّذ.
+- بوابة الكلون النضيف: نجحت، والتفاصيل تحت.
+
+### بوابة الكلون النضيف — النتيجة
+
+- كلون نضيف من GitHub (`git clone https://github.com/NoraaMahdy/voynich-research.git`) في مجلد فاضي عند commit `93134e5`، ثم `python3 ideas/2026-12-24/label-vs-text-transitions/transitions_label_vs_text.py` من جذر الكلون.
+- `git status --porcelain` بعد التشغيل: **فاضي** ⇒ الملف المولّد بايت-ببايت زي الملتزم، وصفر فروق.
+- sha256 لـ`result.json` في الكلون النضيف = `184d85fc2c31aba2a100f4b4abc7b4017c121a7566f182b8207cb8a630c9d0ac`، وهو نفسه في المستودع وفي الكلون الأصلي.
+- التلاتة كاملة: هاش المدخلات (في `prereg.md`) + أمر إعادة التشغيل + كلون نضيف بنفس البايتات. **الأرقام في التقرير ده متحققة، مش رقم سجل.**
+- قسم البوابة ده نفسه مكتوب في commit لاحق للمخرجات، وده مش بغير أي رقم.

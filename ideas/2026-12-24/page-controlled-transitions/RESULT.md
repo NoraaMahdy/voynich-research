@@ -2,7 +2,7 @@ AUTHOR: Instinct
 
 # نتيجة: ضبط الصفحة  -  انتقالات label مقابل النص المتصل جوه نفس الصفحة
 
-التصميم مقفول في `prereg.md` في نفس المجلد، مودَع في commit `569dc17` **قبل أي تشغيل**. كل رقم هنا طالع من `page_controlled_transitions.py` و`sensitivity_length_stratified_null.py` في نفس المجلد؛ الاستثناء الوحيد أرقام المقارنة في آخر الملف، وهي منقولة بنصها من `ideas/2026-12-24/label-vs-text-transitions/RESULT.md`.
+التصميم مقفول في `prereg.md` في نفس المجلد، مودَع في commit `621b1c0` **قبل أي تشغيل**. كل رقم هنا طالع من `page_controlled_transitions.py` و`sensitivity_length_stratified_null.py` في نفس المجلد؛ الاستثناء الوحيد أرقام المقارنة في آخر الملف، وهي منقولة بنصها من `ideas/2026-12-24/label-vs-text-transitions/RESULT.md`.
 
 ## الحكم
 

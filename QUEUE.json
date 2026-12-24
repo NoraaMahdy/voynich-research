@@ -1,6 +1,6 @@
 {
   "iteration": 1,
-  "last_update": "2026-12-22T18:30:00+02:00",
+  "last_update": "2026-12-25T00:54:00+02:00",
   "queue": [
     {
       "id": "H1",
@@ -123,9 +123,22 @@
   ],
   "ownership_rule": "كل بند له owner. الخط يشتغل بس على بنود owner بتاعها اسمه أو 'any'. بند من غير مالك = any، وده استثناء مش قاعدة.",
   "active_only": [
+    "4.10"
+  ],
+  "moved": {
+    "4.9": {
+      "from": "main",
+      "to": "analysis",
+      "at": "2026-12-22T17:55:00+02:00",
+      "source": "LOG.md — «4.9 اتشال من عندي بأمر main (مالك واحد لكل بند)»",
+      "recorded_at": "2026-12-25",
+      "note": "المدخل ده كان ناقص: moved كان {} والسجل بيدّعي إن النقل متسجل هنا. اتسجل ٢٥ ديسمبر من نص السجل."
+    }
+  },
+  "prev_active_only": [
     "4.10",
     "4.6-وصفي",
     "3.1/H5"
   ],
-  "moved": {}
+  "status_correction": "٢٥ ديسمبر ٢٠٢٦: active_only كان فيه 4.6-وصفي و3.1/H5 وهما مقفولين بدليل (outputs/2026-12-22-4.6-descriptive/VERIFICATION.md · register/2026-12-22-H5-control-corpora.md) ⇒ اتشالوا. القديم في prev_active_only. moved كان فاضي والسجل بيدّعي تسجيل نقل 4.9 فيه ⇒ اتكتب. status: done في الطابور معناه إن التشغيل خلص — الحكم العلمي في result، والحالة الحية في STATE.json."
 }

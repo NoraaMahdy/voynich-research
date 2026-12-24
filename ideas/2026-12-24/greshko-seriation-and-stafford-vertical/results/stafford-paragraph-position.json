@@ -1,0 +1,71 @@
+{
+ "input": {
+  "path": "inputs/ZL3b-n.txt"
+ },
+ "design": {
+  "unit": "su() of scripts/invariants.py",
+  "paragraph": "@P0 + +P0 lines",
+  "min_lines": 3,
+  "permutations": 1000,
+  "seed": 20261224,
+  "primary": "T_init_first_mid"
+ },
+ "counts": {
+  "paragraphs_total": 224,
+  "paragraphs_eligible": 223,
+  "lines": 3644
+ },
+ "observed": {
+  "T_init_first_mid": 0.671187,
+  "T_init_last_mid": 0.199188,
+  "T_fin_first_mid": 0.146677,
+  "T_fin_last_mid": 0.12265,
+  "gallows_first": 0.860987,
+  "n_first": 223,
+  "gallows_mid": 0.197311,
+  "n_mid": 3198,
+  "gallows_last": 0.076233,
+  "n_last": 223
+ },
+ "top_init_shift_first_minus_mid": {
+  "p": 0.3286,
+  "k": 0.1625,
+  "y": -0.1453,
+  "d": -0.1399,
+  "q": -0.117,
+  "t": 0.1157,
+  "o": -0.0957,
+  "s": -0.09,
+  "f": 0.0568,
+  "sh": -0.0465
+ },
+ "null": {
+  "T_init_first_mid": {
+   "mean": 0.103534,
+   "p95": 0.144098,
+   "max": 0.195509
+  },
+  "T_init_last_mid": {
+   "mean": 0.104099,
+   "p95": 0.145761,
+   "max": 0.204961
+  },
+  "T_fin_first_mid": {
+   "mean": 0.083517,
+   "p95": 0.122041,
+   "max": 0.170906
+  },
+  "T_fin_last_mid": {
+   "mean": 0.083225,
+   "p95": 0.120121,
+   "max": 0.175496
+  }
+ },
+ "p": {
+  "T_init_first_mid": 0.001,
+  "T_init_last_mid": 0.002,
+  "T_fin_first_mid": 0.005,
+  "T_fin_last_mid": 0.04
+ },
+ "verdict": "top of the paragraph differs from the middle"
+}

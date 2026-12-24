@@ -35,11 +35,21 @@ SEED = 20261224
 
 
 def ranks(x):
-    """ordinal ranks, ties broken by index (numpy argsort(argsort(x)) order)."""
+    """average ranks for ties (the standard Spearman convention).
+
+    Page shares are multiples of 1/170, so ties are everywhere (228 of 402 pages
+    tie on chy). Ordinal tie-breaking moves chy by 0.05; average ranks do not.
+    """
     idx = sorted(range(len(x)), key=lambda i: x[i])
-    r = [0] * len(x)
-    for k, i in enumerate(idx):
-        r[i] = k
+    r = [0.0] * len(x)
+    i = 0
+    while i < len(idx):
+        j = i
+        while j + 1 < len(idx) and x[idx[j + 1]] == x[idx[i]]:
+            j += 1
+        for k in range(i, j + 1):
+            r[idx[k]] = (i + j) / 2.0 + 1
+        i = j + 1
     return r
 
 
@@ -99,9 +109,15 @@ def s1_s3(pages, key):
     return out
 
 
-def token_stream(blocks, by_tag):
-    """per-page list of two-unit ending keys of the words, in file order."""
+def token_stream(header, blocks):
+    """per-page list of two-unit ending keys of the words, in file order.
+
+    verify19 reads the whole file, header comments included, so the header words
+    come first here too; dropping them shifts every 170-word page boundary.
+    """
     stream = {}
+    head = re.findall(r'[a-z]+', '\n'.join(header).lower())
+    stream['__header__'] = [(''.join(su(w)[-2:]) if len(su(w)) >= 2 else None) for w in head]
     for b in blocks:
         ws = re.findall(r'[a-z]+', '\n'.join(b['lines']).lower())
         keys = []
@@ -113,7 +129,7 @@ def token_stream(blocks, by_tag):
 
 
 def s2(stream, order, per=170):
-    words = []
+    words = list(stream['__header__'])
     for t in order:
         words.extend(stream[t])
     pages = [words[i:i + per] for i in range(0, len(words) - per + 1, per)]
@@ -144,7 +160,7 @@ def main():
 
     header, blocks = split_blocks(ZL)
     cur = json.load(open(os.path.join(HERE, 'results', 'current', 'verify14.json'), encoding='utf-8'))['pages']
-    stream = token_stream(blocks, {b['tag']: b for b in blocks})
+    stream = token_stream(header, blocks)
     file_order = [b['tag'] for b in blocks]
 
     gresh, _, _ = greshko_folio_order()

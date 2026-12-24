@@ -4,6 +4,9 @@ AUTHOR: Instinct
 DATE: 2026-12-15 (Tuesday, 3:01 AM EET)
 RUN: gpt-transposition-v1 — Scytale على ZL3b (W=2..50، R=0..W-1، 1274 فك)
 
+> **تحذير: نتيجة غير صالحة — لا تُقتبس.** السبب: K3 اتحسب بعتبة 1e−12 أصغر من دقة الحساب فسجّل «ضرب» على فرق 2×10⁻⁶، وDELTA = 0 بالبناء مش بالقياس؛ الحكم واقف على K2 بس. (المصدر: `reviews/internal-work-audit.md` §٤ — سطر إضافة: Instinct، ٢٤ ديسمبر ٢٠٢٦)
+
+
 # Transposition — نتيجة التنفيذ
 
 ## الحكم

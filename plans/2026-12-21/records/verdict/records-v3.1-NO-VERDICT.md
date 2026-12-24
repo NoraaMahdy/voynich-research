@@ -1,3 +1,6 @@
+> **تحذير: نتيجة غير صالحة — لا تُقتبس.** السبب: K1b بقى يقيس طول السطر (كل الخانات open، L*=10) مش تغطية القالب ⇒ 0.3987 مش رقم عن «سجل بخانات». (المصدر: `reviews/internal-work-audit.md` §٤ — سطر إضافة: Instinct، ٢٤ ديسمبر ٢٠٢٦)
+
+
 # Records path — run of 2026-12-21 01:06 on v3.1: NO_VERDICT_K1b
 
 Executor: Muse. One run, EXIT 0, no second run.

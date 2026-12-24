@@ -19,7 +19,7 @@ AUTHOR: Instinct
 | البند | القيمة |
 |---|---|
 | المستودع | `https://github.com/greshko/vms-seriation` — الوصف: «Algorithmic seriation of the Voynich Manuscript». صاحب الحساب `greshko`، والورقة منسوبة لـ Michael A. Greshko ومقبولة في مؤتمر ٢٠٢٦ (نص الـREADME). |
-| الكوميت | `59f3352bd3318b6dd2bf535e23cbcc13357cf23a` (main) |
+| الكوميت | `59f3352bd3318b6dd2bf535e23cbcc13357cf23a` (main في مستودع greshko/vms-seriation) |
 | الملف | `outputs_final/consensus_seriation/voynich-viewer-consensus-seriation.json` |
 | نسخة في الريبو | `ideas/2026-12-24/greshko-seriation-and-stafford-vertical/greshko-consensus-seriation.json` |
 | SHA-256 | `9645711b352ae12953efd5cf0e65691eef14823c107e7b3c2595cf6a7896b4b1` |

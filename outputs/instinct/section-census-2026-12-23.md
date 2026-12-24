@@ -14,7 +14,7 @@ AUTHOR: Instinct
 | `scripts/invariants.py` | 49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0 |
 | سكربت إعادة العدّ المضمّن أدناه | 68f0562837d009cbc21931ffcbc3c10e429a6275261f14d69f97d36da4e4ea59 |
 
-سجل الطريقة قبل التشغيل موجود في commit `589f0de54c82d65399082851c47c13efe817dcbc`.
+سجل الطريقة قبل التشغيل هو السكربت المضمّن تحت في نفس الملف. مفيش كوميت prereg منفصل لهذا التشغيل؛ الملف اتدفع مرة واحدة بعد التشغيل.
 
 ## تدقيق إسناد الصفحات
 
@@ -142,7 +142,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 DATE = "2026-12-23"
-PRE_REG_COMMIT = "589f0de54c82d65399082851c47c13efe817dcbc"
+PRE_REG_COMMIT = None
 
 
 def sha256(path):
@@ -280,7 +280,7 @@ def render(repo, script_path):
         ("سكربت إعادة العدّ المضمّن أدناه", sha256(script_path)),
     ]))
     output.append("")
-    output.append(f"سجل الطريقة قبل التشغيل موجود في commit `{PRE_REG_COMMIT}`.")
+    output.append("سجل الطريقة هو السكربت المضمّن في نفس الملف؛ مفيش كوميت prereg منفصل.")
     output.append("")
     output.append("## تدقيق إسناد الصفحات")
     output.append("")

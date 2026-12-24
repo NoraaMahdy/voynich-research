@@ -1,0 +1,21 @@
+Spearman(page position, ending share):
+  dy: all +0.784  | A-pages +0.375  | B-pages -0.039  | AB +nan
+  ol: all -0.420  | A-pages +0.162  | B-pages +0.574  | AB +nan
+  ey: all +0.266  | A-pages +0.101  | B-pages +0.457  | AB +nan
+  al: all +0.589  | A-pages +0.469  | B-pages +0.324  | AB +nan
+  ar: all +0.454  | A-pages +0.196  | B-pages -0.382  | AB +nan
+
+null (1000 shuffles of position inside each language):
+  dy: obs +0.784  p=0.000
+  ol: obs -0.420  p=1.000
+  ey: obs +0.266  p=0.000
+  al: obs +0.589  p=0.000
+  ar: obs +0.454  p=0.419
+
+within-language mean rho and its null:
+  dy: within-lang rho +0.168  p=0.010
+  ol: within-lang rho +0.368  p=0.000
+  ey: within-lang rho +0.279  p=0.000
+  al: within-lang rho +0.397  p=0.000
+  ar: within-lang rho -0.093  p=0.234
+json ok {'dy': {'A': 0.375, 'B': -0.039, 'all': 0.784, 'within': np.float64(0.1683), 'p': 0.01}, 'ol': {'A': 0.162, 'B': 0.574, 'all': -0.42, 'within': np.float64(0.3683), 'p': 0.0}, 'ey': {'A': 0.101, 'B': 0.457, 'all': 0.266, 'within': np.float64(0.2789), 'p': 0.0}, 'al': {'A': 0.469, 'B': 0.324, 'all': 0.589, 'within': np.float64(0.3966), 'p': 0.0}, 'ar': {'A': 0.196, 'B': -0.382, 'all': 0.454, 'within': np.float64(-0.0929), 'p': 0.234}}

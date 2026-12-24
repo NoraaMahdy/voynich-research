@@ -1,0 +1,15 @@
+pages used: 189
+k=1 cuts at page-index [107] (tags ['f68v2']) share of variance explained=0.458
+k=2 cuts at page-index [107, 183] (tags ['f68v2', 'f84r']) share of variance explained=0.474
+
+block profile (20 pages each):
+     f1r-f20v     dy=  4.7 ol= 14.6 ey= 12.5 al=  1.7 ar=  4.8
+    f21r-f16r     dy=  5.3 ol= 14.2 ey=  7.6 al=  1.1 ar=  1.7
+    f16v-f23r     dy=  5.8 ol= 12.4 ey=  2.3 al=  2.4 ar=  2.7
+    f23v-f54r     dy=  5.7 ol= 16.0 ey=  6.0 al=  4.0 ar=  6.5
+    f54v-f88r     dy=  9.0 ol= 20.9 ey= 14.3 al=  3.6 ar=  4.1
+    f88v-f43r     dy= 24.9 ol=  7.4 ey= 10.9 al=  6.1 ar=  6.5
+    f43v-f95v2    dy= 24.1 ol=  4.5 ey=  5.1 al=  4.3 ar= 12.8
+   f95v1-f107v    dy= 20.0 ol=  6.8 ey=  9.5 al=  5.6 ar= 10.2
+   f112r-f80r     dy= 26.1 ol=  7.8 ey= 15.7 al=  7.2 ar=  6.0
+    f80v-f81v     dy= 32.8 ol= 13.5 ey= 10.3 al=  5.0 ar=  5.9

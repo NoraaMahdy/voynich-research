@@ -12,7 +12,7 @@ AUTHOR: Instinct
 | `inputs/section-map.csv` | 7cd79ad3118b2c458104ba9b0ffa7c21f649137a18399f692818a584112d8963 |
 | `inputs/section-map-pages.csv` | 937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d |
 | `scripts/invariants.py` | 49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0 |
-| سكربت إعادة العدّ المضمّن أدناه | 68f0562837d009cbc21931ffcbc3c10e429a6275261f14d69f97d36da4e4ea59 |
+| سكربت إعادة العدّ المضمّن أدناه | a5e007f4f08b3463e124fbb73f9359718404a79e03b9e3a97282a9fc8a720844 |
 
 سجل الطريقة قبل التشغيل هو السكربت المضمّن تحت في نفس الملف. مفيش كوميت prereg منفصل لهذا التشغيل؛ الملف اتدفع مرة واحدة بعد التشغيل.
 

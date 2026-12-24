@@ -147,4 +147,14 @@ AUTHOR: Instinct
 
 - الملفات في المستودع: `outputs/instinct/label_vs_text_census.py` + `outputs/instinct/runs/2026-12-24-label-vs-text/{summary.json,label-vs-text.csv,type-codes.csv}` + هذا التقرير.
 - أمر إعادة التشغيل من جذر المستودع: `python3 outputs/instinct/label_vs_text_census.py`
-- بوابة الكلون النضيف: تُملأ بعد التشغيل من كلون نضيف (النتيجة تحت في آخر التقرير).
+- **بوابة الكلون النضيف: نجحت.** `git clone https://github.com/NoraaMahdy/voynich-research.git` في مجلد فاضي عند commit `b8a7a43`، ثم `python3 outputs/instinct/label_vs_text_census.py` من جذر الكلون. `git status --porcelain` بعد التشغيل: **فاضي**، يعني الملفات المولّدة بايت-ببايت زي الملتزمة.
+- هاشات المخرجات (نفسها في الكلون الأصلي وفي الكلون النضيف):
+
+| الملف | SHA-256 |
+|---|---|
+| `summary.json` | `1b27dbc0f3272299023c0b653ac4f9e9432b0261202f693a3415e0a8597180cd` |
+| `label-vs-text.csv` | `c02c87da156421c29a3ce38070ee9ff3bd9f742d6abda309536c64da4b4d7a3b` |
+| `type-codes.csv` | `4a4da3473402c60e33ac6c59911ee8a17af7cad5d17fe75acff8cfe7c06aa91e` |
+
+- commit السكربت والمخرجات والتقرير: `b8a7a43`. بند البوابة ده نفسه في commit لاحق.
+- الأرقام في التقرير ده كلها اتولدت من الملفات الملتزمة عند `b8a7a43`، ومفيش رقم اتكتب بإيد. السكربت بيطبع هاشات المخرجات بنفسه في آخر تشغيله، فمطابقة الهاش بتتأكد من غير تدخل. لا وقت تشغيل ولا مسار مطلق داخل أي ملف ناتج، فإعادة التشغيل بتطلّع نفس البايتات.

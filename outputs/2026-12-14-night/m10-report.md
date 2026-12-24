@@ -4,6 +4,9 @@ AUTHOR: Instinct
 DATE: 2026-12-15 (Tuesday, 3:17 AM EET)
 RUN: claude-polyalphabetic-latin-v1 — شفرة دورية (Vigenère) فوق لاتيني على ZL3b
 
+> **تحذير: نتيجة غير صالحة — لا تُقتبس.** السبب: نفس مشكلة K3 (ضرب على ضوضاء)، والضابط المشفّر مش على نفس الأبجدية (٢١ مقابل ٢٥). (المصدر: `reviews/internal-work-audit.md` §٤ — سطر إضافة: Instinct، ٢٤ ديسمبر ٢٠٢٦)
+
+
 # Polyalphabetic Latin — نتيجة التنفيذ
 
 ## الحكم

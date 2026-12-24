@@ -1,3 +1,6 @@
+> **تحذير: نتيجة غير صالحة — لا تُقتبس.** السبب: الضابط الموجب 204/204 = 1.000000 مستحيل يفشل ⇒ البوابة بتقيس نفسها. (المصدر: `reviews/internal-work-audit.md` §٤ — سطر إضافة: Instinct، ٢٤ ديسمبر ٢٠٢٦)
+
+
 # K1 candidate 2 — the positive control cannot fail
 
 **Date:** 2026-12-22

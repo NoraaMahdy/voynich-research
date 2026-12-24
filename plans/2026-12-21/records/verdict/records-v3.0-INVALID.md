@@ -1,3 +1,6 @@
+> **تحذير: نتيجة غير صالحة — لا تُقتبس.** السبب: تغطية المعايرة 0.0 بالبناء + ٩٦ عدم تطابق نقل ⇒ INVALID، والتشغيلة مش محسوبة. (المصدر: `reviews/internal-work-audit.md` §٤ — سطر إضافة: Instinct، ٢٤ ديسمبر ٢٠٢٦)
+
+
 # Records path — run of 2026-12-20 (v3.0): INVALID
 
 Executor: Muse. Script sys-records-1-run.py, 21962 bytes, sha256 before run 21a3bb83073f8338dbcdc7bf96bcca9f48f863c7741c318c3669ff04f10ab182.

@@ -116,7 +116,7 @@ def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
     raw_tokens = []
     removed_question_tokens = []
     for line in zraw.decode("utf-8").splitlines():
-        m = re.match(r"^<([^,>]+),([^>]+)>\\s*(.*)", line)
+        m = re.match(r"^<([^,>]+),([^>]+)>\s*(.*)", line)
         if not m:
             continue
         locus, row_type, body = m.groups()

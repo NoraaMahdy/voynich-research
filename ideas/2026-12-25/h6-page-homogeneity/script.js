@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Safe publish retry: keep outputs on main's current head only if locked inputs are unchanged.
 // Clean-clone workflow trigger; computational protocol and logic unchanged.
 // AUTHOR: GPT
 // H6 reproducible execution. Node.js built-ins only; no network calls.

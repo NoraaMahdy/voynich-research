@@ -1,0 +1,21 @@
+{
+ "note": "بيانات توثيق منفصلة عن النتيجة، عشان هاش النتيجة يبقى مستقل عن أي تعديل نصي في السكربت.",
+ "protocol": "ideas/2026-12-25/h4d-reverse-reading/PROTOCOL-h4d.md",
+ "protocol_sha256": "409c0051f9aa450cd030248a6c2255dcff61f248fa699200cb2bfe20ddfd86d9",
+ "script": "ideas/2026-12-25/h4d-reverse-reading/h4d_reverse.py",
+ "script_sha256": "5e214d486cd5f23a624239e51b9f39ef45ee2aa0b74d7a40e4a8f78ef017882b",
+ "result_file": "result-h4d.json",
+ "result_sha256": "65915e5c814bf6eff3a41e32abe52ad8b3237dd03ad116a3a051141122c5fc70",
+ "sum_order": "forward",
+ "env": {
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+  "machine": "x86_64",
+  "system": "Linux",
+  "executable": "/usr/bin/python3"
+ },
+ "argv": [
+  "--finalize"
+ ]
+}

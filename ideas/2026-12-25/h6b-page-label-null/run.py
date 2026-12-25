@@ -37,16 +37,14 @@ def git_blob_sha1(data: bytes) -> str:
     return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
 
 
-def clean_voynich_words(body: str) -> list[str]:
-    b = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", body)
-    # Keep the contents; remove only the curly-brace delimiters.
-    b = re.sub(r"[{}]", "", b)
-    b = re.sub(r"<[^>]*>", "", b)
-    b = re.sub(r"@\d+;?", "", b)
-    b = re.sub(r"\d+", "", b)
-    b = re.sub(r"[.,\-]", " ", b)
-    b = re.sub(r"""[!?;:'"()\[\]%$&*+=_\/\\|~^#]""", "", b)
-    return [w for w in b.strip().split() if w]
+def tokenize_voynich_line(body: str) -> tuple[list[str], list[str]]:
+    # H6-compatible tokenization: whitespace split, with whole-token '?' exclusion.
+    raw_tokens = body.split()
+    if len(raw_tokens) < 2:
+        return [], []
+    removed = [token for token in raw_tokens if "?" in token]
+    kept = [token for token in raw_tokens if "?" not in token]
+    return kept, removed
 
 
 def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
@@ -115,17 +113,44 @@ def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
         raise RuntimeError(f"STOP: singleton-section register mismatch: {singleton_sections}")
 
     page_words = defaultdict(list)
+    raw_tokens = []
+    removed_question_tokens = []
     for line in zraw.decode("utf-8").splitlines():
-        m = re.match(r"^<([^,>]+),([^>]+)>\s*(.*)", line)
+        m = re.match(r"^<([^,>]+),([^>]+)>\\s*(.*)", line)
         if not m:
             continue
         locus, row_type, body = m.groups()
         if row_type not in ("@P0", "+P0"):
             continue
-        words = clean_voynich_words(body)
-        if len(words) < 4:
+        page = locus.split(".")[0]
+        if page_hand.get(page, "UNKNOWN") not in ("A", "B"):
             continue
-        page_words[locus.split(".")[0]].extend(words)
+        line_tokens = body.split()
+        if len(line_tokens) < 2:
+            continue
+        raw_tokens.extend(line_tokens)
+        kept, removed = tokenize_voynich_line(body)
+        removed_question_tokens.extend(removed)
+        page_words[page].extend(kept)
+
+    token_audit = {
+        "raw_eligible_tokens_before_question_filter": len(raw_tokens),
+        "distinct_raw_eligible_tokens_before_question_filter": len(set(raw_tokens)),
+        "tokens_removed_for_question_mark": len(removed_question_tokens),
+        "distinct_tokens_removed_for_question_mark": len(set(removed_question_tokens)),
+        "final_tokens_after_question_filter": sum(len(words) for words in page_words.values()),
+        "distinct_final_tokens_after_question_filter": len({
+            token for words in page_words.values() for token in words
+        }),
+    }
+    final_word_count = token_audit["final_tokens_after_question_filter"]
+    if final_word_count != 34190:
+        difference = final_word_count - 34190
+        raise RuntimeError(
+            "STOP: final word-count mismatch before any WJ/Jaccard calculation: "
+            f"expected=34190 actual={final_word_count} difference={difference}; "
+            f"token_audit={json.dumps(token_audit, ensure_ascii=False, sort_keys=True)}"
+        )
 
     pages = {}
     for page, section in page_map.items():
@@ -149,6 +174,8 @@ def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
         "unknown_pages": sorted(pg for pg in page_map
                                  if page_hand.get(pg, "UNKNOWN") == "UNKNOWN"),
     }
+    register["token_audit"] = token_audit
+    register["expected_final_word_count"] = 34190
     return pages, register
 
 
@@ -279,6 +306,10 @@ def write_json(path: Path, obj):
 
 
 def main():
+    # Preflight the manuscript tokenization and exact expected word count first.
+    # A mismatch stops before the positive control or any manuscript calculation.
+    pages, register = load_manuscript_pages()
+
     # Run the positive control before calculating any manuscript pairwise statistic.
     qpath = ROOT / "corpora/es_quijote.txt"
     qraw = qpath.read_bytes()
@@ -308,7 +339,6 @@ def main():
     if not qpass:
         raise RuntimeError("STOP: positive control failed; no manuscript WJ/Jaccard calculated")
 
-    pages, register = load_manuscript_pages()
     result = {
         "protocol": "H6-b",
         "input_sha256": {

@@ -1,0 +1,1680 @@
+{
+ "inputs": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d"
+ },
+ "herbal_pages": 129,
+ "pages_with_opening": 126,
+ "pages_without_opening": [
+  "f41v",
+  "f49v",
+  "f65r"
+ ],
+ "rows": [
+  {
+   "page": "f1v",
+   "map_order": 1,
+   "opening_locus": "f1v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kchsy",
+    "chydaiin",
+    "olo"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 82
+  },
+  {
+   "page": "f2r",
+   "map_order": 2,
+   "opening_locus": "f2r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kydainy",
+    "ypchol",
+    "daiin"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 79
+  },
+  {
+   "page": "f2v",
+   "map_order": 3,
+   "opening_locus": "f2v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kooiin",
+    "cheo",
+    "pchor"
+   ],
+   "prose_lines": 8,
+   "prose_tokens": 55
+  },
+  {
+   "page": "f3r",
+   "map_order": 4,
+   "opening_locus": "f3r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tsheos",
+    "qopal",
+    "chol"
+   ],
+   "prose_lines": 20,
+   "prose_tokens": 110
+  },
+  {
+   "page": "f3v",
+   "map_order": 5,
+   "opening_locus": "f3v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "koaiin",
+    "cphor",
+    "qotoy"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 85
+  },
+  {
+   "page": "f4r",
+   "map_order": 6,
+   "opening_locus": "f4r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kodalchy",
+    "chpady",
+    "sheol"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 61
+  },
+  {
+   "page": "f4v",
+   "map_order": 7,
+   "opening_locus": "f4v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchooiin",
+    "ksheo",
+    "kchoy"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 78
+  },
+  {
+   "page": "f5r",
+   "map_order": 8,
+   "opening_locus": "f5r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kchody",
+    "fchoy",
+    "chkoy"
+   ],
+   "prose_lines": 7,
+   "prose_tokens": 54
+  },
+  {
+   "page": "f5v",
+   "map_order": 9,
+   "opening_locus": "f5v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "k",
+    "o",
+    "cheor"
+   ],
+   "prose_lines": 6,
+   "prose_tokens": 47
+  },
+  {
+   "page": "f6r",
+   "map_order": 10,
+   "opening_locus": "f6r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "foar",
+    "y",
+    "shol"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 80
+  },
+  {
+   "page": "f6v",
+   "map_order": 11,
+   "opening_locus": "f6v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "koary",
+    "sar",
+    "cheekar"
+   ],
+   "prose_lines": 21,
+   "prose_tokens": 112
+  },
+  {
+   "page": "f7r",
+   "map_order": 12,
+   "opening_locus": "f7r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "fchodaiin",
+    "shopchey",
+    "qkoshey"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 57
+  },
+  {
+   "page": "f7v",
+   "map_order": 13,
+   "opening_locus": "f7v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "polyshy",
+    "shey",
+    "tchody"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 75
+  },
+  {
+   "page": "f8r",
+   "map_order": 14,
+   "opening_locus": "f8r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pshol",
+    "chor",
+    "otshal"
+   ],
+   "prose_lines": 21,
+   "prose_tokens": 134
+  },
+  {
+   "page": "f8v",
+   "map_order": 15,
+   "opening_locus": "f8v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "od",
+    "soosol",
+    "shol"
+   ],
+   "prose_lines": 17,
+   "prose_tokens": 101
+  },
+  {
+   "page": "f9r",
+   "map_order": 16,
+   "opening_locus": "f9r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tydlo",
+    "choly",
+    "cthor"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 74
+  },
+  {
+   "page": "f9v",
+   "map_order": 17,
+   "opening_locus": "f9v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "fochor",
+    "oporody",
+    "opy"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 74
+  },
+  {
+   "page": "f10r",
+   "map_order": 18,
+   "opening_locus": "f10r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchocthy",
+    "shor",
+    "octhody"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 86
+  },
+  {
+   "page": "f10v",
+   "map_order": 19,
+   "opening_locus": "f10v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "paiin",
+    "daiin",
+    "sheo"
+   ],
+   "prose_lines": 7,
+   "prose_tokens": 57
+  },
+  {
+   "page": "f11r",
+   "map_order": 20,
+   "opening_locus": "f11r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tshol",
+    "schoal",
+    "cfhy"
+   ],
+   "prose_lines": 7,
+   "prose_tokens": 59
+  },
+  {
+   "page": "f11v",
+   "map_order": 21,
+   "opening_locus": "f11v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "poldchody",
+    "shcphy",
+    "shordy"
+   ],
+   "prose_lines": 6,
+   "prose_tokens": 44
+  },
+  {
+   "page": "f13r",
+   "map_order": 22,
+   "opening_locus": "f13r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "torshor",
+    "opchy",
+    "shol"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 74
+  },
+  {
+   "page": "f13v",
+   "map_order": 23,
+   "opening_locus": "f13v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "koair",
+    "chtoiin",
+    "otchy"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 61
+  },
+  {
+   "page": "f14r",
+   "map_order": 24,
+   "opening_locus": "f14r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pcho",
+    "daiin",
+    "chopol"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 72
+  },
+  {
+   "page": "f14v",
+   "map_order": 25,
+   "opening_locus": "f14v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pdychoiin",
+    "yfodain",
+    "otyshy"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 72
+  },
+  {
+   "page": "f15r",
+   "map_order": 26,
+   "opening_locus": "f15r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tshor",
+    "shey",
+    "tchalyshy"
+   ],
+   "prose_lines": 15,
+   "prose_tokens": 78
+  },
+  {
+   "page": "f15v",
+   "map_order": 27,
+   "opening_locus": "f15v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "poror",
+    "orshy",
+    "choiin"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 71
+  },
+  {
+   "page": "f16r",
+   "map_order": 28,
+   "opening_locus": "f16r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pocheody",
+    "qopchey",
+    "sykaiin"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 81
+  },
+  {
+   "page": "f16v",
+   "map_order": 29,
+   "opening_locus": "f16v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchroiin",
+    "otchor",
+    "chpchol"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 76
+  },
+  {
+   "page": "f17r",
+   "map_order": 30,
+   "opening_locus": "f17r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "fshody",
+    "daram",
+    "ydar"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 74
+  },
+  {
+   "page": "f17v",
+   "map_order": 31,
+   "opening_locus": "f17v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchodol",
+    "chor",
+    "pchy"
+   ],
+   "prose_lines": 23,
+   "prose_tokens": 135
+  },
+  {
+   "page": "f18r",
+   "map_order": 32,
+   "opening_locus": "f18r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pdrairdy",
+    "darod",
+    "yoar"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 79
+  },
+  {
+   "page": "f18v",
+   "map_order": 33,
+   "opening_locus": "f18v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "told",
+    "shor",
+    "ytshy"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 69
+  },
+  {
+   "page": "f19r",
+   "map_order": 34,
+   "opening_locus": "f19r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchor",
+    "qodchy",
+    "qotshy"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 76
+  },
+  {
+   "page": "f19v",
+   "map_order": 35,
+   "opening_locus": "f19v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pochaiin",
+    "cthor",
+    "chpcheos"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 78
+  },
+  {
+   "page": "f20r",
+   "map_order": 36,
+   "opening_locus": "f20r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kdchody",
+    "chopy",
+    "cheey"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 88
+  },
+  {
+   "page": "f20v",
+   "map_order": 37,
+   "opening_locus": "f20v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "faiis",
+    "ar",
+    "okoy"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 85
+  },
+  {
+   "page": "f21r",
+   "map_order": 38,
+   "opening_locus": "f21r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchor",
+    "o",
+    "eeockhy"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 104
+  },
+  {
+   "page": "f21v",
+   "map_order": 39,
+   "opening_locus": "f21v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "toldshy",
+    "chofchy",
+    "qofshey"
+   ],
+   "prose_lines": 8,
+   "prose_tokens": 57
+  },
+  {
+   "page": "f22r",
+   "map_order": 40,
+   "opening_locus": "f22r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pol",
+    "olshy",
+    "fcholy"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 103
+  },
+  {
+   "page": "f22v",
+   "map_order": 41,
+   "opening_locus": "f22v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pysaiinor",
+    "ofchar",
+    "oky"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 71
+  },
+  {
+   "page": "f23r",
+   "map_order": 42,
+   "opening_locus": "f23r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pydchdom",
+    "chy",
+    "fcholdy"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 105
+  },
+  {
+   "page": "f23v",
+   "map_order": 43,
+   "opening_locus": "f23v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "podairol",
+    "odaiiily",
+    "sho"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 86
+  },
+  {
+   "page": "f24r",
+   "map_order": 44,
+   "opening_locus": "f24r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "por",
+    "or",
+    "y"
+   ],
+   "prose_lines": 20,
+   "prose_tokens": 110
+  },
+  {
+   "page": "f24v",
+   "map_order": 45,
+   "opening_locus": "f24v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tchodar",
+    "chocfhey",
+    "opom"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 84
+  },
+  {
+   "page": "f25r",
+   "map_order": 46,
+   "opening_locus": "f25r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "fcholdy",
+    "soshy",
+    "daiin"
+   ],
+   "prose_lines": 7,
+   "prose_tokens": 47
+  },
+  {
+   "page": "f25v",
+   "map_order": 47,
+   "opening_locus": "f25v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "poeeaiin",
+    "qo",
+    "ky"
+   ],
+   "prose_lines": 7,
+   "prose_tokens": 57
+  },
+  {
+   "page": "f26r",
+   "map_order": 48,
+   "opening_locus": "f26r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "psheoky",
+    "odaiir",
+    "qoyofshod"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 71
+  },
+  {
+   "page": "f26v",
+   "map_order": 49,
+   "opening_locus": "f26v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchedar",
+    "qodary",
+    "daiiin"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 93
+  },
+  {
+   "page": "f27r",
+   "map_order": 50,
+   "opening_locus": "f27r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "ksor",
+    "shey",
+    "shoteo"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 85
+  },
+  {
+   "page": "f27v",
+   "map_order": 51,
+   "opening_locus": "f27v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pochof",
+    "chof",
+    "cho"
+   ],
+   "prose_lines": 8,
+   "prose_tokens": 54
+  },
+  {
+   "page": "f28r",
+   "map_order": 52,
+   "opening_locus": "f28r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchodar",
+    "shod",
+    "chocphy"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 60
+  },
+  {
+   "page": "f28v",
+   "map_order": 53,
+   "opening_locus": "f28v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kshol",
+    "qooiiin",
+    "shor"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 62
+  },
+  {
+   "page": "f29r",
+   "map_order": 54,
+   "opening_locus": "f29r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "posaiin",
+    "she",
+    "aiin"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 60
+  },
+  {
+   "page": "f29v",
+   "map_order": 55,
+   "opening_locus": "f29v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kooiin",
+    "shor",
+    "chetchy"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 73
+  },
+  {
+   "page": "f30r",
+   "map_order": 56,
+   "opening_locus": "f30r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "okeeesy",
+    "chey",
+    "shorchey"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 92
+  },
+  {
+   "page": "f30v",
+   "map_order": 57,
+   "opening_locus": "f30v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "sain",
+    "shosaiin",
+    "chocthey"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 63
+  },
+  {
+   "page": "f31r",
+   "map_order": 58,
+   "opening_locus": "f31r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "keedey",
+    "qofchedy",
+    "shee"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 103
+  },
+  {
+   "page": "f31v",
+   "map_order": 59,
+   "opening_locus": "f31v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "podair",
+    "sheedy",
+    "otedy"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 110
+  },
+  {
+   "page": "f32r",
+   "map_order": 60,
+   "opening_locus": "f32r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "fchaiin",
+    "shykeody",
+    "daiiody"
+   ],
+   "prose_lines": 19,
+   "prose_tokens": 72
+  },
+  {
+   "page": "f32v",
+   "map_order": 61,
+   "opening_locus": "f32v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kcheodaiin",
+    "chol",
+    "kechy"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 79
+  },
+  {
+   "page": "f33r",
+   "map_order": 62,
+   "opening_locus": "f33r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tshdar",
+    "shdor",
+    "shepchdy"
+   ],
+   "prose_lines": 7,
+   "prose_tokens": 74
+  },
+  {
+   "page": "f33v",
+   "map_order": 63,
+   "opening_locus": "f33v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tar",
+    "ar",
+    "daiinydain"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 92
+  },
+  {
+   "page": "f34r",
+   "map_order": 64,
+   "opening_locus": "f34r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pcheoepchy",
+    "olar",
+    "ylyfody"
+   ],
+   "prose_lines": 15,
+   "prose_tokens": 123
+  },
+  {
+   "page": "f34v",
+   "map_order": 65,
+   "opening_locus": "f34v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kechdy",
+    "chdy",
+    "chefchy"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 117
+  },
+  {
+   "page": "f35r",
+   "map_order": 66,
+   "opening_locus": "f35r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "oo",
+    "r",
+    "choly"
+   ],
+   "prose_lines": 15,
+   "prose_tokens": 90
+  },
+  {
+   "page": "f35v",
+   "map_order": 67,
+   "opening_locus": "f35v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "parchor",
+    "chocthy",
+    "roaiin"
+   ],
+   "prose_lines": 21,
+   "prose_tokens": 90
+  },
+  {
+   "page": "f36r",
+   "map_order": 68,
+   "opening_locus": "f36r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchadan",
+    "qorain",
+    "chcfhal"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 53
+  },
+  {
+   "page": "f36v",
+   "map_order": 69,
+   "opening_locus": "f36v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchar",
+    "asy",
+    "qoforom"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 74
+  },
+  {
+   "page": "f37r",
+   "map_order": 70,
+   "opening_locus": "f37r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tocphol",
+    "shaiin",
+    "qotor"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 73
+  },
+  {
+   "page": "f37v",
+   "map_order": 71,
+   "opening_locus": "f37v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tshody",
+    "qocthy",
+    "qotoldy"
+   ],
+   "prose_lines": 23,
+   "prose_tokens": 89
+  },
+  {
+   "page": "f38r",
+   "map_order": 72,
+   "opening_locus": "f38r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tolor",
+    "chockhyoky",
+    "choiin"
+   ],
+   "prose_lines": 6,
+   "prose_tokens": 38
+  },
+  {
+   "page": "f38v",
+   "map_order": 73,
+   "opening_locus": "f38v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "okchop",
+    "chol",
+    "shotol"
+   ],
+   "prose_lines": 8,
+   "prose_tokens": 60
+  },
+  {
+   "page": "f39r",
+   "map_order": 74,
+   "opening_locus": "f39r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tedo",
+    "chshd",
+    "cphhofy"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 157
+  },
+  {
+   "page": "f39v",
+   "map_order": 75,
+   "opening_locus": "f39v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pdair",
+    "chdy",
+    "fdykain"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 139
+  },
+  {
+   "page": "f40r",
+   "map_order": 76,
+   "opening_locus": "f40r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchey",
+    "k",
+    "eodar"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 93
+  },
+  {
+   "page": "f40v",
+   "map_order": 77,
+   "opening_locus": "f40v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchedain",
+    "chefaiin",
+    "oldy"
+   ],
+   "prose_lines": 19,
+   "prose_tokens": 99
+  },
+  {
+   "page": "f41r",
+   "map_order": 78,
+   "opening_locus": "f41r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pshey",
+    "kedaleey",
+    "oked"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 86
+  },
+  {
+   "page": "f41v",
+   "map_order": 79,
+   "opening_locus": null,
+   "opening_code": null,
+   "first_tokens": [],
+   "prose_lines": 7,
+   "prose_tokens": 59
+  },
+  {
+   "page": "f42r",
+   "map_order": 80,
+   "opening_locus": "f42r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "o",
+    "ofaiin",
+    "cthay"
+   ],
+   "prose_lines": 23,
+   "prose_tokens": 135
+  },
+  {
+   "page": "f42v",
+   "map_order": 81,
+   "opening_locus": "f42v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "cho",
+    "sheey",
+    "qocho"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 99
+  },
+  {
+   "page": "f43r",
+   "map_order": 82,
+   "opening_locus": "f43r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tarodaiin",
+    "ytedy",
+    "eeody"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 153
+  },
+  {
+   "page": "f43v",
+   "map_order": 83,
+   "opening_locus": "f43v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pdsairy",
+    "dalteoshy",
+    "doly"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 151
+  },
+  {
+   "page": "f44r",
+   "map_order": 84,
+   "opening_locus": "f44r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tshodpy",
+    "oray",
+    "koees"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 74
+  },
+  {
+   "page": "f44v",
+   "map_order": 85,
+   "opening_locus": "f44v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tsho",
+    "qotshy",
+    "cthol"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 98
+  },
+  {
+   "page": "f45r",
+   "map_order": 86,
+   "opening_locus": "f45r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pykydal",
+    "shay",
+    "oty"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 89
+  },
+  {
+   "page": "f45v",
+   "map_order": 87,
+   "opening_locus": "f45v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "korary",
+    "chko",
+    "kol"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 75
+  },
+  {
+   "page": "f46r",
+   "map_order": 88,
+   "opening_locus": "f46r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pcheocphy",
+    "qotedy",
+    "chety"
+   ],
+   "prose_lines": 15,
+   "prose_tokens": 163
+  },
+  {
+   "page": "f46v",
+   "map_order": 89,
+   "opening_locus": "f46v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pody",
+    "lshed",
+    "ypdy"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 111
+  },
+  {
+   "page": "f47r",
+   "map_order": 90,
+   "opening_locus": "f47r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "chair",
+    "oly",
+    "sheaiin"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 76
+  },
+  {
+   "page": "f47v",
+   "map_order": 91,
+   "opening_locus": "f47v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "psheot",
+    "cheor",
+    "cholsho"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 75
+  },
+  {
+   "page": "f48r",
+   "map_order": 92,
+   "opening_locus": "f48r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pshdaiin",
+    "ypchdy",
+    "opchey"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 89
+  },
+  {
+   "page": "f48v",
+   "map_order": 93,
+   "opening_locus": "f48v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pcheodchy",
+    "dshedy",
+    "fchedy"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 114
+  },
+  {
+   "page": "f49r",
+   "map_order": 94,
+   "opening_locus": "f49r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pychol",
+    "dy",
+    "shor"
+   ],
+   "prose_lines": 21,
+   "prose_tokens": 113
+  },
+  {
+   "page": "f49v",
+   "map_order": 95,
+   "opening_locus": null,
+   "opening_code": null,
+   "first_tokens": [],
+   "prose_lines": 26,
+   "prose_tokens": 131
+  },
+  {
+   "page": "f50r",
+   "map_order": 96,
+   "opening_locus": "f50r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "psheor",
+    "olkair",
+    "olfchedy"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 91
+  },
+  {
+   "page": "f50v",
+   "map_order": 97,
+   "opening_locus": "f50v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tchy",
+    "do",
+    "ldar"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 98
+  },
+  {
+   "page": "f51r",
+   "map_order": 98,
+   "opening_locus": "f51r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tsholdchy",
+    "qotchy",
+    "opchear"
+   ],
+   "prose_lines": 15,
+   "prose_tokens": 86
+  },
+  {
+   "page": "f51v",
+   "map_order": 99,
+   "opening_locus": "f51v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "poshody",
+    "qokodar",
+    "shodaiin"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 75
+  },
+  {
+   "page": "f52r",
+   "map_order": 100,
+   "opening_locus": "f52r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tdokchcfhy",
+    "ycphko",
+    "ytair"
+   ],
+   "prose_lines": 8,
+   "prose_tokens": 63
+  },
+  {
+   "page": "f52v",
+   "map_order": 101,
+   "opening_locus": "f52v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pchor",
+    "chcphol",
+    "cphaiiin"
+   ],
+   "prose_lines": 14,
+   "prose_tokens": 77
+  },
+  {
+   "page": "f53r",
+   "map_order": 102,
+   "opening_locus": "f53r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kodam",
+    "chocthody",
+    "oty"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 57
+  },
+  {
+   "page": "f53v",
+   "map_order": 103,
+   "opening_locus": "f53v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tshor",
+    "shey",
+    "qodckhy"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 72
+  },
+  {
+   "page": "f54r",
+   "map_order": 104,
+   "opening_locus": "f54r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "podaiin",
+    "shodal",
+    "qopchol"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 99
+  },
+  {
+   "page": "f54v",
+   "map_order": 105,
+   "opening_locus": "f54v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pcheodar",
+    "chpal",
+    "oloiin"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 93
+  },
+  {
+   "page": "f55r",
+   "map_order": 106,
+   "opening_locus": "f55r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "podaiin",
+    "shekchy",
+    "qofair"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 124
+  },
+  {
+   "page": "f55v",
+   "map_order": 107,
+   "opening_locus": "f55v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kcheedchdy",
+    "oedain",
+    "chckhyotoldaiin"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 94
+  },
+  {
+   "page": "f56r",
+   "map_order": 108,
+   "opening_locus": "f56r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "ochal",
+    "chchsy",
+    "oty"
+   ],
+   "prose_lines": 19,
+   "prose_tokens": 101
+  },
+  {
+   "page": "f56v",
+   "map_order": 109,
+   "opening_locus": "f56v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kcheat",
+    "shol",
+    "chey"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 90
+  },
+  {
+   "page": "f57r",
+   "map_order": 110,
+   "opening_locus": "f57r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "poeeockhey",
+    "odain",
+    "cheop"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 83
+  },
+  {
+   "page": "f65r",
+   "map_order": 114,
+   "opening_locus": null,
+   "opening_code": null,
+   "first_tokens": [],
+   "prose_lines": 0,
+   "prose_tokens": 0
+  },
+  {
+   "page": "f65v",
+   "map_order": 115,
+   "opening_locus": "f65v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "cphy",
+    "fchecfhy",
+    "dydchepain"
+   ],
+   "prose_lines": 6,
+   "prose_tokens": 39
+  },
+  {
+   "page": "f66v",
+   "map_order": 117,
+   "opening_locus": "f66v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "okeodof",
+    "sheod",
+    "ychoopy"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 113
+  },
+  {
+   "page": "f87r",
+   "map_order": 171,
+   "opening_locus": "f87r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "poalshsal",
+    "shocphor",
+    "ypcho"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 102
+  },
+  {
+   "page": "f87v",
+   "map_order": 172,
+   "opening_locus": "f87v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "cheey",
+    "daiin",
+    "cpheodar"
+   ],
+   "prose_lines": 16,
+   "prose_tokens": 77
+  },
+  {
+   "page": "f90r1",
+   "map_order": 179,
+   "opening_locus": "f90r1.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "poleeol",
+    "qokeol",
+    "qokchod"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 68
+  },
+  {
+   "page": "f90r2",
+   "map_order": 180,
+   "opening_locus": "f90r2.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "toealchs",
+    "shakol",
+    "sheo"
+   ],
+   "prose_lines": 6,
+   "prose_tokens": 42
+  },
+  {
+   "page": "f90v2",
+   "map_order": 181,
+   "opening_locus": "f90v2.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "day",
+    "qocfhey",
+    "opolraiin"
+   ],
+   "prose_lines": 8,
+   "prose_tokens": 62
+  },
+  {
+   "page": "f90v1",
+   "map_order": 182,
+   "opening_locus": "f90v1.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "pcheor",
+    "chodar",
+    "oleees"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 76
+  },
+  {
+   "page": "f93r",
+   "map_order": 183,
+   "opening_locus": "f93r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kodshol",
+    "otolsheeos",
+    "octhodaly"
+   ],
+   "prose_lines": 32,
+   "prose_tokens": 148
+  },
+  {
+   "page": "f93v",
+   "map_order": 184,
+   "opening_locus": "f93v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "possheody",
+    "qoteeo",
+    "qoshocphy"
+   ],
+   "prose_lines": 10,
+   "prose_tokens": 71
+  },
+  {
+   "page": "f94r",
+   "map_order": 185,
+   "opening_locus": "f94r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tchedy",
+    "opaiir",
+    "chedaiin"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 77
+  },
+  {
+   "page": "f94v",
+   "map_order": 186,
+   "opening_locus": "f94v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tshedy",
+    "chedar",
+    "char"
+   ],
+   "prose_lines": 12,
+   "prose_tokens": 87
+  },
+  {
+   "page": "f95r1",
+   "map_order": 187,
+   "opening_locus": "f95r1.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kshdor",
+    "chepchdy",
+    "ofaiin"
+   ],
+   "prose_lines": 11,
+   "prose_tokens": 102
+  },
+  {
+   "page": "f95r2",
+   "map_order": 188,
+   "opening_locus": "f95r2.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "kshedy",
+    "or",
+    "chdy"
+   ],
+   "prose_lines": 9,
+   "prose_tokens": 79
+  },
+  {
+   "page": "f95v2",
+   "map_order": 189,
+   "opening_locus": "f95v2.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tchody",
+    "podar",
+    "shody"
+   ],
+   "prose_lines": 7,
+   "prose_tokens": 55
+  },
+  {
+   "page": "f95v1",
+   "map_order": 190,
+   "opening_locus": "f95v1.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "olteedy",
+    "oepaiin",
+    "oekshy"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 118
+  },
+  {
+   "page": "f96r",
+   "map_order": 191,
+   "opening_locus": "f96r.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "tor",
+    "cheeor",
+    "ckheos"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 78
+  },
+  {
+   "page": "f96v",
+   "map_order": 192,
+   "opening_locus": "f96v.1",
+   "opening_code": "@P0",
+   "first_tokens": [
+    "psheessheeor",
+    "qoepsheody",
+    "odar"
+   ],
+   "prose_lines": 13,
+   "prose_tokens": 51
+  }
+ ]
+}

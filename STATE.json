@@ -121,7 +121,7 @@
       "priority": 7,
       "status": "done",
       "criterion_ref": "NOTES-new-questions.md#H7",
-      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (ingressevent-01MAN4DV9VQJ15Y71H76S1BRM7، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
+      "status_note": "كانت paused-by-order قبل التنفيذ. التشغيل اتنفذ (H7) والنتيجة «مفيش حكم» لأن شرط الإيقاف ٢ اشتغل: الستة صفحات الميكانيكية مفيهاش ولا علامة. السؤال لسه مفتوح في H7-b، والـstatus: done معناها التشغيل خلص مش إن السؤال اتجاوب."
     }
   ],
   "observations": [

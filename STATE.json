@@ -105,7 +105,7 @@
       "priority": 4,
       "status": "paused-by-order",
       "criterion_ref": "QUEUE.json#H4",
-      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (chatevent-01MAN4DP2D0000000000000000، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
+      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (ingressevent-01MAN4DV9VQJ15Y71H76S1BRM7، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
     },
     {
       "id": "H6",
@@ -113,7 +113,7 @@
       "priority": 6,
       "status": "paused-by-order",
       "criterion_ref": "NOTES-new-questions.md#H6",
-      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (chatevent-01MAN4DP2D0000000000000000، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
+      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (ingressevent-01MAN4DV9VQJ15Y71H76S1BRM7، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
     },
     {
       "id": "H7",
@@ -121,7 +121,7 @@
       "priority": 7,
       "status": "paused-by-order",
       "criterion_ref": "NOTES-new-questions.md#H7",
-      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (chatevent-01MAN4DP2D0000000000000000، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
+      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (ingressevent-01MAN4DV9VQJ15Y71H76S1BRM7، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
     }
   ],
   "observations": [
@@ -643,7 +643,7 @@
     {
       "id": "analysis",
       "owner": "instinct",
-      "owner_note": "٢٥ ديسمبر ٢٠٢٦: الوكيل القديم agent-01MAES9S3V5NXD147EG5KDYGVR اتقفل، وكان لسه مكتوب كمالك للخط. الخط الداخلي ملكه instinct. H7 واقف paused-by-order، فأي تنفيذ عليه محتاج كلمة نورا الأول — والمالك جاهز.",
+      "owner_note": "٢٥ ديسمبر ٢٠٢٦: الوكيل القديم agent-01MAES9S3V5NXD147EG5KDYGVR مش موجود في قائمة الوكلاء الحية (tools tasks get: not found)، وكان لسه مكتوب كمالك للخط. الخط الداخلي ملكه instinct. H7 واقف paused-by-order، فأي تنفيذ عليه محتاج كلمة نورا الأول — والمالك جاهز.",
       "scope": "H1 (خلص Failed)، H3 (pending-replication) والتكرار",
       "last_activity": "2026-12-22T17:19:00+02:00"
     },

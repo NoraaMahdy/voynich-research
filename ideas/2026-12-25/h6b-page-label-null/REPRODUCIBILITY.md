@@ -13,6 +13,8 @@ python3 ideas/2026-12-25/h6b-page-label-null/run.py
 
 يجب أن ينتهي التشغيل برمز خروج 0. إذا فشل الضابط الموجب، يجب أن ينتهي برمز غير صفري، وألا يوجد `result.json` أو `permutations.csv` أو `report.md`.
 
+- مصدر Currier المثبت: `records-split-ab-table.csv`، SHA-256 `58877402e3b20cf9f097e808b946a7fb58cbfaf3ee84584837dbb2f82dd4507b`، 78,486 بايت؛ مصدره commit `d9491992672da39555bbd9e663d148b10885d9f2`. لا يُستخدم `$L` من رؤوس ZL3b-n لتعيين اليد.
+
 ## الكلون الأول
 
 - رابط/معرف الكلون:

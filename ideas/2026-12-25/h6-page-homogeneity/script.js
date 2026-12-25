@@ -390,7 +390,7 @@ function runNull(group, sections, observed, observedPages) {
   for (const p of model.pages) {
     const threshold = quantileNearestRank(pageNull[p.page], 0.05);
     const observedMean = observedPages[p.page].mean_WJ;
-    const rec = { group, page: p.page, section: p.section, siblings: observed.perPage[p.page].siblings,
+    const rec = { group, page: p.page, section: p.section, siblings: observedPages[p.page].siblings,
       observed_mean_WJ: observedMean, null_p05: threshold, outlier: observedMean < threshold };
     pageNullSummary[p.page] = rec;
     if (rec.outlier) outliers.push(rec);

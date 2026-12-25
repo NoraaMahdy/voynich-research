@@ -35,4 +35,17 @@ jobs:
           git -C /tmp/h6-first config user.email "gpt-h6-runner@users.noreply.github.com"
           git -C /tmp/h6-first add "$DIR/table.csv" "$DIR/result.json" "$DIR/results.json" "$DIR/RESULT.md" "$DIR/report.md" "$DIR/ADDENDUM.md"
           git -C /tmp/h6-first commit -m "[GPT] add H6 results after byte-identical clean-clone rerun"
+          git -C /tmp/h6-first fetch origin main
+          LOCKED_PATHS=(
+            "ideas/2026-12-25/h6-page-homogeneity/PROTOCOL-h6.md"
+            "ideas/2026-12-25/h6-page-homogeneity/script.js"
+            "inputs/ZL3b-n.txt"
+            "inputs/section-map-pages.csv"
+            "outputs/step2/bar5-reimpl-2026-12-22.py"
+          )
+          git -C /tmp/h6-first diff --quiet "$RUN_SHA" origin/main -- "${LOCKED_PATHS[@]}" || {
+            echo "STOP: protocol, script, or locked inputs changed during H6 execution; refusing to publish."
+            exit 17
+          }
+          git -C /tmp/h6-first rebase origin/main
           git -C /tmp/h6-first push origin HEAD:main

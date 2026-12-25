@@ -1,0 +1,39 @@
+{
+ "bindings": {
+  "A_alpha": 0.01,
+  "A_fail_ratio": 1.1,
+  "A_success_ratio": 1.25,
+  "B_alpha": 0.01,
+  "B_fail_effect": 0.05,
+  "B_min_occurrences": 3,
+  "B_min_types": 5,
+  "B_success_effect": 0.15,
+  "draws": 9999,
+  "min_label_tokens": 800,
+  "min_pages": 40,
+  "seed": 20261225,
+  "token_normalizer_source": "outputs/instinct/label_vs_text_census.py",
+  "unit_function": "su",
+  "unit_source": "scripts/invariants.py"
+ },
+ "inputs": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d"
+ },
+ "label_pages": 57,
+ "label_tokens": 1186,
+ "label_types": 855,
+ "stage_a": {
+  "R_observed": 130,
+  "null_max": 144,
+  "null_mean": 140.80348,
+  "p": 1.0,
+  "ratio": 0.923273,
+  "types_same_page_only": 14,
+  "verdict": "فشل"
+ },
+ "stage_b": {
+  "verdict": "ما اتحسبش — Stage A مش نجاح"
+ },
+ "types_repeated_anywhere": 144
+}

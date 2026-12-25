@@ -337,7 +337,7 @@ function observedForGroup(group, sections) {
       inside_Jaccard: inJ / inN, between_Jaccard: outJ / outN, per_section_inside: perSection }
   };
 }
-function runNull(group, sections, observed) {
+function runNull(group, sections, observed, observedPages) {
   const model = makePairs(sections);
   const withinWJ = [], betweenWJ = [], withinJ = [], betweenJ = [];
   const pageNull = Object.fromEntries(model.pages.map(p => [p.page, []]));
@@ -389,7 +389,7 @@ function runNull(group, sections, observed) {
   const outliers = [], pageNullSummary = {};
   for (const p of model.pages) {
     const threshold = quantileNearestRank(pageNull[p.page], 0.05);
-    const observedMean = observed.perPage[p.page].mean_WJ;
+    const observedMean = observedPages[p.page].mean_WJ;
     const rec = { group, page: p.page, section: p.section, siblings: observed.perPage[p.page].siblings,
       observed_mean_WJ: observedMean, null_p05: threshold, outlier: observedMean < threshold };
     pageNullSummary[p.page] = rec;
@@ -407,7 +407,7 @@ const groupResults = {}, allPairRows = [];
 for (const group of ["A", "B"]) {
   const sections = groupSections[group];
   const observed = observedForGroup(group, sections);
-  const nullResult = runNull(group, sections, observed.observed);
+  const nullResult = runNull(group, sections, observed.observed, observed.perPage);
   groupResults[group] = {
     pages_in_map: groupPageCounts[group],
     eligible_sections: [...sections.keys()].sort(),

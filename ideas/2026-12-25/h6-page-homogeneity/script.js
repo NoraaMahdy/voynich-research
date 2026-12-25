@@ -81,15 +81,7 @@ function records(text) {
   });
 }
 
-// Page labels are derived by majority across eligible P-locus lines per page.
-const pageMeta = new Map();
-for (const line of manuscript.split(/\r?\n/)) {
-  const m = line.match(/^<([^,>]+)>\s*<!\s*(.*?)>/);
-  if (m) {
-    const l = (m[2].match(/\$L=(\S+)/) || [])[1] || "UNKNOWN";
-    pageMeta.set(m[1], l === "A" || l === "B" ? l : "UNKNOWN");
-  }
-}
+// A/B membership comes from the partition table's currier column (see below).
 function bar5Words(body) {
   let b = body.replace(/<[^>]*>/g, "")
     .replace(/\[([^:\]]*):[^\]]*\]/g, "$1")
@@ -98,7 +90,7 @@ function bar5Words(body) {
   if (raw.length < 2) return [];
   return raw.map(w => w.replace(/[^a-z]/g, "")).filter(Boolean);
 }
-const pageTokens = new Map(), pageVotes = new Map();
+const pageTokens = new Map();
 let pLines = 0, totalWords = 0, totalShapes = 0;
 const wordTypes = new Set(), bar5Units = new Set();
 function addBar5Units(word) {
@@ -119,11 +111,8 @@ for (const line of manuscript.split("\n")) {
   const words = bar5Words(body);
   if (!words.length) continue;
   const page = tag.slice(0, comma).split(".")[0];
-  const currier = pageMeta.get(page) || "UNKNOWN";
   if (!pageTokens.has(page)) pageTokens.set(page, []);
   pageTokens.get(page).push(...words);
-  if (!pageVotes.has(page)) pageVotes.set(page, { A: 0, B: 0, UNKNOWN: 0 });
-  pageVotes.get(page)[currier]++;
   pLines++;
   for (const word of words) { totalWords++; wordTypes.add(word); addBar5Units(word); }
 }
@@ -141,11 +130,6 @@ for (const r of sectionRows) {
   sectionByPage.set(r.page, r.section);
 }
 const groupByPage = new Map();
-for (const [page, votes] of pageVotes) {
-  const max = Math.max(votes.A, votes.B, votes.UNKNOWN);
-  const winners = ["A", "B", "UNKNOWN"].filter(k => votes[k] === max);
-  groupByPage.set(page, winners.length === 1 ? winners[0] : "UNKNOWN");
-}
 const partitionRows = records(partitionCsv);
 const selectionVotes = new Map();
 for (const r of partitionRows) {
@@ -155,13 +139,15 @@ for (const r of partitionRows) {
   if (!selectionVotes.has(page)) selectionVotes.set(page, { A: 0, B: 0 });
   if (r.currier === "A" || r.currier === "B") selectionVotes.get(page)[r.currier]++;
 }
-for (const [page, v] of selectionVotes) {
-  const expectedGroup = groupByPage.get(page);
-  if ((v.A + v.B) > 0) {
-    const tableGroup = v.A === v.B ? "UNKNOWN" : (v.A > v.B ? "A" : "B");
-    assert(tableGroup === expectedGroup, "partition-table Currier label disagrees for " + page);
-  }
+// Resolve every folio in the section map from the partition table itself.
+// No table entry, or an A/B tie, means UNKNOWN and is excluded.
+for (const page of sectionByPage.keys()) {
+  const v = selectionVotes.get(page);
+  const group = !v || v.A === v.B ? "UNKNOWN" : (v.A > v.B ? "A" : "B");
+  groupByPage.set(page, group);
 }
+for (const page of selectionVotes.keys())
+  assert(sectionByPage.has(page), "partition-table page absent from section map: " + page);
 const groupPageCounts = { A: 0, B: 0, UNKNOWN: 0 };
 const sectionPageCounts = { A: {}, B: {} };
 const groupSections = { A: new Map(), B: new Map() };
@@ -176,7 +162,7 @@ for (const [page, section] of sectionByPage) {
   if (!groupSections[group].has(section)) groupSections[group].set(section, []);
   groupSections[group].get(section).push({ page, section, words, N: words.length });
 }
-assert(groupPageCounts.A === 114 && groupPageCounts.B === 83 && groupPageCounts.UNKNOWN === 30,
+assert(groupPageCounts.A === 107 && groupPageCounts.B === 78 && groupPageCounts.UNKNOWN === 42,
   "page-level Currier majority counts mismatch: " + JSON.stringify(groupPageCounts));
 for (const g of ["A", "B"]) {
   for (const [s, pages] of groupSections[g]) {
@@ -448,7 +434,7 @@ const result = {
     shapes_after_compound_merge: totalShapes, shape_unit_inventory_size: bar5Units.size
   },
   page_assignment: {
-    source: "majority of Currier A/B/UNKNOWN labels across eligible P-locus lines on each mapped page; cross-checked against partition-table currier labels for selection rows",
+    source: "majority of currier A/B labels in partition-table SELECTION_ENTRY rows per mapped page; ties or pages with no selection row are UNKNOWN and excluded",
     mapped_pages: sectionByPage.size, group_pages: groupPageCounts,
     unknown_pages_excluded: excludedUnknown.sort(), section_counts: sectionPageCounts
   },
@@ -521,8 +507,10 @@ const addendum = [
   "# H6 — ADDENDUM", "",
   "## التصحيح المسبق لصيغة p_low", "",
   "يستخدم هذا التشغيل الصيغة المصححة في §5: (عدد الخلطات التي ≥ المرصود + 1) / 1001. انخفاض p_low يعني أن المرصود أعلى من معظم الخلطات، بما يتفق مع شرط النجاح المكتوب.",
+  "", "## تصحيح تنفيذ إسناد A/B", "",
+  "المحاولة السابقة المنشورة في commit bba1a42003641d7a94cfd2a38e468daf0c492e3c استعملت $L في ترويسة المخطوط لتصنيف كل الصفحات. مراجعة الالتزام بنص §2 بيّنت أن المصدر المطلوب هو عمود currier في جدول التقسيم. لذلك تعتبر نتيجة المحاولة السابقة غير معتمدة، ولا تُستخدم هنا. في هذا التشغيل الحالي تم الإسناد من أغلبية صفوف SELECTION_ENTRY لكل صفحة في الجدول؛ الصفحات بلا صفوف أو ذات تعادل صارت UNKNOWN. لم يتغير أي شرط إحصائي أو عتبة أو عدد خلطات أو بذرة؛ ده تصحيح تنفيذ للمصدر المحدد سلفًا في §2.",
   "", "## النطاق وطريقة التقطيع", "",
-  "استُخدمت كل السجلات التي نوعها P وفق بار-5، لا سجلات @P0/+P0 وحدها. هذا مهم لعدم إسقاط =P0 أو @Pb/+Pb. لا تُستخدم السجلات غير P. Currier assignment مبني على أغلبية أسطر P في الصفحة، مع cross-check لعمود currier في جدول التقسيم.",
+  "استُخدمت كل السجلات التي نوعها P وفق بار-5، لا سجلات @P0/+P0 وحدها. هذا مهم لعدم إسقاط =P0 أو @Pb/+Pb. لا تُستخدم السجلات غير P. إسناد A/B مأخوذ من عمود currier في صفوف SELECTION_ENTRY بجدول التقسيم، بأغلبية صفوف الصفحة؛ الصفحة بلا صفوف أو ذات تعادل تُعامل UNKNOWN وتُستبعد. صفحات الجدول: A=107 وB=78 وUNKNOWN=42.",
   "", "## وبناء عليه", "",
   verdict === "SUCCESS_PAGE_LEVEL_STRUCTURE"
     ? "بناءً على تحقق p_low≤0.05 في A وB، يسجل H6 وجود بنية على مستوى الصفحة وفق تعريف WJ وضابط خلط الكلمات داخل الأقسام. هذا حكم إحصائي محدود بالتقطيع والمجموعتين والتعريف المثبت، ولا يحدد معنى الكلمات."

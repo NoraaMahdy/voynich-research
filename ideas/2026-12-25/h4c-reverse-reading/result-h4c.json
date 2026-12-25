@@ -1,0 +1,139 @@
+{
+ "protocol": "ideas/2026-12-25/h4c-reverse-reading/PROTOCOL-h4c.md",
+ "seed": 20261225,
+ "shuffles": 9999,
+ "grid": 20,
+ "n_lines": 3831,
+ "n_tokens": 32778,
+ "n_types": 7047,
+ "n_cells": 333,
+ "hashes": {
+  "inputs/ZL3b-n.txt": {
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "expected": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "match": true
+  },
+  "inputs/section-map-pages.csv": {
+   "sha256": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d",
+   "expected": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d",
+   "match": true
+  },
+  "scripts/invariants.py": {
+   "sha256": "49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0",
+   "expected": "49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0",
+   "match": true
+  },
+  "outputs/instinct/label_vs_text_census.py": {
+   "sha256": "e0604bfe875c968f33e2d63fd2d4542737641b77d60d93d57355f0aa3a882b81",
+   "expected": "e0604bfe875c968f33e2d63fd2d4542737641b77d60d93d57355f0aa3a882b81",
+   "match": true
+  }
+ },
+ "integrity": {
+  "tokens_equal": true,
+  "type_multiset_equal": true,
+  "line_lengths_unchanged": true,
+  "S1_equal": true
+ },
+ "F": {
+  "S1_mean_line_len": 8.555990602975724,
+  "S1_median_line_len": 9.0,
+  "S1_cv_line_len": 0.34813488686730204,
+  "S2_tv_first": 0.311767499955683,
+  "S3_tv_last": 0.2700068417836457,
+  "S6_mi_adjacent": 6.566081896576963,
+  "S6_mi_over_H": 0.639623493796264,
+  "S7_out_share_first": 0.5499869485773949,
+  "S7_out_share_all": 0.363567026664226
+ },
+ "R": {
+  "S1_mean_line_len": 8.555990602975724,
+  "S2_tv_first": 0.2700068417836457,
+  "S3_tv_last": 0.311767499955683,
+  "S6_mi_adjacent": 6.668538138142015,
+  "S6_mi_over_H": 0.6496040910875096,
+  "S7_out_share_first": 0.46045418950665623,
+  "S7_out_share_all": 0.363567026664226
+ },
+ "verdicts": {
+  "S2": {
+   "F": 0.311767499955683,
+   "R": 0.2700068417836457,
+   "R_minus_F": -0.04176065817203728,
+   "primary_in_band": false,
+   "secondary_diff_in_band": false,
+   "verdict": "fail",
+   "null_q2.5": 0.0630544495412603,
+   "null_q50": 0.0719391403778333,
+   "null_q97.5": 0.08207427121912135,
+   "null_width": 0.01901982167786105,
+   "null_mean": 0.07211527026086464,
+   "null_min": 0.05642416918007491,
+   "null_max": 0.09340888585191864,
+   "diff_q2.5": -0.24871305041442268,
+   "diff_q50": -0.23982835957784968,
+   "diff_q97.5": -0.22969322873656162,
+   "diff_width": 0.019019821677861065,
+   "descriptive_abs_R_minus_F": 0.04176065817203728,
+   "descriptive_abs_le_width": false
+  },
+  "S3": {
+   "F": 0.2700068417836457,
+   "R": 0.311767499955683,
+   "R_minus_F": 0.04176065817203728,
+   "primary_in_band": false,
+   "secondary_diff_in_band": false,
+   "verdict": "fail",
+   "null_q2.5": 0.06318257948765509,
+   "null_q50": 0.07195371363023875,
+   "null_q97.5": 0.08204865932528325,
+   "null_width": 0.01886607983762817,
+   "null_mean": 0.07215321946036746,
+   "null_min": 0.056021804070218624,
+   "null_max": 0.09044645421540405,
+   "diff_q2.5": -0.2068242622959906,
+   "diff_q50": -0.19805312815340695,
+   "diff_q97.5": -0.18795818245836243,
+   "diff_width": 0.01886607983762817,
+   "descriptive_abs_R_minus_F": 0.04176065817203728,
+   "descriptive_abs_le_width": false
+  },
+  "S6": {
+   "F": 6.566081896576963,
+   "R": 6.668538138142015,
+   "R_minus_F": 0.10245624156505162,
+   "primary_in_band": true,
+   "secondary_diff_in_band": true,
+   "verdict": "success",
+   "null_q2.5": 6.202255813702679,
+   "null_q50": 6.575491241400401,
+   "null_q97.5": 6.939208794095113,
+   "null_width": 0.7369529803924344,
+   "null_mean": 6.57444048631048,
+   "null_min": 5.819216134197318,
+   "null_max": 7.329406682555006,
+   "diff_q2.5": -0.3638260828742849,
+   "diff_q50": 0.009409344823438026,
+   "diff_q97.5": 0.37312689751815,
+   "diff_width": 0.7369529803924348,
+   "descriptive_abs_R_minus_F": 0.10245624156505162,
+   "descriptive_abs_le_width": true
+  },
+  "S4": {
+   "gain_F": 0.23965222969481834,
+   "gain_R": 0.19789157152278106,
+   "note": "وصفية؛ نفس ضابط S2"
+  },
+  "S5": {
+   "gain_F": 0.19785362232327824,
+   "gain_R": 0.23961428049531552,
+   "note": "وصفية؛ نفس ضابط S3"
+  }
+ },
+ "overall": "inconclusive",
+ "overall_reason": "أقل من ٤ إحصاءات قابلة للتقييم (3)",
+ "numeric_branch": {
+  "evaluable": false,
+  "reason": "محرّك القيم المقفول v3.4 بيثبت هاشات مدخلاته على مانيفست ثابت، وبيتشغّل مرة واحدة بالتصميم (MAX_PIPELINE_RUNS: 1)، ومسار تفريغه مكتوب بالمسار الكامل. المواصفة المقفولة مالهاش طريق لتشغيله على متن محوَّل، وتعديله بيكسر التجميد. الفرع غير قابل للتقييم هنا ومحتاج بروتوكول رقمي منفصل."
+ }
+}

@@ -37,15 +37,30 @@ def git_blob_sha1(data: bytes) -> str:
     return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
 
 
-def tokenize_voynich_line(body: str) -> tuple[list[str], list[str]]:
-    # H6-compatible tokenization: whitespace split, with whole-token '?' exclusion.
-    raw_tokens = body.split()
-    if len(raw_tokens) < 2:
-        return [], []
-    removed = [token for token in raw_tokens if "?" in token]
-    kept = [token for token in raw_tokens if "?" not in token]
-    return kept, removed
+def tokenize_voynich_line(body: str) -> list[str]:
+    # Literal implementation of the locked H6-b input tokenizer.
+    b = re.sub(r"<[^>]*>", "", body)
+    b = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", b)
+    b = re.sub(r"[{}]", "", b)
+    raw = [w for w in re.split(r"[.,\s]+", b) if w and "?" not in w]
+    if len(raw) < 2:
+        return []
+    return [clean for w in raw if (clean := re.sub(r"[^a-z]", "", w))]
 
+
+def bar5_units(word: str) -> list[str]:
+    units = []
+    i = 0
+    pairs = {"ch", "sh", "ee", "ii"}
+    while i < len(word):
+        pair = word[i:i + 2]
+        if pair in pairs:
+            units.append(pair)
+            i += 2
+        else:
+            units.append(word[i])
+            i += 1
+    return units
 
 def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
     zpath = ROOT / "inputs/ZL3b-n.txt"
@@ -113,45 +128,65 @@ def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
         raise RuntimeError(f"STOP: singleton-section register mismatch: {singleton_sections}")
 
     page_words = defaultdict(list)
-    raw_tokens = []
-    removed_question_tokens = []
+    accepted_lines = 0
+    total_words = 0
+    total_units = 0
+    distinct_units = set()
     for line in zraw.decode("utf-8").splitlines():
         m = re.match(r"^<([^,>]+),([^>]+)>\s*(.*)", line)
         if not m:
             continue
         locus, row_type, body = m.groups()
-        if row_type not in ("@P0", "+P0"):
+        if "P" not in row_type:
             continue
+        words = tokenize_voynich_line(body)
+        if not words:
+            continue
+        accepted_lines += 1
+        total_words += len(words)
         page = locus.split(".")[0]
-        if page_hand.get(page, "UNKNOWN") not in ("A", "B"):
-            continue
-        line_tokens = body.split()
-        if len(line_tokens) < 2:
-            continue
-        raw_tokens.extend(line_tokens)
-        kept, removed = tokenize_voynich_line(body)
-        removed_question_tokens.extend(removed)
-        page_words[page].extend(kept)
+        for word in words:
+            units = bar5_units(word)
+            total_units += len(units)
+            distinct_units.update(units)
+        if page_hand.get(page, "UNKNOWN") in ("A", "B"):
+            page_words[page].extend(words)
 
-    token_audit = {
-        "raw_eligible_tokens_before_question_filter": len(raw_tokens),
-        "distinct_raw_eligible_tokens_before_question_filter": len(set(raw_tokens)),
-        "tokens_removed_for_question_mark": len(removed_question_tokens),
-        "distinct_tokens_removed_for_question_mark": len(set(removed_question_tokens)),
-        "final_tokens_after_question_filter": sum(len(words) for words in page_words.values()),
-        "distinct_final_tokens_after_question_filter": len({
-            token for words in page_words.values() for token in words
-        }),
+    input_gate = {
+        "accepted_lines": accepted_lines,
+        "words": total_words,
+        "bar5_units": total_units,
+        "distinct_bar5_units": len(distinct_units),
+        "bar5_alphabet": sorted(distinct_units),
+        "expected": {
+            "accepted_lines": 4103,
+            "words": 34190,
+            "bar5_units": 151251,
+            "distinct_bar5_units": 29,
+        },
     }
-    final_word_count = token_audit["final_tokens_after_question_filter"]
-    if final_word_count != 34190:
-        difference = final_word_count - 34190
+    expected_gate = input_gate["expected"]
+    actual_gate = {key: input_gate[key] for key in expected_gate}
+    if actual_gate != expected_gate:
+        differences = {
+            key: {"expected": expected_gate[key], "actual": actual_gate[key],
+                  "difference": actual_gate[key] - expected_gate[key]}
+            for key in expected_gate if actual_gate[key] != expected_gate[key]
+        }
         raise RuntimeError(
-            "STOP: final word-count mismatch before any WJ/Jaccard calculation: "
-            f"expected=34190 actual={final_word_count} difference={difference}; "
-            f"token_audit={json.dumps(token_audit, ensure_ascii=False, sort_keys=True)}"
+            "STOP: four-value input gate mismatch before positive control or any "
+            "WJ/Jaccard calculation: " +
+            json.dumps({"input_gate": input_gate, "differences": differences},
+                       ensure_ascii=False, sort_keys=True)
         )
 
+    token_audit = {
+        "accepted_lines": accepted_lines,
+        "final_tokens_after_cleaning": total_words,
+        "bar5_units": total_units,
+        "distinct_bar5_units": len(distinct_units),
+        "bar5_alphabet": sorted(distinct_units),
+    }
     pages = {}
     for page, section in page_map.items():
         hand = page_hand.get(page, "UNKNOWN")
@@ -175,7 +210,7 @@ def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
                                  if page_hand.get(pg, "UNKNOWN") == "UNKNOWN"),
     }
     register["token_audit"] = token_audit
-    register["expected_final_word_count"] = 34190
+    register["input_gate"] = input_gate
     return pages, register
 
 
@@ -306,8 +341,7 @@ def write_json(path: Path, obj):
 
 
 def main():
-    # Preflight the manuscript tokenization and exact expected word count first.
-    # A mismatch stops before the positive control or any manuscript calculation.
+    # Run the four-value input gate before any control or manuscript calculation.
     pages, register = load_manuscript_pages()
 
     # Run the positive control before calculating any manuscript pairwise statistic.

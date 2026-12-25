@@ -1,0 +1,38 @@
+name: H6 clean-clone reproducibility
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ideas/2026-12-25/h6-page-homogeneity/script.js"
+permissions:
+  contents: write
+jobs:
+  h6:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run twice from independent clean clones and compare bytes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          git clone --no-tags "$URL" /tmp/h6-first
+          git clone --no-tags "$URL" /tmp/h6-second
+          git -C /tmp/h6-first checkout --detach "$RUN_SHA"
+          git -C /tmp/h6-second checkout --detach "$RUN_SHA"
+          node --version
+          node "/tmp/h6-first/ideas/2026-12-25/h6-page-homogeneity/script.js" | tee /tmp/h6-first-summary.json
+          node "/tmp/h6-second/ideas/2026-12-25/h6-page-homogeneity/script.js" | tee /tmp/h6-second-summary.json
+          DIR="ideas/2026-12-25/h6-page-homogeneity"
+          for f in table.csv result.json results.json RESULT.md report.md ADDENDUM.md; do
+            cmp "/tmp/h6-first/$DIR/$f" "/tmp/h6-second/$DIR/$f"
+            sha256sum "/tmp/h6-first/$DIR/$f"
+          done
+          git -C /tmp/h6-first config user.name "GPT H6 Runner"
+          git -C /tmp/h6-first config user.email "gpt-h6-runner@users.noreply.github.com"
+          git -C /tmp/h6-first add "$DIR/table.csv" "$DIR/result.json" "$DIR/results.json" "$DIR/RESULT.md" "$DIR/report.md" "$DIR/ADDENDUM.md"
+          git -C /tmp/h6-first commit -m "[GPT] add H6 results after byte-identical clean-clone rerun"
+          git -C /tmp/h6-first push origin HEAD:main

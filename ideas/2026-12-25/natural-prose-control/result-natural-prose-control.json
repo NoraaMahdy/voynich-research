@@ -1,0 +1,334 @@
+{
+ "corpora": [
+  {
+   "gallows_all_words": 0.151229,
+   "genre": "prose",
+   "key": "manzoni_1840_ocr",
+   "label": "مانزوني ١٨٤٠ — سطر مطبوع (OCR سكان)",
+   "lang": "it",
+   "lines": 16478,
+   "n_first": 2295,
+   "n_last": 2295,
+   "n_mid": 11888,
+   "null": {
+    "T_fin_first_mid": {
+     "max": 0.056666,
+     "mean": 0.028242,
+     "p95": 0.041192
+    },
+    "T_fin_last_mid": {
+     "max": 0.056764,
+     "mean": 0.02858,
+     "p95": 0.041511
+    },
+    "T_init_first_mid": {
+     "max": 0.063882,
+     "mean": 0.041723,
+     "p95": 0.053067
+    },
+    "T_init_last_mid": {
+     "max": 0.067189,
+     "mean": 0.041958,
+     "p95": 0.0531
+    }
+   },
+   "observed": {
+    "T_fin_first_mid": 0.037538,
+    "T_fin_last_mid": 0.118385,
+    "T_init_first_mid": 0.14625,
+    "T_init_last_mid": 0.033922,
+    "gallows_first": 0.112418,
+    "gallows_last": 0.17037,
+    "gallows_mid": 0.161928
+   },
+   "p": {
+    "T_fin_first_mid": 0.1089,
+    "T_fin_last_mid": 0.001,
+    "T_init_first_mid": 0.001,
+    "T_init_last_mid": 0.8691
+   },
+   "paragraphs_eligible": 2295,
+   "paragraphs_total": 5151,
+   "path": "inputs/manzoni_1840_ia_scan_ocr.txt",
+   "sha256": "004131f8ea82b39f94601fc335dfa1c415b9ed08c981150a2b38719c6ed0f458",
+   "top_init_shift_first_minus_mid": {
+    "c": -0.0134,
+    "ch": -0.0156,
+    "d": -0.0366,
+    "f": -0.0138,
+    "i": 0.0442,
+    "l": 0.0142,
+    "n": 0.0143,
+    "p": -0.0275,
+    "s": -0.0268,
+    "u": 0.0158
+   },
+   "words": 261822
+  },
+  {
+   "gallows_all_words": 0.16221,
+   "genre": "verse",
+   "key": "dante_petrocchi",
+   "label": "دانتي — بتروتشي (شعر، تفعيلة)",
+   "lang": "it",
+   "lines": 4686,
+   "n_first": 1562,
+   "n_last": 1562,
+   "n_mid": 1562,
+   "null": {
+    "T_fin_first_mid": {
+     "max": 0.058259,
+     "mean": 0.020197,
+     "p95": 0.037132
+    },
+    "T_fin_last_mid": {
+     "max": 0.048656,
+     "mean": 0.020404,
+     "p95": 0.035851
+    },
+    "T_init_first_mid": {
+     "max": 0.09475,
+     "mean": 0.059095,
+     "p95": 0.076825
+    },
+    "T_init_last_mid": {
+     "max": 0.096671,
+     "mean": 0.058928,
+     "p95": 0.077465
+    }
+   },
+   "observed": {
+    "T_fin_first_mid": 0.002561,
+    "T_fin_last_mid": 0.002561,
+    "T_init_first_mid": 0.202305,
+    "T_init_last_mid": 0.115877,
+    "gallows_first": 0.133803,
+    "gallows_last": 0.145327,
+    "gallows_mid": 0.151088
+   },
+   "p": {
+    "T_fin_first_mid": 1.0,
+    "T_fin_last_mid": 0.998,
+    "T_init_first_mid": 0.001,
+    "T_init_last_mid": 0.001
+   },
+   "paragraphs_eligible": 1562,
+   "paragraphs_total": 1598,
+   "path": "inputs/dante_petrocchi_commedia_raw.txt",
+   "sha256": "0ddcc1b09fb79716dab6284702b4b1a32d57d797f9f8d3c0e8bbc224afd9cbb6",
+   "top_init_shift_first_minus_mid": {
+    "a": 0.0166,
+    "ch": -0.0621,
+    "d": -0.0659,
+    "e": 0.0435,
+    "f": -0.0128,
+    "i": 0.0397,
+    "o": 0.0391,
+    "q": 0.0429,
+    "s": -0.0237,
+    "v": -0.0128
+   },
+   "words": 34147
+  },
+  {
+   "gallows_all_words": 0.138101,
+   "genre": "prose",
+   "key": "candide",
+   "label": "فولتير — كانديد (نثر فرنسي)",
+   "lang": "fr",
+   "lines": 2897,
+   "n_first": 278,
+   "n_last": 278,
+   "n_mid": 2341,
+   "null": {
+    "T_fin_first_mid": {
+     "max": 0.155972,
+     "mean": 0.086808,
+     "p95": 0.121684
+    },
+    "T_fin_last_mid": {
+     "max": 0.16829,
+     "mean": 0.087209,
+     "p95": 0.120341
+    },
+    "T_init_first_mid": {
+     "max": 0.183982,
+     "mean": 0.113235,
+     "p95": 0.145469
+    },
+    "T_init_last_mid": {
+     "max": 0.191245,
+     "mean": 0.114775,
+     "p95": 0.148979
+    }
+   },
+   "observed": {
+    "T_fin_first_mid": 0.123688,
+    "T_fin_last_mid": 0.240526,
+    "T_init_first_mid": 0.376026,
+    "T_init_last_mid": 0.108985,
+    "gallows_first": 0.064748,
+    "gallows_last": 0.165468,
+    "gallows_mid": 0.172576
+   },
+   "p": {
+    "T_fin_first_mid": 0.041,
+    "T_fin_last_mid": 0.001,
+    "T_init_first_mid": 0.001,
+    "T_init_last_mid": 0.6034
+   },
+   "paragraphs_eligible": 278,
+   "paragraphs_total": 383,
+   "path": "corpora/fr_candide.txt",
+   "sha256": "1cc10ab3268a76aa01bd3f9722ae2ae0e5e36b869a18b0bb0832b75bc0327806",
+   "top_init_shift_first_minus_mid": {
+    "a": 0.0332,
+    "c": 0.12,
+    "d": -0.0708,
+    "i": 0.055,
+    "j": 0.0279,
+    "l": 0.0928,
+    "o": 0.0342,
+    "p": -0.06,
+    "r": -0.0295,
+    "s": -0.0394
+   },
+   "words": 35923
+  },
+  {
+   "gallows_all_words": 0.119713,
+   "genre": "prose",
+   "key": "quijote",
+   "label": "ثربانتس — دون كيخوته (نثر إسباني)",
+   "lang": "es",
+   "lines": 28983,
+   "n_first": 3437,
+   "n_last": 3437,
+   "n_mid": 22109,
+   "null": {
+    "T_fin_first_mid": {
+     "max": 0.049172,
+     "mean": 0.029338,
+     "p95": 0.040675
+    },
+    "T_fin_last_mid": {
+     "max": 0.053918,
+     "mean": 0.029317,
+     "p95": 0.040107
+    },
+    "T_init_first_mid": {
+     "max": 0.054886,
+     "mean": 0.035297,
+     "p95": 0.045325
+    },
+    "T_init_last_mid": {
+     "max": 0.0549,
+     "mean": 0.035444,
+     "p95": 0.045591
+    }
+   },
+   "observed": {
+    "T_fin_first_mid": 0.034687,
+    "T_fin_last_mid": 0.268638,
+    "T_init_first_mid": 0.208135,
+    "T_init_last_mid": 0.059894,
+    "gallows_first": 0.135001,
+    "gallows_last": 0.130346,
+    "gallows_mid": 0.15306
+   },
+   "p": {
+    "T_fin_first_mid": 0.2108,
+    "T_fin_last_mid": 0.001,
+    "T_init_first_mid": 0.001,
+    "T_init_last_mid": 0.001
+   },
+   "paragraphs_eligible": 3437,
+   "paragraphs_total": 5334,
+   "path": "corpora/es_quijote.txt",
+   "sha256": "8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321",
+   "top_init_shift_first_minus_mid": {
+    "a": 0.0231,
+    "c": -0.0212,
+    "d": -0.0244,
+    "e": 0.0569,
+    "h": -0.0129,
+    "l": -0.0224,
+    "m": -0.0319,
+    "n": 0.0481,
+    "q": -0.0395,
+    "y": 0.0685
+   },
+   "words": 383633
+  }
+ ],
+ "design": {
+  "gallows": [
+   "p",
+   "t",
+   "k",
+   "f"
+  ],
+  "min_lines": 3,
+  "permutations": 1000,
+  "primary": "T_init_first_mid",
+  "seed": 20261224,
+  "statistic_source": "ideas/2026-12-24/greshko-seriation-and-stafford-vertical/stafford_paragraph_position.py",
+  "threshold_T1": 0.336,
+  "threshold_gallows_first": 0.43,
+  "threshold_gallows_gap": 0.332,
+  "unit_function": "su() of scripts/invariants.py (unchanged)"
+ },
+ "gate": {
+  "identical": true,
+  "published": {
+   "T_fin_first_mid": 0.146677,
+   "T_fin_last_mid": 0.12265,
+   "T_init_first_mid": 0.671187,
+   "T_init_last_mid": 0.199188,
+   "gallows_first": 0.860987,
+   "gallows_last": 0.076233,
+   "gallows_mid": 0.197311,
+   "lines": 3644,
+   "paragraphs_eligible": 223
+  },
+  "recomputed": {
+   "T_fin_first_mid": 0.146677,
+   "T_fin_last_mid": 0.12265,
+   "T_init_first_mid": 0.671187,
+   "T_init_last_mid": 0.199188,
+   "gallows_first": 0.860987,
+   "gallows_last": 0.076233,
+   "gallows_mid": 0.197311,
+   "lines": 3644,
+   "paragraphs_eligible": 223
+  }
+ },
+ "inputs_sha256": {
+  "corpora/es_quijote.txt": "8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321",
+  "corpora/fr_candide.txt": "1cc10ab3268a76aa01bd3f9722ae2ae0e5e36b869a18b0bb0832b75bc0327806",
+  "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "inputs/dante_petrocchi_commedia_raw.txt": "0ddcc1b09fb79716dab6284702b4b1a32d57d797f9f8d3c0e8bbc224afd9cbb6",
+  "inputs/manzoni_1840_ia_scan_ocr.txt": "004131f8ea82b39f94601fc335dfa1c415b9ed08c981150a2b38719c6ed0f458"
+ },
+ "protocol": "PROTOCOL-natural-prose-control.md",
+ "verdict": {
+  "hits": [
+   {
+    "corpus": "candide",
+    "reasons": [
+     "T1 0.376026 ≥ 0.336"
+    ]
+   }
+  ],
+  "max_T1": 0.376026,
+  "max_gallows_first": 0.135001,
+  "max_gallows_gap": -0.017284999999999995,
+  "rule": "التجمّع ظهر لو أي كوربس حقق أي شرط من التلاتة (نص قيمة المخطوط)",
+  "thresholds": {
+   "T1": 0.336,
+   "gallows_first": 0.43,
+   "gallows_gap": 0.332
+  },
+  "verdict": "not distinctive — the clustering appears in natural prose"
+ }
+}

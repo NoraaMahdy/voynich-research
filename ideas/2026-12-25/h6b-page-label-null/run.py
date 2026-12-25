@@ -31,18 +31,18 @@ def sha256(data: bytes) -> str:
 
 
 def git_blob_sha1(data: bytes) -> str:
-    return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\\0" + data).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
 
 
 def clean_voynich_words(body: str) -> list[str]:
-    b = re.sub(r"\\[([^:\\]]*):[^\\]]*\\]", r"\\1", body)
+    b = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", body)
     # Keep the contents; remove only the curly-brace delimiters.
     b = re.sub(r"[{}]", "", b)
     b = re.sub(r"<[^>]*>", "", b)
-    b = re.sub(r"@\\d+;?", "", b)
-    b = re.sub(r"\\d+", "", b)
-    b = re.sub(r"[.,\\-]", " ", b)
-    b = re.sub(r"""[!?;:'"()\\[\\]%$&*+=_/\\\\|~^#]""", "", b)
+    b = re.sub(r"@\d+;?", "", b)
+    b = re.sub(r"\d+", "", b)
+    b = re.sub(r"[.,\-]", " ", b)
+    b = re.sub(r"""[!?;:'"()\[\]%$&*+=_\/\\|~^#]""", "", b)
     return [w for w in b.strip().split() if w]
 
 
@@ -108,7 +108,7 @@ def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
 
     page_words = defaultdict(list)
     for line in zraw.decode("utf-8").splitlines():
-        m = re.match(r"^<([^,>]+),([^>]+)>\\s*(.*)", line)
+        m = re.match(r"^<([^,>]+),([^>]+)>\s*(.*)", line)
         if not m:
             continue
         locus, row_type, body = m.groups()
@@ -145,7 +145,7 @@ def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
 
 
 def split_quijote(text: str) -> tuple[list[dict], dict]:
-    heading = re.compile(r"(?i)^\\s*capítulo\\s+(?:primero|[ivxlcdm]+)\\.\\s*.*$")
+    heading = re.compile(r"(?i)^\s*capítulo\s+(?:primero|[ivxlcdm]+)\.\s*.*$")
     lines = text.splitlines()
     starts = [i for i, line in enumerate(lines) if heading.match(line)]
     if len(starts) < 3:
@@ -154,8 +154,8 @@ def split_quijote(text: str) -> tuple[list[dict], dict]:
     pages = []
     counts = {}
     for n, (a, b) in enumerate(zip(starts, starts[1:]), 1):
-        body = "\\n".join(lines[a + 1:b])
-        words = re.findall(r"[^\\W\\d_]+", body.lower(), flags=re.UNICODE)
+        body = "\n".join(lines[a + 1:b])
+        words = re.findall(r"[^\W\d_]+", body.lower(), flags=re.UNICODE)
         chunks = [words[i:i + 200] for i in range(0, len(words), 200)]
         if chunks and len(chunks[-1]) < 100:
             chunks.pop()
@@ -266,8 +266,8 @@ def evaluate(pages, stream_key):
 
 
 def write_json(path: Path, obj):
-    path.write_text(json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2) + "\\n",
-                    encoding="utf-8", newline="\\n")
+    path.write_text(json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2) + "\n",
+                    encoding="utf-8", newline="\n")
 
 
 def main():
@@ -295,8 +295,8 @@ def main():
     }
     write_json(OUT / "positive-control.json", qresult)
     (OUT / "positive-control.log").write_text(
-        f"positive_control_pass={qpass}\\nunits={len(qpages)}\\nchapters={len(qcounts)}\\n",
-        encoding="utf-8", newline="\\n")
+        f"positive_control_pass={qpass}\nunits={len(qpages)}\nchapters={len(qcounts)}\n",
+        encoding="utf-8", newline="\n")
     if not qpass:
         raise RuntimeError("STOP: positive control failed; no manuscript WJ/Jaccard calculated")
 
@@ -355,8 +355,8 @@ def main():
                 f"{stat['null_median']:.8f} | {stat['null_p95']:.8f} | "
                 f"{stat['p_upper']:.6f} |"
             )
-    (OUT / "report.md").write_text("\\n".join(report) + "\\n",
-                                   encoding="utf-8", newline="\\n")
+    (OUT / "report.md").write_text("\n".join(report) + "\n",
+                                   encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,82 @@
+{
+ "bindings": {
+  "alpha_primary": 0.0033,
+  "alpha_secondary": 0.01,
+  "draws": 9999,
+  "effect_fail": 0.05,
+  "effect_primary": 0.1,
+  "effect_secondary": 0.05,
+  "match_scope": "same_section",
+  "null1_pool": "all_prose_same_section_same_length",
+  "null2_fallback_pool": "line_initial_prose_same_section_same_length",
+  "null2_pool": "single_token_line_prose_same_section_same_length",
+  "seed": 20261225,
+  "stratum_min_pool": 20,
+  "token_normalizer_source": "outputs/instinct/label_vs_text_census.py",
+  "transformations": [
+   "drop_first_unit",
+   "drop_last_unit",
+   "drop_first_and_last_units"
+  ],
+  "unit_function": "su",
+  "unit_source": "scripts/invariants.py",
+  "unmatched_min": 300
+ },
+ "dropped_by_section": {
+  "astronomical": 11,
+  "biological": 1,
+  "cosmological": 21,
+  "pharmaceutical": 15,
+  "unclassified": 2,
+  "zodiac": 350
+ },
+ "exact_match_share": 0.20489,
+ "inputs": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d"
+ },
+ "kept": 543,
+ "label_tokens": 1186,
+ "label_types": 855,
+ "null2_strata_fallback": 16,
+ "prose_types_total": 10764,
+ "results": {
+  "drop_first_and_last_units": {
+   "denominator": 511,
+   "effect1": -0.015037,
+   "effect2": -0.0673,
+   "null1_mean": 0.173549,
+   "null2_mean": 0.225813,
+   "observed": 0.158513,
+   "p1": 0.8686,
+   "p2": 1.0
+  },
+  "drop_first_unit": {
+   "denominator": 525,
+   "effect1": -0.323348,
+   "effect2": -0.41652,
+   "null1_mean": 0.468109,
+   "null2_mean": 0.561281,
+   "observed": 0.144762,
+   "p1": 1.0,
+   "p2": 1.0
+  },
+  "drop_last_unit": {
+   "denominator": 525,
+   "effect1": -0.040437,
+   "effect2": 0.01378,
+   "null1_mean": 0.168056,
+   "null2_mean": 0.113839,
+   "observed": 0.127619,
+   "p1": 0.9981,
+   "p2": 0.141
+  }
+ },
+ "strata_kept": 39,
+ "unmatched": 943,
+ "unmatched_types": 783,
+ "verdict": {
+  "meaning": "الفرق مفردات",
+  "result": "فشل"
+ }
+}

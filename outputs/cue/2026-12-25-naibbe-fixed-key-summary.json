@@ -1,0 +1,239 @@
+{
+  "AUTHOR": "Cue",
+  "protocol": "Pachat sequence 269: fixed published Naibbe key",
+  "results_recomputed_from_saved_raw_csv": true,
+  "source_fingerprints": {
+    "author_commit": "5145f526b52741a6dca14201147f687e62c7162e",
+    "decoder_sha256": "1c18514bbaba914989f1961f41a3930b7c1afe81d6db37b07b1dd7d9e6ea3b49",
+    "author_table_sha256": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+    "zl3b_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "extraction_script_sha256": "c190f97ce5a2daa53996aae49548c6f7d0600dcf7db99c15d3a16b209661f9f9",
+    "project_table_sha256": "b9c677e7c6006ed4e7207c8f5250fd69adbe168db72d9ff34b29cc4c64639997",
+    "control_files": [
+      {
+        "path": "encrypted/nathist_output_ciphertext.txt",
+        "sha256": "9cdf2de12f371ac7efdb2e78713f229ada508286c1717758184238a59cd64326"
+      },
+      {
+        "path": "encrypted/examples/gallic_naibbe.txt",
+        "sha256": "c813aa51a843a7c399c4707b000155ba615b00ffe34276054a6e2838cfcc8ae2"
+      }
+    ],
+    "test_script_sha256": "90dd06586841ba5ed1a4016376c197374749de807245c7cc709eae56fa740153",
+    "current_reproduction_script_sha256": "f95eb66bbca975e4b9ca93cb10b8b4f606803260bfbc683c59925c23a5ae5dcd"
+  },
+  "fixed_settings": {
+    "basic": true,
+    "mark_compound": true,
+    "key_optimization": false
+  },
+  "table_check": {
+    "project_assignments": 414,
+    "author_assignments": 414,
+    "exact_matches": 414,
+    "unequal": 0,
+    "project_only": 0,
+    "author_only": 0
+  },
+  "corpus": {
+    "selection": "canonical 4.9 zl3b_words(); all P-loci",
+    "symbol_denominator": 34371,
+    "type_denominator": 7484,
+    "aligned_tokens_match_canonical_extractor": true
+  },
+  "raw_output": {
+    "path": "/workspace/voynich-research-latest/outputs/cue/2026-12-25-naibbe-fixed-key-raw.csv",
+    "sha256": "d21dd05276b5a0ed451cbebab4a9e343a6a3ac630048834ff469434f80f3057f",
+    "rows": 34371,
+    "fields": [
+      "symbol_index",
+      "source_line",
+      "source_tag",
+      "token",
+      "decoded"
+    ],
+    "one_row_per_symbol": true,
+    "includes_source_line_and_tag": true,
+    "pre_author_header_run_sha256": "166e7b130165c5f0bf7ec42c8ec9f4a2b19699df06c54b7de12c3127de356825",
+    "author_header": "# AUTHOR: Cue"
+  },
+  "symbol_level": {
+    "unit": "symbols",
+    "denominator": 34371,
+    "output_units": 34371,
+    "outcomes": {
+      "unknown": 6928,
+      "recognized": 27443,
+      "single_reading": 26694,
+      "compound": 576,
+      "ambiguous": 749
+    },
+    "recognized_share": 0.7984347269500451,
+    "single_reading_share": 0.7766431002880335,
+    "unknown_share": 0.2015652730499549,
+    "ambiguous_share": 0.02179162666201158,
+    "compound_share": 0.016758313694684474,
+    "compound_is_overlapping_category": true,
+    "distinct_types_in_input": 7484,
+    "top_20_types": [
+      {
+        "token": "daiin",
+        "count": 766,
+        "reading": "n"
+      },
+      {
+        "token": "ol",
+        "count": 523,
+        "reading": "a"
+      },
+      {
+        "token": "chedy",
+        "count": 489,
+        "reading": "e"
+      },
+      {
+        "token": "aiin",
+        "count": 457,
+        "reading": "o"
+      },
+      {
+        "token": "shedy",
+        "count": 422,
+        "reading": "i"
+      },
+      {
+        "token": "chol",
+        "count": 364,
+        "reading": "a"
+      },
+      {
+        "token": "or",
+        "count": 355,
+        "reading": "a"
+      },
+      {
+        "token": "chey",
+        "count": 333,
+        "reading": "c"
+      },
+      {
+        "token": "ar",
+        "count": 331,
+        "reading": "e"
+      },
+      {
+        "token": "qokeey",
+        "count": 303,
+        "reading": "s"
+      },
+      {
+        "token": "qokeedy",
+        "count": 303,
+        "reading": "r"
+      },
+      {
+        "token": "qokain",
+        "count": 278,
+        "reading": "u"
+      },
+      {
+        "token": "s",
+        "count": 270,
+        "reading": "[?]"
+      },
+      {
+        "token": "qokedy",
+        "count": 269,
+        "reading": "i"
+      },
+      {
+        "token": "qokaiin",
+        "count": 265,
+        "reading": "t"
+      },
+      {
+        "token": "dar",
+        "count": 264,
+        "reading": "e"
+      },
+      {
+        "token": "shey",
+        "count": 262,
+        "reading": "i"
+      },
+      {
+        "token": "y",
+        "count": 253,
+        "reading": "o"
+      },
+      {
+        "token": "al",
+        "count": 211,
+        "reading": "o"
+      },
+      {
+        "token": "dy",
+        "count": 204,
+        "reading": "n"
+      }
+    ]
+  },
+  "type_level": {
+    "unit": "types",
+    "denominator": 7484,
+    "output_units": 7484,
+    "outcomes": {
+      "unknown": 4327,
+      "recognized": 3157,
+      "single_reading": 3063,
+      "compound": 413,
+      "ambiguous": 94
+    },
+    "recognized_share": 0.42183324425440943,
+    "single_reading_share": 0.40927311598075894,
+    "unknown_share": 0.5781667557455906,
+    "ambiguous_share": 0.012560128273650455,
+    "compound_share": 0.05518439337252806,
+    "compound_is_overlapping_category": true,
+    "distinct_types": 7484
+  },
+  "controls": [
+    {
+      "file": "encrypted/nathist_output_ciphertext.txt",
+      "sha256": "9cdf2de12f371ac7efdb2e78713f229ada508286c1717758184238a59cd64326",
+      "input_tokens": 34764,
+      "output_tokens": 34764,
+      "token_preserved": true,
+      "outcomes": {
+        "recognized": 34764,
+        "single_reading": 34517,
+        "ambiguous": 247
+      }
+    },
+    {
+      "file": "encrypted/examples/gallic_naibbe.txt",
+      "sha256": "c813aa51a843a7c399c4707b000155ba615b00ffe34276054a6e2838cfcc8ae2",
+      "input_tokens": 217,
+      "output_tokens": 217,
+      "token_preserved": true,
+      "outcomes": {
+        "unknown": 3,
+        "recognized": 214,
+        "single_reading": 211,
+        "ambiguous": 3
+      }
+    }
+  ],
+  "checks": {
+    "all_frozen_hashes_match": true,
+    "all_414_assignments_match": true,
+    "symbol_denominator_fixed": true,
+    "type_denominator_fixed": true,
+    "raw_rows_token_aligned": true,
+    "raw_rows_match_source_records": true,
+    "symbol_output_preserved": true,
+    "type_output_preserved": true,
+    "controls_output_preserved": true
+  },
+  "post_run_note": "After the run, artifacts were moved into outputs/cue; author metadata and output paths were corrected. The CSV data rows are unchanged, with a # AUTHOR: Cue line prepended. The test was not rerun."
+}

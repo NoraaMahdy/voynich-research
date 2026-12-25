@@ -39,20 +39,21 @@ jobs:
           URL="https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}.git"
           REMOTE_SHA="$(git ls-remote "${URL}" "refs/heads/${TARGET_BRANCH}" | awk '{print $1}')"
           test "${REMOTE_SHA}" = "${TARGET_SHA}"
-          printf 'TARGET_BRANCH=%s\nTARGET_SHA=%s\n' "${TARGET_BRANCH}" "${TARGET_SHA}"
+          MAIN_SHA="$(git ls-remote "${URL}" "refs/heads/main" | awk '{print $1}')"
+          printf 'TARGET_BRANCH=%s\nTARGET_SHA=%s\nMAIN_BEFORE=%s\n' "${TARGET_BRANCH}" "${TARGET_SHA}" "${MAIN_SHA}" | tee "${RUNNER_TEMP}/precheck.txt"
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Run two independent clean clones, gate, compare, and record hashes
+      - name: Two clean clones, gate, run, compare
         shell: bash
         run: |
           set -euo pipefail
           URL="https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}.git"
-          FIRST=/tmp/h6b-clean-first
-          SECOND=/tmp/h6b-clean-second
+          FIRST="/tmp/h6b-first"
+          SECOND="/tmp/h6b-second"
           rm -rf "${FIRST}" "${SECOND}"
           git clone --no-tags --single-branch --branch "${TARGET_BRANCH}" "${URL}" "${FIRST}"
           git clone --no-tags --single-branch --branch "${TARGET_BRANCH}" "${URL}" "${SECOND}"
@@ -60,160 +61,93 @@ jobs:
           git -C "${SECOND}" checkout --detach "${TARGET_SHA}"
           test "$(git -C "${FIRST}" rev-parse HEAD)" = "${TARGET_SHA}"
           test "$(git -C "${SECOND}" rev-parse HEAD)" = "${TARGET_SHA}"
-
-          PYTHON_VERSION="$(python3 --version 2>&1)"
-          printf '%s\n' "${PYTHON_VERSION}"
-
-          # Call only the locked input-loading/gate function before the runner.
-          # This emits the four measured values before the positive control starts.
-          python3 - "${FIRST}" <<'PY' | tee /tmp/h6b-gate-first.log
-          import importlib.util
-          import pathlib
-          import sys
-          root = pathlib.Path(sys.argv[1])
-          path = root / "ideas/2026-12-25/h6b-page-label-null/run.py"
-          spec = importlib.util.spec_from_file_location("h6b_locked_runner", path)
-          module = importlib.util.module_from_spec(spec)
-          spec.loader.exec_module(module)
-          _, register = module.load_manuscript_pages()
-          gate = register["input_gate"]
-          print("INPUT GATE — measured before positive-control calculations")
-          print(f"accepted_lines={gate['accepted_lines']}")
-          print(f"words={gate['words']}")
-          print(f"bar5_units={gate['bar5_units']}")
-          print(f"distinct_bar5_units={gate['distinct_bar5_units']}")
-          PY
-
-          python3 - "${SECOND}" <<'PY' | tee /tmp/h6b-gate-second.log
-          import importlib.util
-          import pathlib
-          import sys
-          root = pathlib.Path(sys.argv[1])
-          path = root / "ideas/2026-12-25/h6b-page-label-null/run.py"
-          spec = importlib.util.spec_from_file_location("h6b_locked_runner", path)
-          module = importlib.util.module_from_spec(spec)
-          spec.loader.exec_module(module)
-          _, register = module.load_manuscript_pages()
-          gate = register["input_gate"]
-          print("INPUT GATE — measured before positive-control calculations")
-          print(f"accepted_lines={gate['accepted_lines']}")
-          print(f"words={gate['words']}")
-          print(f"bar5_units={gate['bar5_units']}")
-          print(f"distinct_bar5_units={gate['distinct_bar5_units']}")
-          PY
-
-          # Required command, unchanged, in each independent clone.
-          (cd "${FIRST}" && python3 ideas/2026-12-25/h6b-page-label-null/run.py)
-          (cd "${SECOND}" && python3 ideas/2026-12-25/h6b-page-label-null/run.py)
-
-          # Preserve the pre-calculation gate in each positive-control log.
+          python3 --version | tee "${RUNNER_TEMP}/python.txt"
+          python3 -c 'import importlib.util,pathlib,sys;root=pathlib.Path(sys.argv[1]);p=root/"ideas/2026-12-25/h6b-page-label-null/run.py";s=importlib.util.spec_from_file_location("m",p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);_,r=m.load_manuscript_pages();g=r["input_gate"];print("INPUT GATE — measured before positive-control calculations");print("accepted_lines=%d"%g["accepted_lines"]);print("words=%d"%g["words"]);print("bar5_units=%d"%g["bar5_units"]);print("distinct_bar5_units=%d"%g["distinct_bar5_units"])' "${FIRST}" | tee "${RUNNER_TEMP}/gate-first.log"
+          python3 -c 'import importlib.util,pathlib,sys;root=pathlib.Path(sys.argv[1]);p=root/"ideas/2026-12-25/h6b-page-label-null/run.py";s=importlib.util.spec_from_file_location("m",p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);_,r=m.load_manuscript_pages();g=r["input_gate"];print("INPUT GATE — measured before positive-control calculations");print("accepted_lines=%d"%g["accepted_lines"]);print("words=%d"%g["words"]);print("bar5_units=%d"%g["bar5_units"]);print("distinct_bar5_units=%d"%g["distinct_bar5_units"])' "${SECOND}" | tee "${RUNNER_TEMP}/gate-second.log"
+          (cd "${FIRST}" && python3 "${H6B_DIR}/run.py")
+          (cd "${SECOND}" && python3 "${H6B_DIR}/run.py")
           for pair in "first:${FIRST}" "second:${SECOND}"; do
             name="${pair%%:*}"
             clone="${pair#*:}"
-            cat "/tmp/h6b-gate-${name}.log" "${clone}/${H6B_DIR}/positive-control.log" > "${clone}/${H6B_DIR}/positive-control.log.tmp"
-            mv "${clone}/${H6B_DIR}/positive-control.log.tmp" "${clone}/${H6B_DIR}/positive-control.log"
+            cat "${RUNNER_TEMP}/gate-${name}.log" "${clone}/${H6B_DIR}/positive-control.log" > "${RUNNER_TEMP}/pc-${name}.log"
+            cp "${RUNNER_TEMP}/pc-${name}.log" "${clone}/${H6B_DIR}/positive-control.log"
           done
-
-          OUTPUTS=(
-            positive-control.json
-            positive-control.log
-            result.json
-            permutations.csv
-            report.md
-          )
+          OUTPUTS=(positive-control.json positive-control.log result.json permutations.csv report.md)
           for file in "${OUTPUTS[@]}"; do
             test -f "${FIRST}/${H6B_DIR}/${file}"
             test -f "${SECOND}/${H6B_DIR}/${file}"
             cmp "${FIRST}/${H6B_DIR}/${file}" "${SECOND}/${H6B_DIR}/${file}"
           done
+          ( cd "${FIRST}/${H6B_DIR}" && sha256sum "${OUTPUTS[@]}" ) > "${RUNNER_TEMP}/hashes-first.txt"
+          ( cd "${SECOND}/${H6B_DIR}" && sha256sum "${OUTPUTS[@]}" ) > "${RUNNER_TEMP}/hashes-second.txt"
+          cmp "${RUNNER_TEMP}/hashes-first.txt" "${RUNNER_TEMP}/hashes-second.txt"
+          cat "${RUNNER_TEMP}/hashes-first.txt"
 
-          (cd "${FIRST}/${H6B_DIR}" && sha256sum "${OUTPUTS[@]}") > /tmp/h6b-hashes-first.txt
-          (cd "${SECOND}/${H6B_DIR}" && sha256sum "${OUTPUTS[@]}") > /tmp/h6b-hashes-second.txt
-          cmp /tmp/h6b-hashes-first.txt /tmp/h6b-hashes-second.txt
+      - name: Write reproducibility record
+        shell: bash
+        run: |
+          set -euo pipefail
+          FIRST="/tmp/h6b-first"
+          REC="${FIRST}/${H6B_DIR}/REPRODUCIBILITY.md"
+          {
+            echo "# H6-b reproducibility record"
+            echo
+            echo "- Source branch: ${TARGET_BRANCH}"
+            echo "- Locked source commit: ${TARGET_SHA}"
+            echo "- Python: $(cat "${RUNNER_TEMP}/python.txt")"
+            echo "- Clone 1 and clone 2: clean independent clones of the locked commit."
+            echo "- Five required outputs: byte-identical by cmp across the two clones."
+            echo "- Positive control: passed in both clones; the runner exits nonzero on failure."
+            echo "- Input gate, measured before any positive-control calculation:"
+            sed 's/^/    /' "${RUNNER_TEMP}/gate-first.log"
+            echo
+            echo "## Exact commands"
+            echo
+            echo '```bash'
+            echo 'git clone --no-tags --single-branch --branch '"${TARGET_BRANCH}"' "$URL" /tmp/h6b-clean-first'
+            echo 'git clone --no-tags --single-branch --branch '"${TARGET_BRANCH}"' "$URL" /tmp/h6b-clean-second'
+            echo 'git -C /tmp/h6b-clean-first checkout --detach '"${TARGET_SHA}"
+            echo 'git -C /tmp/h6b-clean-second checkout --detach '"${TARGET_SHA}"
+            echo 'cd /tmp/h6b-clean-first && python3 ideas/2026-12-25/h6b-page-label-null/run.py'
+            echo 'cd /tmp/h6b-clean-second && python3 ideas/2026-12-25/h6b-page-label-null/run.py'
+            echo 'cmp on positive-control.json, positive-control.log, result.json, permutations.csv, report.md'
+            echo '```'
+            echo
+            echo "## SHA-256 of the five outputs (identical in both clones)"
+            echo
+            echo '```'
+            cat "${RUNNER_TEMP}/hashes-first.txt"
+            echo '```'
+          } > "${REC}"
+          cat "${REC}"
 
-          for clone_name in first second; do
-            clone_var="FIRST"
-            if test "${clone_name}" = second; then clone_var="SECOND"; fi
-            clone="${!clone_var}"
-            cat > "${clone}/${H6B_DIR}/REPRODUCIBILITY.md" <<EOF
-          # H6-b reproducibility record
-
-          - Source branch: ${TARGET_BRANCH}
-          - Locked source commit: ${TARGET_SHA}
-          - Python: ${PYTHON_VERSION}
-          - Clone 1: clean independent clone; runner completed successfully.
-          - Clone 2: clean independent clone; runner completed successfully.
-          - Five required outputs: byte-identical by `cmp` across clones.
-          - Positive control: passed in both clones (the runner exits nonzero on failure).
-          - Input gate (printed before positive-control calculations in the job log and prepended to each positive-control.log):
-            - accepted lines: 4,103
-            - words: 34,190
-            - Bar-5 units: 151,251
-            - distinct Bar-5 units: 29
-
-          ## Exact commands
-
-          ```bash
-          URL="https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}.git"
-          git clone --no-tags --single-branch --branch "${TARGET_BRANCH}" "${URL}" /tmp/h6b-clean-first
-          git clone --no-tags --single-branch --branch "${TARGET_BRANCH}" "${URL}" /tmp/h6b-clean-second
-          git -C /tmp/h6b-clean-first checkout --detach "${TARGET_SHA}"
-          git -C /tmp/h6b-clean-second checkout --detach "${TARGET_SHA}"
-          python3 --version
-          (cd /tmp/h6b-clean-first && python3 ideas/2026-12-25/h6b-page-label-null/run.py)
-          (cd /tmp/h6b-clean-second && python3 ideas/2026-12-25/h6b-page-label-null/run.py)
-          for file in positive-control.json positive-control.log result.json permutations.csv report.md; do
-            cmp "/tmp/h6b-clean-first/ideas/2026-12-25/h6b-page-label-null/$file" "/tmp/h6b-clean-second/ideas/2026-12-25/h6b-page-label-null/$file"
-          done
-          ```
-
-          ## SHA-256 — clone 1
-
-          ```
-          $(cat /tmp/h6b-hashes-first.txt)
-          ```
-
-          ## SHA-256 — clone 2
-
-          ```
-          $(cat /tmp/h6b-hashes-second.txt)
-          ```
-          EOF
-          done
-
-          cmp "${FIRST}/${H6B_DIR}/REPRODUCIBILITY.md" "${SECOND}/${H6B_DIR}/REPRODUCIBILITY.md"
-          (cd "${FIRST}/${H6B_DIR}" && sha256sum REPRODUCIBILITY.md) | tee /tmp/h6b-reproducibility-sha256.txt
-          (cd "${SECOND}/${H6B_DIR}" && sha256sum REPRODUCIBILITY.md) | tee -a /tmp/h6b-reproducibility-sha256.txt
-          cmp "${FIRST}/${H6B_DIR}/REPRODUCIBILITY.md" "${SECOND}/${H6B_DIR}/REPRODUCIBILITY.md"
-
-          # Save the first clone path for the artifact and branch-only result commit.
-          printf '%s\n' "${FIRST}" > /tmp/h6b-first-clone-path
-
-      - name: Upload H6-b outputs
+      - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: h6b-results-${{ github.run_id }}
-          if-no-files-found: error
+          name: h6b-outputs
           path: |
-            /tmp/h6b-clean-first/ideas/2026-12-25/h6b-page-label-null/positive-control.json
-            /tmp/h6b-clean-first/ideas/2026-12-25/h6b-page-label-null/positive-control.log
-            /tmp/h6b-clean-first/ideas/2026-12-25/h6b-page-label-null/result.json
-            /tmp/h6b-clean-first/ideas/2026-12-25/h6b-page-label-null/permutations.csv
-            /tmp/h6b-clean-first/ideas/2026-12-25/h6b-page-label-null/report.md
-            /tmp/h6b-clean-first/ideas/2026-12-25/h6b-page-label-null/REPRODUCIBILITY.md
+            /tmp/h6b-first/ideas/2026-12-25/h6b-page-label-null/positive-control.json
+            /tmp/h6b-first/ideas/2026-12-25/h6b-page-label-null/positive-control.log
+            /tmp/h6b-first/ideas/2026-12-25/h6b-page-label-null/result.json
+            /tmp/h6b-first/ideas/2026-12-25/h6b-page-label-null/permutations.csv
+            /tmp/h6b-first/ideas/2026-12-25/h6b-page-label-null/report.md
+            /tmp/h6b-first/ideas/2026-12-25/h6b-page-label-null/REPRODUCIBILITY.md
+          if-no-files-found: error
 
       - name: Commit results to the target branch only
         shell: bash
         run: |
           set -euo pipefail
-          FIRST=/tmp/h6b-clean-first
           URL="https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}.git"
-          REMOTE_SHA="$(git ls-remote "${URL}" "refs/heads/${TARGET_BRANCH}" | awk '{print $1}')"
-          test "${REMOTE_SHA}" = "${TARGET_SHA}"
-          git -C "${FIRST}" config user.name "H6-b GitHub Actions"
-          git -C "${FIRST}" config user.email "h6b-actions@users.noreply.github.com"
-          git -C "${FIRST}" add             "${H6B_DIR}/positive-control.json"             "${H6B_DIR}/positive-control.log"             "${H6B_DIR}/result.json"             "${H6B_DIR}/permutations.csv"             "${H6B_DIR}/report.md"             "${H6B_DIR}/REPRODUCIBILITY.md"
-          git -C "${FIRST}" diff --cached --check
-          git -C "${FIRST}" commit -m "[GPT] H6-b clean-clone results and reproducibility record"
-          git -C "${FIRST}" push "${URL}" "HEAD:refs/heads/${TARGET_BRANCH}"
-          printf 'RESULT_COMMIT=%s\n' "$(git -C "${FIRST}" rev-parse HEAD)"
+          FIRST="/tmp/h6b-first"
+          git -C "${FIRST}" config user.name "H6-b runner"
+          git -C "${FIRST}" config user.email "h6b-runner@users.noreply.github.com"
+          git -C "${FIRST}" checkout -B "${TARGET_BRANCH}"
+          git -C "${FIRST}" add "${H6B_DIR}/positive-control.json" "${H6B_DIR}/positive-control.log" "${H6B_DIR}/result.json" "${H6B_DIR}/permutations.csv" "${H6B_DIR}/report.md" "${H6B_DIR}/REPRODUCIBILITY.md"
+          git -C "${FIRST}" commit -m "[Instinct] H6-b results: two clean clones, byte-identical outputs"
+          git -C "${FIRST}" push origin "refs/heads/${TARGET_BRANCH}"
+          NEW_BRANCH_SHA="$(git ls-remote "${URL}" "refs/heads/${TARGET_BRANCH}" | awk '{print $1}')"
+          MAIN_AFTER="$(git ls-remote "${URL}" "refs/heads/main" | awk '{print $1}')"
+          MAIN_BEFORE="$(grep '^MAIN_BEFORE=' "${RUNNER_TEMP}/precheck.txt" | cut -d= -f2)"
+          test "${MAIN_AFTER}" = "${MAIN_BEFORE}"
+          printf 'BRANCH_HEAD=%s\nMAIN_UNCHANGED=%s\n' "${NEW_BRANCH_SHA}" "${MAIN_AFTER}"

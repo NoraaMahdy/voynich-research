@@ -111,9 +111,9 @@
       "id": "H6",
       "title": "تجانس الصفحة",
       "priority": 6,
-      "status": "paused-by-order",
+      "status": "open",
       "criterion_ref": "NOTES-new-questions.md#H6",
-      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (ingressevent-01MAN4DV9VQJ15Y71H76S1BRM7، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد"
+      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (ingressevent-01MAN4DV9VQJ15Y71H76S1BRM7، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد · ٢٥ ديسمبر ٢٠٢٦: التشغيل بدأ بأمر المشرف بعد إقفال البروتوكول على ١٠٠٠ خلطة (هاش البروتوكول في أمر المشرف 6da75e4de3aa6b15c63cab907ce58e92b7e02352495b795846971a54489fa743 — رقم سجل، مش متحقق: هاش PROTOCOL-h6.md على main هو ebcc2d0965d4a7572b897e793578824b2ed9e45a839ef846b769222420cbb3c2)."
     },
     {
       "id": "H7",

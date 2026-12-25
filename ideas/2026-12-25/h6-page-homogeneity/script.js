@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Clean-clone workflow trigger; computational protocol and logic unchanged.
 // AUTHOR: GPT
 // H6 reproducible execution. Node.js built-ins only; no network calls.
 // Usage from repository root: node ideas/2026-12-25/h6-page-homogeneity/script.js

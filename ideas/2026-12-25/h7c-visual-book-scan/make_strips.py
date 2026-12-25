@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""H7-c — قص شرائط الهوامش + حد الجَدْلة. **مفيش عدّ ومفيش حساب هنا.**
+"""H7-c — قص شرائط الهوامش + حد الجَدْلة + تقسيم الألواح. **مفيش عدّ ومفيش حساب هنا.**
 
-بيعمل اللي في §٤ و§٥ من PROTOCOL-h7c.md:
+بيعمل اللي في §٤ و§٤-ب و§٥ من PROTOCOL-h7c.md:
   - أربع شرائط هوامش بمقاسات ثابتة، بمقياس ١:١، مقسّمة لسِجِلات ≤ ١٥٠٠ بكسل بتراكب ١٠٠.
   - صفحة كاملة بمقياس ٠٫٥٥.
   - حد الجَدْلة: على ناحية الجَدْلة (يمين للـverso، شمال للـrecto) الشريط الخارجي ٨٪ من العرض
     بيتعتم (× ٠٫٣٥) وبيترسم عليه خط ٢ بكسل — لأنه شريط الورقة اللي قصادها، مش الصفحة دي.
+  - §٤-ب: الكانفس اللي بيخدم أكتر من صفحة (ليبل «A and B» أو «A (part) B») بيتقسم بعرض متساوي
+    على عدد الصفحات اللي في الليبل، بالترتيب من الشمال لليمين. مقاسات §٤ بتتطبق على اللوح نفسه،
+    والتعتيم وخط الجَدْلة بيتشالوا خالص (حد اللوح هو الحد).
 
 الاستخدام:
   python3 make_strips.py --page f115v --images-dir /tmp/h7c-images --out-dir /tmp/h7c-strips
@@ -14,6 +17,7 @@
 import argparse
 import json
 import os
+import re
 import urllib.request
 
 import numpy as np
@@ -27,6 +31,7 @@ OVERLAP = 100
 WHOLE_SCALE = 0.55
 GUTTER_FRAC = 0.08
 DIM = 0.35
+PAGE_RE = re.compile(r"(?<![\d-])(\d+[rv]\d*)(?![\d])")
 
 
 def manifest(cache):
@@ -47,28 +52,38 @@ def label_of(c):
     return str(lab)
 
 
-def find_canvas(m, page):
+def pages_of(label):
+    """§٤-ب: أسماء الصفحات اللي الكانفس بيخدمها، بترتيب ظهورها في الليبل، من غير تكرار."""
+    out = []
+    for m in PAGE_RE.findall(label):
+        if m not in out:
+            out.append(m)
+    return out
+
+
+def base_page(page):
+    """§٤-ب: صفوف زي f70r2 و f89r1 = قسم تاني على نفس الصفحة، مش لوح تاني."""
     want = page[1:] if page.startswith("f") else page
-    by = {}
+    return re.sub(r"\d+$", "", want) if re.search(r"[rv]\d+$", want) else want
+
+
+def find_canvas(m, page):
+    want = base_page(page)
     for c in m["items"]:
         lab = label_of(c)
-        body = c["items"][0]["items"][0]["body"]
-        svc = body.get("service") or []
-        if isinstance(svc, dict):
-            svc = [svc]
-        iid = None
-        if svc:
-            sid = str(svc[0].get("id") or svc[0].get("@id") or "")
-            iid = sid.rstrip("/").split("/")[-1]
-        rec = dict(label=lab, iiif_id=iid or str(c["id"]).rstrip("/").split("/")[-1],
-                   width=int(body["width"]), height=int(body["height"]))
-        by.setdefault(lab, rec)
-        by.setdefault(lab.split()[0], rec)
-    for key in (page, want):
-        if key in by:
-            return by[key]
-    for k, rec in by.items():
-        if want.startswith(k):
+        pgs = pages_of(lab)
+        if want in pgs:
+            body = c["items"][0]["items"][0]["body"]
+            svc = body.get("service") or []
+            if isinstance(svc, dict):
+                svc = [svc]
+            iid = None
+            if svc:
+                sid = str(svc[0].get("id") or svc[0].get("@id") or "")
+                iid = sid.rstrip("/").split("/")[-1]
+            rec = dict(label=lab, iiif_id=iid or str(c["id"]).rstrip("/").split("/")[-1],
+                       width=int(body["width"]), height=int(body["height"]),
+                       pages=pgs, panel_index=pgs.index(want), panels=len(pgs))
             return rec
     raise SystemExit("الصفحة %s مش موجودة في المانيفست" % page)
 
@@ -96,7 +111,7 @@ def fetch(rec, cache):
 
 
 def cut_and_dim(im, side):
-    """بيرجع (صورة معتمة بره حد الجَدْلة, إحداثي الحد)."""
+    """§٥ (صفحة واحدة بس): بيرجع (صورة معتمة بره حد الجَدْلة, إحداثي الحد)."""
     W, H = im.size
     arr = np.asarray(im).astype(np.float32)
     if side == "right":
@@ -121,20 +136,37 @@ def main():
     path = fetch(rec, a.images_dir)
     im = Image.open(path).convert("RGB")
     W, H = im.size
-    side = gutter_side(rec["label"])
-    marked, x_cut = cut_and_dim(im, side)
+    multi = rec["panels"] > 1
 
-    boxes = {
-        "left": (0, H, 0, int(round(0.22 * W))),
-        "right": (0, H, int(round(0.78 * W)), W),
-        "top": (0, int(round(0.10 * H)), 0, W),
-        "bottom": (int(round(0.90 * H)), H, 0, W),
-    }
+    if multi:
+        # §٤-ب: تقسيم متساوي بعرض اللوح، بالترتيب، ومن غير تعتيم ولا خط جَدْلة.
+        n, k = rec["panels"], rec["panel_index"]
+        px0 = int(round(W * k / n))
+        px1 = int(round(W * (k + 1) / n))
+        marked, x_cut, side = im, None, None
+        pw = px1 - px0
+        boxes = {
+            "left": (0, H, px0, px0 + int(round(0.22 * pw))),
+            "right": (0, H, px0 + int(round(0.78 * pw)), px1),
+            "top": (0, int(round(0.10 * H)), px0, px1),
+            "bottom": (int(round(0.90 * H)), H, px0, px1),
+        }
+    else:
+        side = gutter_side(rec["label"])
+        marked, x_cut = cut_and_dim(im, side)
+        px0, px1 = 0, W
+        boxes = {
+            "left": (0, H, 0, int(round(0.22 * W))),
+            "right": (0, H, int(round(0.78 * W)), W),
+            "top": (0, int(round(0.10 * H)), 0, W),
+            "bottom": (int(round(0.90 * H)), H, 0, W),
+        }
+
     made = []
     for name, (y0, y1, x0, x1) in boxes.items():
         crop = marked.crop((x0, y0, x1, y1))
         draw = ImageDraw.Draw(crop)
-        if x0 <= x_cut < x1:
+        if x_cut is not None and x0 <= x_cut < x1:
             draw.line([(x_cut - x0, 0), (x_cut - x0, crop.height - 1)], fill=(0, 200, 0), width=2)
         long_axis = crop.height if name in ("left", "right") else crop.width
         step = SEG - OVERLAP
@@ -154,7 +186,9 @@ def main():
     made.append(dict(view="whole", segment=0, offset=0, size=list(whole.size), path=out))
 
     print(json.dumps(dict(page=a.page, canvas_label=rec["label"], iiif_id=rec["iiif_id"],
-                          width=W, height=H, gutter_side=side, gutter_cut_x=x_cut,
+                          width=W, height=H, pages=rec["pages"], panels=rec["panels"],
+                          panel_index=rec["panel_index"], panel_x=[px0, px1],
+                          gutter_side=side, gutter_cut_x=x_cut, dimmed=bool(x_cut is not None),
                           boxes={k: list(v) for k, v in boxes.items()},
                           views=made), ensure_ascii=False, indent=1))
 

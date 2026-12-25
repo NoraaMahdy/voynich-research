@@ -19,6 +19,9 @@ ZL_SHA256 = "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
 MAP_SHA256 = "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d"
 SPLIT_SHA256 = "58877402e3b20cf9f097e808b946a7fb58cbfaf3ee84584837dbb2f82dd4507b"
 SPLIT_SIZE = 78486
+SPLIT_LINES = 983
+SPLIT_SELECTION_ENTRIES = 934
+EXPECTED_MAP_PAGES = 227
 QUIJOTE_GIT_BLOB = "e162c5cedfeb6818471523efe6bdac5c35396cb7"
 
 EXPECTED_TOTALS = {"A": 107, "B": 78, "UNKNOWN": 42}
@@ -59,28 +62,33 @@ def load_manuscript_pages() -> tuple[dict[str, dict], dict]:
         raise RuntimeError("STOP: records-split-ab-table.csv size/SHA-256 mismatch")
 
     votes = defaultdict(Counter)
+    split_lines = len(sraw.decode("utf-8-sig").splitlines())
+    selection_entries = 0
     with spath.open("r", encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             if row.get("row_type") != "SELECTION_ENTRY":
                 continue
+            selection_entries += 1
             page = row.get("locus", "").split(".", 1)[0]
-            currier = row.get("currier", "")
-            if page and currier in ("A", "B"):
+            currier = row.get("currier", "").strip()
+            if page and currier:
                 votes[page][currier] += 1
+    if split_lines != SPLIT_LINES or selection_entries != SPLIT_SELECTION_ENTRIES:
+        raise RuntimeError(f"STOP: split-table line/entry counts mismatch: {split_lines}/{selection_entries}")
 
     page_hand = {}
     for page, tally in votes.items():
-        if tally["A"] > tally["B"]:
-            page_hand[page] = "A"
-        elif tally["B"] > tally["A"]:
-            page_hand[page] = "B"
-        else:
-            page_hand[page] = "UNKNOWN"
+        highest = max(tally.values())
+        winners = [label for label, count in tally.items() if count == highest]
+        page_hand[page] = winners[0] if len(winners) == 1 and winners[0] in ("A", "B") else "UNKNOWN"
 
     page_map = {}
     with mpath.open("r", encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             page_map[row["page"]] = row["section"]
+
+    if len(page_map) != EXPECTED_MAP_PAGES:
+        raise RuntimeError(f"STOP: section-map page count mismatch: {len(page_map)}")
 
     totals = Counter()
     section_pages = defaultdict(lambda: defaultdict(list))

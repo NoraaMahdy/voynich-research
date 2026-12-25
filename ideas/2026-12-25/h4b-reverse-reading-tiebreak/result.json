@@ -1,0 +1,183 @@
+{
+ "protocol": "ideas/2026-12-25/h4b-reverse-reading-tiebreak/PROTOCOL-h4b.md",
+ "protocol_sha256": "230e65ceeb8c743f4862ffec7a9b6fafb94df70b7b4b40ec9d5ef744ee59ccd8",
+ "script": "ideas/2026-12-25/h4b-reverse-reading-tiebreak/h4b_reverse.py",
+ "script_sha256": "6242b538e4aa28aeb05ea6c6e36ea1d0ce0dbfb9032e182f9168a92963a71eba",
+ "seed": 20261225,
+ "shuffles": 9999,
+ "grid": 20,
+ "n_lines": 3831,
+ "n_tokens": 32778,
+ "n_types": 7047,
+ "n_cells": 333,
+ "hashes": {
+  "inputs/ZL3b-n.txt": {
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "expected": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "match": true
+  },
+  "inputs/section-map-pages.csv": {
+   "sha256": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d",
+   "expected": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d",
+   "match": true
+  },
+  "scripts/invariants.py": {
+   "sha256": "49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0",
+   "expected": "49a62e1c02d615f7487a75bfa2f6cc608b23cb653f725fb7d05615a3b3c41dd0",
+   "match": true
+  },
+  "outputs/instinct/label_vs_text_census.py": {
+   "sha256": "e0604bfe875c968f33e2d63fd2d4542737641b77d60d93d57355f0aa3a882b81",
+   "expected": "e0604bfe875c968f33e2d63fd2d4542737641b77d60d93d57355f0aa3a882b81",
+   "match": true
+  },
+  "ideas/2026-12-25/h4b-reverse-reading-tiebreak/PROTOCOL-h4b.md": {
+   "sha256": "230e65ceeb8c743f4862ffec7a9b6fafb94df70b7b4b40ec9d5ef744ee59ccd8",
+   "expected": "230e65ceeb8c743f4862ffec7a9b6fafb94df70b7b4b40ec9d5ef744ee59ccd8",
+   "match": true
+  }
+ },
+ "lineage": {
+  "ideas/2026-12-25/h4-reverse-reading/PROTOCOL-h4.md": {
+   "sha256": "9907b2410dd54fd2e80c53517cbf3f49c58d45d06e22113d1225cc14fd012d18",
+   "expected": "9907b2410dd54fd2e80c53517cbf3f49c58d45d06e22113d1225cc14fd012d18",
+   "match": true
+  },
+  "ideas/2026-12-25/h4-reverse-reading/h4_reverse.py": {
+   "sha256": "f4fa6faee2398b78b5e9a931ed7450f98970216b65e0baae56058df3dd92ca92",
+   "expected": "f4fa6faee2398b78b5e9a931ed7450f98970216b65e0baae56058df3dd92ca92",
+   "match": true
+  },
+  "ideas/2026-12-25/h4-reverse-reading/result.json": {
+   "sha256": "e996843d04049cdb9f74fafcd7d14984db10e89c4c03d00e73bde4cb57d447d4",
+   "expected": "e996843d04049cdb9f74fafcd7d14984db10e89c4c03d00e73bde4cb57d447d4",
+   "match": true
+  }
+ },
+ "integrity": {
+  "tokens_equal": true,
+  "type_multiset_equal": true,
+  "line_lengths_unchanged": true,
+  "S1_equal": true
+ },
+ "F": {
+  "S1_mean_line_len": 8.555990602975724,
+  "S1_median_line_len": 9.0,
+  "S1_cv_line_len": 0.34813488686730204,
+  "S2_tv_first": 0.311767499955683,
+  "S3_tv_last": 0.27000684178364565,
+  "S6_mi_adjacent": 5.745479013867014,
+  "S6_rs_repeated_pairs": 0.23004110961412236,
+  "S7_out_share_first": 0.5499869485773949,
+  "S7_out_share_all": 0.363567026664226
+ },
+ "R": {
+  "S1_mean_line_len": 8.555990602975724,
+  "S2_tv_first": 0.27000684178364565,
+  "S3_tv_last": 0.311767499955683,
+  "S6_mi_adjacent": 5.745479013867014,
+  "S6_rs_repeated_pairs": 0.23004110961412236,
+  "S7_out_share_first": 0.46045418950665623,
+  "S7_out_share_all": 0.363567026664226
+ },
+ "verdicts": {
+  "S2": {
+   "F": 0.311767499955683,
+   "R": 0.27000684178364565,
+   "R_minus_F": -0.041760658172037335,
+   "null_q2.5": 0.06305444954126031,
+   "null_q50": 0.0719391403778333,
+   "null_q97.5": 0.08207427121912134,
+   "null_width": 0.019019821677861024,
+   "null_mean": 0.07211527026086464,
+   "null_min": 0.0564241691800749,
+   "null_max": 0.09340888585191863,
+   "half_width": 0.009509910838930512,
+   "h4_style_diff_q2.5": -0.24871305041442268,
+   "h4_style_diff_q97.5": -0.22969322873656164,
+   "h4_style_diff_in_band": false,
+   "h4_style_note": "وصفي للمقارنة مع H4 — مش داخل الحكم",
+   "reading_A_applied": false,
+   "reading_A_in_band": null,
+   "reading_B_within_half_width": false,
+   "readings_used": [
+    "B"
+   ],
+   "verdict": "fail",
+   "why": "كل القراءات المنفذة فشل"
+  },
+  "S3": {
+   "F": 0.27000684178364565,
+   "R": 0.311767499955683,
+   "R_minus_F": 0.041760658172037335,
+   "null_q2.5": 0.06318257948765509,
+   "null_q50": 0.07195371363023875,
+   "null_q97.5": 0.08204865932528325,
+   "null_width": 0.01886607983762817,
+   "null_mean": 0.07215321946036747,
+   "null_min": 0.05602180407021863,
+   "null_max": 0.09044645421540405,
+   "half_width": 0.009433039918814085,
+   "h4_style_diff_q2.5": -0.20682426229599055,
+   "h4_style_diff_q97.5": -0.18795818245836238,
+   "h4_style_diff_in_band": false,
+   "h4_style_note": "وصفي للمقارنة مع H4 — مش داخل الحكم",
+   "reading_A_applied": false,
+   "reading_A_in_band": null,
+   "reading_B_within_half_width": false,
+   "readings_used": [
+    "B"
+   ],
+   "verdict": "fail",
+   "why": "كل القراءات المنفذة فشل"
+  }
+ },
+ "descriptive": {
+  "S4": {
+   "gain_F": 0.23965222969481834,
+   "gain_R": 0.197891571522781,
+   "note": "وصفية؛ نفس ضابط S2"
+  },
+  "S5": {
+   "gain_F": 0.1978536223232782,
+   "gain_R": 0.23961428049531552,
+   "note": "وصفية؛ نفس ضابط S3"
+  },
+  "S7": {
+   "out_share_first_F": 0.5499869485773949,
+   "out_share_first_R": 0.46045418950665623,
+   "out_share_all": 0.363567026664226
+  }
+ },
+ "s6_check": {
+  "mi_F": 5.745479013867014,
+  "mi_R": 5.745479013867014,
+  "mi_abs_diff": 0.0,
+  "mi_tolerance": 1e-09,
+  "rs_F": 0.23004110961412236,
+  "rs_R": 0.23004110961412236,
+  "rs_equal": true,
+  "mi_over_H_F": 0.5596858854743434,
+  "mi_over_H_R": 0.5596858854743434,
+  "passed": true,
+  "role": "فحص ثبات (بند ٥.١) — مش إحصائية بحكم",
+  "shuffle_mean_mi": 5.891317903460592,
+  "shuffle_min_mi": 5.858691075234164,
+  "shuffle_max_mi": 5.924316146585209,
+  "shuffle_mean_rs": 0.17704187940471597,
+  "miller_madow_bits": 907.2924308433151,
+  "K_rows": 6016,
+  "K_cols": 6054,
+  "N_pairs": 28947,
+  "log2_N_pairs": 14.821126217940428
+ },
+ "n_adjudicated": 2,
+ "rule_branch": "n=2",
+ "overall": "fail",
+ "overall_reason": "إحصائية واحدة على الأقل فشلت في كل القراءات المنفذة",
+ "numeric_branch": {
+  "evaluable": false,
+  "reason": "محرّك القيم المقفول v3.4 بيثبت هاشات مدخلاته على مانيفست ثابت، وبيتشغّل مرة واحدة بالتصميم (MAX_PIPELINE_RUNS: 1)، ومسار تفريغه مكتوب بالمسار الكامل. المواصفة المقفولة مالهاش طريق لتشغيله على متن محوَّل، وتعديله بيكسر التجميد. الفرع غير قابل للتقييم هنا ومحتاج بروتوكول رقمي منفصل — ومش بيعطّل الحكم (بند ٧.٢)."
+ },
+ "stopped": false
+}

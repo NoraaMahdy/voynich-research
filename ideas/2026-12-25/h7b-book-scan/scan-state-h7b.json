@@ -1,0 +1,61 @@
+{
+ "status": "scan_failed",
+ "stop_condition": 1,
+ "otsu_base": 108,
+ "control_attempts": [
+  {
+   "threshold_name": "otsu",
+   "threshold": 108,
+   "n": 0,
+   "n_red": 0,
+   "max_dy": null,
+   "match": false,
+   "ok": false
+  },
+  {
+   "threshold_name": "otsu-10",
+   "threshold": 97,
+   "n": 0,
+   "n_red": 0,
+   "max_dy": null,
+   "match": false,
+   "ok": false
+  },
+  {
+   "threshold_name": "otsu+10",
+   "threshold": 119,
+   "n": 0,
+   "n_red": 0,
+   "max_dy": null,
+   "match": false,
+   "ok": false
+  },
+  {
+   "threshold_name": "110",
+   "threshold": 110,
+   "n": 0,
+   "n_red": 0,
+   "max_dy": null,
+   "match": false,
+   "ok": false
+  },
+  {
+   "threshold_name": "120",
+   "threshold": 120,
+   "n": 0,
+   "n_red": 0,
+   "max_dy": null,
+   "match": false,
+   "ok": false
+  },
+  {
+   "threshold_name": "130",
+   "threshold": 130,
+   "n": 0,
+   "n_red": 0,
+   "max_dy": null,
+   "match": false,
+   "ok": false
+  }
+ ]
+}

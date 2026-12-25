@@ -642,7 +642,8 @@
     },
     {
       "id": "analysis",
-      "owner": "agent-01MAES9S3V5NXD147EG5KDYGVR",
+      "owner": "instinct",
+      "owner_note": "٢٥ ديسمبر ٢٠٢٦: الوكيل القديم agent-01MAES9S3V5NXD147EG5KDYGVR اتقفل، وكان لسه مكتوب كمالك للخط. الخط الداخلي ملكه instinct. H7 واقف paused-by-order، فأي تنفيذ عليه محتاج كلمة نورا الأول — والمالك جاهز.",
       "scope": "H1 (خلص Failed)، H3 (pending-replication) والتكرار",
       "last_activity": "2026-12-22T17:19:00+02:00"
     },

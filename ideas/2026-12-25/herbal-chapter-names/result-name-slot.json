@@ -1,0 +1,116 @@
+{
+ "bindings": {
+  "A2_fail_D": 0.5,
+  "A2_fail_ratio": 0.8,
+  "A2_success_D": 0.7,
+  "A_fail_conc": 0.2,
+  "A_fail_ratio_T3": 1.5,
+  "A_success_conc": 0.4,
+  "A_success_ratio_T3": 3.0,
+  "A_success_ratio_recipes": 3.0,
+  "B_control_min_eligible": 10,
+  "SB_fail_ratio": 0.4,
+  "SB_min_chain": 3,
+  "SB_min_pairs": 8,
+  "SB_success_ratio": 0.6,
+  "chain_function": "longest_chain",
+  "chain_rule": "longest_only",
+  "concentration_formula": "share_of_eligible_pages_with_top_type_at_position",
+  "min_eligible_pages": 100,
+  "min_tokens_opening": 4,
+  "min_tokens_prose": 4,
+  "name_normalization": "lower_strip_space_punct",
+  "name_slot_conc_threshold": 0.4,
+  "opening_line_prefixes": [
+   "@",
+   "*"
+  ],
+  "opening_line_type": "P",
+  "token_normalizer_source": "outputs/instinct/label_vs_text_census.py",
+  "unit_function": "su",
+  "unit_source": "scripts/invariants.py"
+ },
+ "control_recipes": {
+  "T1": {
+   "D": 0.96,
+   "concentration": 0.08,
+   "distinct_types": 24,
+   "n": 25,
+   "position": "T1",
+   "top_count": 2,
+   "top_type": "pchedal"
+  },
+  "eligible_pages": 25,
+  "executable": true,
+  "pages_in_section": 25
+ },
+ "eligible_pages": 124,
+ "herbal_pages": 129,
+ "herbal_pages_with_opening": 126,
+ "inputs": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d"
+ },
+ "name_slot": {
+  "D": 0.959677,
+  "distinct_types": 119,
+  "position": "T1",
+  "rule_applied": "T2_if_conc_T1_ge_threshold_else_T1",
+  "share_of_pages_with_distinct_type": 0.959677
+ },
+ "positions": [
+  {
+   "D": 0.959677,
+   "concentration": 0.024194,
+   "distinct_types": 119,
+   "n": 124,
+   "position": "T1",
+   "top_count": 3,
+   "top_type": "pchor"
+  },
+  {
+   "D": 0.895161,
+   "concentration": 0.032258,
+   "distinct_types": 111,
+   "n": 124,
+   "position": "T2",
+   "top_count": 4,
+   "top_type": "shey"
+  },
+  {
+   "D": 0.943548,
+   "concentration": 0.024194,
+   "distinct_types": 117,
+   "n": 124,
+   "position": "T3",
+   "top_count": 3,
+   "top_type": "shol"
+  },
+  {
+   "D": 0.895161,
+   "concentration": 0.032258,
+   "distinct_types": 111,
+   "n": 124,
+   "position": "T4",
+   "top_count": 4,
+   "top_type": "dy"
+  }
+ ],
+ "stage_a": {
+  "conc_T1": 0.024194,
+  "conc_T3": 0.024194,
+  "conc_recipes_T1": 0.08,
+  "control_b_executable": true,
+  "ratio_T1_over_T3": 1.0,
+  "ratio_T1_over_recipes": 0.302425,
+  "verdict": "فشل"
+ },
+ "stage_a2": {
+  "computed": false,
+  "verdict": "ما اتحسبش — Stage A مش نجاح"
+ },
+ "stage_b": {
+  "reason": "مفيش ملف أزواج مؤكدة",
+  "verdict": "غير قابل للتنفيذ"
+ }
+}

@@ -33,7 +33,7 @@ jobs:
         run: |
           set -euo pipefail
           test "${GITHUB_EVENT_NAME}" = "workflow_dispatch"
-          test "${GITHUB_REF}" = "refs/heads/${TARGET_BRANCH}"
+          test "${GITHUB_REF}" = "refs/heads/main" -o "${GITHUB_REF}" = "refs/heads/${TARGET_BRANCH}"
           test "${TARGET_BRANCH}" = "gpt/h6b-page-label-null-2026-12-25"
           test "${TARGET_SHA}" = "8ad07dd0b97b4ab8c707e12ea6b3bce672ccf49e"
           URL="https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}.git"

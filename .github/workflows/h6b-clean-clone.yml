@@ -154,10 +154,17 @@ jobs:
           ## Exact commands
 
           ```bash
-          git clone --no-tags --single-branch --branch "${TARGET_BRANCH}" "${URL}" CLONE
-          git -C CLONE checkout --detach "${TARGET_SHA}"
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}.git"
+          git clone --no-tags --single-branch --branch "${TARGET_BRANCH}" "${URL}" /tmp/h6b-clean-first
+          git clone --no-tags --single-branch --branch "${TARGET_BRANCH}" "${URL}" /tmp/h6b-clean-second
+          git -C /tmp/h6b-clean-first checkout --detach "${TARGET_SHA}"
+          git -C /tmp/h6b-clean-second checkout --detach "${TARGET_SHA}"
           python3 --version
-          python3 ideas/2026-12-25/h6b-page-label-null/run.py
+          (cd /tmp/h6b-clean-first && python3 ideas/2026-12-25/h6b-page-label-null/run.py)
+          (cd /tmp/h6b-clean-second && python3 ideas/2026-12-25/h6b-page-label-null/run.py)
+          for file in positive-control.json positive-control.log result.json permutations.csv report.md; do
+            cmp "/tmp/h6b-clean-first/ideas/2026-12-25/h6b-page-label-null/$file" "/tmp/h6b-clean-second/ideas/2026-12-25/h6b-page-label-null/$file"
+          done
           ```
 
           ## SHA-256 — clone 1

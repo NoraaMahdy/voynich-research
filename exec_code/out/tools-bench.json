@@ -1,0 +1,20 @@
+{
+  "region_px": [
+    622,
+    1103
+  ],
+  "variants": {
+    "block": {
+      "mark_coverage": 0.0903,
+      "marks_components": 149,
+      "seconds": 0.1,
+      "threshold": 26.6
+    },
+    "median31": {
+      "mark_coverage": 0.0888,
+      "marks_components": 153,
+      "seconds": 4.63,
+      "threshold": 25.9
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "conversion": {
+  "brahmi": {
+   "tool": "aksharamukha 2.3",
+   "from": "IAST",
+   "sentences_total": 84,
+   "sentences_roundtrip_ok": 84
+  },
+  "kharosthi": {
+   "tool": "aksharamukha 2.3",
+   "from": "IAST",
+   "sentences_total": 84,
+   "sentences_roundtrip_ok": 84
+  },
+  "cypriot-syllabary": {
+   "tool": "جدول إشارات pyaegean 0.82.4 (syllabogram -> Unicode)",
+   "inscriptions": 178,
+   "tokens_total": 1759,
+   "tokens_mapped": 1724
+  },
+  "linear-b": {
+   "tool": "جدول إشارات pyaegean 0.82.4 + مطابقة qe/qo/qi إلى kwe/kwo/kwi",
+   "inscriptions": 18,
+   "tokens_total": 216,
+   "tokens_mapped": 199
+  }
+ },
+ "removed_latin_letters": {
+  "arabic": 61,
+  "armenian": 531,
+  "church-slavonic": 40,
+  "georgian": 1622,
+  "hebrew": 10092,
+  "linear-b": 72,
+  "syriac": 1688
+ },
+ "note": "الأرقام دي من تشغيل التحويل نفسه. سكربت التحويل في tools/derive_texts.py، ومصادر التحويل (بصماتها في manifest.json) تُنزَّل من الروابط المسجلة."
+}

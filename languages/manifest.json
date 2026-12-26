@@ -1,0 +1,724 @@
+{
+ "title": "فهرس لغات بنصوص بخطها الأصلي (يونيكود)",
+ "branch": "language-index-20261226",
+ "generated": "2026-12-26",
+ "total": 22,
+ "counts": {
+  "مباشر": 12,
+  "مباشر-عيّنة": 1,
+  "مش-متاح": 5,
+  "مشتق": 3,
+  "مشتق-عيّنة": 1
+ },
+ "text_files": 17,
+ "total_chars": 3597989,
+ "entries": [
+  {
+   "id": "ancient-greek",
+   "ar": "يوناني قديم",
+   "en": "Ancient Greek",
+   "script": "الأبجدية اليونانية",
+   "unicode_block": "U+0370–03FF و U+1F00–1FFF",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY-NC-SA 2.5 (غير تجاري)",
+   "method_ar": "استخراج عمود FORM من ملف CoNLL-U (تعليق نحوي على نصوص بيرسيوس)، وإبقاء الحروف والعلامات فقط.",
+   "why_source_ar": "بيرسيوس مصدر يوناني قديم مرقمن معروف، والملف نفسه منشور بخط يونيكود لا تفريغ لاتيني، ورخصته معلنة.",
+   "rejection_reason_ar": "",
+   "limits_ar": "النص متصل ومنشور بخطه؛ لا يوجد فيه تفريغ لاتيني أصلاً.",
+   "sources": [
+    {
+     "path": "texts/greek.conllu",
+     "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Ancient_Greek-Perseus/master/grc_perseus-ud-train.conllu",
+     "sha256": "1358c5b76007063d83b25ebf871ee41bfd07feb32ad62985f892ba368ad71221",
+     "bytes": 14826658
+    }
+   ],
+   "source_sha256_combined": "4d2f158916c6ade10fb749b49d71dae827849973ed9d36627f5672e52cce16a3",
+   "text_file": "languages/texts/ancient-greek.txt",
+   "chars": 713926,
+   "native_pct": 100.0,
+   "latin_letters_removed": 0,
+   "text_sha256": "b0a9fba871d9ff41bd27dfe8c3128b5172e721ce0f647bbaa5f2262c59013cab"
+  },
+  {
+   "id": "coptic",
+   "ar": "قبطي",
+   "en": "Coptic",
+   "script": "القبطية",
+   "unicode_block": "U+2C80–2CFF",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY 4.0",
+   "method_ar": "استخراج عمود FORM من CoNLL-U لمتن سكريب توريوم (عهد جديد صعيدي وشنوتي).",
+   "why_source_ar": "سكريب توريوم أكبر متن قبطي مرقمن بخط قبطي يونيكود ورخصته مفتوحة (CC BY).",
+   "rejection_reason_ar": "",
+   "limits_ar": "—",
+   "sources": [
+    {
+     "path": "texts/coptic.conllu",
+     "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Coptic-Scriptorium/master/cop_scriptorium-ud-train.conllu",
+     "sha256": "aa6fa27ce7e25b9cbb8afaee4a3a9b2c4042d1190d11d54c3ca2483dd4078bac",
+     "bytes": 3708988
+    }
+   ],
+   "source_sha256_combined": "0565c381fef1dda4cfb2a76eb386ab7be7acb940c1d415773a44473facee9c65",
+   "text_file": "languages/texts/coptic.txt",
+   "chars": 93231,
+   "native_pct": 88.69,
+   "latin_letters_removed": 0,
+   "text_sha256": "16f2ff04e0fa8b693fac56a4bc141764cff24b12d7ceed82b0e7d8b086286d44"
+  },
+  {
+   "id": "syriac",
+   "ar": "سرياني",
+   "en": "Syriac",
+   "script": "السريانية",
+   "unicode_block": "U+0700–074F",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "المستودع MIT، ونص الفشيطا في الملك العام",
+   "method_ar": "تحميل ملفات نصية جاهزة (plain 0.2) من مستودع ETCBC ودمج أربعة أسفار.",
+   "why_source_ar": "نسخة ETCBC هي الفشيطا بخط سرياني يونيكود مباشرة، بدون تفريغ، ورخصتها واضحة.",
+   "rejection_reason_ar": "",
+   "limits_ar": "فيه علامات تشكيل سريانية (نسبة أحرف الكتلة ٨٨٪ والباقي علامات تركيب).",
+   "sources": [
+    {
+     "path": "src/peshitta_Genesis.txt",
+     "url": "https://raw.githubusercontent.com/ETCBC/peshitta/master/plain/0.2/Genesis.txt",
+     "sha256": "aee2a1d0cefbd66c8a6666d97352d83bc03b15fb71f415ae694fe6e724ab2685",
+     "bytes": 208287
+    },
+    {
+     "path": "src/peshitta_Exodus.txt",
+     "url": "https://raw.githubusercontent.com/ETCBC/peshitta/master/plain/0.2/Exodus.txt",
+     "sha256": "d3a2a30d3992edbf15cb58b615c34944e771d9ab593b5f43436383d447f9e81a",
+     "bytes": 178506
+    },
+    {
+     "path": "src/peshitta_Matthew.txt",
+     "url": "https://raw.githubusercontent.com/ETCBC/peshitta/master/plain/0.2/Matthew.txt",
+     "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+     "bytes": 14
+    },
+    {
+     "path": "src/peshitta_Psalms.txt",
+     "url": "https://raw.githubusercontent.com/ETCBC/peshitta/master/plain/0.2/Psalms.txt",
+     "sha256": "2cf17f607a34af8d28612ea59a5683cabfb4695b9d4608cc03428cefd26e830c",
+     "bytes": 215763
+    }
+   ],
+   "source_sha256_combined": "59d8682b22efc48115d146bccfac894fd4143f678a96791f4268eaa0b8cfde29",
+   "text_file": "languages/texts/syriac.txt",
+   "chars": 277457,
+   "native_pct": 93.8,
+   "latin_letters_removed": 1688,
+   "text_sha256": "073f0787ca4222eadcaa55fa80390769545a22a18024ba61f91b5f434f22be90"
+  },
+  {
+   "id": "armenian",
+   "ar": "أرمني",
+   "en": "Armenian",
+   "script": "الأرمنية",
+   "unicode_block": "U+0530–058F",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY-SA 4.0",
+   "method_ar": "استخراج عمود FORM من CoNLL-U (ArmTDP).",
+   "why_source_ar": "متن أرمني مرقمن بخطه ورخصته مفتوحة؛ بدائل مثل نسخ الكتاب المقدس من ebible لم نتأكد من رخصتها.",
+   "rejection_reason_ar": "",
+   "limits_ar": "—",
+   "sources": [
+    {
+     "path": "texts/armenian.conllu",
+     "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Armenian-ArmTDP/master/hy_armtdp-ud-train.conllu",
+     "sha256": "ff3a446b751d56668a9e40ce8490d297b62fc31164ccf94e8baea10f87697987",
+     "bytes": 11099360
+    }
+   ],
+   "source_sha256_combined": "46ace10fd1c065ddeab62d9ca7324efa169df9e5b9d73c408959b12e42695fea",
+   "text_file": "languages/texts/armenian.txt",
+   "chars": 419305,
+   "native_pct": 99.07,
+   "latin_letters_removed": 531,
+   "text_sha256": "2698536d7965ea133748f9c4b794d0bb87fc5376e7d7fa5d4cdc37dc75a1bd84"
+  },
+  {
+   "id": "georgian",
+   "ar": "جورجي",
+   "en": "Georgian",
+   "script": "الجورجية",
+   "unicode_block": "U+10A0–10FF",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY-SA 4.0",
+   "method_ar": "استخراج عمود FORM من CoNLL-U (GLC).",
+   "why_source_ar": "متن جورجي مرقمن بخط مخطوطة (mkhedruli) ورخصته مفتوحة.",
+   "rejection_reason_ar": "",
+   "limits_ar": "—",
+   "sources": [
+    {
+     "path": "texts/georgian.conllu",
+     "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Georgian-GLC/master/ka_glc-ud-train.conllu",
+     "sha256": "3db2b2ec574b01bc5880b6603cece9aaad52d7f625db6d3275768645dea00b5a",
+     "bytes": 5775515
+    }
+   ],
+   "source_sha256_combined": "c4d0e831e44a7a2085e7553b7d38002f92a643634d7aca24c303fa885b4db75e",
+   "text_file": "languages/texts/georgian.txt",
+   "chars": 242975,
+   "native_pct": 99.33,
+   "latin_letters_removed": 1622,
+   "text_sha256": "493fee73a7c668031cec3dc7c3ad45b89a9aab92aae33296dde461fb77ccaff3"
+  },
+  {
+   "id": "church-slavonic",
+   "ar": "سلافي/سيريلي قديم",
+   "en": "Old Church Slavonic",
+   "script": "السيريلية القديمة (وبقايا غلاغوليتسا)",
+   "unicode_block": "U+0400–052F",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY-NC-SA 4.0 (غير تجاري)",
+   "method_ar": "استخراج عمود FORM من CoNLL-U (PROIEL، قانون ماريانوس).",
+   "why_source_ar": "PROIEL مصدر أكاديمي معروف لصيغة سيريلية قديمة بخطها، وبديل TITUS كان غير متاح وقت العمل.",
+   "rejection_reason_ar": "",
+   "limits_ar": "٩٩١ حرفاً غلاغوليتسا داخل الملف (بقايا من المصدر)، والباقي سيريلية.",
+   "sources": [
+    {
+     "path": "texts/ocs.conllu",
+     "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_Church_Slavonic-PROIEL/master/cu_proiel-ud-train.conllu",
+     "sha256": "3f1a3b7fa963cc2813a856026d9d092b282eda0fd57348372217182c69ac6418",
+     "bytes": 17712659
+    }
+   ],
+   "source_sha256_combined": "2b3a456a8dade4c7952e2d95914eaf4df361457ff25b93e6de43e41b1f8a8ac1",
+   "text_file": "languages/texts/church-slavonic.txt",
+   "chars": 814994,
+   "native_pct": 96.68,
+   "latin_letters_removed": 40,
+   "text_sha256": "159256ebd4ee0b38cc71bb6d249f2327a159af9bba3412c9ae43abbe4a23ec40"
+  },
+  {
+   "id": "hebrew",
+   "ar": "عبري",
+   "en": "Hebrew",
+   "script": "العبرية المربعة",
+   "unicode_block": "U+0590–05FF",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY 4.0 (نص Westminster Leningrad Codex في الملك العام)",
+   "method_ar": "تحميل XML سفر التكوين من morphhb، حذف الوسوم، وإبقاء الحروف وعلامات التشكيل.",
+   "why_source_ar": "مخطوط لينينغراد مربع بخط عبري يونيكود مع تشكيل كامل، ورخصته CC BY.",
+   "rejection_reason_ar": "",
+   "limits_ar": "اتشال ١٠٠٩٢ حرفاً لاتينياً كانت ملاحظات محرر (BHS) داخل المصدر، مش نص عبري.",
+   "sources": [
+    {
+     "path": "texts/hebrew.xml",
+     "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml",
+     "sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+     "bytes": 1859928
+    }
+   ],
+   "source_sha256_combined": "c591385f6b064807513a8dfb5a61c09a2fe3a51b36d19c087abb9cfa120c76fc",
+   "text_file": "languages/texts/hebrew.txt",
+   "chars": 163359,
+   "native_pct": 99.85,
+   "latin_letters_removed": 10092,
+   "text_sha256": "5c03deb5995d3d24e2808ebdd6be4601beb1f2421bad0e10073fd530d6209367"
+  },
+  {
+   "id": "arabic",
+   "ar": "عربي",
+   "en": "Arabic",
+   "script": "العربية",
+   "unicode_block": "U+0600–06FF",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY-NC-SA 3.0 (غير تجاري)",
+   "method_ar": "استخراج عمود FORM من CoNLL-U (PADT).",
+   "why_source_ar": "متن عربي معاصر مرقمن بخطه من بنك شجري أكاديمي، ورخصته معلنة.",
+   "rejection_reason_ar": "",
+   "limits_ar": "اتشال ٦١ حرفاً لاتينياً (أسماء شركات لاتينية داخل النص الأصلي).",
+   "sources": [
+    {
+     "path": "texts/arabic.conllu",
+     "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PADT/master/ar_padt-ud-train.conllu",
+     "sha256": "753c5a8f4fb43c7f990f790c53cfe07181a72bda1e0a81febff64384391805fb",
+     "bytes": 40697805
+    }
+   ],
+   "source_sha256_combined": "5bddc747cc9d4dc0425bf04659de85fd67d3e901ce91be3a0620a4708e396189",
+   "text_file": "languages/texts/arabic.txt",
+   "chars": 852580,
+   "native_pct": 98.86,
+   "latin_letters_removed": 61,
+   "text_sha256": "534066dfd1b26dbcbc1fecaeb1ee7cd45ab69a29001e57647f9580bcf1ed0791"
+  },
+  {
+   "id": "avestan",
+   "ar": "أفستا",
+   "en": "Avestan",
+   "script": "الأفستانية",
+   "unicode_block": "U+10B00–10B3F",
+   "status": "مباشر-عيّنة",
+   "access_date": "2026-12-26",
+   "license": "CC BY-SA 4.0",
+   "method_ar": "استخراج كل الأحرف الأفستانية من نص مقالة ويكيبيديا (أبجدية + صلاة أهونا ويريا).",
+   "why_source_ar": "النسخ المنشورة الكاملة (avesta.org) تفريغ لاتيني، ولم نجد متناً أفستياً كاملاً بخطه برخصة واضحة.",
+   "rejection_reason_ar": "",
+   "limits_ar": "١١٧ حرفاً فقط: ده أبجدية وصلاة قصيرة، مش متن. لا يُستخدم للمقارنة الإحصائية الواسعة.",
+   "sources": [
+    {
+     "path": "src/wiki_avestan.txt",
+     "url": "https://en.wikipedia.org/w/index.php?title=Avestan_alphabet&action=raw",
+     "sha256": "62639db111e24b978dce645ef0ecbe21dad56f40b3e9235975a2b3d6f0bbf9bc",
+     "bytes": 21511
+    }
+   ],
+   "source_sha256_combined": "96cf7bf2e0cfe87658a8246f12565962a55e38b7f60775c5b70c14c748bd8f7c",
+   "text_file": "languages/texts/avestan.txt",
+   "chars": 117,
+   "native_pct": 100.0,
+   "latin_letters_removed": 0,
+   "text_sha256": "4a1b75f7f282b22527518a4ef6645a933972a9e1b1ef589a8311d978c4f348b7"
+  },
+  {
+   "id": "pahlavi",
+   "ar": "فاهلي (بازند)",
+   "en": "Book Pahlavi (Pazand)",
+   "script": "البهلوية الكتابية",
+   "unicode_block": "لا توجد كتلة",
+   "status": "مش-متاح",
+   "access_date": "2026-12-26",
+   "license": "—",
+   "method_ar": "—",
+   "why_source_ar": "—",
+   "rejection_reason_ar": "البهلوية الكتابية (Book Pahlavi) غير مشفّرة في يونيكود. المشفّر فقط البهلوية النقشية U+10B60 والبهلوية المزمورية U+10B80، وليس فيهما نصوص بهلوية كتابية. وبازند يُكتب بخط أفستا لا بخط بهلوي.",
+   "limits_ar": "لا ملف، ولا يمكن إنشاء نص «بخط بهلوي» في يونيكود.",
+   "sources": [],
+   "source_sha256_combined": null,
+   "text_file": "",
+   "chars": 0,
+   "native_pct": null,
+   "latin_letters_removed": 0,
+   "text_sha256": null
+  },
+  {
+   "id": "kharosthi",
+   "ar": "خاروشتي",
+   "en": "Kharoṣṭhī",
+   "script": "الخاروشتية",
+   "unicode_block": "U+10A00–10A5F",
+   "status": "مشتق",
+   "access_date": "2026-12-26",
+   "license": "المصدر GPLv3 (حسب README)، وأداة التحويل aksharamukha 2.3 رخصتها MIT",
+   "method_ar": "تحويل آلي من التفريغ العلمي (IAST) لنقوش أشوكا إلى خط خاروشتي بأداة aksharamukha، مع تحقق بالرجوع: أُعيد كل سطر إلى IAST وقورن بالأصل.",
+   "why_source_ar": "هذا هو التفريغ العلمي الوحيد المتاح لنقوش أشوكا الغانداريّة؛ ولا يوجد متن خاروشتي منشور بترميز يونيكود.",
+   "rejection_reason_ar": "",
+   "limits_ar": "مشتق: التحويل آلي من تفريغ علمي، مش نسخ من الحجر. ٨٤ جملة من ٨٤ رجعت مطابقة بعد الرجوع.",
+   "sources": [
+    {
+     "path": "texts/prakrit.conllu",
+     "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Prakrit-DIPI/master/pra_dipi-ud-test.conllu",
+     "sha256": "0c3265517d2f4726d81bfa4b158f3d76582e69f5af4d33a0bdac06486a2addf0",
+     "bytes": 94323
+    }
+   ],
+   "source_sha256_combined": "6de4a67db6c7a741d7476e223961e4f799a35867a6120cb972ddd3986393d1ef",
+   "text_file": "languages/texts/kharosthi.txt",
+   "chars": 4320,
+   "native_pct": 98.54,
+   "latin_letters_removed": 0,
+   "text_sha256": "cd624efa6504cb4072f66c8c45a6009ff2f7465ce4a3cc2c055994225654f8c9"
+  },
+  {
+   "id": "brahmi",
+   "ar": "براهمي",
+   "en": "Brāhmī",
+   "script": "البراهمية",
+   "unicode_block": "U+11000–1107F",
+   "status": "مشتق",
+   "access_date": "2026-12-26",
+   "license": "المصدر GPLv3 (حسب README)، وأداة التحويل aksharamukha 2.3 رخصتها MIT",
+   "method_ar": "نفس الطريقة: تحويل IAST إلى براهمي بأداة aksharamukha، وتحقق بالرجوع لكل جملة.",
+   "why_source_ar": "لا يوجد متن براهمي منشور بترميز يونيكود برخصة واضحة؛ تفريغ نقوش أشوكا هو الأساس العلمي المتاح.",
+   "rejection_reason_ar": "",
+   "limits_ar": "مشتق، ٨٤ جملة من ٨٤ مطابقة بالرجوع.",
+   "sources": [
+    {
+     "path": "texts/prakrit.conllu",
+     "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Prakrit-DIPI/master/pra_dipi-ud-test.conllu",
+     "sha256": "0c3265517d2f4726d81bfa4b158f3d76582e69f5af4d33a0bdac06486a2addf0",
+     "bytes": 94323
+    }
+   ],
+   "source_sha256_combined": "6de4a67db6c7a741d7476e223961e4f799a35867a6120cb972ddd3986393d1ef",
+   "text_file": "languages/texts/brahmi.txt",
+   "chars": 4203,
+   "native_pct": 98.5,
+   "latin_letters_removed": 0,
+   "text_sha256": "2fd3172d3503a1aa546ca0c813745a9c2e37de82b3c61587abd31a7d23f479cb"
+  },
+  {
+   "id": "linear-b",
+   "ar": "الخط الميسيني المقطعي (Linear B)",
+   "en": "Linear B (Mycenaean Greek)",
+   "script": "Linear B",
+   "unicode_block": "U+10000–100FF",
+   "status": "مشتق-عيّنة",
+   "access_date": "2026-12-26",
+   "license": "MIT (pyaegean)، وجدول الإشارات مبني على بيانات يونيكود",
+   "method_ar": "تحويل التفريغ المقطعي (a-na-qo-ta) إلى إشارات يونيكود عبر جدول الإشارات المرفق، مع مطابقة qe/qo/qi إلى kwe/kwo/kwi.",
+   "why_source_ar": "لا يوجد متن Linear B منشور بترميز يونيكود. DAMOS و LiBER ينشران تفريغاً لاتينياً، ولم نتمكن من تصدير متن كامل.",
+   "rejection_reason_ar": "",
+   "limits_ar": "عيّنة ١٨ نقشاً قصيراً (٢٣٥ حرفاً). ١٩٩ من ٢١٦ مقطعة تحولت؛ الباقي إشارات غير مقطعية (أيديوغرامات وأرقام) استُبدلت بعلامة فراغ.",
+   "sources": [
+    {
+     "path": "src/linearb_sample.json",
+     "url": "https://raw.githubusercontent.com/ryanpavlicek/pyaegean/main/src/aegean/data/bundled/linearb/sample_inscriptions.json",
+     "sha256": "8ee299f222ff1c97885542e49b0870aa45fc399b176c7a4652e10796ab38d0df",
+     "bytes": 6870
+    },
+    {
+     "path": "src/linearb_signs.json",
+     "url": "https://raw.githubusercontent.com/ryanpavlicek/pyaegean/main/src/aegean/data/bundled/linearb/signs.json",
+     "sha256": "2e6171e1445336a167750f0fb4d1305338431c59a7542b0be6db2e5c2f1310d9",
+     "bytes": 35817
+    }
+   ],
+   "source_sha256_combined": "f745ad5faf70f786f1b96b5b5fb8f6c7d0110e80f36552c7c175970a4955b5c1",
+   "text_file": "languages/texts/linear-b.txt",
+   "chars": 235,
+   "native_pct": 84.68,
+   "latin_letters_removed": 72,
+   "text_sha256": "3394335190d28230fe0a7ff39082585e6ecdea189e0bbb791148294314249c97"
+  },
+  {
+   "id": "cypriot-syllabary",
+   "ar": "قبرصي مقطعي",
+   "en": "Cypriot syllabary",
+   "script": "القبرصية المقطعية",
+   "unicode_block": "U+10800–1083F",
+   "status": "مشتق",
+   "access_date": "2026-12-26",
+   "license": "MIT (pyaegean)، والنقوش عن طبعة IG XV 1 الرقمية (TELOTA، أكاديمية برلين)",
+   "method_ar": "تحويل ١٧٨ نقشاً من التفريغ المقطعي إلى إشارات يونيكود بجدول الإشارات، وحذف علامات التحرير (linea، vacat).",
+   "why_source_ar": "طبعة IG XV 1 الرقمية هي المرجع العلمي لكل النقوش المقطعية القبرصية، ونسختها المتاحة تفريغ لاتيني فقط.",
+   "rejection_reason_ar": "",
+   "limits_ar": "١٧٢٤ من ١٧٥٩ مقطعة تحولت (٩٨٪)؛ المواضع الناقصة والمشكوك فيها بعلامة … .",
+   "sources": [
+    {
+     "path": "src/cypriot_ig.json",
+     "url": "https://raw.githubusercontent.com/ryanpavlicek/pyaegean/main/src/aegean/data/bundled/cypriot/ig_inscriptions.json",
+     "sha256": "905c884d06eacd33d05fa77526ba945e069860d9303d5164bf0eaad20ff2e781",
+     "bytes": 71928
+    },
+    {
+     "path": "src/cypriot_signs.json",
+     "url": "https://raw.githubusercontent.com/ryanpavlicek/pyaegean/main/src/aegean/data/bundled/cypriot/signs.json",
+     "sha256": "b47f1c4af30be3b1e18f7c168de7bc3795494f1c2b8d74bc06b8946003856c3a",
+     "bytes": 6975
+    }
+   ],
+   "source_sha256_combined": "4a01496f7dc990368506ec39a98c569e49f6ba7334f87f19bd68a4b94d43ef94",
+   "text_file": "languages/texts/cypriot-syllabary.txt",
+   "chars": 1917,
+   "native_pct": 89.93,
+   "latin_letters_removed": 0,
+   "text_sha256": "f37da9f4bc5ac62d6fc4dca0e2ada61025229c3aa85e50eb4cda0e522a544629"
+  },
+  {
+   "id": "akkadian",
+   "ar": "أكادي (مسماري)",
+   "en": "Akkadian (cuneiform)",
+   "script": "المسمارية",
+   "unicode_block": "U+12000–1257F",
+   "status": "مش-متاح",
+   "access_date": "2026-12-26",
+   "license": "—",
+   "method_ar": "—",
+   "why_source_ar": "—",
+   "rejection_reason_ar": "المتون الأكادية الكبيرة (ORACC و CDLI) تُنشر بتفريغ مسماري لاتيني (ATF)، وليست نصاً مسمارياً بترميز يونيكود. أداة Cuneify تحوّل ATF إلى يونيكود لكنها تحتاج قائمة إشارات لكل مشروع وتعمل عبر واجهة CGI تُرجع صفحة HTML، فما قدرناش نتحقق من صحة الناتج على متن كامل.",
+   "limits_ar": "لا ملف. التحويل بدون قائمة إشارات معتمدة ينتج مسماريات خاطئة، وده يفسد أي مقارنة شكل.",
+   "sources": [],
+   "source_sha256_combined": null,
+   "text_file": "",
+   "chars": 0,
+   "native_pct": null,
+   "latin_letters_removed": 0,
+   "text_sha256": null
+  },
+  {
+   "id": "egyptian-hieroglyphs",
+   "ar": "هيروغليفي مصري",
+   "en": "Egyptian hieroglyphs",
+   "script": "الهيروغليفية المصرية",
+   "unicode_block": "U+13000–1342F",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "غير مذكورة في الموقع (النصوص محوّلة من JSesh ومن متن سانت أندروز)",
+   "method_ar": "استخراج كل أحرف الكتلة الهيروغليفية من ١٤ صفحة نص في موقع «Ancient Egyptian texts in Unicode».",
+   "why_source_ar": "الموقع الوحيد اللي لقيناه بينشر نصوصاً مصرية بخط هيروغليفي يونيكود جاهزاً، مش تفريغ ولا صور.",
+   "rejection_reason_ar": "",
+   "limits_ar": "٦٦٠١ علامة موزعة على ١٤ نصاً، مقسمة بمقاطع لأن الموقع يفصل بين مجموعات الإشارات. الرخصة غير مذكورة، فالمصدر للبحث الداخلي لا لإعادة النشر.",
+   "sources": [
+    {
+     "path": "src/hiero_BritishMuseumEA101.html",
+     "url": "https://nederhof.github.io/hierojax/texts/BritishMuseumEA101.html",
+     "sha256": "6bac0ca0ff52f9b46beb7ae8724a7f123be0edcd1a3724741abaad3c1717f68a",
+     "bytes": 10059
+    },
+    {
+     "path": "src/hiero_BritishMuseumEA162.html",
+     "url": "https://nederhof.github.io/hierojax/texts/BritishMuseumEA162.html",
+     "sha256": "3ebfed6b6fa486aae48b3a01ef2d955f991ee5a3f382b8026c8ce97797656dd7",
+     "bytes": 5455
+    },
+    {
+     "path": "src/hiero_BritishMuseumEA562.html",
+     "url": "https://nederhof.github.io/hierojax/texts/BritishMuseumEA562.html",
+     "sha256": "e3784770e3472fc29f30cef9857c34bcf6475338c3c187ea1886d80202a4854b",
+     "bytes": 5728
+    },
+    {
+     "path": "src/hiero_TutankhamunCoffin.html",
+     "url": "https://nederhof.github.io/hierojax/texts/TutankhamunCoffin.html",
+     "sha256": "a5d9c6e643642f61655a5c834be4467a59cfdd8901a4dcdc2789d74bb54d8567",
+     "bytes": 18873
+    },
+    {
+     "path": "src/hiero_TutankhamunGoldMask.html",
+     "url": "https://nederhof.github.io/hierojax/texts/TutankhamunGoldMask.html",
+     "sha256": "af60501d85858c1d1e1e19fd4ac629103d92bed87fad1c545721ffbc106a4a0e",
+     "bytes": 4772
+    },
+    {
+     "path": "src/hiero_CT160s2p.html",
+     "url": "https://nederhof.github.io/hierojax/texts/CT160s2p.html",
+     "sha256": "3d2ec888195434f6ba05263885db8517e74020532b1e67727691a4fca4a7d756",
+     "bytes": 4352
+    },
+    {
+     "path": "src/hiero_CT404b5c.html",
+     "url": "https://nederhof.github.io/hierojax/texts/CT404b5c.html",
+     "sha256": "1b3ea42cdc517452e900bb0c21c55bb8ce208dc2e35577ef98305cfab7138dd3",
+     "bytes": 6663
+    },
+    {
+     "path": "src/hiero_LouvreE25550.html",
+     "url": "https://nederhof.github.io/hierojax/texts/LouvreE25550.html",
+     "sha256": "e21109ffae27d58eeb947ee88443c697bdba6921ef48cfd0390df490054ada23",
+     "bytes": 1416
+    },
+    {
+     "path": "src/hiero_LouvreN3026.html",
+     "url": "https://nederhof.github.io/hierojax/texts/LouvreN3026.html",
+     "sha256": "06f83afcb963d794e5e54ec3595d96787b3617d15a8461e2a278c6c8f685037a",
+     "bytes": 2353
+    },
+    {
+     "path": "src/hiero_OBerlin12398.html",
+     "url": "https://nederhof.github.io/hierojax/texts/OBerlin12398.html",
+     "sha256": "8e68b539e6c087fa530dde99984b427566a5d8b61bfd1b542a5a76a66a776303",
+     "bytes": 4456
+    },
+    {
+     "path": "src/hiero_OCairo25338.html",
+     "url": "https://nederhof.github.io/hierojax/texts/OCairo25338.html",
+     "sha256": "f9affad6a2793ed7e63cd0086168ea9ac0a7dd4705753a01a521233c6517114a",
+     "bytes": 6305
+    },
+    {
+     "path": "src/hiero_OGardiner4.html",
+     "url": "https://nederhof.github.io/hierojax/texts/OGardiner4.html",
+     "sha256": "df0b5317cf46cd62d7b072d4fe83dbb038631f4c690e5984753172aad0895ce7",
+     "bytes": 2320
+    },
+    {
+     "path": "src/hiero_ODM118.html",
+     "url": "https://nederhof.github.io/hierojax/texts/ODM118.html",
+     "sha256": "e9b5615e8b8e40243c8891d397dc33b6a4cccec39e0d2cd5740ba4a5242ef26c",
+     "bytes": 2076
+    },
+    {
+     "path": "src/hiero_Kah10.html",
+     "url": "https://nederhof.github.io/hierojax/texts/Kah10.html",
+     "sha256": "5ac2a217a6b5ec82d446a9d55a2de7648df9c792294885baa42c174a5363c24b",
+     "bytes": 2569
+    }
+   ],
+   "source_sha256_combined": "79ff7d93b901f1d4afaa6a34f868372988f0b2797c23341f56300f77750bee30",
+   "text_file": "languages/texts/egyptian-hieroglyphs.txt",
+   "chars": 6601,
+   "native_pct": 100.0,
+   "latin_letters_removed": 0,
+   "text_sha256": "002b90a2bf034977cd5341b5174b1754f7e2aa2355a7c1c2b74a032b609e0f4b"
+  },
+  {
+   "id": "demotic",
+   "ar": "ديموطيقي",
+   "en": "Demotic Egyptian",
+   "script": "الديموطيقية",
+   "unicode_block": "لا توجد كتلة",
+   "status": "مش-متاح",
+   "access_date": "2026-12-26",
+   "license": "—",
+   "method_ar": "—",
+   "why_source_ar": "—",
+   "rejection_reason_ar": "الديموطيقية غير مشفّرة في يونيكود حتى الآن (لا كتلة لها في المعيار). كل المتون الديموطيقية الرقمية تفريغ لاتيني أو صور.",
+   "limits_ar": "لا ملف، ولا يمكن تمثيل الخط في يونيكود.",
+   "sources": [],
+   "source_sha256_combined": null,
+   "text_file": "",
+   "chars": 0,
+   "native_pct": null,
+   "latin_letters_removed": 0,
+   "text_sha256": null
+  },
+  {
+   "id": "ugaritic",
+   "ar": "أوغاريتي",
+   "en": "Ugaritic",
+   "script": "الأوغاريتية المسمارية الأبجدية",
+   "unicode_block": "U+10380–1039F",
+   "status": "مش-متاح",
+   "access_date": "2026-12-26",
+   "license": "—",
+   "method_ar": "—",
+   "why_source_ar": "—",
+   "rejection_reason_ar": "الكتلة موجودة في يونيكود، لكن كل المتون الرقمية اللي وصلنالها تفريغ لاتيني: متن Ugaritic Corpus (DT-UCPH/cuc) ملفات text-fabric بحروف لاتينية، ومقالات ويكيبيديا فيها جدول الأبجدية فقط. مفيش متن أوغاريتي بخطه منشور برخصة نعتمد عليها.",
+   "limits_ar": "لا ملف.",
+   "sources": [],
+   "source_sha256_combined": null,
+   "text_file": "",
+   "chars": 0,
+   "native_pct": null,
+   "latin_letters_removed": 0,
+   "text_sha256": null
+  },
+  {
+   "id": "phoenician",
+   "ar": "فينيقي",
+   "en": "Phoenician",
+   "script": "الفينيقية",
+   "unicode_block": "U+10900–1091F",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY-SA 4.0",
+   "method_ar": "استخراج كل الأحرف الفينيقية من نص مقالة ويكيبيديا عن تابوت أشمون عزر، بترتيب الكلمات كما في المقالة.",
+   "why_source_ar": "المقالة تنشر النقش كاملاً (٢٢ سطراً) بخط فينيقي يونيكود مع الترجمة، ومصدرها منشور ورخصته واضحة. قاعدة DPPC كانت بتعرض تفريغاً لاتينياً فقط عند السحب.",
+   "rejection_reason_ar": "",
+   "limits_ar": "١٠٠٦ أحرف: النقش كامل لكنه نقش واحد، مش متن كبير.",
+   "sources": [
+    {
+     "path": "src/wiki_phoenician.txt",
+     "url": "https://en.wikipedia.org/w/index.php?title=Sarcophagus_of_Eshmunazar_II&action=raw",
+     "sha256": "ab072a1398c686c290689efa9d3ea99186ec06cf7775a92045cf19097439dd5f",
+     "bytes": 85191
+    }
+   ],
+   "source_sha256_combined": "45941b74b5f18b66056afff58b771db9f6a7a4c1f0d5a09965a8b132e488bbce",
+   "text_file": "languages/texts/phoenician.txt",
+   "chars": 1006,
+   "native_pct": 100.0,
+   "latin_letters_removed": 0,
+   "text_sha256": "1fc5b7da903e2244e8f48412ef63aa3de71357dcdbd614faa711fce9c07cd911"
+  },
+  {
+   "id": "etruscan",
+   "ar": "إتروسكي",
+   "en": "Etruscan",
+   "script": "الإيطالية القديمة (Old Italic)",
+   "unicode_block": "U+10300–1032F",
+   "status": "مش-متاح",
+   "access_date": "2026-12-26",
+   "license": "—",
+   "method_ar": "—",
+   "why_source_ar": "—",
+   "rejection_reason_ar": "الوحيد اللي لقيناه وفيه سلسلة إشارات Old Italic هو متن OpenEtruscan على Zenodo (doi 10.5281/zenodo.20075836)، والموقع ردّ ٤٠٣ «حركة غير معتادة» فما نزلش. مستودع المشروع على GitHub فيه كود مش متن. مقالات ويكيبيديا الإتروسكية فيها جداول أبجدية فقط (١٦ إلى ٣٣ حرفاً).",
+   "limits_ar": "لا ملف.",
+   "sources": [],
+   "source_sha256_combined": null,
+   "text_file": "",
+   "chars": 0,
+   "native_pct": null,
+   "latin_letters_removed": 0,
+   "text_sha256": null
+  },
+  {
+   "id": "glagolitic",
+   "ar": "غلاغوليتسا",
+   "en": "Glagolitic",
+   "script": "الغلاغوليتسية",
+   "unicode_block": "U+2C00–2C5F",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "CC BY-SA 4.0",
+   "method_ar": "استخراج الأحرف الغلاغوليتسية من نص مقالة لوح باشكا.",
+   "why_source_ar": "اللوح أقدم نص غلاغوليتسي معروف ومنشور كاملاً بخطه في المقالة؛ TITUS (اللي فيه نماذج أكبر) كان لا يستجيب وقت العمل، ونسخة هلسنكي تفريغ لاتيني.",
+   "rejection_reason_ar": "",
+   "limits_ar": "٣٤٣ حرفاً: نقش واحد كامل.",
+   "sources": [
+    {
+     "path": "src/wiki_glagolitic.txt",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ba%C5%A1ka_tablet&action=raw",
+     "sha256": "1f3b9a9125d19a5c2336c3f29e33dd7f1fb49c0f6d771ddeae79d3b9a1ed8bb0",
+     "bytes": 22793
+    }
+   ],
+   "source_sha256_combined": "2015c4b2023252aa14580ab70ce4e2f0778f38de764a2a574142665572d4c62c",
+   "text_file": "languages/texts/glagolitic.txt",
+   "chars": 343,
+   "native_pct": 100.0,
+   "latin_letters_removed": 0,
+   "text_sha256": "c683a089f7b68693818ac00d64a7ba01773baa360c9e91617cd1a1b0aaf297a5"
+  },
+  {
+   "id": "runic",
+   "ar": "روني",
+   "en": "Runic",
+   "script": "الرونية",
+   "unicode_block": "U+16A0–16FF",
+   "status": "مباشر",
+   "access_date": "2026-12-26",
+   "license": "المستودع MIT (ونصوصه عن ويكيبيديا CC BY-SA 4.0)",
+   "method_ar": "جمع نصوص رونية يونيكود من متن cltk الصغير، ومن مقالتي حجر روك وأحجار يلينغ.",
+   "why_source_ar": "قاعدة Samnordisk runtextdatabas تُنشر بتفريغ لاتيني معياري (Rundata)، فاستخدمنا النصوص اللي منشورة فعلاً بالرونية.",
+   "rejection_reason_ar": "",
+   "limits_ar": "١٤٢٠ حرفاً من عدة نقوش، مش متن كامل.",
+   "sources": [
+    {
+     "path": "src/runes_denmark.py",
+     "url": "https://raw.githubusercontent.com/cltk/old_norse_runes_corpus/master/denmark/data.py",
+     "sha256": "e1ece5600afb331b4c4f352a3514ce55e75877075e901608941fef923162affd",
+     "bytes": 876
+    },
+    {
+     "path": "src/runes_sweden.py",
+     "url": "https://raw.githubusercontent.com/cltk/old_norse_runes_corpus/master/sweden/data.py",
+     "sha256": "d44fea0069b0466d0c76adaaf3c8e9b1856f121336b957b4f56cf5aabef9ea7d",
+     "bytes": 1697
+    },
+    {
+     "path": "src/wiki_runic_rok.txt",
+     "url": "https://en.wikipedia.org/w/index.php?title=R%C3%B6k_runestone&action=raw",
+     "sha256": "990d24a7620168b9e7428d9b9584dc250d190541b550a50748632312613c80cd",
+     "bytes": 26466
+    },
+    {
+     "path": "src/wiki_runic_jelling.txt",
+     "url": "https://en.wikipedia.org/w/index.php?title=Jelling_stones&action=raw",
+     "sha256": "eaa627a4f6e3bff5097f108b38dca9ca98d87ac3eef87e4060324044d9946c5e",
+     "bytes": 19065
+    }
+   ],
+   "source_sha256_combined": "12db40b3b815ec9a519d77e80648d325c9132a88af55c98519e07af1ee29257c",
+   "text_file": "languages/texts/runic.txt",
+   "chars": 1420,
+   "native_pct": 100.0,
+   "latin_letters_removed": 0,
+   "text_sha256": "434c3c4d3cee22108c01f7589168426d41030de8b7f2039b9a19cdf7ea483830"
+  }
+ ]
+}

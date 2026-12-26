@@ -1,0 +1,35 @@
+{
+  "registry_records": 27761,
+  "glottolog_languoids_loaded": 27275,
+  "iso6393_current_rows_loaded": 7928,
+  "iso6393_matched_to_glottolog": 7830,
+  "iso6393_unmatched_rows_added": 98,
+  "retired_codes_loaded": 388,
+  "manual_additions_loaded": 0,
+  "iso_language_types": {
+    "not_classified": 19445,
+    "L": 7083,
+    "E": 602,
+    "H": 215,
+    "C": 24,
+    "S": 4,
+    "retired": 388
+  },
+  "glottolog_levels": {
+    "dialect": 13773,
+    "family": 4879,
+    "language": 8623,
+    "not_classified": 486
+  },
+  "sources": {
+    "glottolog": "https://zenodo.org/records/24104033/files/glottolog_languoid.csv.zip?download=1",
+    "iso6393": "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3.tab",
+    "retirements": "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3_Retirements.tab"
+  },
+  "limitations": [
+    "هذا سجل فهرسة واسع مبني على مصدرين معياريين، وليس برهانًا على أن أي تصنيف لغوي عالمي مكتمل نهائيًا.",
+    "العائلات اللغوية محفوظة بسجل Glottolog لكن is_language_candidate=false لها.",
+    "الرموز المتقاعدة محفوظة كمعرّفات تاريخية منفصلة ولا تُدمج تلقائيًا مع رمز بديل.",
+    "لا يحتوي سجل اللغات وحده على نصوص كل لغة؛ فهرس النصوص يُبنى في خطوة منفصلة من الملفات ومصادر corpora الموثقة."
+  ]
+}

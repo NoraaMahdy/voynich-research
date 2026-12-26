@@ -10,18 +10,26 @@ sha256 of every output.
 
 Prints one JSON result. Exit code 0 = PASS, 3 = FAIL.
 
-Claim format (paths are relative to the claim file's directory unless "root"
-says otherwise; "expect_exit" and "timeout" are optional):
+Claim format (paths are relative to the claim's root, which defaults to the
+claim file's own directory; "expect_exit" and "timeout" are optional):
 
     {
       "id": "name of the claim",
       "command": "python3 pkg/pipeline.py compare",
       "workdir": ".",                      optional, cwd for the command
+      "root": "..",                        optional, must stay inside the claim
+                                           directory or its repository
       "expect_exit": 0,                    optional, default 0
       "timeout": 120,                      optional, seconds
       "inputs":  [{"path": "pkg/pipeline.py", "sha256": "..."}],
       "outputs": [{"path": "pkg/out/refusal.json", "sha256": "..."}]
     }
+
+What this tool is not: a sandbox. It runs the command in a temporary directory
+and compares the temporary tree and the claim root before and after the run, so
+a write outside the declared outputs is detected afterwards. It does not stop a
+program from writing anywhere on the machine, and it does not isolate the
+network.
 """
 import argparse
 import hashlib
@@ -38,10 +46,13 @@ import time
 EXIT_PASS = 0
 EXIT_FAIL = 3
 DEFAULT_TIMEOUT = 120
+SNAPSHOT_CAP = 20000
+IGNORED_DIRS = {"__pycache__", ".git"}
 
 # Commands refused before anything runs. Each entry is (pattern, reason).
-# The list is deliberately short and readable: it blocks the classic ways a
-# claim could damage the machine or its data, not every dangerous program.
+# This list is a second line, not the main guard: the command must also be a
+# script from the claim (see ALLOWED_PROGRAMS / check_command_policy), and the
+# tree is compared after the run.
 BLOCKED_PATTERNS = [
     (re.compile(r"\brm\s+(-[A-Za-z]*[rR][A-Za-z]*|-[A-Za-z]*[fF][A-Za-z]*)"),
      "recursive or forced delete (rm -r / rm -f)"),
@@ -61,17 +72,25 @@ BLOCKED_PATTERNS = [
      "recursive chmod/chown from the root"),
     (re.compile(r">\s*/(etc|boot|sys|proc|usr|bin|sbin|lib)/"),
      "writing into a system directory"),
-    (re.compile(r"\b(curl|wget)\b[^|;&]*\|\s*(ba|z|k|da)?sh\b"),
-     "piping a download into a shell"),
     (re.compile(r"\bkill\s+(-9\s+)?-1\b"),
      "killing every process"),
 ]
+
+# The command runs one script from the claim, never inline code.
+ALLOWED_PROGRAMS = {"python3", "python", "bash", "sh", "node"}
+INLINE_FLAGS = {"-c", "-e", "-p", "-m", "--eval", "--print"}
+SHELL_META_RE = re.compile(r"[|;&<>`]|\$\(")
 
 TIMESTAMP_RE = re.compile(
     r"\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(:\d{2})?"          # 2026-12-26T16:33:01
     r"|\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} +\d{1,2} \d{2}:\d{2}:\d{2} \d{4}\b"  # ctime
     r"|\b1[6-9]\d{8}\b"                                    # unix epoch seconds
 )
+
+ISOLATION_NOTE = ("not a sandbox: writes outside the temporary directory are not "
+                  "prevented; the temporary tree and the claim root are compared "
+                  "before and after the run, so such a change is reported after it "
+                  "happened")
 
 
 class ClaimError(Exception):
@@ -86,25 +105,70 @@ def sha256_file(path):
     return h.hexdigest()
 
 
-def safe_relpath(path, what):
-    """A relative path that stays inside the sandbox. Absolute paths and '..' are refused."""
+def is_within(path, base):
+    try:
+        path = os.path.realpath(path)
+        base = os.path.realpath(base)
+        return os.path.commonpath([path, base]) == base
+    except ValueError:
+        return False
+
+
+def find_repo_root(start):
+    cur = os.path.realpath(start)
+    while True:
+        if os.path.exists(os.path.join(cur, ".git")):
+            return cur
+        parent = os.path.dirname(cur)
+        if parent == cur:
+            return None
+        cur = parent
+
+
+def resolve_root(claim_path, claim):
+    """The base directory for the claim's paths. Must stay inside the claim
+    file's directory, or inside that directory's repository."""
+    claim_dir = os.path.dirname(os.path.abspath(claim_path))
+    raw = claim.get("root")
+    if raw is None:
+        return claim_dir
+    if not isinstance(raw, str) or not raw.strip():
+        raise ClaimError("'root' must be a non-empty string when given")
+    if os.path.isabs(raw) or re.match(r"^[A-Za-z]:", raw):
+        raise ClaimError("'root' must be relative to the claim file, not absolute ('%s')" % raw)
+    root = os.path.realpath(os.path.join(claim_dir, raw))
+    allowed = [os.path.realpath(claim_dir)]
+    repo = find_repo_root(claim_dir)
+    if repo:
+        allowed.append(repo)
+    if not any(is_within(root, base) for base in allowed):
+        raise ClaimError("root '%s' resolves to %s, which is outside the claim directory %s "
+                         "and outside its repository" % (raw, root, claim_dir))
+    return root
+
+
+def member_relpath(root, path, what):
+    """A relative path that stays inside root. Absolute paths and escapes are refused."""
     if not isinstance(path, str) or not path.strip():
         raise ClaimError("%s: path must be a non-empty string" % what)
     p = path.strip().replace("\\", "/")
     if os.path.isabs(p) or re.match(r"^[A-Za-z]:", p):
         raise ClaimError("%s: '%s' is absolute; use a path relative to the claim's root" % (what, path))
-    norm = os.path.normpath(p)
-    if norm == "." or norm.startswith("../") or norm == "..":
+    rel = os.path.normpath(p)
+    if rel == "." or rel == ".." or rel.startswith("../"):
         raise ClaimError("%s: '%s' points outside the claim's root" % (what, path))
-    return norm
+    target = os.path.realpath(os.path.join(root, rel))
+    if not is_within(target, root):
+        raise ClaimError("%s: '%s' resolves outside the claim's root (%s)" % (what, path, target))
+    return rel
 
 
-def workdir_rel(claim):
+def workdir_rel(claim, root):
     """The command's cwd, relative to the claim's root. '.' means the root itself."""
     wd = claim.get("workdir")
     if wd is None or str(wd).strip() in ("", "."):
         return "."
-    return safe_relpath(wd, "workdir")
+    return member_relpath(root, wd, "workdir")
 
 
 def check_claim_shape(claim):
@@ -115,23 +179,25 @@ def check_claim_shape(claim):
     for key in ("inputs", "outputs"):
         value = claim.get(key)
         if value is None:
-            raise ClaimError("claim needs '%s' (a list, possibly empty)" % key)
+            raise ClaimError("claim needs '%s' (a list; outputs must have at least one entry)" % key)
         if not isinstance(value, list):
             raise ClaimError("'%s' must be a list" % key)
         for i, item in enumerate(value):
             if not isinstance(item, dict):
                 raise ClaimError("%s[%d] must be an object" % (key, i))
-            safe_relpath(item.get("path"), "%s[%d].path" % (key, i))
+            if not isinstance(item.get("path"), str) or not item["path"].strip():
+                raise ClaimError("%s[%d].path must be a non-empty string" % (key, i))
             digest = item.get("sha256")
             if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", digest.strip()):
                 raise ClaimError("%s[%d].sha256 must be a 64-character hex digest" % (key, i))
+    if not claim["outputs"]:
+        raise ClaimError("claim has no outputs: there is nothing to verify, so it cannot pass")
     expect_exit = claim.get("expect_exit", 0)
     if not isinstance(expect_exit, int):
         raise ClaimError("'expect_exit' must be an integer")
     timeout = claim.get("timeout", DEFAULT_TIMEOUT)
     if not isinstance(timeout, (int, float)) or timeout <= 0:
         raise ClaimError("'timeout' must be a positive number of seconds")
-    workdir_rel(claim)
 
 
 def blocked_reason(command):
@@ -141,13 +207,81 @@ def blocked_reason(command):
     return None
 
 
-def check_inputs(inputs, base_dir):
+def check_command_string(command):
+    if SHELL_META_RE.search(command):
+        raise ClaimError("shell metacharacters (| ; & < > ` or $( ) are not allowed in the "
+                         "command; put the steps in a script inside the package")
+
+
+def check_command_policy(argv, dest_root):
+    """The command must run a script file from the claim, never inline code."""
+    prog = os.path.basename(argv[0])
+    if prog not in ALLOWED_PROGRAMS:
+        raise ClaimError("only a script interpreter may run the claim (%s); got '%s'"
+                         % (", ".join(sorted(ALLOWED_PROGRAMS)), argv[0]))
+    for arg in argv[1:]:
+        if arg in INLINE_FLAGS or arg.startswith("--eval="):
+            raise ClaimError("inline code is not allowed ('%s'): the command must run a "
+                             "script file from the claim" % arg)
+        if len(arg) > 2 and (arg.startswith("-c") or arg.startswith("-e")):
+            raise ClaimError("inline code is not allowed ('%s')" % arg)
+        if "\n" in arg or "\r" in arg:
+            raise ClaimError("inline code is not allowed (an argument contains a newline)")
+    script = next((a for a in argv[1:] if not a.startswith("-")), None)
+    if script is None:
+        raise ClaimError("the command must name a script file, e.g. 'python3 pkg/run.py'")
+    if os.path.isabs(script) or re.match(r"^[A-Za-z]:", script):
+        raise ClaimError("the script path must be relative to the claim's root, not absolute")
+    rel = os.path.normpath(script)
+    if rel == ".." or rel.startswith("../"):
+        raise ClaimError("the script path points outside the claim's root")
+    if not os.path.isfile(os.path.join(dest_root, rel)):
+        raise ClaimError("the script '%s' is not one of the claim's inputs (not found in "
+                         "the sandbox)" % script)
+    return rel
+
+
+def snapshot_tree(root, cap=SNAPSHOT_CAP):
+    """(path -> (size, mtime_ns)) for every file under root. Returns (entries, truncated)."""
+    entries = {}
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in IGNORED_DIRS]
+        for name in filenames:
+            if name.endswith(".pyc"):
+                continue
+            full = os.path.join(dirpath, name)
+            try:
+                st = os.lstat(full)
+            except OSError:
+                continue
+            entries[os.path.relpath(full, root)] = (st.st_size, st.st_mtime_ns)
+            if len(entries) > cap:
+                return entries, True
+    return entries, False
+
+
+def diff_snapshots(before, after, allowed):
+    problems = []
+    for rel, sig in sorted(after.items()):
+        if rel in allowed:
+            continue
+        if rel not in before:
+            problems.append("%s (new file)" % rel)
+        elif before[rel] != sig:
+            problems.append("%s (changed)" % rel)
+    for rel in sorted(before):
+        if rel not in after and rel not in allowed:
+            problems.append("%s (deleted)" % rel)
+    return problems
+
+
+def check_inputs(inputs, root):
     """Return (checks, ok). Every input must exist and match its recorded sha256."""
     checks = []
     ok = True
     for item in inputs:
-        rel = safe_relpath(item["path"], "input")
-        src = os.path.join(base_dir, rel)
+        rel = member_relpath(root, item["path"], "input")
+        src = os.path.join(root, rel)
         want = item["sha256"].strip().lower()
         if not os.path.isfile(src):
             checks.append({"what": "input: %s" % rel, "ok": False,
@@ -165,21 +299,21 @@ def check_inputs(inputs, base_dir):
     return checks, ok
 
 
-def stage_inputs(inputs, base_dir, dest_root):
+def stage_inputs(inputs, root, dest_root):
     for item in inputs:
-        rel = safe_relpath(item["path"], "input")
-        src = os.path.join(base_dir, rel)
+        rel = member_relpath(root, item["path"], "input")
+        src = os.path.join(root, rel)
         dst = os.path.join(dest_root, rel)
         os.makedirs(os.path.dirname(dst) or dest_root, exist_ok=True)
         shutil.copyfile(src, dst)
 
 
-def run_command(claim, dest_root):
+def run_command(claim, root, dest_root):
     """Run the claim's command inside dest_root. Returns (returncode, stdout, stderr, seconds, error)."""
     argv = shlex.split(claim["command"])
     if not argv:
         raise ClaimError("'command' is empty")
-    workdir = workdir_rel(claim)
+    workdir = workdir_rel(claim, root)
     cwd = dest_root if workdir == "." else os.path.join(dest_root, workdir)
     if not os.path.isdir(cwd):
         raise ClaimError("workdir '%s' does not exist after staging the inputs" % workdir)
@@ -211,15 +345,20 @@ def timestamp_hint(path):
     return m.group(0) if m else None
 
 
-def check_outputs(outputs, dest_root):
+def check_outputs(outputs, root, dest_root):
     """Compare each produced output with its recorded sha256. Returns (checks, ok, mismatched)."""
     checks = []
     ok = True
     mismatched = []
     for item in outputs:
-        rel = safe_relpath(item["path"], "output")
+        rel = member_relpath(root, item["path"], "output")
         want = item["sha256"].strip().lower()
         produced = os.path.join(dest_root, rel)
+        if not is_within(produced, dest_root):
+            checks.append({"what": "output: %s" % rel, "ok": False,
+                           "detail": "the produced path resolves outside the sandbox"})
+            ok = False
+            continue
         if not os.path.isfile(produced):
             checks.append({"what": "output: %s" % rel, "ok": False,
                            "detail": "the command did not produce this file"})
@@ -238,16 +377,13 @@ def check_outputs(outputs, dest_root):
     return checks, ok, mismatched
 
 
-def rerun_for_diagnosis(claim, base_dir, mismatched):
-    """Run the claim a second time in a fresh directory to tell a flaky output from a wrong hash.
-
-    Returns a list of extra checks that explain the mismatch.
-    """
+def rerun_for_diagnosis(claim, root, mismatched):
+    """Run the claim a second time in a fresh directory to tell a flaky output from a wrong hash."""
     checks = []
     second_root = tempfile.mkdtemp(prefix="verify_claim_run2_")
     try:
-        stage_inputs(claim.get("inputs", []), base_dir, second_root)
-        rc, _, err, _, run_error = run_command(claim, second_root)
+        stage_inputs(claim.get("inputs", []), root, second_root)
+        rc, _, _, _, run_error = run_command(claim, root, second_root)
         for rel, first_path, want, first_hash in mismatched:
             again = os.path.join(second_root, rel)
             if run_error or rc != claim.get("expect_exit", 0):
@@ -297,21 +433,25 @@ def _verify(claim_path):
 
     try:
         check_claim_shape(claim)
+        root = resolve_root(claim_path, claim)
+        workdir_rel(claim, root)
+        for item in claim["inputs"]:
+            member_relpath(root, item["path"], "input")
+        for item in claim["outputs"]:
+            member_relpath(root, item["path"], "output")
+        check_command_string(claim["command"])
     except ClaimError as exc:
-        return fail_result(claim_id, [{"what": "claim shape", "ok": False, "detail": str(exc)}])
-
-    base_dir = os.path.dirname(os.path.abspath(claim_path))
-    root = claim.get("root")
-    if root:
-        base_dir = os.path.normpath(os.path.join(base_dir, root))
+        return fail_result(claim_id, [{"what": "claim shape and paths", "ok": False,
+                                       "detail": str(exc)}])
 
     reason = blocked_reason(claim["command"])
     if reason:
         return fail_result(claim_id, [{"what": "command safety", "ok": False,
                                        "detail": "refused, command not run: %s" % reason}])
     checks.append({"what": "command safety", "ok": True, "detail": "no blocked pattern matched"})
+    checks.append({"what": "isolation", "ok": True, "detail": ISOLATION_NOTE})
 
-    input_checks, inputs_ok = check_inputs(claim["inputs"], base_dir)
+    input_checks, inputs_ok = check_inputs(claim["inputs"], root)
     checks.extend(input_checks)
     if not inputs_ok:
         checks.append({"what": "run command", "ok": False,
@@ -320,8 +460,21 @@ def _verify(claim_path):
 
     work = tempfile.mkdtemp(prefix="verify_claim_")
     try:
-        stage_inputs(claim["inputs"], base_dir, work)
-        rc, out, err, seconds, run_error = run_command(claim, work)
+        stage_inputs(claim["inputs"], root, work)
+        argv = shlex.split(claim["command"])
+        try:
+            script = check_command_policy(argv, work)
+        except ClaimError as exc:
+            checks.append({"what": "command policy", "ok": False, "detail": str(exc)})
+            return fail_result(claim_id, checks)
+        checks.append({"what": "command policy", "ok": True,
+                       "detail": "runs the script '%s' from the claim, no inline code" % script})
+
+        declared = {member_relpath(root, item["path"], "output") for item in claim["outputs"]}
+        sandbox_before, sandbox_truncated = snapshot_tree(work)
+        root_before, root_truncated = snapshot_tree(root)
+
+        rc, out, err, seconds, run_error = run_command(claim, root, work)
         expect = claim.get("expect_exit", 0)
         if run_error:
             checks.append({"what": "run command", "ok": False, "detail": run_error})
@@ -337,12 +490,24 @@ def _verify(claim_path):
         checks.append({"what": "run command", "ok": True,
                        "detail": "exit code %s as expected in %s (%.2fs)" % (rc, work, seconds)})
 
-        output_checks, outputs_ok, mismatched = check_outputs(claim["outputs"], work)
+        sandbox_after, _ = snapshot_tree(work)
+        extra = diff_snapshots(sandbox_before, sandbox_after, declared)
+        checks.append({"what": "sandbox tree", "ok": not extra,
+                       "detail": "only the declared outputs changed" if not extra else
+                                 "changed outside the declared outputs: " + "; ".join(extra[:8])})
+        root_after, _ = snapshot_tree(root)
+        leaked = diff_snapshots(root_before, root_after, set())
+        root_detail = ("nothing under the claim root changed" if not leaked else
+                       "the claim root changed during the run: " + "; ".join(leaked[:8]))
+        if root_truncated:
+            root_detail += " (claim root snapshot capped at %d files)" % SNAPSHOT_CAP
+        checks.append({"what": "claim root unchanged", "ok": not leaked, "detail": root_detail})
+
+        output_checks, outputs_ok, mismatched = check_outputs(claim["outputs"], root, work)
         checks.extend(output_checks)
         if not outputs_ok and mismatched:
-            checks.extend(rerun_for_diagnosis(claim, base_dir, mismatched))
-            outputs_ok = all(c["ok"] for c in checks)
-        status = "PASS" if outputs_ok else "FAIL"
+            checks.extend(rerun_for_diagnosis(claim, root, mismatched))
+        status = "PASS" if all(c["ok"] for c in checks) else "FAIL"
         return {"claim": claim_id, "status": status, "checks": checks}, (
             EXIT_PASS if status == "PASS" else EXIT_FAIL)
     finally:

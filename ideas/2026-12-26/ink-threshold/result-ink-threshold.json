@@ -1,0 +1,3965 @@
+{
+ "inventory": "/tmp/vinsp/inputs/images/IMAGE-INVENTORY.md",
+ "analysis_max_width": 0,
+ "n_canvases": 115,
+ "methods": [
+  "fixed160",
+  "otsu",
+  "sauvola",
+  "parchment_color"
+ ],
+ "summary": {
+  "fixed160": {
+   "n_pages": 115,
+   "mean": 0.323458,
+   "sd": 0.074606,
+   "cv": 0.23065,
+   "min": 0.212569,
+   "max": 0.584487,
+   "ratio_max_min": 2.7496,
+   "pearson_r_with_brightness": -0.9189
+  },
+  "otsu": {
+   "n_pages": 115,
+   "mean": 0.130412,
+   "sd": 0.039609,
+   "cv": 0.303724,
+   "min": 0.06688,
+   "max": 0.255342,
+   "ratio_max_min": 3.8179,
+   "pearson_r_with_brightness": -0.1712
+  },
+  "sauvola": {
+   "n_pages": 115,
+   "mean": 0.127494,
+   "sd": 0.026224,
+   "cv": 0.205685,
+   "min": 0.076791,
+   "max": 0.204819,
+   "ratio_max_min": 2.6672,
+   "pearson_r_with_brightness": -0.1986
+  },
+  "parchment_color": {
+   "n_pages": 115,
+   "mean": 0.134208,
+   "sd": 0.039708,
+   "cv": 0.295872,
+   "min": 0.066828,
+   "max": 0.258081,
+   "ratio_max_min": 3.8619,
+   "pearson_r_with_brightness": -0.1927
+  }
+ },
+ "pages": [
+  {
+   "id": 1006076,
+   "label": "1r",
+   "section": "text-only",
+   "file": "1006076.jpg",
+   "width": 2000,
+   "height": 2534,
+   "mean_brightness": 144.13,
+   "median_brightness": 157.995,
+   "fixed160": {
+    "ink_fraction": 0.533624,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.103419,
+    "threshold": 87.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.098655,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.102891,
+    "parchment_rgb": [
+     196.0,
+     171.0,
+     145.0
+    ],
+    "distance_threshold": 154.153,
+    "max_distance": 297.795
+   }
+  },
+  {
+   "id": 1006077,
+   "label": "1v",
+   "section": "herbal",
+   "file": "f1v.jpg",
+   "width": 2000,
+   "height": 2708,
+   "mean_brightness": 154.92,
+   "median_brightness": 165.44,
+   "fixed160": {
+    "ink_fraction": 0.409873,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.06688,
+    "threshold": 89.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.088827,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.066828,
+    "parchment_rgb": [
+     202.0,
+     178.0,
+     155.0
+    ],
+    "distance_threshold": 162.033,
+    "max_distance": 310.665
+   }
+  },
+  {
+   "id": 1006078,
+   "label": "2r",
+   "section": "herbal",
+   "file": "f2r.jpg",
+   "width": 2000,
+   "height": 2802,
+   "mean_brightness": 148.142,
+   "median_brightness": 167.152,
+   "fixed160": {
+    "ink_fraction": 0.408132,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.114832,
+    "threshold": 93.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.114155,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.127219,
+    "parchment_rgb": [
+     201.0,
+     180.0,
+     160.0
+    ],
+    "distance_threshold": 152.539,
+    "max_distance": 313.689
+   }
+  },
+  {
+   "id": 1006079,
+   "label": "2v",
+   "section": "herbal",
+   "file": "f2v.jpg",
+   "width": 2000,
+   "height": 2741,
+   "mean_brightness": 152.275,
+   "median_brightness": 164.885,
+   "fixed160": {
+    "ink_fraction": 0.440374,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.067727,
+    "threshold": 88.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.09057,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.068852,
+    "parchment_rgb": [
+     201.0,
+     180.0,
+     159.0
+    ],
+    "distance_threshold": 165.801,
+    "max_distance": 313.18
+   }
+  },
+  {
+   "id": 1006080,
+   "label": "3r",
+   "section": "herbal",
+   "file": "f3r.jpg",
+   "width": 2000,
+   "height": 2802,
+   "mean_brightness": 151.106,
+   "median_brightness": 170.636,
+   "fixed160": {
+    "ink_fraction": 0.362802,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.109838,
+    "threshold": 94.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.122996,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.111833,
+    "parchment_rgb": [
+     202.0,
+     181.0,
+     160.0
+    ],
+    "distance_threshold": 156.835,
+    "max_distance": 314.905
+   }
+  },
+  {
+   "id": 1006081,
+   "label": "3v",
+   "section": "herbal",
+   "file": "f3v.jpg",
+   "width": 2000,
+   "height": 2749,
+   "mean_brightness": 153.772,
+   "median_brightness": 169.251,
+   "fixed160": {
+    "ink_fraction": 0.389902,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.11135,
+    "threshold": 105.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.107362,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.160316,
+    "parchment_rgb": [
+     204.0,
+     183.0,
+     161.0
+    ],
+    "distance_threshold": 123.399,
+    "max_distance": 317.846
+   }
+  },
+  {
+   "id": 1006082,
+   "label": "4r",
+   "section": "herbal",
+   "file": "f4r.jpg",
+   "width": 2000,
+   "height": 2789,
+   "mean_brightness": 153.959,
+   "median_brightness": 168.995,
+   "fixed160": {
+    "ink_fraction": 0.341333,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.085862,
+    "threshold": 93.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.096676,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.086595,
+    "parchment_rgb": [
+     199.0,
+     178.0,
+     157.0
+    ],
+    "distance_threshold": 153.044,
+    "max_distance": 309.732
+   }
+  },
+  {
+   "id": 1006083,
+   "label": "4v",
+   "section": "herbal",
+   "file": "f4v.jpg",
+   "width": 2000,
+   "height": 2743,
+   "mean_brightness": 159.756,
+   "median_brightness": 173.244,
+   "fixed160": {
+    "ink_fraction": 0.308467,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.086513,
+    "threshold": 101.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.097678,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.088947,
+    "parchment_rgb": [
+     206.0,
+     185.0,
+     164.0
+    ],
+    "distance_threshold": 151.437,
+    "max_distance": 321.803
+   }
+  },
+  {
+   "id": 1006084,
+   "label": "5r",
+   "section": "herbal",
+   "file": "f5r.jpg",
+   "width": 2000,
+   "height": 2825,
+   "mean_brightness": 150.388,
+   "median_brightness": 165.803,
+   "fixed160": {
+    "ink_fraction": 0.416733,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.165916,
+    "threshold": 115.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.099078,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.170715,
+    "parchment_rgb": [
+     199.0,
+     178.0,
+     157.0
+    ],
+    "distance_threshold": 119.034,
+    "max_distance": 309.732
+   }
+  },
+  {
+   "id": 1006085,
+   "label": "5v",
+   "section": "herbal",
+   "file": "f5v.jpg",
+   "width": 2000,
+   "height": 2752,
+   "mean_brightness": 158.08,
+   "median_brightness": 171.077,
+   "fixed160": {
+    "ink_fraction": 0.347323,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.071917,
+    "threshold": 98.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.099078,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.089659,
+    "parchment_rgb": [
+     203.0,
+     183.0,
+     164.0
+    ],
+    "distance_threshold": 142.495,
+    "max_distance": 318.738
+   }
+  },
+  {
+   "id": 1006086,
+   "label": "6r",
+   "section": "herbal",
+   "file": "f6r.jpg",
+   "width": 2000,
+   "height": 2800,
+   "mean_brightness": 153.719,
+   "median_brightness": 172.184,
+   "fixed160": {
+    "ink_fraction": 0.356024,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.192205,
+    "threshold": 120.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.112835,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.200895,
+    "parchment_rgb": [
+     205.0,
+     185.0,
+     166.0
+    ],
+    "distance_threshold": 121.295,
+    "max_distance": 322.189
+   }
+  },
+  {
+   "id": 1006087,
+   "label": "6v",
+   "section": "herbal",
+   "file": "f6v.jpg",
+   "width": 2000,
+   "height": 2758,
+   "mean_brightness": 164.406,
+   "median_brightness": 179.971,
+   "fixed160": {
+    "ink_fraction": 0.281232,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.093352,
+    "threshold": 110.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.100611,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.11811,
+    "parchment_rgb": [
+     209.0,
+     191.0,
+     174.0
+    ],
+    "distance_threshold": 135.535,
+    "max_distance": 332.322
+   }
+  },
+  {
+   "id": 1006088,
+   "label": "7r",
+   "section": "herbal",
+   "file": "f7r.jpg",
+   "width": 2000,
+   "height": 2802,
+   "mean_brightness": 158.711,
+   "median_brightness": 175.96,
+   "fixed160": {
+    "ink_fraction": 0.294851,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.087133,
+    "threshold": 95.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.097248,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.096488,
+    "parchment_rgb": [
+     206.0,
+     187.0,
+     169.0
+    ],
+    "distance_threshold": 159.571,
+    "max_distance": 325.524
+   }
+  },
+  {
+   "id": 1006089,
+   "label": "7v",
+   "section": "herbal",
+   "file": "f7v.jpg",
+   "width": 2000,
+   "height": 2706,
+   "mean_brightness": 168.479,
+   "median_brightness": 185.696,
+   "fixed160": {
+    "ink_fraction": 0.233309,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.075215,
+    "threshold": 100.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.084958,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.078288,
+    "parchment_rgb": [
+     213.0,
+     195.0,
+     179.0
+    ],
+    "distance_threshold": 169.212,
+    "max_distance": 339.757
+   }
+  },
+  {
+   "id": 1006090,
+   "label": "8r",
+   "section": "herbal",
+   "file": "f8r.jpg",
+   "width": 2000,
+   "height": 2796,
+   "mean_brightness": 161.66,
+   "median_brightness": 176.956,
+   "fixed160": {
+    "ink_fraction": 0.288537,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.078045,
+    "threshold": 95.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.090144,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.079146,
+    "parchment_rgb": [
+     208.0,
+     188.0,
+     170.0
+    ],
+    "distance_threshold": 167.157,
+    "max_distance": 327.884
+   }
+  },
+  {
+   "id": 1006091,
+   "label": "8v",
+   "section": "herbal",
+   "file": "f8v.jpg",
+   "width": 2000,
+   "height": 2721,
+   "mean_brightness": 160.886,
+   "median_brightness": 176.031,
+   "fixed160": {
+    "ink_fraction": 0.32264,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.07318,
+    "threshold": 97.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.089488,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.073479,
+    "parchment_rgb": [
+     207.0,
+     186.0,
+     166.0
+    ],
+    "distance_threshold": 161.384,
+    "max_distance": 324.039
+   }
+  },
+  {
+   "id": 1006092,
+   "label": "9r",
+   "section": "herbal",
+   "file": "f9r.jpg",
+   "width": 2000,
+   "height": 2777,
+   "mean_brightness": 151.805,
+   "median_brightness": 168.967,
+   "fixed160": {
+    "ink_fraction": 0.401075,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.216653,
+    "threshold": 124.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.126644,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.222616,
+    "parchment_rgb": [
+     203.0,
+     183.0,
+     164.0
+    ],
+    "distance_threshold": 113.746,
+    "max_distance": 318.738
+   }
+  },
+  {
+   "id": 1006093,
+   "label": "9v",
+   "section": "herbal",
+   "file": "f9v.jpg",
+   "width": 2000,
+   "height": 2701,
+   "mean_brightness": 162.67,
+   "median_brightness": 178.932,
+   "fixed160": {
+    "ink_fraction": 0.296418,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.081599,
+    "threshold": 99.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.107157,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.084362,
+    "parchment_rgb": [
+     209.0,
+     190.0,
+     176.0
+    ],
+    "distance_threshold": 164.443,
+    "max_distance": 332.802
+   }
+  },
+  {
+   "id": 1006094,
+   "label": "10r",
+   "section": "herbal",
+   "file": "f10r.jpg",
+   "width": 2000,
+   "height": 2779,
+   "mean_brightness": 158.282,
+   "median_brightness": 175.995,
+   "fixed160": {
+    "ink_fraction": 0.327486,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.165564,
+    "threshold": 120.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.112571,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.179047,
+    "parchment_rgb": [
+     209.0,
+     189.0,
+     171.0
+    ],
+    "distance_threshold": 126.674,
+    "max_distance": 329.61
+   }
+  },
+  {
+   "id": 1006095,
+   "label": "10v",
+   "section": "herbal",
+   "file": "f10v.jpg",
+   "width": 2000,
+   "height": 2675,
+   "mean_brightness": 158.656,
+   "median_brightness": 175.874,
+   "fixed160": {
+    "ink_fraction": 0.318867,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.128024,
+    "threshold": 111.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.098694,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.149056,
+    "parchment_rgb": [
+     208.0,
+     189.0,
+     173.0
+    ],
+    "distance_threshold": 137.185,
+    "max_distance": 330.021
+   }
+  },
+  {
+   "id": 1006096,
+   "label": "11r",
+   "section": "herbal",
+   "file": "f11r.jpg",
+   "width": 2000,
+   "height": 2802,
+   "mean_brightness": 161.476,
+   "median_brightness": 178.842,
+   "fixed160": {
+    "ink_fraction": 0.259211,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.108296,
+    "threshold": 106.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.111006,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.112257,
+    "parchment_rgb": [
+     208.0,
+     188.0,
+     170.0
+    ],
+    "distance_threshold": 147.869,
+    "max_distance": 327.884
+   }
+  },
+  {
+   "id": 1006097,
+   "label": "11v",
+   "section": "herbal",
+   "file": "f11v.jpg",
+   "width": 2000,
+   "height": 2673,
+   "mean_brightness": 157.085,
+   "median_brightness": 174.341,
+   "fixed160": {
+    "ink_fraction": 0.344168,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.203251,
+    "threshold": 127.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.107922,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.210594,
+    "parchment_rgb": [
+     207.0,
+     187.0,
+     169.0
+    ],
+    "distance_threshold": 115.115,
+    "max_distance": 326.158
+   }
+  },
+  {
+   "id": 1006098,
+   "label": "13r",
+   "section": "herbal",
+   "file": "f13r.jpg",
+   "width": 2000,
+   "height": 2863,
+   "mean_brightness": 154.312,
+   "median_brightness": 172.975,
+   "fixed160": {
+    "ink_fraction": 0.372607,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.255342,
+    "threshold": 131.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.104552,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.258081,
+    "parchment_rgb": [
+     205.0,
+     187.0,
+     171.0
+    ],
+    "distance_threshold": 109.924,
+    "max_distance": 325.937
+   }
+  },
+  {
+   "id": 1006099,
+   "label": "13v",
+   "section": "herbal",
+   "file": "f13v.jpg",
+   "width": 2000,
+   "height": 2681,
+   "mean_brightness": 159.876,
+   "median_brightness": 173.753,
+   "fixed160": {
+    "ink_fraction": 0.330091,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.136551,
+    "threshold": 117.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.115568,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.139544,
+    "parchment_rgb": [
+     208.0,
+     189.0,
+     174.0
+    ],
+    "distance_threshold": 136.107,
+    "max_distance": 330.547
+   }
+  },
+  {
+   "id": 1006100,
+   "label": "14r",
+   "section": "herbal",
+   "file": "f14r.jpg",
+   "width": 2000,
+   "height": 2809,
+   "mean_brightness": 159.079,
+   "median_brightness": 175.162,
+   "fixed160": {
+    "ink_fraction": 0.329884,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.103931,
+    "threshold": 103.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.119026,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.114941,
+    "parchment_rgb": [
+     209.0,
+     190.0,
+     174.0
+    ],
+    "distance_threshold": 154.816,
+    "max_distance": 331.748
+   }
+  },
+  {
+   "id": 1006101,
+   "label": "14v",
+   "section": "herbal",
+   "file": "f14v.jpg",
+   "width": 2000,
+   "height": 2683,
+   "mean_brightness": 156.135,
+   "median_brightness": 173.956,
+   "fixed160": {
+    "ink_fraction": 0.366381,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.242914,
+    "threshold": 131.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.118419,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.242802,
+    "parchment_rgb": [
+     208.0,
+     190.0,
+     174.0
+    ],
+    "distance_threshold": 114.269,
+    "max_distance": 331.119
+   }
+  },
+  {
+   "id": 1006102,
+   "label": "15r",
+   "section": "herbal",
+   "file": "f15r.jpg",
+   "width": 2000,
+   "height": 2816,
+   "mean_brightness": 162.808,
+   "median_brightness": 181.031,
+   "fixed160": {
+    "ink_fraction": 0.262135,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.113329,
+    "threshold": 110.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.111817,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.137613,
+    "parchment_rgb": [
+     208.0,
+     191.0,
+     176.0
+    ],
+    "distance_threshold": 137.014,
+    "max_distance": 332.748
+   }
+  },
+  {
+   "id": 1006103,
+   "label": "15v",
+   "section": "herbal",
+   "file": "f15v.jpg",
+   "width": 2000,
+   "height": 2664,
+   "mean_brightness": 161.401,
+   "median_brightness": 177.44,
+   "fixed160": {
+    "ink_fraction": 0.30912,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.177287,
+    "threshold": 127.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.10263,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.179987,
+    "parchment_rgb": [
+     210.0,
+     191.0,
+     174.0
+    ],
+    "distance_threshold": 122.735,
+    "max_distance": 332.952
+   }
+  },
+  {
+   "id": 1006104,
+   "label": "16r",
+   "section": "herbal",
+   "file": "f16r.jpg",
+   "width": 2000,
+   "height": 2828,
+   "mean_brightness": 159.487,
+   "median_brightness": 178.44,
+   "fixed160": {
+    "ink_fraction": 0.29065,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.092343,
+    "threshold": 97.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.107674,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.096361,
+    "parchment_rgb": [
+     207.0,
+     188.0,
+     174.0
+    ],
+    "distance_threshold": 164.027,
+    "max_distance": 329.346
+   }
+  },
+  {
+   "id": 1006105,
+   "label": "16v",
+   "section": "herbal",
+   "file": "f16v.jpg",
+   "width": 2000,
+   "height": 2671,
+   "mean_brightness": 154.598,
+   "median_brightness": 173.702,
+   "fixed160": {
+    "ink_fraction": 0.359203,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.202217,
+    "threshold": 122.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.144933,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.203689,
+    "parchment_rgb": [
+     206.0,
+     187.0,
+     169.0
+    ],
+    "distance_threshold": 121.274,
+    "max_distance": 325.524
+   }
+  },
+  {
+   "id": 1006106,
+   "label": "17r",
+   "section": "herbal",
+   "file": "f17r.jpg",
+   "width": 2000,
+   "height": 2826,
+   "mean_brightness": 162.538,
+   "median_brightness": 179.653,
+   "fixed160": {
+    "ink_fraction": 0.253351,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.100928,
+    "threshold": 102.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.09644,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.103069,
+    "parchment_rgb": [
+     209.0,
+     190.0,
+     170.0
+    ],
+    "distance_threshold": 156.431,
+    "max_distance": 329.668
+   }
+  },
+  {
+   "id": 1006107,
+   "label": "17v",
+   "section": "herbal",
+   "file": "f17v.jpg",
+   "width": 2000,
+   "height": 2656,
+   "mean_brightness": 161.496,
+   "median_brightness": 176.995,
+   "fixed160": {
+    "ink_fraction": 0.31291,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.076164,
+    "threshold": 97.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.101874,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.076854,
+    "parchment_rgb": [
+     206.0,
+     188.0,
+     171.0
+    ],
+    "distance_threshold": 164.212,
+    "max_distance": 327.141
+   }
+  },
+  {
+   "id": 1006108,
+   "label": "18r",
+   "section": "herbal",
+   "file": "f18r.jpg",
+   "width": 2000,
+   "height": 2826,
+   "mean_brightness": 161.403,
+   "median_brightness": 181.113,
+   "fixed160": {
+    "ink_fraction": 0.281867,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.105157,
+    "threshold": 104.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.096003,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.107247,
+    "parchment_rgb": [
+     209.0,
+     191.0,
+     173.0
+    ],
+    "distance_threshold": 156.141,
+    "max_distance": 331.8
+   }
+  },
+  {
+   "id": 1006109,
+   "label": "18v",
+   "section": "herbal",
+   "file": "f18v.jpg",
+   "width": 2000,
+   "height": 2657,
+   "mean_brightness": 158.457,
+   "median_brightness": 175.302,
+   "fixed160": {
+    "ink_fraction": 0.334355,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.15326,
+    "threshold": 119.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.10603,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.168308,
+    "parchment_rgb": [
+     208.0,
+     189.0,
+     170.0
+    ],
+    "distance_threshold": 126.231,
+    "max_distance": 328.459
+   }
+  },
+  {
+   "id": 1006110,
+   "label": "19r",
+   "section": "herbal",
+   "file": "f19r.jpg",
+   "width": 2000,
+   "height": 2826,
+   "mean_brightness": 160.71,
+   "median_brightness": 179.187,
+   "fixed160": {
+    "ink_fraction": 0.281562,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.099502,
+    "threshold": 101.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.095327,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.105375,
+    "parchment_rgb": [
+     209.0,
+     189.0,
+     170.0
+    ],
+    "distance_threshold": 156.158,
+    "max_distance": 329.093
+   }
+  },
+  {
+   "id": 1006111,
+   "label": "19v",
+   "section": "herbal",
+   "file": "f19v.jpg",
+   "width": 2000,
+   "height": 2646,
+   "mean_brightness": 162.456,
+   "median_brightness": 179.129,
+   "fixed160": {
+    "ink_fraction": 0.291019,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.172998,
+    "threshold": 127.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.098088,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.178651,
+    "parchment_rgb": [
+     210.0,
+     191.0,
+     173.0
+    ],
+    "distance_threshold": 119.936,
+    "max_distance": 332.43
+   }
+  },
+  {
+   "id": 1006112,
+   "label": "20r",
+   "section": "herbal",
+   "file": "f20r.jpg",
+   "width": 2000,
+   "height": 2826,
+   "mean_brightness": 165.664,
+   "median_brightness": 183.113,
+   "fixed160": {
+    "ink_fraction": 0.236292,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.096563,
+    "threshold": 103.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.096417,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.10121,
+    "parchment_rgb": [
+     213.0,
+     193.0,
+     176.0
+    ],
+    "distance_threshold": 161.249,
+    "max_distance": 337.037
+   }
+  },
+  {
+   "id": 1006113,
+   "label": "20v",
+   "section": "herbal",
+   "file": "f20v.jpg",
+   "width": 2000,
+   "height": 2646,
+   "mean_brightness": 168.819,
+   "median_brightness": 185.13,
+   "fixed160": {
+    "ink_fraction": 0.231438,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.086125,
+    "threshold": 106.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.101382,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.088947,
+    "parchment_rgb": [
+     214.0,
+     195.0,
+     177.0
+    ],
+    "distance_threshold": 159.688,
+    "max_distance": 339.338
+   }
+  },
+  {
+   "id": 1006114,
+   "label": "21r",
+   "section": "herbal",
+   "file": "f21r.jpg",
+   "width": 2000,
+   "height": 2826,
+   "mean_brightness": 161.235,
+   "median_brightness": 180.113,
+   "fixed160": {
+    "ink_fraction": 0.260706,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.101777,
+    "threshold": 98.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.104683,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.103358,
+    "parchment_rgb": [
+     209.0,
+     190.0,
+     173.0
+    ],
+    "distance_threshold": 164.963,
+    "max_distance": 331.225
+   }
+  },
+  {
+   "id": 1006187,
+   "label": "57v",
+   "section": "cosmological",
+   "file": "1006187.jpg",
+   "width": 2000,
+   "height": 2489,
+   "mean_brightness": 169.869,
+   "median_brightness": 185.786,
+   "fixed160": {
+    "ink_fraction": 0.21485,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.105432,
+    "threshold": 118.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.093228,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.11033,
+    "parchment_rgb": [
+     212.0,
+     194.0,
+     179.0
+    ],
+    "distance_threshold": 138.078,
+    "max_distance": 338.557
+   }
+  },
+  {
+   "id": 1006188,
+   "label": "58r",
+   "section": "recipes",
+   "file": "1006188.jpg",
+   "width": 2000,
+   "height": 2685,
+   "mean_brightness": 169.033,
+   "median_brightness": 185.956,
+   "fixed160": {
+    "ink_fraction": 0.212569,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.087941,
+    "threshold": 104.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.11376,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.089511,
+    "parchment_rgb": [
+     215.0,
+     194.0,
+     176.0
+    ],
+    "distance_threshold": 162.129,
+    "max_distance": 338.876
+   }
+  },
+  {
+   "id": 1006189,
+   "label": "58v",
+   "section": "recipes",
+   "file": "1006189.jpg",
+   "width": 2000,
+   "height": 2524,
+   "mean_brightness": 168.881,
+   "median_brightness": 188.055,
+   "fixed160": {
+    "ink_fraction": 0.24501,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.099417,
+    "threshold": 110.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.110875,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.104005,
+    "parchment_rgb": [
+     215.0,
+     196.0,
+     180.0
+    ],
+    "distance_threshold": 154.286,
+    "max_distance": 342.113
+   }
+  },
+  {
+   "id": 1006192,
+   "label": "66r",
+   "section": "text-only",
+   "file": "1006192.jpg",
+   "width": 2000,
+   "height": 2654,
+   "mean_brightness": 165.08,
+   "median_brightness": 181.786,
+   "fixed160": {
+    "ink_fraction": 0.241325,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.107679,
+    "threshold": 111.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.125552,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.106712,
+    "parchment_rgb": [
+     210.0,
+     191.0,
+     175.0
+    ],
+    "distance_threshold": 147.775,
+    "max_distance": 333.476
+   }
+  },
+  {
+   "id": 1006194,
+   "label": "67r",
+   "section": "—",
+   "file": "1006194.jpg",
+   "width": 2000,
+   "height": 1504,
+   "mean_brightness": 155.511,
+   "median_brightness": 172.085,
+   "fixed160": {
+    "ink_fraction": 0.290981,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.120153,
+    "threshold": 104.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.12455,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.120522,
+    "parchment_rgb": [
+     199.0,
+     180.0,
+     163.0
+    ],
+    "distance_threshold": 137.896,
+    "max_distance": 313.959
+   }
+  },
+  {
+   "id": 1006195,
+   "label": "67v",
+   "section": "—",
+   "file": "1006195.jpg",
+   "width": 2000,
+   "height": 1484,
+   "mean_brightness": 160.633,
+   "median_brightness": 175.971,
+   "fixed160": {
+    "ink_fraction": 0.237633,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.085865,
+    "threshold": 95.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.088076,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.086457,
+    "parchment_rgb": [
+     202.0,
+     183.0,
+     167.0
+    ],
+    "distance_threshold": 157.949,
+    "max_distance": 319.659
+   }
+  },
+  {
+   "id": 1006196,
+   "label": "68r",
+   "section": "—",
+   "file": "1006196.jpg",
+   "width": 2000,
+   "height": 958,
+   "mean_brightness": 156.916,
+   "median_brightness": 175.704,
+   "fixed160": {
+    "ink_fraction": 0.302518,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.110677,
+    "threshold": 92.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.116114,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.110946,
+    "parchment_rgb": [
+     206.0,
+     188.0,
+     173.0
+    ],
+    "distance_threshold": 172.461,
+    "max_distance": 328.19
+   }
+  },
+  {
+   "id": 1006197,
+   "label": "68v",
+   "section": "—",
+   "file": "1006197.jpg",
+   "width": 2000,
+   "height": 944,
+   "mean_brightness": 151.261,
+   "median_brightness": 171.259,
+   "fixed160": {
+    "ink_fraction": 0.318211,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.12892,
+    "threshold": 96.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.135412,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.1294,
+    "parchment_rgb": [
+     199.0,
+     180.0,
+     164.0
+    ],
+    "distance_threshold": 151.69,
+    "max_distance": 314.479
+   }
+  },
+  {
+   "id": 1006198,
+   "label": "69r",
+   "section": "cosmological",
+   "file": "1006198.jpg",
+   "width": 2000,
+   "height": 2695,
+   "mean_brightness": 163.687,
+   "median_brightness": 180.825,
+   "fixed160": {
+    "ink_fraction": 0.237032,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.101903,
+    "threshold": 106.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.103922,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.105537,
+    "parchment_rgb": [
+     208.0,
+     188.0,
+     171.0
+    ],
+    "distance_threshold": 148.104,
+    "max_distance": 328.404
+   }
+  },
+  {
+   "id": 1006199,
+   "label": "69v and 70r",
+   "section": "cosmological; —",
+   "file": "1006199.jpg",
+   "width": 2000,
+   "height": 873,
+   "mean_brightness": 148.616,
+   "median_brightness": 168.971,
+   "fixed160": {
+    "ink_fraction": 0.368847,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.129301,
+    "threshold": 92.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.139032,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.130438,
+    "parchment_rgb": [
+     200.0,
+     181.0,
+     163.0
+    ],
+    "distance_threshold": 159.437,
+    "max_distance": 315.167
+   }
+  },
+  {
+   "id": 1006200,
+   "label": "70v (part)",
+   "section": "—",
+   "file": "1006200.jpg",
+   "width": 2000,
+   "height": 1912,
+   "mean_brightness": 160.38,
+   "median_brightness": 176.786,
+   "fixed160": {
+    "ink_fraction": 0.265851,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.091341,
+    "threshold": 96.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.110025,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.092194,
+    "parchment_rgb": [
+     206.0,
+     186.0,
+     167.0
+    ],
+    "distance_threshold": 161.322,
+    "max_distance": 323.915
+   }
+  },
+  {
+   "id": 1006201,
+   "label": "70v (part)",
+   "section": "—",
+   "file": "1006201.jpg",
+   "width": 2000,
+   "height": 2484,
+   "mean_brightness": 161.276,
+   "median_brightness": 177.113,
+   "fixed160": {
+    "ink_fraction": 0.285552,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.112933,
+    "threshold": 114.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.09911,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.11715,
+    "parchment_rgb": [
+     206.0,
+     186.0,
+     167.0
+    ],
+    "distance_threshold": 130.836,
+    "max_distance": 323.915
+   }
+  },
+  {
+   "id": 1006202,
+   "label": "71r",
+   "section": "zodiac",
+   "file": "1006202.jpg",
+   "width": 2000,
+   "height": 2694,
+   "mean_brightness": 161.105,
+   "median_brightness": 175.735,
+   "fixed160": {
+    "ink_fraction": 0.275628,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.08365,
+    "threshold": 97.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.102615,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.084307,
+    "parchment_rgb": [
+     208.0,
+     186.0,
+     165.0
+    ],
+    "distance_threshold": 160.177,
+    "max_distance": 324.168
+   }
+  },
+  {
+   "id": 1006203,
+   "label": "71v and 72r",
+   "section": "zodiac; —",
+   "file": "1006203.jpg",
+   "width": 2000,
+   "height": 681,
+   "mean_brightness": 149.824,
+   "median_brightness": 171.273,
+   "fixed160": {
+    "ink_fraction": 0.328028,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.141341,
+    "threshold": 93.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.122916,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.1417,
+    "parchment_rgb": [
+     203.0,
+     181.0,
+     161.0
+    ],
+    "distance_threshold": 158.647,
+    "max_distance": 316.055
+   }
+  },
+  {
+   "id": 1006204,
+   "label": "72v (part)",
+   "section": "—",
+   "file": "1006204.jpg",
+   "width": 2000,
+   "height": 1270,
+   "mean_brightness": 151.462,
+   "median_brightness": 168.244,
+   "fixed160": {
+    "ink_fraction": 0.350644,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.103826,
+    "threshold": 90.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.108955,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.104021,
+    "parchment_rgb": [
+     201.0,
+     177.0,
+     155.0
+    ],
+    "distance_threshold": 157.755,
+    "max_distance": 309.443
+   }
+  },
+  {
+   "id": 1006205,
+   "label": "72v (part)",
+   "section": "—",
+   "file": "1006205.jpg",
+   "width": 2000,
+   "height": 2492,
+   "mean_brightness": 158.043,
+   "median_brightness": 172.44,
+   "fixed160": {
+    "ink_fraction": 0.33789,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.099892,
+    "threshold": 106.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.105057,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.098989,
+    "parchment_rgb": [
+     206.0,
+     184.0,
+     163.0
+    ],
+    "distance_threshold": 144.638,
+    "max_distance": 320.72
+   }
+  },
+  {
+   "id": 1006206,
+   "label": "73r",
+   "section": "zodiac",
+   "file": "1006206.jpg",
+   "width": 2000,
+   "height": 2654,
+   "mean_brightness": 165.775,
+   "median_brightness": 183.842,
+   "fixed160": {
+    "ink_fraction": 0.222038,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.097677,
+    "threshold": 99.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.088907,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.098041,
+    "parchment_rgb": [
+     214.0,
+     193.0,
+     174.0
+    ],
+    "distance_threshold": 170.296,
+    "max_distance": 336.632
+   }
+  },
+  {
+   "id": 1006207,
+   "label": "73v",
+   "section": "zodiac",
+   "file": "1006207.jpg",
+   "width": 2000,
+   "height": 2500,
+   "mean_brightness": 154.213,
+   "median_brightness": 169.212,
+   "fixed160": {
+    "ink_fraction": 0.355037,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.09635,
+    "threshold": 98.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.092769,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.097073,
+    "parchment_rgb": [
+     202.0,
+     179.0,
+     158.0
+    ],
+    "distance_threshold": 148.4,
+    "max_distance": 312.744
+   }
+  },
+  {
+   "id": 1006208,
+   "label": "75r",
+   "section": "biological",
+   "file": "1006208.jpg",
+   "width": 2000,
+   "height": 2636,
+   "mean_brightness": 148.652,
+   "median_brightness": 170.105,
+   "fixed160": {
+    "ink_fraction": 0.405829,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.199726,
+    "threshold": 115.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.171431,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.21039,
+    "parchment_rgb": [
+     205.0,
+     182.0,
+     161.0
+    ],
+    "distance_threshold": 123.426,
+    "max_distance": 317.915
+   }
+  },
+  {
+   "id": 1006209,
+   "label": "75v",
+   "section": "biological",
+   "file": "1006209.jpg",
+   "width": 2000,
+   "height": 2605,
+   "mean_brightness": 157.252,
+   "median_brightness": 178.259,
+   "fixed160": {
+    "ink_fraction": 0.314888,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.162786,
+    "threshold": 115.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.149404,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.164152,
+    "parchment_rgb": [
+     207.0,
+     188.0,
+     172.0
+    ],
+    "distance_threshold": 135.18,
+    "max_distance": 328.294
+   }
+  },
+  {
+   "id": 1006210,
+   "label": "76r",
+   "section": "text-only",
+   "file": "1006210.jpg",
+   "width": 2000,
+   "height": 2699,
+   "mean_brightness": 158.311,
+   "median_brightness": 178.943,
+   "fixed160": {
+    "ink_fraction": 0.291408,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.160258,
+    "threshold": 114.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.158066,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.157979,
+    "parchment_rgb": [
+     211.0,
+     189.0,
+     170.0
+    ],
+    "distance_threshold": 139.92,
+    "max_distance": 330.366
+   }
+  },
+  {
+   "id": 1006211,
+   "label": "76v",
+   "section": "biological",
+   "file": "1006211.jpg",
+   "width": 2000,
+   "height": 2630,
+   "mean_brightness": 156.094,
+   "median_brightness": 175.967,
+   "fixed160": {
+    "ink_fraction": 0.318544,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.167468,
+    "threshold": 116.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.150659,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.166226,
+    "parchment_rgb": [
+     205.0,
+     186.0,
+     168.0
+    ],
+    "distance_threshold": 129.519,
+    "max_distance": 323.798
+   }
+  },
+  {
+   "id": 1006212,
+   "label": "77r",
+   "section": "biological",
+   "file": "1006212.jpg",
+   "width": 2000,
+   "height": 2687,
+   "mean_brightness": 162.303,
+   "median_brightness": 181.825,
+   "fixed160": {
+    "ink_fraction": 0.278848,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.135627,
+    "threshold": 113.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.144778,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.133983,
+    "parchment_rgb": [
+     212.0,
+     193.0,
+     176.0
+    ],
+    "distance_threshold": 147.755,
+    "max_distance": 336.406
+   }
+  },
+  {
+   "id": 1006213,
+   "label": "77v",
+   "section": "biological",
+   "file": "1006213.jpg",
+   "width": 2000,
+   "height": 2584,
+   "mean_brightness": 158.288,
+   "median_brightness": 176.971,
+   "fixed160": {
+    "ink_fraction": 0.30134,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.145571,
+    "threshold": 114.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.133674,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.146097,
+    "parchment_rgb": [
+     204.0,
+     187.0,
+     173.0
+    ],
+    "distance_threshold": 134.386,
+    "max_distance": 326.365
+   }
+  },
+  {
+   "id": 1006214,
+   "label": "78r",
+   "section": "biological",
+   "file": "1006214.jpg",
+   "width": 2000,
+   "height": 2693,
+   "mean_brightness": 158.919,
+   "median_brightness": 183.138,
+   "fixed160": {
+    "ink_fraction": 0.326717,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.193188,
+    "threshold": 121.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.167572,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.199397,
+    "parchment_rgb": [
+     212.0,
+     194.0,
+     179.0
+    ],
+    "distance_threshold": 134.095,
+    "max_distance": 338.557
+   }
+  },
+  {
+   "id": 1006215,
+   "label": "78v",
+   "section": "biological",
+   "file": "1006215.jpg",
+   "width": 2000,
+   "height": 2609,
+   "mean_brightness": 151.97,
+   "median_brightness": 169.956,
+   "fixed160": {
+    "ink_fraction": 0.38312,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.156716,
+    "threshold": 111.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.141076,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.15516,
+    "parchment_rgb": [
+     202.0,
+     183.0,
+     165.0
+    ],
+    "distance_threshold": 134.944,
+    "max_distance": 318.619
+   }
+  },
+  {
+   "id": 1006216,
+   "label": "79r",
+   "section": "biological",
+   "file": "1006216.jpg",
+   "width": 2000,
+   "height": 2698,
+   "mean_brightness": 154.807,
+   "median_brightness": 175.074,
+   "fixed160": {
+    "ink_fraction": 0.342282,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.154913,
+    "threshold": 110.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.149493,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.15872,
+    "parchment_rgb": [
+     206.0,
+     188.0,
+     170.0
+    ],
+    "distance_threshold": 140.894,
+    "max_distance": 326.619
+   }
+  },
+  {
+   "id": 1006217,
+   "label": "79v",
+   "section": "biological",
+   "file": "1006217.jpg",
+   "width": 2000,
+   "height": 2642,
+   "mean_brightness": 150.576,
+   "median_brightness": 170.767,
+   "fixed160": {
+    "ink_fraction": 0.382091,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.190128,
+    "threshold": 115.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.142722,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.199256,
+    "parchment_rgb": [
+     200.0,
+     183.0,
+     169.0
+    ],
+    "distance_threshold": 125.276,
+    "max_distance": 319.453
+   }
+  },
+  {
+   "id": 1006218,
+   "label": "80r",
+   "section": "biological",
+   "file": "1006218.jpg",
+   "width": 2000,
+   "height": 2673,
+   "mean_brightness": 156.183,
+   "median_brightness": 176.883,
+   "fixed160": {
+    "ink_fraction": 0.320983,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.148764,
+    "threshold": 110.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.15711,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.148604,
+    "parchment_rgb": [
+     206.0,
+     187.0,
+     173.0
+    ],
+    "distance_threshold": 142.61,
+    "max_distance": 327.619
+   }
+  },
+  {
+   "id": 1006219,
+   "label": "80v",
+   "section": "biological",
+   "file": "1006219.jpg",
+   "width": 2000,
+   "height": 2617,
+   "mean_brightness": 155.711,
+   "median_brightness": 173.16,
+   "fixed160": {
+    "ink_fraction": 0.342732,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.143322,
+    "threshold": 110.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.137591,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.142456,
+    "parchment_rgb": [
+     204.0,
+     187.0,
+     172.0
+    ],
+    "distance_threshold": 141.834,
+    "max_distance": 325.836
+   }
+  },
+  {
+   "id": 1006220,
+   "label": "81r",
+   "section": "biological",
+   "file": "1006220.jpg",
+   "width": 2000,
+   "height": 2692,
+   "mean_brightness": 158.589,
+   "median_brightness": 178.074,
+   "fixed160": {
+    "ink_fraction": 0.334923,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.1718,
+    "threshold": 119.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.144063,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.17475,
+    "parchment_rgb": [
+     212.0,
+     193.0,
+     174.0
+    ],
+    "distance_threshold": 136.776,
+    "max_distance": 335.364
+   }
+  },
+  {
+   "id": 1006221,
+   "label": "81v",
+   "section": "biological",
+   "file": "1006221.jpg",
+   "width": 2000,
+   "height": 2614,
+   "mean_brightness": 157.534,
+   "median_brightness": 178.967,
+   "fixed160": {
+    "ink_fraction": 0.329853,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.188728,
+    "threshold": 121.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.143869,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.191102,
+    "parchment_rgb": [
+     208.0,
+     190.0,
+     174.0
+    ],
+    "distance_threshold": 128.552,
+    "max_distance": 331.119
+   }
+  },
+  {
+   "id": 1006222,
+   "label": "82r",
+   "section": "biological",
+   "file": "1006222.jpg",
+   "width": 2000,
+   "height": 2721,
+   "mean_brightness": 157.563,
+   "median_brightness": 178.22,
+   "fixed160": {
+    "ink_fraction": 0.332302,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.153188,
+    "threshold": 114.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.14599,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.173076,
+    "parchment_rgb": [
+     207.0,
+     190.0,
+     177.0
+    ],
+    "distance_threshold": 134.135,
+    "max_distance": 332.081
+   }
+  },
+  {
+   "id": 1006223,
+   "label": "82v",
+   "section": "biological",
+   "file": "1006223.jpg",
+   "width": 2000,
+   "height": 2630,
+   "mean_brightness": 155.089,
+   "median_brightness": 173.748,
+   "fixed160": {
+    "ink_fraction": 0.368944,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.164431,
+    "threshold": 115.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.14223,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.170261,
+    "parchment_rgb": [
+     206.0,
+     189.0,
+     172.0
+    ],
+    "distance_threshold": 135.157,
+    "max_distance": 328.239
+   }
+  },
+  {
+   "id": 1006224,
+   "label": "83r",
+   "section": "biological",
+   "file": "1006224.jpg",
+   "width": 2000,
+   "height": 2721,
+   "mean_brightness": 157.103,
+   "median_brightness": 177.096,
+   "fixed160": {
+    "ink_fraction": 0.320104,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.156879,
+    "threshold": 113.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.163051,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.153736,
+    "parchment_rgb": [
+     208.0,
+     189.0,
+     174.0
+    ],
+    "distance_threshold": 142.589,
+    "max_distance": 330.547
+   }
+  },
+  {
+   "id": 1006225,
+   "label": "83v",
+   "section": "biological",
+   "file": "1006225.jpg",
+   "width": 2000,
+   "height": 2584,
+   "mean_brightness": 155.143,
+   "median_brightness": 173.085,
+   "fixed160": {
+    "ink_fraction": 0.349609,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.181861,
+    "threshold": 119.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.136944,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.182164,
+    "parchment_rgb": [
+     205.0,
+     186.0,
+     170.0
+    ],
+    "distance_threshold": 126.114,
+    "max_distance": 324.84
+   }
+  },
+  {
+   "id": 1006226,
+   "label": "84r",
+   "section": "biological",
+   "file": "1006226.jpg",
+   "width": 2000,
+   "height": 2721,
+   "mean_brightness": 152.91,
+   "median_brightness": 175.764,
+   "fixed160": {
+    "ink_fraction": 0.356542,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.171027,
+    "threshold": 112.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.170043,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.184126,
+    "parchment_rgb": [
+     205.0,
+     187.0,
+     171.0
+    ],
+    "distance_threshold": 134.209,
+    "max_distance": 325.937
+   }
+  },
+  {
+   "id": 1006227,
+   "label": "84v",
+   "section": "biological",
+   "file": "1006227.jpg",
+   "width": 2000,
+   "height": 2605,
+   "mean_brightness": 152.102,
+   "median_brightness": 169.13,
+   "fixed160": {
+    "ink_fraction": 0.37563,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.153277,
+    "threshold": 110.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.144253,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.150964,
+    "parchment_rgb": [
+     201.0,
+     182.0,
+     164.0
+    ],
+    "distance_threshold": 134.213,
+    "max_distance": 316.893
+   }
+  },
+  {
+   "id": 1006228,
+   "label": "85r (part) (part of 85-86 foldout)",
+   "section": "—",
+   "file": "1006228.jpg",
+   "width": 2000,
+   "height": 2699,
+   "mean_brightness": 160.908,
+   "median_brightness": 179.743,
+   "fixed160": {
+    "ink_fraction": 0.268984,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.119267,
+    "threshold": 106.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.12266,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.119183,
+    "parchment_rgb": [
+     210.0,
+     190.0,
+     172.0
+    ],
+    "distance_threshold": 153.324,
+    "max_distance": 331.337
+   }
+  },
+  {
+   "id": 1006229,
+   "label": "85r (part) 86v (part) (part of 85-86 foldout)",
+   "section": "—",
+   "file": "1006229.jpg",
+   "width": 2000,
+   "height": 1003,
+   "mean_brightness": 145.147,
+   "median_brightness": 168.956,
+   "fixed160": {
+    "ink_fraction": 0.402996,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.155427,
+    "threshold": 94.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.164892,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.156558,
+    "parchment_rgb": [
+     202.0,
+     182.0,
+     164.0
+    ],
+    "distance_threshold": 158.141,
+    "max_distance": 317.528
+   }
+  },
+  {
+   "id": 1006230,
+   "label": "86v (part) (part of 85-86 foldout)",
+   "section": "—",
+   "file": "1006230.jpg",
+   "width": 2000,
+   "height": 1547,
+   "mean_brightness": 155.55,
+   "median_brightness": 175.113,
+   "fixed160": {
+    "ink_fraction": 0.296057,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.110514,
+    "threshold": 99.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.139246,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.110889,
+    "parchment_rgb": [
+     203.0,
+     182.0,
+     164.0
+    ],
+    "distance_threshold": 150.972,
+    "max_distance": 318.165
+   }
+  },
+  {
+   "id": 1006231,
+   "label": "85v and 86r (foldout)",
+   "section": "—",
+   "file": "1006231.jpg",
+   "width": 2000,
+   "height": 1834,
+   "mean_brightness": 152.581,
+   "median_brightness": 176.096,
+   "fixed160": {
+    "ink_fraction": 0.329597,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.157204,
+    "threshold": 100.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.152289,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.156627,
+    "parchment_rgb": [
+     208.0,
+     190.0,
+     176.0
+    ],
+    "distance_threshold": 164.133,
+    "max_distance": 332.175
+   }
+  },
+  {
+   "id": 1037112,
+   "label": "88r",
+   "section": "pharmaceutical",
+   "file": "1037112.jpg",
+   "width": 2000,
+   "height": 2752,
+   "mean_brightness": 161.507,
+   "median_brightness": 178.649,
+   "fixed160": {
+    "ink_fraction": 0.296866,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.07807,
+    "threshold": 100.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.117463,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.084743,
+    "parchment_rgb": [
+     206.0,
+     187.0,
+     171.0
+    ],
+    "distance_threshold": 153.679,
+    "max_distance": 326.567
+   }
+  },
+  {
+   "id": 1006233,
+   "label": "88v and 89r",
+   "section": "pharmaceutical; —",
+   "file": "1006233.jpg",
+   "width": 2000,
+   "height": 832,
+   "mean_brightness": 145.095,
+   "median_brightness": 160.22,
+   "fixed160": {
+    "ink_fraction": 0.495877,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.107723,
+    "threshold": 90.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.156736,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.109689,
+    "parchment_rgb": [
+     197.0,
+     178.0,
+     159.0
+    ],
+    "distance_threshold": 157.771,
+    "max_distance": 309.474
+   }
+  },
+  {
+   "id": 1006246,
+   "label": "99r",
+   "section": "pharmaceutical",
+   "file": "1006246.jpg",
+   "width": 2000,
+   "height": 2787,
+   "mean_brightness": 153.626,
+   "median_brightness": 171.825,
+   "fixed160": {
+    "ink_fraction": 0.373007,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.105664,
+    "threshold": 102.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.150925,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.115877,
+    "parchment_rgb": [
+     202.0,
+     182.0,
+     165.0
+    ],
+    "distance_threshold": 142.185,
+    "max_distance": 318.046
+   }
+  },
+  {
+   "id": 1006247,
+   "label": "99v",
+   "section": "pharmaceutical",
+   "file": "1006247.jpg",
+   "width": 2000,
+   "height": 2639,
+   "mean_brightness": 151.57,
+   "median_brightness": 168.973,
+   "fixed160": {
+    "ink_fraction": 0.41216,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.160026,
+    "threshold": 112.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.159628,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.152681,
+    "parchment_rgb": [
+     204.0,
+     186.0,
+     169.0
+    ],
+    "distance_threshold": 140.899,
+    "max_distance": 323.687
+   }
+  },
+  {
+   "id": 1006248,
+   "label": "100r",
+   "section": "pharmaceutical",
+   "file": "1006248.jpg",
+   "width": 2000,
+   "height": 2807,
+   "mean_brightness": 153.791,
+   "median_brightness": 170.956,
+   "fixed160": {
+    "ink_fraction": 0.372424,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.09229,
+    "threshold": 98.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.122624,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.119424,
+    "parchment_rgb": [
+     200.0,
+     182.0,
+     167.0
+    ],
+    "distance_threshold": 139.594,
+    "max_distance": 317.825
+   }
+  },
+  {
+   "id": 1006249,
+   "label": "100v and 101r",
+   "section": "pharmaceutical",
+   "file": "1006249.jpg",
+   "width": 2000,
+   "height": 992,
+   "mean_brightness": 138.549,
+   "median_brightness": 155.91,
+   "fixed160": {
+    "ink_fraction": 0.546164,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.13951,
+    "threshold": 93.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.204819,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.155673,
+    "parchment_rgb": [
+     192.0,
+     175.0,
+     158.0
+    ],
+    "distance_threshold": 144.28,
+    "max_distance": 304.061
+   }
+  },
+  {
+   "id": 1006250,
+   "label": "101v (part)",
+   "section": "pharmaceutical",
+   "file": "1006250.jpg",
+   "width": 2000,
+   "height": 2801,
+   "mean_brightness": 148.294,
+   "median_brightness": 162.041,
+   "fixed160": {
+    "ink_fraction": 0.475185,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.097684,
+    "threshold": 95.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.134091,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.102641,
+    "parchment_rgb": [
+     197.0,
+     178.0,
+     159.0
+    ],
+    "distance_threshold": 149.276,
+    "max_distance": 309.474
+   }
+  },
+  {
+   "id": 1006251,
+   "label": "101v (part) and 102r",
+   "section": "pharmaceutical; —",
+   "file": "1006251.jpg",
+   "width": 2000,
+   "height": 945,
+   "mean_brightness": 134.76,
+   "median_brightness": 154.619,
+   "fixed160": {
+    "ink_fraction": 0.566017,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.134089,
+    "threshold": 82.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.185371,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.137774,
+    "parchment_rgb": [
+     190.0,
+     172.0,
+     155.0
+    ],
+    "distance_threshold": 159.741,
+    "max_distance": 299.515
+   }
+  },
+  {
+   "id": 1006252,
+   "label": "102v (part)",
+   "section": "—",
+   "file": "1006252.jpg",
+   "width": 2000,
+   "height": 2546,
+   "mean_brightness": 147.035,
+   "median_brightness": 161.992,
+   "fixed160": {
+    "ink_fraction": 0.477943,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.098462,
+    "threshold": 93.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.128594,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.107061,
+    "parchment_rgb": [
+     197.0,
+     178.0,
+     159.0
+    ],
+    "distance_threshold": 150.489,
+    "max_distance": 309.474
+   }
+  },
+  {
+   "id": 1006253,
+   "label": "102v (part)",
+   "section": "—",
+   "file": "1006253.jpg",
+   "width": 2000,
+   "height": 2605,
+   "mean_brightness": 149.759,
+   "median_brightness": 168.088,
+   "fixed160": {
+    "ink_fraction": 0.411441,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.125495,
+    "threshold": 101.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.12901,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.135869,
+    "parchment_rgb": [
+     200.0,
+     181.0,
+     164.0
+    ],
+    "distance_threshold": 142.368,
+    "max_distance": 315.685
+   }
+  },
+  {
+   "id": 1006254,
+   "label": "103r",
+   "section": "recipes",
+   "file": "1006254.jpg",
+   "width": 2000,
+   "height": 2831,
+   "mean_brightness": 157.639,
+   "median_brightness": 177.102,
+   "fixed160": {
+    "ink_fraction": 0.308674,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.130008,
+    "threshold": 109.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.154435,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.127931,
+    "parchment_rgb": [
+     206.0,
+     186.0,
+     168.0
+    ],
+    "distance_threshold": 142.496,
+    "max_distance": 324.432
+   }
+  },
+  {
+   "id": 1006255,
+   "label": "103v",
+   "section": "recipes",
+   "file": "1006255.jpg",
+   "width": 2000,
+   "height": 2677,
+   "mean_brightness": 156.711,
+   "median_brightness": 178.074,
+   "fixed160": {
+    "ink_fraction": 0.30104,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.158,
+    "threshold": 112.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.148369,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.155442,
+    "parchment_rgb": [
+     207.0,
+     188.0,
+     172.0
+    ],
+    "distance_threshold": 141.617,
+    "max_distance": 328.294
+   }
+  },
+  {
+   "id": 1006256,
+   "label": "104r",
+   "section": "recipes",
+   "file": "1006256.jpg",
+   "width": 2000,
+   "height": 2847,
+   "mean_brightness": 165.689,
+   "median_brightness": 184.982,
+   "fixed160": {
+    "ink_fraction": 0.249433,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.141591,
+    "threshold": 118.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.150969,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.141329,
+    "parchment_rgb": [
+     214.0,
+     195.0,
+     179.0
+    ],
+    "distance_threshold": 141.493,
+    "max_distance": 340.385
+   }
+  },
+  {
+   "id": 1006257,
+   "label": "104v",
+   "section": "recipes",
+   "file": "1006257.jpg",
+   "width": 2000,
+   "height": 2700,
+   "mean_brightness": 161.013,
+   "median_brightness": 183.956,
+   "fixed160": {
+    "ink_fraction": 0.259653,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.170034,
+    "threshold": 118.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.146654,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.172394,
+    "parchment_rgb": [
+     208.0,
+     191.0,
+     178.0
+    ],
+    "distance_threshold": 133.524,
+    "max_distance": 333.81
+   }
+  },
+  {
+   "id": 1006258,
+   "label": "105r",
+   "section": "recipes",
+   "file": "1006258.jpg",
+   "width": 2000,
+   "height": 2833,
+   "mean_brightness": 167.297,
+   "median_brightness": 185.934,
+   "fixed160": {
+    "ink_fraction": 0.226567,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.13687,
+    "threshold": 119.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.141704,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.135822,
+    "parchment_rgb": [
+     214.0,
+     195.0,
+     178.0
+    ],
+    "distance_threshold": 139.942,
+    "max_distance": 339.86
+   }
+  },
+  {
+   "id": 1006259,
+   "label": "105v",
+   "section": "recipes",
+   "file": "1006259.jpg",
+   "width": 2000,
+   "height": 2780,
+   "mean_brightness": 163.166,
+   "median_brightness": 185.971,
+   "fixed160": {
+    "ink_fraction": 0.250111,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.163963,
+    "threshold": 119.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.142207,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.166235,
+    "parchment_rgb": [
+     210.0,
+     193.0,
+     178.0
+    ],
+    "distance_threshold": 134.482,
+    "max_distance": 336.204
+   }
+  },
+  {
+   "id": 1006260,
+   "label": "106r",
+   "section": "recipes",
+   "file": "1006260.jpg",
+   "width": 2000,
+   "height": 2874,
+   "mean_brightness": 167.69,
+   "median_brightness": 185.113,
+   "fixed160": {
+    "ink_fraction": 0.231731,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.093265,
+    "threshold": 106.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.143916,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.094349,
+    "parchment_rgb": [
+     214.0,
+     194.0,
+     177.0
+    ],
+    "distance_threshold": 159.418,
+    "max_distance": 338.764
+   }
+  },
+  {
+   "id": 1006261,
+   "label": "106v",
+   "section": "recipes",
+   "file": "1006261.jpg",
+   "width": 2000,
+   "height": 2769,
+   "mean_brightness": 163.931,
+   "median_brightness": 185.726,
+   "fixed160": {
+    "ink_fraction": 0.266928,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.105007,
+    "threshold": 104.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.15051,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.108111,
+    "parchment_rgb": [
+     211.0,
+     193.0,
+     179.0
+    ],
+    "distance_threshold": 160.08,
+    "max_distance": 337.359
+   }
+  },
+  {
+   "id": 1006262,
+   "label": "107r",
+   "section": "recipes",
+   "file": "1006262.jpg",
+   "width": 2000,
+   "height": 2868,
+   "mean_brightness": 173.527,
+   "median_brightness": 195.244,
+   "fixed160": {
+    "ink_fraction": 0.220408,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.137049,
+    "threshold": 123.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.155739,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.140048,
+    "parchment_rgb": [
+     220.0,
+     203.0,
+     188.0
+    ],
+    "distance_threshold": 144.167,
+    "max_distance": 353.487
+   }
+  },
+  {
+   "id": 1006263,
+   "label": "107v",
+   "section": "recipes",
+   "file": "1006263.jpg",
+   "width": 2000,
+   "height": 2750,
+   "mean_brightness": 163.668,
+   "median_brightness": 185.967,
+   "fixed160": {
+    "ink_fraction": 0.272905,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.179813,
+    "threshold": 124.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.156395,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.176657,
+    "parchment_rgb": [
+     213.0,
+     195.0,
+     179.0
+    ],
+    "distance_threshold": 133.238,
+    "max_distance": 339.757
+   }
+  },
+  {
+   "id": 1006264,
+   "label": "108r",
+   "section": "recipes",
+   "file": "1006264.jpg",
+   "width": 2000,
+   "height": 2868,
+   "mean_brightness": 168.748,
+   "median_brightness": 188.956,
+   "fixed160": {
+    "ink_fraction": 0.243514,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.14536,
+    "threshold": 120.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.159572,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.142239,
+    "parchment_rgb": [
+     220.0,
+     200.0,
+     185.0
+    ],
+    "distance_threshold": 149.684,
+    "max_distance": 350.179
+   }
+  },
+  {
+   "id": 1006265,
+   "label": "108v",
+   "section": "recipes",
+   "file": "1006265.jpg",
+   "width": 2000,
+   "height": 2798,
+   "mean_brightness": 167.283,
+   "median_brightness": 190.786,
+   "fixed160": {
+    "ink_fraction": 0.275401,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.200441,
+    "threshold": 131.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.165192,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.200153,
+    "parchment_rgb": [
+     218.0,
+     201.0,
+     187.0
+    ],
+    "distance_threshold": 130.602,
+    "max_distance": 350.562
+   }
+  },
+  {
+   "id": 1006266,
+   "label": "111r",
+   "section": "recipes",
+   "file": "1006266.jpg",
+   "width": 2000,
+   "height": 2886,
+   "mean_brightness": 167.645,
+   "median_brightness": 189.302,
+   "fixed160": {
+    "ink_fraction": 0.262857,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.147955,
+    "threshold": 120.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.170917,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.145945,
+    "parchment_rgb": [
+     217.0,
+     200.0,
+     186.0
+    ],
+    "distance_threshold": 147.741,
+    "max_distance": 348.834
+   }
+  },
+  {
+   "id": 1006267,
+   "label": "111v",
+   "section": "recipes",
+   "file": "1006267.jpg",
+   "width": 2000,
+   "height": 2773,
+   "mean_brightness": 163.055,
+   "median_brightness": 183.113,
+   "fixed160": {
+    "ink_fraction": 0.283285,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.15984,
+    "threshold": 120.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.155073,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.15458,
+    "parchment_rgb": [
+     214.0,
+     195.0,
+     179.0
+    ],
+    "distance_threshold": 141.493,
+    "max_distance": 340.385
+   }
+  },
+  {
+   "id": 1006268,
+   "label": "112r",
+   "section": "recipes",
+   "file": "1006268.jpg",
+   "width": 2000,
+   "height": 2911,
+   "mean_brightness": 167.162,
+   "median_brightness": 185.786,
+   "fixed160": {
+    "ink_fraction": 0.23669,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.09918,
+    "threshold": 105.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.135288,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.099935,
+    "parchment_rgb": [
+     215.0,
+     195.0,
+     177.0
+    ],
+    "distance_threshold": 162.652,
+    "max_distance": 339.969
+   }
+  },
+  {
+   "id": 1006269,
+   "label": "112v",
+   "section": "recipes",
+   "file": "1006269.jpg",
+   "width": 2000,
+   "height": 2776,
+   "mean_brightness": 164.838,
+   "median_brightness": 185.006,
+   "fixed160": {
+    "ink_fraction": 0.254378,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.09534,
+    "threshold": 103.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.131113,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.097196,
+    "parchment_rgb": [
+     211.0,
+     192.0,
+     176.0
+    ],
+    "distance_threshold": 160.372,
+    "max_distance": 335.203
+   }
+  },
+  {
+   "id": 1006270,
+   "label": "113r",
+   "section": "recipes",
+   "file": "1006270.jpg",
+   "width": 2000,
+   "height": 2933,
+   "mean_brightness": 165.463,
+   "median_brightness": 186.885,
+   "fixed160": {
+    "ink_fraction": 0.257646,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.105983,
+    "threshold": 106.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.155473,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.109082,
+    "parchment_rgb": [
+     213.0,
+     194.0,
+     179.0
+    ],
+    "distance_threshold": 158.286,
+    "max_distance": 339.184
+   }
+  },
+  {
+   "id": 1006271,
+   "label": "113v",
+   "section": "recipes",
+   "file": "1006271.jpg",
+   "width": 2000,
+   "height": 2773,
+   "mean_brightness": 163.699,
+   "median_brightness": 185.743,
+   "fixed160": {
+    "ink_fraction": 0.273564,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.185591,
+    "threshold": 126.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.155255,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.185617,
+    "parchment_rgb": [
+     213.0,
+     195.0,
+     178.0
+    ],
+    "distance_threshold": 127.711,
+    "max_distance": 339.231
+   }
+  },
+  {
+   "id": 1006272,
+   "label": "114r",
+   "section": "recipes",
+   "file": "1006272.jpg",
+   "width": 2000,
+   "height": 2914,
+   "mean_brightness": 162.145,
+   "median_brightness": 183.184,
+   "fixed160": {
+    "ink_fraction": 0.27284,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.120423,
+    "threshold": 107.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.152082,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.119366,
+    "parchment_rgb": [
+     211.0,
+     192.0,
+     177.0
+    ],
+    "distance_threshold": 156.674,
+    "max_distance": 335.729
+   }
+  },
+  {
+   "id": 1006273,
+   "label": "114v",
+   "section": "recipes",
+   "file": "1006273.jpg",
+   "width": 2000,
+   "height": 2768,
+   "mean_brightness": 162.249,
+   "median_brightness": 181.704,
+   "fixed160": {
+    "ink_fraction": 0.280545,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.14846,
+    "threshold": 118.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.14157,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.146732,
+    "parchment_rgb": [
+     211.0,
+     192.0,
+     176.0
+    ],
+    "distance_threshold": 138.025,
+    "max_distance": 335.203
+   }
+  },
+  {
+   "id": 1006274,
+   "label": "115r",
+   "section": "recipes",
+   "file": "1006274.jpg",
+   "width": 2000,
+   "height": 2930,
+   "mean_brightness": 164.576,
+   "median_brightness": 188.031,
+   "fixed160": {
+    "ink_fraction": 0.268375,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.137697,
+    "threshold": 113.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.152144,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.139659,
+    "parchment_rgb": [
+     214.0,
+     196.0,
+     181.0
+    ],
+    "distance_threshold": 150.218,
+    "max_distance": 342.013
+   }
+  },
+  {
+   "id": 1006275,
+   "label": "115v",
+   "section": "recipes",
+   "file": "1006275.jpg",
+   "width": 2000,
+   "height": 2763,
+   "mean_brightness": 154.708,
+   "median_brightness": 173.924,
+   "fixed160": {
+    "ink_fraction": 0.332391,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.122368,
+    "threshold": 106.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.147649,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.118421,
+    "parchment_rgb": [
+     204.0,
+     182.0,
+     162.0
+    ],
+    "distance_threshold": 142.066,
+    "max_distance": 317.78
+   }
+  },
+  {
+   "id": 1006276,
+   "label": "116r",
+   "section": "recipes",
+   "file": "1006276.jpg",
+   "width": 2000,
+   "height": 2960,
+   "mean_brightness": 149.818,
+   "median_brightness": 165.963,
+   "fixed160": {
+    "ink_fraction": 0.407205,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.132774,
+    "threshold": 105.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.154281,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.126628,
+    "parchment_rgb": [
+     200.0,
+     176.0,
+     154.0
+    ],
+    "distance_threshold": 135.156,
+    "max_distance": 307.721
+   }
+  },
+  {
+   "id": 1006277,
+   "label": "116v",
+   "section": "unclassified",
+   "file": "1006277.jpg",
+   "width": 2000,
+   "height": 2753,
+   "mean_brightness": 144.282,
+   "median_brightness": 156.924,
+   "fixed160": {
+    "ink_fraction": 0.584487,
+    "threshold": 160.0
+   },
+   "otsu": {
+    "ink_fraction": 0.091844,
+    "threshold": 86.0
+   },
+   "sauvola": {
+    "ink_fraction": 0.076791,
+    "win": 51,
+    "k": 0.2,
+    "R": 128.0
+   },
+   "parchment_color": {
+    "ink_fraction": 0.091234,
+    "parchment_rgb": [
+     189.0,
+     164.0,
+     139.0
+    ],
+    "distance_threshold": 144.808,
+    "max_distance": 286.248
+   }
+  }
+ ]
+}

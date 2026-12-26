@@ -1,0 +1,175 @@
+{
+ "inputs": {
+  "counts_visual_h7c.csv": "67dbfd345e1dedf4b0ee31c2260b597e0ce25afc4f6e389dfa00df9dae9d093c",
+  "validation_sample_h7c.csv": "7141296015ef464bba203d084ab512ecb8ca5e16e64a7d7c69e0e84ca4720ed6",
+  "scan_manifest_h7c.csv": "329ec86807039118befe77b25415778aae71e43f6ffb01e0308b8f211ef3254e",
+  "inputs/section-map-pages.csv": "937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d"
+ },
+ "coverage": {
+  "section_map_rows": 227,
+  "rows_in_counts": 145,
+  "rows_missing": 82,
+  "missing_pages": [
+   "f75r",
+   "f75v",
+   "f76r",
+   "f76v",
+   "f77r",
+   "f77v",
+   "f78r",
+   "f78v",
+   "f79r",
+   "f79v",
+   "f80r",
+   "f80v",
+   "f81r",
+   "f81v",
+   "f82r",
+   "f82v",
+   "f83r",
+   "f83v",
+   "f84r",
+   "f84v",
+   "f85r1",
+   "f85r2",
+   "fRos",
+   "f86v4",
+   "f86v6",
+   "f86v5",
+   "f86v3",
+   "f87r",
+   "f87v",
+   "f88r",
+   "f88v",
+   "f89r1",
+   "f89r2",
+   "f89v2",
+   "f89v1",
+   "f90r1",
+   "f90r2",
+   "f90v2",
+   "f90v1",
+   "f93r",
+   "f93v",
+   "f94r",
+   "f94v",
+   "f95r1",
+   "f95r2",
+   "f95v2",
+   "f95v1",
+   "f96r",
+   "f96v",
+   "f99r",
+   "f99v",
+   "f100r",
+   "f100v",
+   "f101r",
+   "f101v",
+   "f102r1",
+   "f102r2",
+   "f102v2",
+   "f102v1",
+   "f103r",
+   "f103v",
+   "f104r",
+   "f104v",
+   "f105r",
+   "f105v",
+   "f106r",
+   "f106v",
+   "f107r",
+   "f107v",
+   "f108r",
+   "f108v",
+   "f111r",
+   "f111v",
+   "f112r",
+   "f112v",
+   "f113r",
+   "f113v",
+   "f114r",
+   "f114v",
+   "f115r",
+   "f116r",
+   "f116v"
+  ]
+ },
+ "status": {
+  "الضابط الموجب — عدّها واضح": 1,
+  "عدّها واضح": 123,
+  "عدّها واضح — صفر علامة منفصلة": 20,
+  "عدّها واضح — صفر علامة منفصلة (سؤال التعريف مفتوح)": 1
+ },
+ "totals": {
+  "row_sum_data": 124,
+  "per_canvas_sum_data": 64,
+  "control_sum": 13,
+  "control_red": 7,
+  "rows_dropped": 0,
+  "canvases_with_marks": 4,
+  "row_sum_with_control": 137
+ },
+ "pages_with_marks": [
+  {
+   "canvas": "1006188",
+   "pages": [
+    "f58r"
+   ],
+   "count": 3
+  },
+  {
+   "canvas": "1006189",
+   "pages": [
+    "f58v"
+   ],
+   "count": 1
+  },
+  {
+   "canvas": "1006194",
+   "pages": [
+    "f67r1",
+    "f67r2"
+   ],
+   "count": 21
+  },
+  {
+   "canvas": "1006195",
+   "pages": [
+    "f67v2",
+    "f67v1"
+   ],
+   "count": 39
+  }
+ ],
+ "pages_with_5_or_more": [
+  {
+   "canvas": "1006194",
+   "pages": [
+    "f67r1",
+    "f67r2"
+   ],
+   "count": 21
+  },
+  {
+   "canvas": "1006195",
+   "pages": [
+    "f67v2",
+    "f67v1"
+   ],
+   "count": 39
+  }
+ ],
+ "regularity_verdict": {
+  "run": false,
+  "why": "PROTOCOL §6 forbids any CV before the whole book is counted; the book is 145 of 227 rows.",
+  "scarcity_rule": "pages with 5 or more marks = 2; fewer than 4 => no regularity verdict (§6-ب), stated on the 145 counted rows only"
+ },
+ "validation_sample": {
+  "pages": 20,
+  "false_negatives": 0,
+  "false_negative_pages": [],
+  "method_accepted": true
+ },
+ "open_ruling": "stars held inside a drawing: recorded as held_by_drawing=yes with count_with_held left empty; no ruling made (§11 decision 4)",
+ "scan_manifest_canvases": 15
+}

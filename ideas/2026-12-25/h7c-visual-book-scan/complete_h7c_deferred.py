@@ -4,17 +4,22 @@
 # the recorded data defects. Idempotent.
 import csv, hashlib, re, json, os, sys
 
-BASE = '/workspace/repo/ideas/2026-12-25/h7c-visual-book-scan'
+# paths are resolved from this file, so the documented re-run command works from any clone
+BASE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(BASE, os.pardir, os.pardir, os.pardir))
 CSV = os.path.join(BASE, 'counts-visual-h7c.csv')
-MAP = '/workspace/repo/inputs/section-map-pages.csv'
+MAP = os.path.join(ROOT, 'inputs', 'section-map-pages.csv')
 DATE = '2026-12-26'
 FIELDS = ['page','canvas_label','iiif_id','count','red_count','coordinates','date','status','note',
           'held_by_drawing','count_with_held','count_without_held','canvas_id','rows_in_canvas','row_kind']
 
-CANVAS = {'68r':'1006196','68v':'1006197','69v':'1006199','70r':'1006199','70v':'1006200',
-          '71r':'1006202','71v':'1006203','72r':'1006203','72v':'1006205','73r':'1006206','73v':'1006207'}
+# keys carry the folio prefix exactly as it appears in the `page` column (page[:4])
+CANVAS = {'f68r':'1006196','f68v':'1006197','f69v':'1006199','f70r':'1006199','f70v':'1006200',
+          'f71r':'1006202','f71v':'1006203','f72r':'1006203','f72v':'1006205','f73r':'1006206',
+          'f73v':'1006207'}
 # 72v is imaged over two canvases (§11-ج); f72v3 sits on 1006204, f72v1/f72v2 on 1006205
-CANVAS_OVERRIDE = {'f72v3':'1006204','f72v1':'1006205','f72v2':'1006205'}
+CANVAS_OVERRIDE = {'f72v3':'1006204','f72v1':'1006205','f72v2':'1006205',
+                   'f70v1':'1006201','f70v2':'1006200'}   # 70v and 72v are each imaged over two canvases (§11-ج)
 # f72r shares canvas 1006203 with 71v (§11-ج)
 LABEL_OVERRIDE = {'f72r2':'71v and 72r','f72r3':'71v and 72r'}
 PLATES = {'1006196':1,'1006197':1,'1006199':2,'1006200':1,'1006201':1,'1006202':1,'1006203':2,
@@ -38,7 +43,12 @@ assert len(deferred) == 21, len(deferred)
 for i, r in enumerate(deferred, 1):
     page = r['page']
     lab = LABEL_OVERRIDE.get(page, r['canvas_label'])
-    cid = CANVAS_OVERRIDE.get(page) or CANVAS.get(page[:4]) or r['iiif_id']
+    cid = CANVAS_OVERRIDE.get(page) or CANVAS.get(page[:4])
+    assert cid, 'no canvas in the map for %r — add it to CANVAS, do not fall back' % page
+    # guard against silent drift: the recorded iiif_id must agree with the resolved canvas
+    if r['iiif_id'].strip() and r['iiif_id'].strip() != cid and page not in CANVAS_OVERRIDE:
+        raise SystemExit('canvas mismatch for %s: file says %s, map says %s'
+                         % (page, r['iiif_id'], cid))
     r['canvas_label'] = lab
     r['iiif_id'] = cid
     r['canvas_id'] = cid

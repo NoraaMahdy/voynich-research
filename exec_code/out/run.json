@@ -110,5 +110,25 @@
     "thr_floor": 8.0,
     "valley_factor": 0.6,
     "valley_smooth": 5
+  },
+  "splits": {
+    "test": {
+      "accuracy": 0.058823529411764705,
+      "boundary_f1_micro": 0.35263755887048576,
+      "exact_lines": 1,
+      "matched_lines": 17,
+      "verdict": "FAIL"
+    },
+    "train": {
+      "accuracy": 0.08695652173913043,
+      "boundary_f1_micro": 0.40958551089857276,
+      "exact_lines": 2,
+      "matched_lines": 23,
+      "verdict": "FAIL"
+    }
+  },
+  "stages": {
+    "blind_exit": 3,
+    "compare_exit": 3
   }
 }

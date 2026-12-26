@@ -1,5 +1,5 @@
 {
-  "accuracy": 0.025,
+  "accuracy": 0.075,
   "gate": "out/gate.json",
   "matched_lines": 40,
   "reason": "segmentation gate has not passed",

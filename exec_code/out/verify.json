@@ -1,0 +1,373 @@
+{
+  "checks": [
+    {
+      "check": "run.json gate accuracy",
+      "detail": "run 0.075 vs gate 0.075",
+      "ok": true
+    },
+    {
+      "check": "run.json gate verdict",
+      "detail": "run FAIL vs gate FAIL",
+      "ok": true
+    },
+    {
+      "check": "refusal.json accuracy",
+      "detail": "refusal 0.075 vs gate 0.075",
+      "ok": true
+    },
+    {
+      "check": "refusal.json status",
+      "detail": "refused",
+      "ok": true
+    },
+    {
+      "check": "blind refusal cites current accuracy",
+      "detail": "segmentation gate verdict is FAIL (accuracy 0.0750, threshold 0.80) human review status is pending",
+      "ok": true
+    },
+    {
+      "check": "blind refusal status",
+      "detail": "refused",
+      "ok": true
+    },
+    {
+      "check": "gate-train in run.json",
+      "detail": "run 0.08695652173913043 vs file 0.08695652173913043",
+      "ok": true
+    },
+    {
+      "check": "gate-test in run.json",
+      "detail": "run 0.058823529411764705 vs file 0.058823529411764705",
+      "ok": true
+    },
+    {
+      "check": "review rows match status",
+      "detail": "status 102 vs csv 102",
+      "ok": true
+    },
+    {
+      "check": "review status is honest",
+      "detail": "pending",
+      "ok": true
+    },
+    {
+      "check": "review verdicts filled",
+      "detail": "csv 0 vs status 0",
+      "ok": true
+    },
+    {
+      "check": "listed bands/f100r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash bands/f100r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed bands/f103r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash bands/f103r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed bands/f111r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash bands/f111r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed bands/f17r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash bands/f17r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed bands/f2r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash bands/f2r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed bands/f78r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash bands/f78r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed units/f100r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash units/f100r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed units/f103r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash units/f103r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed units/f111r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash units/f111r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed units/f17r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash units/f17r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed units/f2r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash units/f2r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed units/f78r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash units/f78r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed symbols/f100r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash symbols/f100r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed symbols/f103r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash symbols/f103r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed symbols/f111r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash symbols/f111r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed symbols/f17r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash symbols/f17r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed symbols/f2r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash symbols/f2r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed symbols/f78r.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash symbols/f78r.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed review/overlay-f100r.jpg",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash review/overlay-f100r.jpg",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed review/overlay-f103r.jpg",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash review/overlay-f103r.jpg",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed review/overlay-f111r.jpg",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash review/overlay-f111r.jpg",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed review/overlay-f17r.jpg",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash review/overlay-f17r.jpg",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed review/overlay-f2r.jpg",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash review/overlay-f2r.jpg",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed review/overlay-f78r.jpg",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash review/overlay-f78r.jpg",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed review/review.csv",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash review/review.csv",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed review/status.json",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash review/status.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "listed blind/refusal.json",
+      "detail": "missing from fingerprints.json",
+      "ok": true
+    },
+    {
+      "check": "hash blind/refusal.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "hash chain.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "hash gate-test.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "hash gate-train.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "hash gate.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "hash refusal.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "hash run.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "hash tools-bench.json",
+      "detail": "file changed after the run",
+      "ok": true
+    },
+    {
+      "check": "hash tuning.json",
+      "detail": "file changed after the run",
+      "ok": true
+    }
+  ],
+  "gate_accuracy": 0.075,
+  "gate_verdict": "FAIL",
+  "ok": true,
+  "problems": []
+}

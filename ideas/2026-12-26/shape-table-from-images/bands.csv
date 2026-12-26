@@ -1,0 +1,51 @@
+page,line,ytop,ybot,x0,x1,note
+f100r,0,2367,2451,300,2110,from outN_f100r/units.csv
+f100r,1,2451,2496,375,2165,from outN_f100r/units.csv
+f100r,2,2496,2551,300,1860,from outN_f100r/units.csv
+f103r,2,341,392,300,2190,from outN_f103r/units.csv
+f103r,7,600,650,480,2135,from outN_f103r/units.csv
+f103r,12,857,908,300,2155,from outN_f103r/units.csv
+f103r,17,1224,1293,430,2105,from outN_f103r/units.csv
+f103r,22,1564,1622,460,2155,from outN_f103r/units.csv
+f111r,0,220,300,380,2305,centre±40 (strip band)
+f111r,1,494,574,390,2095,centre±40 (strip band)
+f111r,2,723,803,380,2120,centre±40 (strip band)
+f111r,3,922,1002,370,2115,centre±40 (strip band)
+f111r,4,1215,1295,380,2120,centre±40 (strip band)
+f111r,5,1459,1539,395,2175,centre±40 (strip band)
+f111r,6,1641,1721,395,2155,centre±40 (strip band)
+f111r,7,1838,1918,395,2215,centre±40 (strip band)
+f111r,8,2174,2254,400,2205,centre±40 (strip band)
+f111r,9,2334,2414,400,2150,centre±40 (strip band)
+f111r,10,2575,2655,400,2200,centre±40 (strip band)
+f111r,11,2838,2918,400,2235,centre±40 (strip band)
+f111r,12,3136,3216,400,1445,centre±40 (strip band)
+f17r,0,289,587,355,2165,from outN_f17r/units.csv
+f17r,1,587,671,280,2045,from outN_f17r/units.csv
+f17r,2,674,771,365,1525,from outN_f17r/units.csv
+f17r,3,771,857,370,2225,from outN_f17r/units.csv
+f2r,0,2470,2545,470,1403,from outN_f2r/units.csv
+f2r,1,2545,2626,471,1371,from outN_f2r/units.csv
+f2r,2,2626,2703,473,1440,from outN_f2r/units.csv
+f2r,3,2703,2788,490,1455,from outN_f2r/units.csv
+f2r,4,2788,2876,493,1473,from outN_f2r/units.csv
+f68v1,0,,,,,band not stored; rebuild by ink projection
+f68v1,1,,,,,band not stored; rebuild by ink projection
+f68v1,2,,,,,band not stored; rebuild by ink projection
+f68v1,3,,,,,band not stored; rebuild by ink projection
+f68v1,4,,,,,band not stored; rebuild by ink projection
+f68v1,5,,,,,band not stored; rebuild by ink projection
+f68v1,6,,,,,band not stored; rebuild by ink projection
+f68v1,7,,,,,band not stored; rebuild by ink projection
+f78r,0,489,548,378,1262,from outN_f78r/units.csv
+f78r,1,548,610,386,1266,from outN_f78r/units.csv
+f78r,2,610,669,388,1205,from outN_f78r/units.csv
+f78r,3,669,726,388,1284,from outN_f78r/units.csv
+f78r,4,726,787,376,1266,from outN_f78r/units.csv
+f78r,5,787,855,379,1199,from outN_f78r/units.csv
+f78r,6,855,920,373,1250,from outN_f78r/units.csv
+f78r,7,920,981,380,1270,from outN_f78r/units.csv
+f78r,8,981,1040,395,1198,from outN_f78r/units.csv
+f78r,9,1040,1101,392,1219,from outN_f78r/units.csv
+f78r,10,1101,1162,387,1274,from outN_f78r/units.csv
+f78r,11,1162,1203,394,1237,from outN_f78r/units.csv

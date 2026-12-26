@@ -1,0 +1,22 @@
+{
+ "bio": {
+  "uncertain": 13,
+  "total": 337
+ },
+ "bot": {
+  "uncertain": 13,
+  "total": 325
+ },
+ "pha": {
+  "uncertain": 56,
+  "total": 438
+ },
+ "ast": {
+  "uncertain": 0,
+  "total": 239
+ },
+ "txt": {
+  "uncertain": 1,
+  "total": 793
+ }
+}

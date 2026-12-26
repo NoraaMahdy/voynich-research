@@ -1,5 +1,5 @@
 {
- "inventory": "/tmp/vinsp/inputs/images/IMAGE-INVENTORY.md",
+ "inventory": "inputs/images/IMAGE-INVENTORY.md",
  "analysis_max_width": 0,
  "n_canvases": 115,
  "methods": [

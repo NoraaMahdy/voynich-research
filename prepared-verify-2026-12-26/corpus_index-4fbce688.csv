@@ -1,0 +1,30 @@
+﻿record_id,language_name,iso639_3,glottolog_id,corpus_file,words_approx,characters,sha256,status
+glottolog:assy1241,Assyrian Neo-Aramaic,aii,assy1241,prepared/corpora/aii/aii.txt,3525,28480,5bad9288bbf92170d7861bc025bf686539fa0e0cbd1f8f015cb91a9357b88108,indexed
+glottolog:beng1280,Bengali,ben,beng1280,prepared/corpora/ben/ben.txt,2831,20374,ce0d6bb278af59522e506e6ff9697e2a14fc33f3b5ce030f8662b024ba7a2c92,indexed
+glottolog:lave1249,Brao,brb,lave1249,prepared/corpora/brb/brb.txt,3841,17176,5164005bc0774b859192403f8a0bd83558c69a5c48b2e901b0424833e9295eb7,indexed
+glottolog:bisu1244,Bisu,bzi,bisu1244,prepared/corpora/bzi/bzi.txt,3368,20420,49b5214aedae0cdad9e0f3afc810f9cd742f4d9d61387dae2cacb80558a51906,indexed
+glottolog:cher1273,Cherokee,chr,cher1273,prepared/corpora/chr/chr.txt,4927,26719,c5d7b9a2a43f424d75f3df1000f530c214e4bab84f864b21f1e40571930ba25a,indexed
+glottolog:mand1415,Mandarin Chinese,cmn,mand1415,prepared/corpora/cmn/cmn.txt,958,9787,605d4899cbf92bdca09af93dc721e00e21975b648fd32461c9bb79ab45d2249e,indexed
+glottolog:copt1239,Coptic,cop,copt1239,prepared/corpora/cop/cop.txt,3321,21224,d93393a7c737d60863cd57195379d174b962cf234858af0271354b0e637a3c37,indexed
+glottolog:plai1258,Plains Cree,crk,plai1258,prepared/corpora/crk/crk.txt,3743,25907,097d027f842bf0bee3156b41c872460c89bd947187ace4bc89b123b3d8b0b537,indexed
+glottolog:dhiv1236,Dhivehi,div,dhiv1236,prepared/corpora/div/div.txt,2803,24746,99aa0579c042659bce157684a7137165c991ad3e0c78c1ba358c5c78d37632e2,indexed
+glottolog:dzon1239,Dzongkha,dzo,dzon1239,prepared/corpora/dzo/dzo.txt,2677,60774,7bc09bee43f3d43666f49cce2a304a1d086988d902b3e94ed3ca4bfae3c66182,indexed
+glottolog:mode1248,Modern Greek,ell,mode1248,prepared/corpora/ell/ell.txt,2674,18155,d0f2e813072495fdaa4a88e8001040604c9a4b3346710637c2b3435360e4d3db,indexed
+glottolog:espe1235,Esperanto,epo,espe1235,prepared/corpora/epo/epo.txt,3618,22686,2df63c75654febb840338ee748be6da60c836980105937fdd34d401499a13078,indexed
+glottolog:guja1252,Gujarati,guj,guja1252,prepared/corpora/guj/guj.txt,3220,19913,324f000ee30438276105fadc3e55c964bf2d85321bf4ec36bf0dd8ac2a956f47,indexed
+glottolog:hebr1245,Modern Hebrew,heb,hebr1245,prepared/corpora/heb/heb.txt,2616,15549,39a956a5d526f598290b84b0c8d63c24e740d26a80a43acbdc701018e70355f6,indexed
+glottolog:nucl1235,Eastern Armenian,hye,nucl1235,prepared/corpora/hye/hye.txt,3021,23391,8cf40addda9cd91de5b54c2f8472ae170b5364be51b648ed3883a992228e422a,indexed
+glottolog:jura1242,Juray,juy,jura1242,prepared/corpora/juy/juy.txt,3588,28370,ff74bf63d8ba7ecfeaaccda7422bea4d876b67a39046970b63b6b1b6be846b4a,indexed
+glottolog:nucl1305,Kannada,kan,nucl1305,prepared/corpora/kan/kan.txt,2656,21413,b0278d54b04bc73c4af5b2f7a4efe5b70a1405e4a636fc7191a86f064c05e0b7,indexed
+glottolog:nucl1302,Georgian,kat,nucl1302,prepared/corpora/kat/kat.txt,3776,30552,fc3f7a1f18e1b19d9eedf83b677a58c803ef5880d2611693c39e65e474d2610b,indexed
+glottolog:khmu1256,Khmu,kjg,khmu1256,prepared/corpora/kjg/kjg.txt,3357,19755,75452daeeb28ad25a1d5a8b31c5e119d4c55aabbe51b62377686a6c123e4acd1,indexed
+glottolog:kore1280,Korean,kor,kore1280,prepared/corpora/kor/kor.txt,2745,12360,7cef0033cd9c6dac685929899a2b5bf2ec378460bb57879480235266f6ea9779,indexed
+glottolog:peri1253,Peripheral Mongolian,mvf,peri1253,prepared/corpora/mvf/mvf.txt,3276,21500,dfcb9e92bd6ba5d5400498131fb3cc84c6c0fbb24e240289f1bc914e205de4a5,indexed
+glottolog:nucl1310,Burmese,mya,nucl1310,prepared/corpora/mya/mya.txt,3208,32434,bb083b24b88c741f79f5386c3be2016e7e5f06effe96e914c557d1f87d59c9a1,indexed
+glottolog:nkoa1234,N'Ko,nqo,nkoa1234,prepared/corpora/nqo/nqo.txt,3026,16789,23ce97e60f25a9e54eabaee196c36a8ec0f5558811030a93784dc37e82965670,indexed
+glottolog:russ1263,Russian,rus,russ1263,prepared/corpora/rus/rus.txt,2832,20214,a2ce92b3e2675598384ce93f5b81c829b5eb2155b05e9f182434523ebff02749,indexed
+glottolog:sans1269,Sanskrit,san,sans1269,prepared/corpora/san/san.txt,4093,33489,3448ca14d02c57670aa465c21371d26210d925cb7f6726959f6a5a293aee2a76,indexed
+glottolog:tami1289,Tamil,tam,tami1289,prepared/corpora/tam/tam.txt,2676,22544,e6b67f3917e40e6aa9daf2fc7410348aa3ace4136236d8cfb583b05a33f53f8f,indexed
+glottolog:telu1262,Telugu,tel,telu1262,prepared/corpora/tel/tel.txt,3522,25744,05c6573ec96c71ab6b2a3fd2c60a1ff43a72368d7474322814bfd7d7f4f4ee81,indexed
+glottolog:tigr1271,Tigrinya,tir,tigr1271,prepared/corpora/tir/tir.txt,3148,15048,f38512926fe1266a1448214e090606435c620c5121475f481d1dc687a00dacff,indexed
+glottolog:uigh1240,Uighur,uig,uigh1240,prepared/corpora/uig/uig.txt,2657,20821,349034a9f84fd7e862c5511d642ce7f0ec69c51299fe8f421486215bd17b508e,indexed

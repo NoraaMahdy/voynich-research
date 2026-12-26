@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.025,
+  "gate": "out/gate.json",
+  "matched_lines": 40,
+  "reason": "segmentation gate has not passed",
+  "stage": "compare",
+  "status": "refused",
+  "threshold": 0.8
+}

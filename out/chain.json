@@ -1,0 +1,98 @@
+{
+  "pages": [
+    "f2r",
+    "f17r",
+    "f78r",
+    "f100r",
+    "f103r",
+    "f111r"
+  ],
+  "steps": [
+    {
+      "inputs": [
+        "inputs/pages.json"
+      ],
+      "name": "inputs",
+      "outputs": [
+        "cache/<page>.jpg (sha256 verified)"
+      ],
+      "status": "done",
+      "step": 1
+    },
+    {
+      "inputs": [
+        "cache/<page>.jpg"
+      ],
+      "name": "marks + bands + units",
+      "outputs": [
+        "out/bands/<page>.csv",
+        "out/units/<page>.csv"
+      ],
+      "status": "done",
+      "step": 2
+    },
+    {
+      "inputs": [
+        "out/units/<page>.csv"
+      ],
+      "name": "symbols",
+      "outputs": [
+        "out/symbols/<page>.csv"
+      ],
+      "status": "done",
+      "step": 3
+    },
+    {
+      "accuracy": 0.025,
+      "inputs": [
+        "out/units/<page>.csv",
+        "reference manual.csv",
+        "reference bands.csv"
+      ],
+      "name": "segmentation gate",
+      "outputs": [
+        "out/gate.json"
+      ],
+      "status": "done",
+      "step": 4,
+      "verdict": "FAIL"
+    },
+    {
+      "inputs": [
+        "out/symbols/<page>.csv",
+        "cache/<page>.jpg"
+      ],
+      "name": "human review",
+      "outputs": [
+        "out/review/review.csv",
+        "out/review/status.json",
+        "out/review/overlay-<page>.png"
+      ],
+      "status": "pending",
+      "step": 5
+    },
+    {
+      "inputs": [
+        "out/gate.json",
+        "out/review/status.json"
+      ],
+      "name": "blind comparison",
+      "outputs": [
+        "out/blind/refusal.json"
+      ],
+      "status": "refused",
+      "step": 6
+    },
+    {
+      "inputs": [
+        "out/gate.json"
+      ],
+      "name": "language comparison",
+      "outputs": [
+        "out/refusal.json"
+      ],
+      "status": "refused",
+      "step": 7
+    }
+  ]
+}

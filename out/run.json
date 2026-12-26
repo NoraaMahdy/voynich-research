@@ -1,0 +1,108 @@
+{
+  "gate": {
+    "accuracy": 0.025,
+    "matched_lines": 40,
+    "reference_lines": 50,
+    "verdict": "FAIL"
+  },
+  "pages": [
+    {
+      "bands": 6,
+      "page": "f2r",
+      "region": [
+        410,
+        2440,
+        1533,
+        2906
+      ],
+      "symbols": 23,
+      "symbols_sha256": "e8eb363ea97c7160e9fdeb21d028ab29741adc3c7464ff69b9833be72374498b",
+      "units": 185,
+      "units_sha256": "b86cc18e0b17c7a9f6e9cff45ce5bc9b56401d7bb60e0006af19b67fd69083d0"
+    },
+    {
+      "bands": 5,
+      "page": "f17r",
+      "region": [
+        220,
+        259,
+        2285,
+        887
+      ],
+      "symbols": 27,
+      "symbols_sha256": "903135c76ce4e6b2de8c25e04135d3fe6398a82896eae6a4b4b89f1f668a2940",
+      "units": 207,
+      "units_sha256": "a810dc7f5faae4a91034bf52804130979dd875cf5b5bf25aa28dc82eb4f9d6fd"
+    },
+    {
+      "bands": 12,
+      "page": "f78r",
+      "region": [
+        313,
+        459,
+        1344,
+        1233
+      ],
+      "symbols": 22,
+      "symbols_sha256": "2960f03dec4269d8f3a333d9032b2bb7825e07e0248f302241c3e8b60ce7a24d",
+      "units": 485,
+      "units_sha256": "452ac86d382cc6684b531bd73cd8ffc207bb5b7536c509fc72009c421befc286"
+    },
+    {
+      "bands": 4,
+      "page": "f100r",
+      "region": [
+        240,
+        2337,
+        2225,
+        2581
+      ],
+      "symbols": 21,
+      "symbols_sha256": "4ac33b9056977a77115af9bb33ad2b16f89a34bffa03e903186c1aa605aa0661",
+      "units": 218,
+      "units_sha256": "56ee06927a65dbcb8b4c0d3bb4b76b443fd26d3c3365c46a84d92956df5e9ffa"
+    },
+    {
+      "bands": 23,
+      "page": "f103r",
+      "region": [
+        240,
+        311,
+        2250,
+        1652
+      ],
+      "symbols": 33,
+      "symbols_sha256": "79e61aee6ffbf24710ea7d6dcb409899781d10cd579dfb1947415c78bf1a97e5",
+      "units": 1615,
+      "units_sha256": "996dd45e9e8f05faf57f82e723ea05c9f9f7ed82f77f09c30c7336232c3bd105"
+    },
+    {
+      "bands": 52,
+      "page": "f111r",
+      "region": [
+        310,
+        190,
+        2365,
+        3246
+      ],
+      "symbols": 40,
+      "symbols_sha256": "740b924157efa2f1c635584809f7fc3338a46237e8b81dc1038ea782dae39dd6",
+      "units": 4065,
+      "units_sha256": "6c42146632bfacb4b29702e4e11d848a522c2e577b586d15d5fcd23a77974991"
+    }
+  ],
+  "params": {
+    "bg_median": 9,
+    "bg_step": 4,
+    "blur": 1.2,
+    "cluster_thr": 0.26,
+    "gate_min_band_coverage": 0.8,
+    "gate_thr": 0.8,
+    "grid": 20,
+    "min_mark": 25,
+    "min_unit": 40,
+    "neck": 0.36,
+    "thin": 0.26,
+    "thr_floor": 8.0
+  }
+}

@@ -1,0 +1,531 @@
+{
+ "tag": "L",
+ "threshold": 0.26,
+ "units": 1210,
+ "clusters": 31,
+ "clusters_ge_min": 23,
+ "pages": [
+  "f100r",
+  "f17r",
+  "f2r",
+  "f66r",
+  "f78r"
+ ],
+ "per_page_units": {
+  "f100r": 242,
+  "f17r": 86,
+  "f2r": 89,
+  "f66r": 555,
+  "f78r": 238
+ },
+ "per_page_clusters": {
+  "f100r": 21,
+  "f17r": 17,
+  "f2r": 16,
+  "f66r": 26,
+  "f78r": 18
+ },
+ "top": [
+  {
+   "cluster": 26,
+   "n": 275,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 67,
+    "f17r": 25,
+    "f2r": 12,
+    "f66r": 115,
+    "f78r": 56
+   }
+  },
+  {
+   "cluster": 7,
+   "n": 230,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 49,
+    "f17r": 8,
+    "f2r": 11,
+    "f66r": 133,
+    "f78r": 29
+   }
+  },
+  {
+   "cluster": 28,
+   "n": 172,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 28,
+    "f17r": 18,
+    "f2r": 11,
+    "f66r": 68,
+    "f78r": 47
+   }
+  },
+  {
+   "cluster": 9,
+   "n": 102,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 20,
+    "f17r": 3,
+    "f2r": 11,
+    "f66r": 37,
+    "f78r": 31
+   }
+  },
+  {
+   "cluster": 11,
+   "n": 81,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 9,
+    "f17r": 3,
+    "f2r": 11,
+    "f66r": 48,
+    "f78r": 10
+   }
+  },
+  {
+   "cluster": 13,
+   "n": 58,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 13,
+    "f17r": 1,
+    "f2r": 8,
+    "f66r": 32,
+    "f78r": 4
+   }
+  },
+  {
+   "cluster": 12,
+   "n": 47,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 10,
+    "f17r": 3,
+    "f2r": 5,
+    "f66r": 27,
+    "f78r": 2
+   }
+  },
+  {
+   "cluster": 21,
+   "n": 42,
+   "pages": [
+    "f100r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 13,
+    "f17r": 0,
+    "f2r": 2,
+    "f66r": 20,
+    "f78r": 7
+   }
+  },
+  {
+   "cluster": 25,
+   "n": 40,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 4,
+    "f17r": 3,
+    "f2r": 3,
+    "f66r": 14,
+    "f78r": 16
+   }
+  },
+  {
+   "cluster": 10,
+   "n": 39,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 6,
+    "f17r": 8,
+    "f2r": 4,
+    "f66r": 16,
+    "f78r": 5
+   }
+  },
+  {
+   "cluster": 19,
+   "n": 37,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 6,
+    "f17r": 2,
+    "f2r": 5,
+    "f66r": 11,
+    "f78r": 13
+   }
+  },
+  {
+   "cluster": 20,
+   "n": 22,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 4,
+    "f17r": 1,
+    "f2r": 1,
+    "f66r": 12,
+    "f78r": 4
+   }
+  },
+  {
+   "cluster": 14,
+   "n": 12,
+   "pages": [
+    "f100r",
+    "f2r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 2,
+    "f17r": 0,
+    "f2r": 1,
+    "f66r": 3,
+    "f78r": 6
+   }
+  },
+  {
+   "cluster": 27,
+   "n": 7,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 2,
+    "f17r": 3,
+    "f2r": 0,
+    "f66r": 2,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 29,
+   "n": 6,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 1,
+    "f17r": 3,
+    "f2r": 0,
+    "f66r": 2,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 18,
+   "n": 5,
+   "pages": [
+    "f100r",
+    "f17r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 1,
+    "f17r": 1,
+    "f2r": 0,
+    "f66r": 2,
+    "f78r": 1
+   }
+  },
+  {
+   "cluster": 16,
+   "n": 5,
+   "pages": [
+    "f100r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 1,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 1,
+    "f78r": 3
+   }
+  },
+  {
+   "cluster": 8,
+   "n": 4,
+   "pages": [
+    "f17r",
+    "f2r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 2,
+    "f2r": 2,
+    "f66r": 0,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 22,
+   "n": 4,
+   "pages": [
+    "f100r",
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 2,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 2,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 15,
+   "n": 4,
+   "pages": [
+    "f100r",
+    "f66r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 1,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 2,
+    "f78r": 1
+   }
+  },
+  {
+   "cluster": 1,
+   "n": 3,
+   "pages": [
+    "f2r",
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 0,
+    "f2r": 1,
+    "f66r": 0,
+    "f78r": 2
+   }
+  },
+  {
+   "cluster": 23,
+   "n": 3,
+   "pages": [
+    "f17r",
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 1,
+    "f2r": 0,
+    "f66r": 2,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 5,
+   "n": 3,
+   "pages": [
+    "f100r",
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 2,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 1,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 24,
+   "n": 2,
+   "pages": [
+    "f17r",
+    "f2r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 1,
+    "f2r": 1,
+    "f66r": 0,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 2,
+   "n": 1,
+   "pages": [
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 1,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 6,
+   "n": 1,
+   "pages": [
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 1,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 17,
+   "n": 1,
+   "pages": [
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 1,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 30,
+   "n": 1,
+   "pages": [
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 1,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 3,
+   "n": 1,
+   "pages": [
+    "f66r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 1,
+    "f78r": 0
+   }
+  },
+  {
+   "cluster": 31,
+   "n": 1,
+   "pages": [
+    "f78r"
+   ],
+   "page_counts": {
+    "f100r": 0,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 0,
+    "f78r": 1
+   }
+  },
+  {
+   "cluster": 4,
+   "n": 1,
+   "pages": [
+    "f100r"
+   ],
+   "page_counts": {
+    "f100r": 1,
+    "f17r": 0,
+    "f2r": 0,
+    "f66r": 0,
+    "f78r": 0
+   }
+  }
+ ]
+}

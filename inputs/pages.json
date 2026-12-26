@@ -1,0 +1,100 @@
+{
+  "pages": [
+    {
+      "page": "f2r",
+      "iiif": "1006078",
+      "size": [
+        2691,
+        3770
+      ],
+      "sha256": "826533a0760798acf5a4caa01ac29fe95eb1ed13a9fb26ac82900a8aea11d53f",
+      "region": [
+        410,
+        2440,
+        1533,
+        2906
+      ],
+      "region_source": "derived from manual.csv x extents and bands.csv y bands, +/-60px x, +/-30px y"
+    },
+    {
+      "page": "f17r",
+      "iiif": "1006106",
+      "size": [
+        2649,
+        3743
+      ],
+      "sha256": "9ed091881b24f31504a5daa064c131f06b0bce10e8346f3dbe20de6cdaf2452f",
+      "region": [
+        220,
+        259,
+        2285,
+        887
+      ],
+      "region_source": "derived from manual.csv x extents and bands.csv y bands, +/-60px x, +/-30px y"
+    },
+    {
+      "page": "f78r",
+      "iiif": "1006214",
+      "size": [
+        2793,
+        3761
+      ],
+      "sha256": "0054f691ac8fddcac324fba6b385f8ad578cd0f2f9879d5498a325bab0310893",
+      "region": [
+        313,
+        459,
+        1344,
+        1233
+      ],
+      "region_source": "derived from manual.csv x extents and bands.csv y bands, +/-60px x, +/-30px y"
+    },
+    {
+      "page": "f100r",
+      "iiif": "1006248",
+      "size": [
+        2676,
+        3756
+      ],
+      "sha256": "6dcf72a0d7eac14da2232987c9cc1521e6d70c9f0f92d3eb39b55fc075520429",
+      "region": [
+        240,
+        2337,
+        2225,
+        2581
+      ],
+      "region_source": "derived from manual.csv x extents and bands.csv y bands, +/-60px x, +/-30px y"
+    },
+    {
+      "page": "f103r",
+      "iiif": "1006254",
+      "size": [
+        2688,
+        3805
+      ],
+      "sha256": "28a65644ebf9a16dc41c073e6535117d924765fae6af474dbd1e3fe2b167beda",
+      "region": [
+        240,
+        311,
+        2250,
+        1652
+      ],
+      "region_source": "derived from manual.csv x extents and bands.csv y bands, +/-60px x, +/-30px y"
+    },
+    {
+      "page": "f111r",
+      "iiif": "1006266",
+      "size": [
+        2622,
+        3783
+      ],
+      "sha256": "12ea5325dcdc68d0ea9480bb369d1d95b4dc3accd1ff0d9b84beea8827cfdf31",
+      "region": [
+        310,
+        190,
+        2365,
+        3246
+      ],
+      "region_source": "derived from manual.csv x extents and bands.csv y bands, +/-60px x, +/-30px y"
+    }
+  ]
+}

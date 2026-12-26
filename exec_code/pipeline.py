@@ -401,8 +401,26 @@ def cmd_run(args):
     gate = run_gate(outdir, p, manifest)
     run['gate'] = {'accuracy': gate['accuracy'], 'verdict': gate['verdict'],
                    'matched_lines': gate['matched_lines'], 'reference_lines': gate['reference_lines']}
+    split_path = os.path.join(HERE, 'split.json')
+    run['splits'] = {}
+    if os.path.exists(split_path):
+        split = json.load(open(split_path))
+        for name in ('train', 'test'):
+            only = set(tuple(x) for x in split[name])
+            g = run_gate(outdir, p, manifest, only, outname='gate-%s.json' % name)
+            g['split'] = name
+            g['split_sha256'] = sha256_file(split_path)
+            write_json(os.path.join(outdir, 'gate-%s.json' % name), g)
+            run['splits'][name] = {'accuracy': g['accuracy'], 'matched_lines': g['matched_lines'],
+                                   'exact_lines': g['exact_lines'], 'verdict': g['verdict'],
+                                   'boundary_f1_micro': g['boundary_f1_micro']}
     write_json(os.path.join(outdir, 'run.json'), run)
+    compare_code = cmd_compare(argparse.Namespace(out=outdir))
+    blind_code = cmd_blind(argparse.Namespace(out=outdir))
     write_chain(outdir, pages, gate)
+    write_fingerprints(outdir, manifest, pages)
+    run['stages'] = {'compare_exit': compare_code, 'blind_exit': blind_code}
+    write_json(os.path.join(outdir, 'run.json'), run)
     write_fingerprints(outdir, manifest, pages)
     print('gate: accuracy %.4f over %d matched lines -> %s' % (gate['accuracy'], gate['matched_lines'], gate['verdict']))
     return 0
@@ -666,16 +684,114 @@ def write_fingerprints(outdir, manifest, pages):
         for name in sorted(os.listdir(d)):
             if e_page_in(name, pages):
                 fp['outputs'][sub + '/' + name] = sha256_file(os.path.join(d, name))
-    for name in ('gate.json', 'run.json'):
+    for name in sorted(os.listdir(outdir)):
         path = os.path.join(outdir, name)
-        if os.path.exists(path):
+        if os.path.isfile(path) and name.endswith('.json'):
             fp['outputs'][name] = sha256_file(path)
+    for sub in ('review', 'blind'):
+        d = os.path.join(outdir, sub)
+        if not os.path.isdir(d):
+            continue
+        for name in sorted(os.listdir(d)):
+            path = os.path.join(d, name)
+            if os.path.isfile(path):
+                fp['outputs'][sub + '/' + name] = sha256_file(path)
     write_json(os.path.join(outdir, 'fingerprints.json'), fp)
     return fp
 
 
 def e_page_in(name, pages):
     return any(name.startswith(e['page'] + '.') for e in pages)
+
+
+# ---------------------------------------------------------------- verify
+def cmd_verify(args):
+    """Every file in out/ must come from the same run. Fails loudly on any stale file."""
+    outdir = args.out
+    problems, checks = [], []
+
+    def check(name, ok, detail=''):
+        checks.append({'check': name, 'ok': bool(ok), 'detail': detail})
+        if not ok:
+            problems.append('%s: %s' % (name, detail))
+
+    gate_path = os.path.join(outdir, 'gate.json')
+    if not os.path.exists(gate_path):
+        print('verify: no gate.json', file=sys.stderr)
+        return 2
+    gate = json.load(open(gate_path))
+    acc, verdict = gate['accuracy'], gate['verdict']
+
+    run_path = os.path.join(outdir, 'run.json')
+    run = json.load(open(run_path)) if os.path.exists(run_path) else {}
+    check('run.json gate accuracy', run.get('gate', {}).get('accuracy') == acc,
+          'run %s vs gate %s' % (run.get('gate', {}).get('accuracy'), acc))
+    check('run.json gate verdict', run.get('gate', {}).get('verdict') == verdict,
+          'run %s vs gate %s' % (run.get('gate', {}).get('verdict'), verdict))
+
+    ref_path = os.path.join(outdir, 'refusal.json')
+    if os.path.exists(ref_path):
+        ref = json.load(open(ref_path))
+        check('refusal.json accuracy', ref.get('accuracy') == acc,
+              'refusal %s vs gate %s' % (ref.get('accuracy'), acc))
+        check('refusal.json status', ref.get('status') == 'refused', str(ref.get('status')))
+
+    blind_path = os.path.join(outdir, 'blind', 'refusal.json')
+    if os.path.exists(blind_path):
+        blind = json.load(open(blind_path))
+        joined = ' '.join(blind.get('reasons', []))
+        check('blind refusal cites current accuracy', ('%.4f' % acc) in joined, joined[:120])
+        check('blind refusal status', blind.get('status') == 'refused', str(blind.get('status')))
+
+    for name in ('train', 'test'):
+        p = os.path.join(outdir, 'gate-%s.json' % name)
+        if os.path.exists(p):
+            g = json.load(open(p))
+            check('gate-%s in run.json' % name, run.get('splits', {}).get(name, {}).get('accuracy') == g['accuracy'],
+                  'run %s vs file %s' % (run.get('splits', {}).get(name, {}).get('accuracy'), g['accuracy']))
+
+    status_path = os.path.join(outdir, 'review', 'status.json')
+    review_csv = os.path.join(outdir, 'review', 'review.csv')
+    if os.path.exists(status_path):
+        st = json.load(open(status_path))
+        rows = read_csv(review_csv) if os.path.exists(review_csv) else []
+        check('review rows match status', st.get('bands') == len(rows),
+              'status %s vs csv %s' % (st.get('bands'), len(rows)))
+        check('review status is honest', st.get('status') in ('pending', 'complete'), str(st.get('status')))
+        filled = sum(1 for r in rows if r.get('verdict'))
+        check('review verdicts filled', filled == st.get('verdicts_filled', 0),
+              'csv %s vs status %s' % (filled, st.get('verdicts_filled')))
+
+    fp_path = os.path.join(outdir, 'fingerprints.json')
+    if os.path.exists(fp_path):
+        fp = json.load(open(fp_path))
+        listed = fp['outputs']
+        for sub in ('bands', 'units', 'symbols', 'review', 'blind'):
+            d = os.path.join(outdir, sub)
+            if not os.path.isdir(d):
+                continue
+            for name in sorted(os.listdir(d)):
+                key = sub + '/' + name
+                path = os.path.join(d, name)
+                if not os.path.isfile(path):
+                    continue
+                check('listed ' + key, key in listed, 'missing from fingerprints.json')
+                if key in listed:
+                    check('hash ' + key, sha256_file(path) == listed[key], 'file changed after the run')
+        for name in sorted(os.listdir(outdir)):
+            if not name.endswith('.json') or name in ('fingerprints.json', 'verify.json'):
+                continue
+            if name in listed:
+                check('hash ' + name, sha256_file(os.path.join(outdir, name)) == listed[name], 'file changed after the run')
+
+    ok = not problems
+    write_json(os.path.join(outdir, 'verify.json'), {'ok': ok, 'gate_accuracy': acc,
+                                                     'gate_verdict': verdict, 'checks': checks,
+                                                     'problems': problems})
+    print('verify: %s (%d checks, %d problems)' % ('OK' if ok else 'FAILED', len(checks), len(problems)))
+    for p in problems:
+        print('  - ' + p)
+    return 0 if ok else 1
 
 
 # ---------------------------------------------------------------- selftest
@@ -721,9 +837,10 @@ def main(argv=None):
     sub.add_parser('review')
     sub.add_parser('blind')
     sub.add_parser('selftest')
+    sub.add_parser('verify')
     args = ap.parse_args(argv)
     return {'run': cmd_run, 'gate': cmd_gate, 'compare': cmd_compare, 'selftest': cmd_selftest,
-            'review': cmd_review, 'blind': cmd_blind}[args.cmd](args)
+            'review': cmd_review, 'blind': cmd_blind, 'verify': cmd_verify}[args.cmd](args)
 
 
 if __name__ == '__main__':

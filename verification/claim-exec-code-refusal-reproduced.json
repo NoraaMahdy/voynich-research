@@ -1,0 +1,24 @@
+{
+  "id": "exec_code compare -> out/refusal.json (hash of a fresh run from the branch's gate.json)",
+  "root": "..",
+  "command": "python3 exec_code/pipeline.py compare",
+  "workdir": ".",
+  "expect_exit": 3,
+  "timeout": 120,
+  "inputs": [
+    {
+      "path": "exec_code/pipeline.py",
+      "sha256": "221f568b2e6f54ce0f3bc5325738651e0bb601e87688b93639acf5bf0d5f0676"
+    },
+    {
+      "path": "exec_code/out/gate.json",
+      "sha256": "f217699fc3e350b03d4bb731e3804068ce3f464ce0e1a635bb3028157f1a914b"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "exec_code/out/refusal.json",
+      "sha256": "418ad791dfb46adb44e0524eec79b1c98e8a965755a070b7f0a54fc6ba7d6dbe"
+    }
+  ]
+}

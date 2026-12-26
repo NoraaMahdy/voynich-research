@@ -1,0 +1,10 @@
+{
+  "gate": "out/gate.json",
+  "reasons": [
+    "segmentation gate verdict is FAIL (accuracy 0.0250, threshold 0.80)",
+    "human review status is pending"
+  ],
+  "review": "out/review/status.json",
+  "stage": "blind_comparison",
+  "status": "refused"
+}

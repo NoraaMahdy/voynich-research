@@ -5,10 +5,16 @@
   "thr_floor": 8.0,
   "min_mark": 25,
   "min_unit": 40,
-  "neck": 0.36,
+  "neck": 0.16,
   "thin": 0.26,
   "grid": 20,
   "cluster_thr": 0.26,
   "gate_thr": 0.8,
-  "gate_min_band_coverage": 0.8
+  "gate_min_band_coverage": 0.8,
+  "method": "neck",
+  "small_h": 0.7,
+  "valley_factor": 0.6,
+  "valley_smooth": 5,
+  "merge_gap": 2,
+  "merge_ov": 0.6
 }

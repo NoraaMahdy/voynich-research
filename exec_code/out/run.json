@@ -1,6 +1,6 @@
 {
   "gate": {
-    "accuracy": 0.025,
+    "accuracy": 0.075,
     "matched_lines": 40,
     "reference_lines": 50,
     "verdict": "FAIL"
@@ -15,10 +15,10 @@
         1533,
         2906
       ],
-      "symbols": 23,
-      "symbols_sha256": "e8eb363ea97c7160e9fdeb21d028ab29741adc3c7464ff69b9833be72374498b",
-      "units": 185,
-      "units_sha256": "b86cc18e0b17c7a9f6e9cff45ce5bc9b56401d7bb60e0006af19b67fd69083d0"
+      "symbols": 20,
+      "symbols_sha256": "ef019fefb2021c03cb53ffb326a85fcd8ac94cc6faf82f3eaa39da3e3911c5eb",
+      "units": 140,
+      "units_sha256": "d6461ea5bf5e9027412c204fe9d31b8178c15566f1dc5d5ee2da1586118ad842"
     },
     {
       "bands": 5,
@@ -29,10 +29,10 @@
         2285,
         887
       ],
-      "symbols": 27,
-      "symbols_sha256": "903135c76ce4e6b2de8c25e04135d3fe6398a82896eae6a4b4b89f1f668a2940",
-      "units": 207,
-      "units_sha256": "a810dc7f5faae4a91034bf52804130979dd875cf5b5bf25aa28dc82eb4f9d6fd"
+      "symbols": 24,
+      "symbols_sha256": "3deae8e2fba30bc2205137e18604ca475e98b88af8b6c50e74a955561d883cf2",
+      "units": 156,
+      "units_sha256": "200972a92dbb060c296a6488e46583a72364d6bd3e81cb18637a1abc633777e3"
     },
     {
       "bands": 12,
@@ -43,10 +43,10 @@
         1344,
         1233
       ],
-      "symbols": 22,
-      "symbols_sha256": "2960f03dec4269d8f3a333d9032b2bb7825e07e0248f302241c3e8b60ce7a24d",
-      "units": 485,
-      "units_sha256": "452ac86d382cc6684b531bd73cd8ffc207bb5b7536c509fc72009c421befc286"
+      "symbols": 25,
+      "symbols_sha256": "bf4c693213ef9de5eac6b76b45caeebce05d935ff21cadcda0e756828a5036b5",
+      "units": 381,
+      "units_sha256": "ffaf75094ba7a640a5ca506e5e81a58863506cca3023797eafe40eca4591ceed"
     },
     {
       "bands": 4,
@@ -58,9 +58,9 @@
         2581
       ],
       "symbols": 21,
-      "symbols_sha256": "4ac33b9056977a77115af9bb33ad2b16f89a34bffa03e903186c1aa605aa0661",
-      "units": 218,
-      "units_sha256": "56ee06927a65dbcb8b4c0d3bb4b76b443fd26d3c3365c46a84d92956df5e9ffa"
+      "symbols_sha256": "cd78a4e07774297663be3717d743631cfd466df30af6e5da7aacb39de688a221",
+      "units": 188,
+      "units_sha256": "5bdbe65f0ec05e62c0e97506561f0ead1feed12d15a06af7e80f88f7b10eb1d0"
     },
     {
       "bands": 23,
@@ -72,9 +72,9 @@
         1652
       ],
       "symbols": 33,
-      "symbols_sha256": "79e61aee6ffbf24710ea7d6dcb409899781d10cd579dfb1947415c78bf1a97e5",
-      "units": 1615,
-      "units_sha256": "996dd45e9e8f05faf57f82e723ea05c9f9f7ed82f77f09c30c7336232c3bd105"
+      "symbols_sha256": "b2c1cc6311626e61bd22b136f3464b443f990840c15173c6f90e4df3cdbfe985",
+      "units": 1320,
+      "units_sha256": "dbf49762c9c46cb36053c9457883f93e36b29aa2244c9e882f181562471d8413"
     },
     {
       "bands": 52,
@@ -85,10 +85,10 @@
         2365,
         3246
       ],
-      "symbols": 40,
-      "symbols_sha256": "740b924157efa2f1c635584809f7fc3338a46237e8b81dc1038ea782dae39dd6",
-      "units": 4065,
-      "units_sha256": "6c42146632bfacb4b29702e4e11d848a522c2e577b586d15d5fcd23a77974991"
+      "symbols": 39,
+      "symbols_sha256": "562051103e002ac18895f950ea4976299a38ffcf9e36a8146f4e913279154335",
+      "units": 3442,
+      "units_sha256": "04e7ea5d27aa15f295e4a30555305e8fa07a0a3caaa06b1cdebd2c5f5c8a4a56"
     }
   ],
   "params": {
@@ -99,10 +99,16 @@
     "gate_min_band_coverage": 0.8,
     "gate_thr": 0.8,
     "grid": 20,
+    "merge_gap": 2,
+    "merge_ov": 0.6,
+    "method": "neck",
     "min_mark": 25,
     "min_unit": 40,
-    "neck": 0.36,
+    "neck": 0.16,
+    "small_h": 0.7,
     "thin": 0.26,
-    "thr_floor": 8.0
+    "thr_floor": 8.0,
+    "valley_factor": 0.6,
+    "valley_smooth": 5
   }
 }

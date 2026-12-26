@@ -1,0 +1,351 @@
+{
+  "accuracy": 0.058823529411764705,
+  "band_coverage": 1.0,
+  "boundary_f1_micro": 0.35263755887048576,
+  "boundary_f1_note": "diagnostic only, not used for the verdict",
+  "exact_lines": 1,
+  "matched_lines": 17,
+  "mean_abs_delta": 5.764705882352941,
+  "mean_signed_delta": -2.7058823529411766,
+  "min_band_coverage": 0.8,
+  "params": {
+    "bg_median": 9,
+    "bg_step": 4,
+    "blur": 1.2,
+    "cluster_thr": 0.26,
+    "gate_min_band_coverage": 0.8,
+    "gate_thr": 0.8,
+    "grid": 20,
+    "merge_gap": 2,
+    "merge_ov": 0.6,
+    "method": "neck",
+    "min_mark": 25,
+    "min_unit": 40,
+    "neck": 0.16,
+    "small_h": 0.7,
+    "thin": 0.26,
+    "thr_floor": 8.0,
+    "valley_factor": 0.6,
+    "valley_smooth": 5
+  },
+  "reference": {
+    "bands_csv": "/workspace/vr/ideas/2026-12-26/shape-table-from-images/bands.csv",
+    "bands_csv_sha256": "d95f68971899e6d1036e206acd3ccc5e98abb2d28412ea2e2a08d874ba44416c",
+    "manual_csv": "/workspace/vr/ideas/2026-12-26/shape-table-from-images/manual.csv",
+    "manual_csv_sha256": "6afb4ef1e83886fe6467ee7a5a09ba3a6818b5fa317cc51ec24157e362f0088b"
+  },
+  "reference_lines": 20,
+  "reference_lines_with_band": 17,
+  "rows": [
+    {
+      "auto_band": [
+        2337,
+        2453
+      ],
+      "auto_count": 49,
+      "boundary_f1": 0.2832800851970181,
+      "delta": -12,
+      "exact": 0,
+      "line": 0,
+      "manual_band": [
+        2367,
+        2451
+      ],
+      "manual_count": 61,
+      "page": "f100r"
+    },
+    {
+      "auto_band": [
+        2496,
+        2547
+      ],
+      "auto_count": 43,
+      "boundary_f1": 0.3655913978494624,
+      "delta": -5,
+      "exact": 0,
+      "line": 2,
+      "manual_band": [
+        2496,
+        2551
+      ],
+      "manual_count": 48,
+      "page": "f100r"
+    },
+    {
+      "auto_band": [
+        594,
+        645
+      ],
+      "auto_count": 52,
+      "boundary_f1": 0.2830188679245283,
+      "delta": 0,
+      "exact": 1,
+      "line": 7,
+      "manual_band": [
+        600,
+        650
+      ],
+      "manual_count": 52,
+      "page": "f103r"
+    },
+    {
+      "auto_band": [
+        1224,
+        1293
+      ],
+      "auto_count": 35,
+      "boundary_f1": 0.2968197879858658,
+      "delta": -14,
+      "exact": 0,
+      "line": 17,
+      "manual_band": [
+        1224,
+        1293
+      ],
+      "manual_count": 49,
+      "page": "f103r"
+    },
+    {
+      "auto_band": [
+        1563,
+        1621
+      ],
+      "auto_count": 45,
+      "boundary_f1": 0.3256445047489824,
+      "delta": -3,
+      "exact": 0,
+      "line": 22,
+      "manual_band": [
+        1564,
+        1622
+      ],
+      "manual_count": 48,
+      "page": "f103r"
+    },
+    {
+      "auto_band": [
+        729,
+        787
+      ],
+      "auto_count": 70,
+      "boundary_f1": 0.3717728055077453,
+      "delta": 16,
+      "exact": 0,
+      "line": 2,
+      "manual_band": [
+        723,
+        803
+      ],
+      "manual_count": 54,
+      "page": "f111r"
+    },
+    {
+      "auto_band": [
+        1474,
+        1523
+      ],
+      "auto_count": 68,
+      "boundary_f1": 0.4184704184704185,
+      "delta": 9,
+      "exact": 0,
+      "line": 5,
+      "manual_band": [
+        1459,
+        1539
+      ],
+      "manual_count": 59,
+      "page": "f111r"
+    },
+    {
+      "auto_band": [
+        2842,
+        2897
+      ],
+      "auto_count": 66,
+      "boundary_f1": 0.38656387665198233,
+      "delta": -3,
+      "exact": 0,
+      "line": 11,
+      "manual_band": [
+        2838,
+        2918
+      ],
+      "manual_count": 69,
+      "page": "f111r"
+    },
+    {
+      "auto_band": [
+        766,
+        852
+      ],
+      "auto_count": 45,
+      "boundary_f1": 0.26373626373626374,
+      "delta": 1,
+      "exact": 0,
+      "line": 3,
+      "manual_band": [
+        771,
+        857
+      ],
+      "manual_count": 44,
+      "page": "f17r"
+    },
+    {
+      "auto_band": [
+        2475,
+        2545
+      ],
+      "auto_count": 21,
+      "boundary_f1": 0.36734693877551017,
+      "delta": -5,
+      "exact": 0,
+      "line": 0,
+      "manual_band": [
+        2470,
+        2545
+      ],
+      "manual_count": 26,
+      "page": "f2r"
+    },
+    {
+      "auto_band": [
+        2545,
+        2627
+      ],
+      "auto_count": 24,
+      "boundary_f1": 0.22222222222222224,
+      "delta": -4,
+      "exact": 0,
+      "line": 1,
+      "manual_band": [
+        2545,
+        2626
+      ],
+      "manual_count": 28,
+      "page": "f2r"
+    },
+    {
+      "auto_band": [
+        2627,
+        2704
+      ],
+      "auto_count": 24,
+      "boundary_f1": 0.26987951807228916,
+      "delta": -5,
+      "exact": 0,
+      "line": 2,
+      "manual_band": [
+        2626,
+        2703
+      ],
+      "manual_count": 29,
+      "page": "f2r"
+    },
+    {
+      "auto_band": [
+        2704,
+        2788
+      ],
+      "auto_count": 24,
+      "boundary_f1": 0.39344262295081966,
+      "delta": -5,
+      "exact": 0,
+      "line": 3,
+      "manual_band": [
+        2703,
+        2788
+      ],
+      "manual_count": 29,
+      "page": "f2r"
+    },
+    {
+      "auto_band": [
+        2788,
+        2906
+      ],
+      "auto_count": 24,
+      "boundary_f1": 0.37931034482758624,
+      "delta": -5,
+      "exact": 0,
+      "line": 4,
+      "manual_band": [
+        2788,
+        2876
+      ],
+      "manual_count": 29,
+      "page": "f2r"
+    },
+    {
+      "auto_band": [
+        670,
+        726
+      ],
+      "auto_count": 32,
+      "boundary_f1": 0.38805970149253727,
+      "delta": -1,
+      "exact": 0,
+      "line": 3,
+      "manual_band": [
+        669,
+        726
+      ],
+      "manual_count": 33,
+      "page": "f78r"
+    },
+    {
+      "auto_band": [
+        920,
+        981
+      ],
+      "auto_count": 22,
+      "boundary_f1": 0.47058823529411764,
+      "delta": -5,
+      "exact": 0,
+      "line": 7,
+      "manual_band": [
+        920,
+        981
+      ],
+      "manual_count": 27,
+      "page": "f78r"
+    },
+    {
+      "auto_band": [
+        1102,
+        1176
+      ],
+      "auto_count": 24,
+      "boundary_f1": 0.509090909090909,
+      "delta": -5,
+      "exact": 0,
+      "line": 10,
+      "manual_band": [
+        1101,
+        1162
+      ],
+      "manual_count": 29,
+      "page": "f78r"
+    }
+  ],
+  "split": "test",
+  "split_sha256": "6e6440e8b8850dbe96b976df358ee38ebf3435cae47f0945997ed5596aa88124",
+  "threshold": 0.8,
+  "unmatched": [
+    {
+      "line": 3,
+      "page": "f68v1",
+      "reason": "no reference band in bands.csv"
+    },
+    {
+      "line": 4,
+      "page": "f68v1",
+      "reason": "no reference band in bands.csv"
+    },
+    {
+      "line": 5,
+      "page": "f68v1",
+      "reason": "no reference band in bands.csv"
+    }
+  ],
+  "verdict": "FAIL"
+}

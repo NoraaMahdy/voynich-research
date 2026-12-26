@@ -3,6 +3,6 @@
   "instruction": "fill review.csv (verdict per band: one mark / split / merged) and set status complete",
   "stage": "human_review",
   "status": "pending",
-  "units": 6775,
+  "units": 5627,
   "verdicts_filled": 0
 }

@@ -137,38 +137,123 @@ def line_bands(m, p):
 
 
 # ---------------------------------------------------------------- stage 3
-def band_units(m, band, p, y_offset, line_index):
-    y0, y1 = band
-    sub = m[y0:y1].copy()
-    h = y1 - y0
-    if h < 4:
+def _cores_neck(orig, p):
+    h = orig.shape[0]
+    prof = orig.sum(axis=0).astype(float)
+    ink = prof > 0
+    if not ink.any():
         return []
-    prof = sub.sum(axis=0).astype(float)
-    ink_cols = prof > 0
-    if not ink_cols.any():
-        return []
-    med = float(np.median(prof[ink_cols]))
-    ext = np.zeros(sub.shape[1])
-    for x in range(sub.shape[1]):
-        idx = np.nonzero(sub[:, x])[0]
+    med = float(np.median(prof[ink]))
+    ext = np.zeros(orig.shape[1])
+    for x in range(orig.shape[1]):
+        idx = np.nonzero(orig[:, x])[0]
         if idx.size:
             ext[x] = idx[-1] - idx[0] + 1
-    orig = sub.copy()
-    cut = ink_cols & ((prof < p['neck'] * med) | (ext < p['thin'] * h))
+    cut = ink & ((prof < p['neck'] * med) | (ext < p['thin'] * h))
+    sub = orig.copy()
     sub[:, cut] = False
-    blab, _ = ndlabel(sub)
+    lab, _ = ndlabel(sub)
     cores = []
-    for i, sl in enumerate(find_objects(blab), start=1):
+    for i, sl in enumerate(find_objects(lab), start=1):
         if sl is None:
             continue
-        part = blab[sl] == i
-        area = int(part.sum())
-        if area < p['min_unit']:
+        if int((lab[sl] == i).sum()) < p['min_unit']:
             continue
         cores.append((int(sl[1].start), int(sl[1].stop), int(sl[0].start), int(sl[0].stop)))
-    cores.sort()
-    # every column of the band belongs to exactly one unit: severed columns go to the
-    # nearest core on their side, so the unit boxes cover all the marks in the band
+    return sorted(cores)
+
+
+def _cores_valley(orig, p):
+    prof = orig.sum(axis=0).astype(float)
+    if not (prof > 0).any():
+        return []
+    k = max(3, int(p.get('valley_smooth', 5))) | 1
+    sm = np.convolve(prof, np.ones(k) / k, mode='same')
+    ink = sm > 0
+    med = float(np.median(sm[ink]))
+    thr = p.get('valley_factor', 0.4) * med
+    splits = []
+    for x in range(1, len(sm) - 1):
+        if ink[x] and sm[x] <= thr and sm[x] <= sm[x - 1] and sm[x] <= sm[x + 1]:
+            splits.append(x)
+    bounds = [0] + splits + [orig.shape[1]]
+    cores = []
+    for a, b in zip(bounds, bounds[1:]):
+        if b - a < 1:
+            continue
+        seg = orig[:, a:b]
+        ys, xs = np.nonzero(seg)
+        if ys.size < p['min_unit']:
+            continue
+        cores.append((int(a + xs.min()), int(a + xs.max()) + 1, int(ys.min()), int(ys.max()) + 1))
+    return cores
+
+
+def _cores_comps(orig, p):
+    lab, _ = ndlabel(orig)
+    comps = []
+    for i, sl in enumerate(find_objects(lab), start=1):
+        if sl is None:
+            continue
+        if int((lab[sl] == i).sum()) < 25:
+            continue
+        comps.append((int(sl[1].start), int(sl[1].stop), int(sl[0].start), int(sl[0].stop)))
+    comps.sort()
+    merged = []
+    for c in comps:
+        if merged:
+            a = merged[-1]
+            gap = c[0] - a[1]
+            ov = min(a[3], c[3]) - max(a[2], c[2])
+            hmin = min(a[3] - a[2], c[3] - c[2])
+            if gap <= p.get('merge_gap', 4) and hmin > 0 and ov >= p.get('merge_ov', 0.5) * hmin:
+                merged[-1] = (a[0], max(a[1], c[1]), min(a[2], c[2]), max(a[3], c[3]))
+                continue
+        merged.append(c)
+    return merged
+
+
+CORES = {'neck': _cores_neck, 'valley': _cores_valley, 'comps': _cores_comps}
+
+
+def _post_merge(cores, p):
+    """Merge cores that are too short to be a whole mark into the nearest neighbour."""
+    f = p.get('small_h', 0.0)
+    if not f or len(cores) < 2:
+        return cores
+    hs = sorted(c[3] - c[2] for c in cores)
+    med = hs[len(hs) // 2]
+    cores = sorted(cores)
+    changed = True
+    while changed and len(cores) > 1:
+        changed = False
+        for i, c in enumerate(cores):
+            if (c[3] - c[2]) >= f * med:
+                continue
+            left = cores[i - 1] if i > 0 else None
+            right = cores[i + 1] if i + 1 < len(cores) else None
+            gl = c[0] - left[1] if left else 10 ** 9
+            gr = right[0] - c[1] if right else 10 ** 9
+            j = i - 1 if gl <= gr else i + 1
+            if j < 0 or j >= len(cores):
+                continue
+            o = cores[j]
+            cores[j] = (min(o[0], c[0]), max(o[1], c[1]), min(o[2], c[2]), max(o[3], c[3]))
+            del cores[i]
+            changed = True
+            break
+    return cores
+
+
+def band_units(m, band, p, y_offset, line_index):
+    y0, y1 = band
+    orig = m[y0:y1].copy()
+    if orig.shape[0] < 4:
+        return []
+    cores = CORES[p.get('method', 'neck')](orig, p)
+    if not cores:
+        return []
+    cores = _post_merge(cores, p)
     bounds = [0]
     for a, b in zip(cores, cores[1:]):
         bounds.append((a[1] + b[0]) // 2)
@@ -356,8 +441,11 @@ def gate_summary(rows, ref_band_total, p):
     }
 
 
-def run_gate(outdir, p, manifest):
+def run_gate(outdir, p, manifest, only=None, outname='gate.json'):
     lines, ref_bands = manual_table()
+    if only is not None:
+        lines = {k: v for k, v in lines.items() if k in only}
+        ref_bands = {k: v for k, v in ref_bands.items() if k in only}
     rows, unmatched = [], []
     per_page = {}
     for (page, line), chars in sorted(lines.items()):
@@ -414,14 +502,23 @@ def run_gate(outdir, p, manifest):
         'reference': {'manual_csv': MANUAL, 'manual_csv_sha256': sha256_file(MANUAL),
                       'bands_csv': BANDS, 'bands_csv_sha256': sha256_file(BANDS)},
     }
-    write_json(os.path.join(outdir, 'gate.json'), gate)
+    write_json(os.path.join(outdir, outname), gate)
     return gate
 
 
 def cmd_gate(args):
     p = load_params()
     manifest = json.load(open(MANIFEST))
-    gate = run_gate(args.out, p, manifest)
+    only = None
+    name = getattr(args, 'split', 'all') or 'all'
+    if name != 'all':
+        split = json.load(open(os.path.join(HERE, 'split.json')))
+        only = set(tuple(x) for x in split[name])
+    gate = run_gate(args.out, p, manifest, only, outname=('gate.json' if name == 'all' else 'gate-%s.json' % name))
+    if name != 'all':
+        gate['split'] = name
+        gate['split_sha256'] = sha256_file(os.path.join(HERE, 'split.json'))
+        write_json(os.path.join(args.out, 'gate-%s.json' % name), gate)
     print('accuracy %.4f (%d/%d lines exact) over %d matched lines -> %s'
           % (gate['accuracy'], gate['exact_lines'], gate['matched_lines'], gate['matched_lines'], gate['verdict']))
     return 0
@@ -619,7 +716,7 @@ def main(argv=None):
     ap.add_argument('--out', default=os.path.join(HERE, 'out'))
     sub = ap.add_subparsers(dest='cmd', required=True)
     r = sub.add_parser('run'); r.add_argument('--pages', default=None)
-    sub.add_parser('gate')
+    g = sub.add_parser('gate'); g.add_argument('--split', default='all')
     sub.add_parser('compare')
     sub.add_parser('review')
     sub.add_parser('blind')

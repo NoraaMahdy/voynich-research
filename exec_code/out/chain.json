@@ -43,7 +43,7 @@
       "step": 3
     },
     {
-      "accuracy": 0.025,
+      "accuracy": 0.075,
       "inputs": [
         "out/units/<page>.csv",
         "reference manual.csv",

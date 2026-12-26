@@ -1,0 +1,597 @@
+{
+  "best_per_method": {
+    "comps": {
+      "config": {
+        "merge_gap": 2,
+        "merge_ov": 0.6,
+        "method": "comps",
+        "small_h": 0.5
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.383454751537963,
+        "matched": 23,
+        "signed_delta": -12.391304347826088
+      }
+    },
+    "neck": {
+      "config": {
+        "method": "neck",
+        "neck": 0.16,
+        "small_h": 0.7,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.08695652173913043,
+        "f1": 0.40958551089857276,
+        "matched": 23,
+        "signed_delta": -4.739130434782608
+      }
+    },
+    "valley": {
+      "config": {
+        "method": "valley",
+        "small_h": 0.0,
+        "valley_factor": 0.6,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.3760223163449561,
+        "matched": 23,
+        "signed_delta": -17.304347826086957
+      }
+    }
+  },
+  "note": "all numbers here are TRAIN only; the test number comes from pipeline.py gate --split test",
+  "results": [
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.16,
+        "small_h": 0.0,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.43942798069179295,
+        "matched": 23,
+        "signed_delta": 4.0
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.16,
+        "small_h": 0.5,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.43273315969114456,
+        "matched": 23,
+        "signed_delta": 0.6521739130434783
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.16,
+        "small_h": 0.7,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.08695652173913043,
+        "f1": 0.40958551089857276,
+        "matched": 23,
+        "signed_delta": -4.739130434782608
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.16,
+        "small_h": 0.0,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.3930396316902767,
+        "matched": 23,
+        "signed_delta": -6.260869565217392
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.16,
+        "small_h": 0.5,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.08695652173913043,
+        "f1": 0.38411500687442074,
+        "matched": 23,
+        "signed_delta": -10.217391304347826
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.16,
+        "small_h": 0.7,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.3541042544688002,
+        "matched": 23,
+        "signed_delta": -15.304347826086957
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.26,
+        "small_h": 0.0,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.43942798069179295,
+        "matched": 23,
+        "signed_delta": 4.0
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.26,
+        "small_h": 0.5,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.43273315969114456,
+        "matched": 23,
+        "signed_delta": 0.6521739130434783
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.26,
+        "small_h": 0.7,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.08695652173913043,
+        "f1": 0.4094465016356853,
+        "matched": 23,
+        "signed_delta": -4.695652173913044
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.26,
+        "small_h": 0.0,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.3930396316902767,
+        "matched": 23,
+        "signed_delta": -6.260869565217392
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.26,
+        "small_h": 0.5,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.08695652173913043,
+        "f1": 0.38411500687442074,
+        "matched": 23,
+        "signed_delta": -10.217391304347826
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.26,
+        "small_h": 0.7,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.3541042544688002,
+        "matched": 23,
+        "signed_delta": -15.304347826086957
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.36,
+        "small_h": 0.0,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.4404164766893103,
+        "matched": 23,
+        "signed_delta": 4.260869565217392
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.36,
+        "small_h": 0.5,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.43307419026853855,
+        "matched": 23,
+        "signed_delta": 0.9130434782608695
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.36,
+        "small_h": 0.7,
+        "thin": 0.26
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.4109926369919244,
+        "matched": 23,
+        "signed_delta": -4.260869565217392
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.36,
+        "small_h": 0.0,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.3920359736649959,
+        "matched": 23,
+        "signed_delta": -6.217391304347826
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.36,
+        "small_h": 0.5,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.08695652173913043,
+        "f1": 0.38172556945663955,
+        "matched": 23,
+        "signed_delta": -10.347826086956522
+      }
+    },
+    {
+      "config": {
+        "method": "neck",
+        "neck": 0.36,
+        "small_h": 0.7,
+        "thin": 0.38
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.3517682175037324,
+        "matched": 23,
+        "signed_delta": -15.347826086956522
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.0,
+        "valley_factor": 0.2,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.19178831233234375,
+        "matched": 23,
+        "signed_delta": -36.21739130434783
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.5,
+        "valley_factor": 0.2,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.17093883703509455,
+        "matched": 23,
+        "signed_delta": -37.869565217391305
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.7,
+        "valley_factor": 0.2,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.15225220709269402,
+        "matched": 23,
+        "signed_delta": -39.0
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.0,
+        "valley_factor": 0.4,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.31025420666084924,
+        "matched": 23,
+        "signed_delta": -25.347826086956523
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.5,
+        "valley_factor": 0.4,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.2709370906457009,
+        "matched": 23,
+        "signed_delta": -28.73913043478261
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.7,
+        "valley_factor": 0.4,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.25469619177818126,
+        "matched": 23,
+        "signed_delta": -30.434782608695652
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.0,
+        "valley_factor": 0.6,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.3760223163449561,
+        "matched": 23,
+        "signed_delta": -17.304347826086957
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.5,
+        "valley_factor": 0.6,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.33506636700950665,
+        "matched": 23,
+        "signed_delta": -21.695652173913043
+      }
+    },
+    {
+      "config": {
+        "method": "valley",
+        "small_h": 0.7,
+        "valley_factor": 0.6,
+        "valley_smooth": 5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.31495846949714945,
+        "matched": 23,
+        "signed_delta": -24.130434782608695
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 2,
+        "merge_ov": 0.3,
+        "method": "comps",
+        "small_h": 0.0
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.4014881339076947,
+        "matched": 23,
+        "signed_delta": -8.956521739130435
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 2,
+        "merge_ov": 0.3,
+        "method": "comps",
+        "small_h": 0.5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.3708993873423171,
+        "matched": 23,
+        "signed_delta": -14.130434782608695
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 2,
+        "merge_ov": 0.3,
+        "method": "comps",
+        "small_h": 0.7
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.35791454116493604,
+        "matched": 23,
+        "signed_delta": -18.47826086956522
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 2,
+        "merge_ov": 0.6,
+        "method": "comps",
+        "small_h": 0.0
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.41296847499277334,
+        "matched": 23,
+        "signed_delta": -7.260869565217392
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 2,
+        "merge_ov": 0.6,
+        "method": "comps",
+        "small_h": 0.5
+      },
+      "train": {
+        "accuracy": 0.043478260869565216,
+        "f1": 0.383454751537963,
+        "matched": 23,
+        "signed_delta": -12.391304347826088
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 2,
+        "merge_ov": 0.6,
+        "method": "comps",
+        "small_h": 0.7
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.36414796265919547,
+        "matched": 23,
+        "signed_delta": -17.130434782608695
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 6,
+        "merge_ov": 0.3,
+        "method": "comps",
+        "small_h": 0.0
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.340208112637147,
+        "matched": 23,
+        "signed_delta": -18.08695652173913
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 6,
+        "merge_ov": 0.3,
+        "method": "comps",
+        "small_h": 0.5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.3111041661778203,
+        "matched": 23,
+        "signed_delta": -22.08695652173913
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 6,
+        "merge_ov": 0.3,
+        "method": "comps",
+        "small_h": 0.7
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.28993746978240553,
+        "matched": 23,
+        "signed_delta": -26.08695652173913
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 6,
+        "merge_ov": 0.6,
+        "method": "comps",
+        "small_h": 0.0
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.36073608998847956,
+        "matched": 23,
+        "signed_delta": -15.869565217391305
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 6,
+        "merge_ov": 0.6,
+        "method": "comps",
+        "small_h": 0.5
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.32736059443186016,
+        "matched": 23,
+        "signed_delta": -20.304347826086957
+      }
+    },
+    {
+      "config": {
+        "merge_gap": 6,
+        "merge_ov": 0.6,
+        "method": "comps",
+        "small_h": 0.7
+      },
+      "train": {
+        "accuracy": 0.0,
+        "f1": 0.30013558443955823,
+        "matched": 23,
+        "signed_delta": -24.52173913043478
+      }
+    }
+  ],
+  "split_sha256": "6e6440e8b8850dbe96b976df358ee38ebf3435cae47f0945997ed5596aa88124",
+  "train_lines": 30
+}

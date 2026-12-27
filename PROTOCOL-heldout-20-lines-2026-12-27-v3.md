@@ -1,0 +1,747 @@
+# بروتوكول مقفول: اختبار قايمة الأشكال على ٢٠ سطر جديد
+
+نسخة ٣ · ٢٧ ديسمبر ٢٠٢٦ · المالك: instinct · الحالة: **مقفول قبل أي تشغيل** · مفيش تشغيل ومفيش قياس في الملف ده
+
+## ٠) الخلاصة
+
+- الجدول الحالي مبني على ٥٠ سطر من ٧ صفحات (`ideas/2026-12-26/shape-table-from-images/manual.csv`، هاشه في §٥): ٢١٣٢ حرف، كلهم جوّه ١١ اسم، صفر شكل جديد.
+- الاختبار ده بياخد ٢٠ سطر من ٤ صفحات من قسم النباتي، **ما دخلتش** الخمسين، والاختيار بيتولد من بذرة معلنة، مش باختيار بشري.
+- الحكم مكتوب هنا قبل أي قراءة (§٢). الأرقام اللي في الملف ده كلها إحداثيات وقوايم وهاشات. مفيش رقم واحد عن الكتاب مقاس في الملف ده.
+- مفيش تعديل على أي ملف موجود في المستودع. كل الملفات الجديدة بتتكتب في مجلد واحد جديد.
+- **الاختيار ما بيتنفذش غير بعد قرار نورا وقفل المفتاح.** السكربت جاهز ومقفول، ومفيش بذرة ومفيش عينة لحد دلوقتي.
+
+## ١) العينة: قوايم مقفولة واختيار آلي من بذرة
+
+### ١.١ معايير الأهلية (مقفولة قبل أي تشغيل)
+
+- **المصدر**: `images/canonical/MANIFEST-herbal-129.csv` في المستودع على الكوميت `4822ca2f236625c1e145cf3728b4054b63f59ae7`.
+- **الصفحة المؤهلة** = ورقة واحدة بصورة واحدة في المانيفست، **مش** من السبع صفحات بتاعة الخمسين (`manual.csv`)، و**مش** جزء من مطوية: أي ورقة باسم فيه رقم جزء (زي f90r1 أو f95v2) مستبعدة، وكذلك f89v لأنه جزء، وأي صف في المانيفست مكتوب فيه foldout.
+- **النتيجة**: ١١٨ صفحة مؤهلة، و٥٩٠ سطر مؤهل (٥ لكل صفحة).
+- **السطر المؤهل** = السطر رقم k (من ٠ ل ٤) من بلوك النص العلوي في الصفحة، من فوق لتحت. مفيش اختيار لسطر معين: أول خمس سطور في البلوك العلوي هي القايمة.
+- **الصفحات اللي دخلت تحليلات تانية** (أعداد الكلمات من التفريغ EVA، إحصاء سطوع الحبر لكل صفحة، كلمات أول سطر) **مش مستبعدة**، لأنها ما قاستش أشكال من الصور: واحدة من التفريغ، وواحدة سطوع الصفحة كلها. لو استبعدناها ما يفضلش غير ١٧ صفحة، وملف أوائل السطور بيغطي ١٢٩ صفحة كلها.
+- **المستبعد الوحيد من باب «محروق»**: السبع صفحات اللي اتقرت حروفها في الخمسين.
+
+| الملف | صفوف | بايت | sha256 |
+|---|---:|---:|---|
+| `eligible-pages.csv` | ١١٨ + عنوان | 2,842 | `09b79f6c8dc866c6409eebd818dcd924c763b2c9bc538a074c35edc74b3839d7` |
+| `eligible-lines.csv` | ٥٩٠ + عنوان | 4,651 | `17fe74fa056b901769ff1df562daa797de9947eccd615ee7cfea9878364373a2` |
+
+القايمتين بيتولّدوا بالسكربت من المانيفست و`manual.csv` بأمر `--build-lists`، ومحتواهم الكامل في §٧.١ و§٧.٢. **مش بيتغيروا بعد كده.** أي تغيير فيهم = نسخة جديدة بهاش جديد.
+
+### ١.٢ قياس حدود السطر (وقت التشغيل، للسطور المختارة بس)
+
+1. الصورة بالدقة الأصلية `full/full` من Yale IIIF (الرابط من `iiif_id` في `eligible-pages.csv`).
+2. بروفايل حبر الصفوف على عرض x ٢٠٠ ل ٢٣٥٠ (حبر = أغمق من وسيط الصفحة بـ٢٠ درجة).
+3. **بلوك النص العلوي** = أول سلسلة منتظمة من القمم، مسافة بين القمم من ٤٥ ل ١١٥ بكسل، بتبدأ من أول قمة تحت ٤٪ من ارتفاع الصفحة. لو مفيش سلسلة فيها ٥ قمم على الأقل: **توقف وتقرير**، ومفيش استبدال لصفحة ومفيش صفحة بديلة.
+4. **قلب السطر k** = القمة رقم k في السلسلة (k من ٠ ل ٤). **حد السطر** = منتصف المسافة بين قلبه وقلب اللي قبله واللي بعده.
+5. الحدود تتسجل في `boxes.csv` بهاشها **قبل** توليد أي شريط، وتتحقق بصريًا: الحدود تترسم على الصفحة وتتشاف، وقلب كل سطر يقع في وسط صندوقه.
+6. `x0 = 200` و`x1 = 2350` لكل السطور. نص الصفحات النباتية واقع بين x ≈ ٣٠٠ و x ≈ ٢٢٦٠، وحد الصفحة الأسود بيبدأ عند x ≈ ٢٤٠٠ ل ٢٥٥٠، فالحدين بيدّوا السطر كامل مع هامش وبيستبعدوا الحد.
+
+### ١.٣ البذرة والاختيار
+
+- **البذرة = sha256 على نص قرار نورا في الجروب** (رسالة seq1439 أو الرسالة اللي بترد عليها). النص بيتحفظ في `seed.txt` بايت-ببايت بترميز UTF-8، من غير أي تطبيع (NFC/NFD) ومن غير أي سطر زيادة، والبذرة = `sha256` على بايتات الملف زي ما هي. أي حد يقدر يتأكد بـ`sha256sum seed.txt`. الاختيار بيتولد من العدد الصحيح للهاش.
+- **الاختيار**: `random.Random(seed).sample(eligible_pages, 4)` على القايمة المؤهلة مرتبة أبجديًا، وبعدين **كل الخمس سطور** بتاعة كل صفحة مختارة.
+- **السكربت بيطبع** في كل تشغيل: البذرة (hex و int)، والقايمتين وأعدادهم، والصفحات المختارة، والعينة (٢٠ سطر)، والأعداد المتوقعة (٢٠ سطر وعدد الحروف المتوقع من وسيط الخمسين).
+- **مفيش اختيار بشري** في أي خطوة: لا في الصفحات ولا في السطور.
+- **اللي بيختار ما يقرأش**: اللي بيشغل سكربت الاختيار ما يبقاش هو اللي بيقرأ الشرايط. وأي حد شاف العينة قبل ما المفتاح يتقفل، مستبعد من بناء المفتاح ومن القراءة. المفتاح (الأحداشر) مقفول قبل العينة دي، ومحدش بناه بعد ما شاف العينة.
+
+### ١.٤ ليه bands.csv ما اتستعملش
+
+الملف بايظ بأربع طرق، وكلها بتمنع تحديد السطر منه:
+
+- **f68v1**: ٨ صفوف بـ ytop و ybot فاضيين، يعني مفيش باند أصلًا.
+- **f100r و f103r**: الباندات متسلسلة (2451، 2451، 2496، 2496) وجاية من `outN_*/units.csv` بتاع تشغيل تاني، مش من قراءة السطر.
+- **f111r**: كل الباندات `centre±40`، نافذة ٨٠ بكسل ثابتة مش ارتفاع سطر، فبتقص فوق وتحت.
+- **f17r السطر ٠**: ٢٩٨ بكسل لسطر واحد، بينما باقي سطور نفس الصفحة ٨٤ و ٩٧ و ٨٦.
+
+عشان كده حدود الأسطر الجديدة بتتحسب من الصورة نفسها بالطريقة اللي في §١.٢، و`bands.csv` مش داخل في أي خطوة.
+
+## ٢) المعيار
+
+### ٢.١ الوحدة والقراءة
+
+- **الوحدة = حرف**: شكل محدد بحدّين x0 و x1، زي `manual.csv` بالحرف. مفيش كلمات، مفيش مسافات، مفيش فواصل كلمات.
+- **الأسماء**: الأحداشر (c · 9 · o · 8 · 4 · a · H · 2 · w · u · d). الحرف اللي مش واضح يتعلم `?` في آخر الاسم، والعمود `conf` يتحط `u` بدل `c`.
+- **شكل برّه الأحداشر**: يتسمى `N1` و`N2` … ولازم يتسجل في `new-shapes.csv` (اسم، صفحة، سطر، ترتيب، x0، x1، وصف). لو ظهر في `letters.csv` وما اتسجلش، البوابة بتفشل ومفيش حكم.
+- **قارئ واحد**: يقرأ الشريط بمقاس ٢٫٢×، حرف حرف، من أول السطر لآخره، ويسجل كل حرف في `letters.csv` فورًا. الترقيم `idx` من الشمال، زي `manual.csv` بالظبط.
+- **الشريط**: بيتولد بالسكربت في §٧.٤ بنفس قصّ ومقاس `regen_strips.py`. الشريط بارتفاع سطر كامل، فممكن يبان في طرفه العلوي أو السفلي طرف السطر اللي قبله أو بعده. السطر المطلوب هو اللي جسمه في وسط الشريط، والطرفين بيتقروا كخلفية مش كحروف.
+- **قبل القراءة**: تتفتح شرايط العشرين سطر كلها وتتشاف مرة واحدة، عشان القارئ ياخد الأسماء البصرية من غير ما يبنيها وهو بيعد.
+
+### ٢.٢ الحكم المسبق V1: التغطية
+
+`n` = عدد الحروف في العشرين سطر. `n_out` = عدد الحروف اللي اسمهم برّه الأحداشر.
+
+- **n_out = 0** → الحكم: **«مفيش شكل جديد في العينة»**. ومعاه أرضية الكشف: `p95 = 1 - 0.05^(1/n)`. أي شكل نسبته في الكتاب ≥ p95 كان لازم يظهر مرة واحدة على الأقل في العينة دي باحتمال ٩٥٪. يعني الغياب بيثبت غياب الأشكال فوق p95، مش فوق أي نسبة.
+- **n_out ≥ 1** → الحكم: **«فيه شكل جديد»**. يتعدّد، وتتسجل أول ٣ مواضع بكروب وإحداثيات، ويتكتب الشكل الجديد كاسم في الجدول. الشكل اللي ما اتكررش في سطرين مختلفين يتسجل «one-off» وميتسماش، ومش بيتشال من العد. مفيش دمج شكل جديد في اسم قديم، ومفيش إعادة تسمية لأي من الأحداشر في التشغيل ده.
+
+V1 مالهاش عتبة نسبة. أي n_out أكبر من صفر معناه إن الادعاء «صفر شكل جديد» مش صحيح للعينة دي، والحكم بيتقال كده بالحرف.
+
+### ٢.٣ الحكم المسبق V2: التوزيع
+
+- **الإحصائية**: TVD (total variation distance) بين توزيع الحروف الجديدة على الأسماء وبين توزيع الخمسين. TVD = 0.5 × مجموع فروق النسب، من ٠ (متطابقين) لـ١.
+- **النل A (على مستوى السطر)**: ١٠٠٠٠ سحب، كل سحب ياخد ٢٠ سطر عشوائي (بإرجاع) من الخمسين، يجمع حروفهم، ويحسب TVD ضد توزيع الخمسين الكامل.
+- **النل B (على مستوى الصفحة)**: ١٠٠٠٠ سحب، كل سحب ياخد ٤ صفحات عشوائية (بإرجاع) من السبع، وبعدين ٥ سطور من كل صفحة، ويحسب TVD. ده بيحافظ على تباين الصفحة اللي النل A بيمسحه.
+- **القرار**:
+  - TVD المقاس ≤ ٩٧٫٥٪ في **الاتنين** → **«متوافق»**: الفرق اللي في التوزيع جوّه اللي تباين السطر والصفحة بيعمله.
+  - TVD المقاس > ٩٧٫٥٪ في **الاتنين** → **«مختلف»**: الفرق أكبر من تباين العينة. ويتقال أعلى ٣ أسماء مساهمة في الفرق.
+  - غير كده → **«بين النلّين»**: مفيش حكم. بيتقال الرقمين والترتيبين وبس.
+- **البذرة**: 20261227. عدد السحبات: 10000. الاتنين مثبتين في السكربت، مش في سطر أوامر.
+
+V2 بتقيس التشابه مع الخمسين، مش مع أي لغة تانية. مفيش مقارنة خارج الكتاب في التشغيل ده.
+
+### ٢.٤ بوابة السلامة (بتشتغل قبل أي رقم)
+
+- **G1**: مجموعة (صفحة، سطر) في `letters.csv` هي نفسها اللي في `boxes.csv` بالظبط.
+- **G2**: كل صفحة في العينة فيها ٥ سطور مرقمين ٠ ل ٤.
+- **G3**: `idx` متصل من ٠ في كل سطر.
+- **G4**: `x0 < x1`، وكل الحروف جوّه ٢٠٠ ل ٢٣٥٠ (±٤٠).
+- **G5**: كل اسم إما من الأحداشر، أو `N<رقم>` ومسجل في `new-shapes.csv`.
+- **G6**: `manual.csv` فيه ٢١٣٢ صف و٥٠ سطر و٧ صفحات، وأسماءه هي الأحداشر بالظبط.
+
+أي واحدة تفشل: **يتوقف التشغيل، مفيش حكم، ويتقال إيه اللي فشل**. مفيش تصليح للملف بعد ما يبدأ التحليل.
+
+### ٢.٥ الملفات اللي بتتكتب
+
+- `seed.txt`: نص قرار نورا زي ما هو.
+- `sample.csv`: الصفحات والسطور المختارة (`page,line`)، مخرج سكربت الاختيار.
+- `boxes.csv`: `page,line,ytop,ybot,x0,x1`، الحدود المقاسة بقاعدة §١.٢.
+- `letters.csv`: `page,line,idx,label,x0,x1,conf`، نفس شكل `manual.csv`، الإحداثيات بالبكسل على الصورة الأصلية.
+- `new-shapes.csv`: `name,page,line,idx,x0,x1,description`. لو مفيش شكل جديد، الملف بيتكتب بالعنوان بس.
+- `results.json`: مخرج السكربت، فيه البوابة والأرقام والحكمين.
+
+### ٢.٦ أقل عينة للادعاء
+
+- أي ادعاء «مفيش شكل برّه الأحداشر فوق نسبة p» لازم `p ≥ 3/n`، و n هو عدد حروف العينة. العلاقة من قاعدة الثلاثة: لو مفيش ولا حالة في n، فالحد الأعلى ٩٥٪ للنسبة هو 3/n، فأي ادعاء أضيق من كده (أصغر) مش مسموح.
+- الادعاء يتكتب بالنسبة اللي n بتسمح بيها فعلًا، مش بالنسبة اللي عايزينها. لو n = ٩٠٠، أضيق ادعاء مسموح هو ٠٫٣٣٪، وادعاء ٠٫١٪ مش مسموح. ولو n أقل من ٩٠٠، مفيش ادعاء عند ٠٫٣٣٪.
+- العلاقة على أمثلة: n = ٣٠٠ → ١٪ · n = ٦٠٠ → ٠٫٥٪ · n = ٩٠٠ → ٠٫٣٣٪ · n = ٢١٤٣ → ٠٫١٤٪.
+- السكربت بيطبع أضيق نسبة يسمح بيها n في `claim_max_pct`، وأي ادعاء أضيق من كده في التقرير يعتبر غلط.
+
+### ٢.٧ الشكل ياخد اسم
+
+- الشكل الجديد ياخد اسم في الجدول لو ظهر في سطرين مختلفين على الأقل. مرتين في نفس السطر مش كفاية.
+- أقل من كده: يتسجل «one-off» بعدده ونسبته، ويفضل في العد، وميتشالش وميتقالش عليه «مش شكل».
+- البند ده بيحل محل جزء التسمية في §٢.٢ (جملة إن اللي ظهر مرة واحدة يتسجل one-off). باقي §٢.٢ زي ما هو.
+- السكربت بيحسب لكل اسم جديد عدده وسطوره وحالته (`named` أو `one-off`) ويطبعهم.
+
+### ٢.٨ مجال الثقة لأي نسبة شكل
+
+- أي نسبة لشكل في التقرير لازم معاها مجال ثقة ٩٥٪ (Wilson).
+- لو العدد صغير، المجال بيتكتب واسع زي ما هو، من غير قصّ ومن غير تحسين. مثال: ٣ ظهور في ٩٠٠ حرف مجالهم ٠٫١١٪ ل ٠٫٩٨٪، والاتنين بيتقالوا مع بعض، مش الرقم ٠٫٣٣٪ لوحده.
+- السكربت بيطبع المجال لكل اسم في `per_label`.
+
+### ٢.٩ حدود الشكل اللي مش قابلة للتثبيت
+
+- لو حدود شكل مش قابلة للتثبيت بشكل متسق (الحدين x0 و x1 مش بيثبتوا على نفس الموضع، أو الشكل ملتحم بجاره)، بيتسجل «one-off» بمواضعه وعدده، ويفضل في العد.
+- مش بيتحذف، ومش بيتمسح من العد، ومش بيتقال عليه «مش شكل».
+- ده مش فشل بوابة: G5 بتطلب إن الاسم يتسجل في `new-shapes.csv`، والوصف فيه بيتكتب إن الحدود مش قابلة للتثبيت.
+
+## ٣) أمر التشغيل بالحرف
+
+```bash
+# ٠) المستودع على الكوميت المقفول
+git clone https://github.com/NoraaMahdy/voynich-research.git repo
+cd repo && git checkout 4822ca2f236625c1e145cf3728b4054b63f59ae7 && cd ..
+M=repo/ideas/2026-12-26/shape-table-from-images/manual.csv
+F=repo/images/canonical/MANIFEST-herbal-129.csv
+
+# ١) التحقق من القوايم المقفولة (مفيش سحب ولا بذرة)
+python3 heldout_select.py --manual $M --manifest $F --check
+# لازم يطبع ١١٨ صفحة و٥٩٠ سطر والهاشين اللي في §١.١
+
+# ٢) البذرة: نص قرار نورا زي ما هو في seed.txt، وبعدين الاختيار
+python3 heldout_select.py --manual $M --manifest $F --seed-file seed.txt --out sample.csv
+# يطبع: البذرة (hex و int)، الصفحات المختارة، العينة، الأعداد المتوقعة
+
+# ٣) الصور للسطور المختارة بس (iiif_id من eligible-pages.csv)
+mkdir -p img && cd img
+for p in <الصفحات المختارة>; do curl -sS -o $p.jpg "https://collections.library.yale.edu/iiif/2/<iiif_id>/full/full/0/default.jpg"; done
+sha256sum *.jpg     # يتسجل في تقرير التشغيل
+cd ..
+
+# ٤) حدود السطور بقاعدة §١.٢، والتحقق البصري، وبعدين boxes.csv
+
+# ٥) الشرايط
+for p in <الصفحات المختارة>; do python3 heldout_strips.py boxes.csv img/$p.jpg strips; done
+
+# ٦) القراءة: letters.csv (وnew-shapes.csv لو ظهر شكل جديد)
+
+# ٧) التحليل
+python3 heldout_stats.py letters.csv $M new-shapes.csv boxes.csv
+```
+
+**إصدارات**: Python 3.10.12 · Pillow 12.3.0 · numpy 2.2.6 · Linux x86_64. سكربت الشرايط محتاج PIL، وسكربت الاختيار محتاج مكتبة بايثون القياسية بس، وسكربت التحليل محتاج المكتبة القياسية بس.
+
+**وقف إلزامي**: أي هاش مختلف، أو أي بوابة فاشلة، أو أي حرف برّه النطاق، أو صفحة ما طلعتش ٥ سطور بحدود سليمة، معناه وقف وتقرير. مفيش استبدال ومفيش تشغيل «بعد تصليح سريع».
+
+## ٤) إيه اللي مش هيتعمل
+
+- مفيش تفريغ لاتيني، ولا EVA، ولا تقسيم كلمات، ولا أي مصدر حروف غير الصورة.
+- مفيش كلام عن الحبر، ولا ضربة القلم، ولا اليد، ولا اتجاه القراءة، ولا القسم، ولا الناسخ. الاختبار بيعدّ أشكال بس.
+- مفيش مقارنة بلغة تانية ولا مع نص تاني. ومفيش نسبة من غير ما يتقال أساسها (المقام والنل) في نفس السطر.
+- مفيش تعديل على أي ملف موجود في المستودع. الملفات الجديدة كلها في مجلد واحد جديد.
+- مفيش إعادة تعريف للأحداشر، ولا دمج، ولا حذف، ولا «تصحيح» لاسم في النص.
+- مفيش استعمال لـ`bands.csv` ولا لنسخة ٢٠٠٠ بكسل.
+- مفيش رقم عن الكتاب يتقال من التشغيل ده قبل ما يعدّي البوابة ويتكتب في `results.json`.
+- مفيش اختيار بشري لصفحة أو سطر، ومفيش استبدال لصفحة فشلت.
+
+## ٥) الهاشات والإصدارات
+
+| الملف | بايت | sha256 |
+|---|---:|---|
+| `images/canonical/MANIFEST-herbal-129.csv` (المستودع) | 26,244 | `b914f7d6ba7c8c3466990e313988676c55986ab20349bc0ab76161395269be6b` |
+| `ideas/2026-12-26/shape-table-from-images/manual.csv` (المستودع) | 52,739 | `6afb4ef1e83886fe6467ee7a5a09ba3a6818b5fa317cc51ec24157e362f0088b` |
+| `eligible-pages.csv` | 2,842 | `09b79f6c8dc866c6409eebd818dcd924c763b2c9bc538a074c35edc74b3839d7` |
+| `eligible-lines.csv` | 4,651 | `17fe74fa056b901769ff1df562daa797de9947eccd615ee7cfea9878364373a2` |
+| `heldout_select.py` | 4,603 | `d4a28c511f4f5bac9f84851d9db4b27b30c947648711446742fdd650334a0f48` |
+| `heldout_strips.py` | 1,906 | `1691030efa3c81b20a5c16d168459a3997ef303cf454a53fe0d6e46228e4c955` |
+| `heldout_stats.py` | 8,650 | `9aa67d95e3e7ca9bca7a3398f6a7c8521b043818d18a78034ee7caff78f3c2ba` |
+
+- كوميت المستودع: `4822ca2f236625c1e145cf3728b4054b63f59ae7` (٢٦ ديسمبر ٢٠٢٦).
+- صور الصفحات: هاش كل صورة full/full بيتسجل في تقرير التشغيل بعد التحميل، لأن الصفحات نفسها مش معروفة قبل البذرة.
+- البذرة: بتتحسب من نص قرار نورا وقت التشغيل، وبتتنشر زي ما هي مع الهاش. بذرة V2 الداخلية للسحبات الإحصائية (مش الاختيار): `20261227`، وعدد السحبات `10000`.
+
+## ٦) حدود المعيار
+
+1. **قارئ واحد**. زي الخمسين. الاختبار ده مش تكرار مستقل، هو نفس العين بتمدد على صفحات جديدة. لو عايزين تكرار مستقل، لازم قارئ تاني يعدّ نفس العشرين سطر من غير ما يشوف `letters.csv`.
+2. **نباتي بس**. الصفحات المؤهلة كلها من قسم النباتي، فالتغطية بتتوسع على النباتي. الصيدلي والفلكي والنص والبيولوجي ما اتلمسوش في الاختبار ده.
+3. **أرضية الكشف**. بتتحسب من `n` بعد العد. لو `n` حوالي ٩٠٠، الأرضية حوالي ٠٫٣٣٪، وهي أوسع من ٠٫١٤٪ اللي الخمسين وصلوا لها. يعني الاختبار ده ما يأكدش حد الخمسين، بيأكد حد أوسع على صفحات جديدة.
+4. **الأسطر مش مستقلة**. الكلمات بتتكرر جوّه الصفحة، فالنل B بيحسب تباين الصفحة والنل A تباين السطر، والقرار بيطلب الاتنين مع بعض.
+5. **الأحداشر أسماء بصرية مش حروف**. الاختبار بيختبر قايمة الأسماء وتوزيعها، مش معنى الحروف ولا نظام الكتاب.
+6. **طرف الشريط**. الشرايط بارتفاع سطر كامل، فطرفها بيشيل حتة من السطر اللي جنبه. القارئ بيقرأ السطر اللي في الوسط.
+7. **القراءة اليدوية**. حدود الحرف مش حدود حبر، هي الحد اللي اتشاف. إعادة العدّ من نفس الشرايط بتدّي نفس العدد تقريبًا.
+8. **الصفحات مش مغطاة كلها**. العينة ٤ صفحات من ١١٨. أي نتيجة بتتكلم عن العينة، والادعاء على الكتاب كله محدود بـ p95 اللي n بتسمح بيه.
+
+## ٧) الملاحق
+
+### ٧.١ eligible-pages.csv
+
+```csv
+page,iiif_id,w2000,h2000
+f10r,1006094,2000,2779
+f10v,1006095,2000,2675
+f11r,1006096,2000,2802
+f11v,1006097,2000,2673
+f13r,1006098,2000,2863
+f13v,1006099,2000,2681
+f14r,1006100,2000,2809
+f14v,1006101,2000,2683
+f15r,1006102,2000,2816
+f15v,1006103,2000,2664
+f16r,1006104,2000,2828
+f16v,1006105,2000,2671
+f17v,1006107,2000,2656
+f18r,1006108,2000,2826
+f18v,1006109,2000,2657
+f19r,1006110,2000,2826
+f19v,1006111,2000,2646
+f1v,1006077,2000,2708
+f20r,1006112,2000,2826
+f20v,1006113,2000,2646
+f21r,1006114,2000,2826
+f21v,1006115,2000,2646
+f22r,1006116,2000,2826
+f22v,1006117,2000,2664
+f23r,1006118,2000,2796
+f23v,1006119,2000,2654
+f24r,1006120,2000,2767
+f24v,1006121,2000,2633
+f25r,1006122,2000,2763
+f25v,1006123,2000,2633
+f26r,1006124,2000,2745
+f26v,1006125,2000,2646
+f27r,1006126,2000,2764
+f27v,1006127,2000,2646
+f28r,1006128,2000,2745
+f28v,1006129,2000,2620
+f29r,1006130,2000,2754
+f29v,1006131,2000,2627
+f2v,1006079,2000,2741
+f30r,1006132,2000,2730
+f30v,1006133,2000,2646
+f31r,1006134,2000,2755
+f31v,1006135,2000,2646
+f32r,1006136,2000,2729
+f32v,1006137,2000,2646
+f33r,1006138,2000,2706
+f33v,1006139,2000,2626
+f34r,1006140,2000,2696
+f34v,1006141,2000,2629
+f35r,1006142,2000,2680
+f35v,1006143,2000,2642
+f36r,1006144,2000,2680
+f36v,1006145,2000,2646
+f37r,1006146,2000,2680
+f37v,1006147,2000,2616
+f38r,1006148,2000,2680
+f38v,1006149,2000,2616
+f39r,1006150,2000,2680
+f39v,1006151,2000,2616
+f3r,1006080,2000,2802
+f3v,1006081,2000,2749
+f40r,1006152,2000,2674
+f40v,1006153,2000,2616
+f41r,1006154,2000,2636
+f41v,1006155,2000,2616
+f42r,1006156,2000,2633
+f42v,1006157,2000,2616
+f43r,1006158,2000,2644
+f43v,1006159,2000,2616
+f44r,1006160,2000,2664
+f44v,1006161,2000,2616
+f45r,1006162,2000,2626
+f45v,1006163,2000,2599
+f46r,1006164,2000,2596
+f46v,1006165,2000,2566
+f47r,1006166,2000,2630
+f47v,1006167,2000,2571
+f48r,1006168,2000,2602
+f48v,1006169,2000,2555
+f49r,1006170,2000,2652
+f49v,1006171,2000,2568
+f4r,1006082,2000,2789
+f4v,1006083,2000,2743
+f50r,1006172,2000,2642
+f50v,1006173,2000,2562
+f51r,1006174,2000,2655
+f51v,1006175,2000,2575
+f52r,1006176,2000,2659
+f52v,1006177,2000,2568
+f53r,1006178,2000,2654
+f53v,1006179,2000,2564
+f54r,1006180,2000,2662
+f54v,1006181,2000,2514
+f55r,1006182,2000,2677
+f55v,1006183,2000,2530
+f56r,1006184,2000,2654
+f56v,1006185,2000,2530
+f57r,1006186,2000,2645
+f5r,1006084,2000,2825
+f5v,1006085,2000,2752
+f65r,1006190,2000,2654
+f65v,1006191,2000,2504
+f66v,1006193,2000,2515
+f6r,1006086,2000,2800
+f6v,1006087,2000,2758
+f7r,1006088,2000,2802
+f7v,1006089,2000,2706
+f87r,1006232,2000,2721
+f87v,1043429,2000,2556
+f8r,1006090,2000,2796
+f8v,1006091,2000,2721
+f93r,1006238,2000,2765
+f93v,1006239,2000,2605
+f94r,1006240,2000,2752
+f96r,1006244,2000,2775
+f96v,1006245,2000,2587
+f9r,1006092,2000,2777
+f9v,1006093,2000,2701
+```
+
+### ٧.٢ eligible-lines.csv
+
+الملف ٥٩٠ صف: (page, line) لكل صفحة مؤهلة × ٥ سطور. القاعدة في §١.١، والهاش في §١.١ و§٥. أول ٦ صفوف وآخر ٣:
+
+```csv
+page,line
+f10r,0
+f10r,1
+f10r,2
+f10r,3
+f10r,4
+...
+f9v,2
+f9v,3
+f9v,4
+```
+
+### ٧.٣ heldout_select.py
+
+```python
+#!/usr/bin/env python3
+"""heldout_select.py - mechanical, seeded sample selection for the held-out shape test.
+
+Nothing here is chosen by hand. The eligible pages and the eligible lines are
+built from stated rules, published as CSVs with their hashes, and frozen before
+any run. The draw is generated from a seed that is the sha256 of Nora's own
+decision text in the group (no seed is invented here).
+
+usage:
+  python3 heldout_select.py --manual M --manifest F --build-lists
+  python3 heldout_select.py --manual M --manifest F --check
+  python3 heldout_select.py --manual M --manifest F --seed-file SEED.txt --out boxes.csv
+"""
+import argparse, csv, hashlib, os, random, re, sys
+
+N_PAGES = 4
+N_LINES = 5
+PART = re.compile(r'^f\d+[rv]\d+$')
+LISTS = ('eligible-pages.csv', 'eligible-lines.csv')
+
+
+def load_manifest(path):
+    out = {}
+    for r in csv.DictReader(open(path, newline='')):
+        covers = (r.get('covers') or '').strip()
+        if not covers or ';' in covers:
+            continue
+        if PART.match(covers) or covers == 'f89v':
+            continue
+        if 'foldout' in (r.get('note') or '').lower():
+            continue
+        out[covers] = dict(iiif_id=r['iiif_id'], width=r['width'], height=r['height'])
+    return out
+
+
+def burned(manual_path):
+    return sorted({r['page'].strip() for r in csv.DictReader(open(manual_path, newline=''))})
+
+
+def build(manual, manifest):
+    man = load_manifest(manifest)
+    el = sorted(set(man) - set(burned(manual)))
+    pages = [[p, man[p]['iiif_id'], man[p]['width'], man[p]['height']] for p in el]
+    lines = [[p, k] for p in el for k in range(N_LINES)]
+    with open('eligible-pages.csv', 'w', newline='') as fh:
+        w = csv.writer(fh); w.writerow(['page', 'iiif_id', 'w2000', 'h2000']); w.writerows(pages)
+    with open('eligible-lines.csv', 'w', newline='') as fh:
+        w = csv.writer(fh); w.writerow(['page', 'line']); w.writerows(lines)
+    return el, pages, lines
+
+
+def sha(path):
+    return hashlib.sha256(open(path, 'rb').read()).hexdigest()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--manual', required=True)
+    ap.add_argument('--manifest', required=True)
+    ap.add_argument('--seed-file')
+    ap.add_argument('--out', default='boxes.csv')
+    ap.add_argument('--build-lists', action='store_true')
+    ap.add_argument('--check', action='store_true')
+    a = ap.parse_args()
+
+    if a.build_lists:
+        el, pages, lines = build(a.manual, a.manifest)
+        print('eligible pages %d   eligible lines %d' % (len(pages), len(lines)))
+        for f in LISTS:
+            print('%-22s %s  %s' % (f, sha(f), os.path.getsize(f)))
+        return 0
+
+    if not os.path.exists(LISTS[0]) or not os.path.exists(LISTS[1]):
+        print('eligible lists missing; run --build-lists first')
+        return 2
+    el = [r['page'] for r in csv.DictReader(open(LISTS[0]))]
+    lmap = {}
+    for r in csv.DictReader(open(LISTS[1])):
+        lmap.setdefault(r['page'], []).append(int(r['line']))
+    print('eligible pages %d   eligible lines %d' % (len(el), sum(len(v) for v in lmap.values())))
+    print('eligible-pages.csv %s' % sha(LISTS[0]))
+    print('eligible-lines.csv %s' % sha(LISTS[1]))
+    if a.check:
+        print('check only: no draw, no seed used')
+        return 0
+    if not a.seed_file or not os.path.exists(a.seed_file):
+        print('refusing: no seed file. The seed is the sha256 of Nora\'s decision text.')
+        return 3
+    raw = open(a.seed_file, 'rb').read()
+    if not raw.strip():
+        print('refusing: seed file is empty')
+        return 3
+    seed_hex = hashlib.sha256(raw).hexdigest()
+    seed_int = int(seed_hex, 16)
+    rng = random.Random(seed_int)
+    draw = sorted(rng.sample(el, N_PAGES))
+    rows = [[p, k] for p in draw for k in sorted(lmap[p])]
+    with open(a.out, 'w', newline='') as fh:
+        w = csv.writer(fh); w.writerow(['page', 'line']); w.writerows(rows)
+    ref = {}
+    for r in csv.DictReader(open(a.manual)):
+        ref[(r['page'], r['line'])] = ref.get((r['page'], r['line']), 0) + 1
+    c = sorted(ref.values())
+    print('SEED sha256(text) = %s' % seed_hex)
+    print('SEED as int      = %d' % seed_int)
+    print('draw (%d pages): %s' % (N_PAGES, ' '.join(draw)))
+    print('sample (%d lines): %s' % (len(rows), ' '.join('%s_L%d' % (p, k) for p, k in rows)))
+    print('expected letters: %d (median %d per line in the 50-line reference; per-line range %d-%d)'
+          % (len(rows) * c[len(c) // 2], c[len(c) // 2], c[0], c[-1]))
+    print('wrote %s  %s' % (a.out, sha(a.out)))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
+
+```
+
+### ٧.٤ heldout_strips.py
+
+```python
+#!/usr/bin/env python3
+"""heldout_strips.py - ruler strips for the held-out lines, from explicit boxes.
+
+Same crop/scale/tile/ruler layout as ideas/2026-12-26/shape-table-from-images/regen_strips.py,
+but the band comes from boxes.csv (page,line,ytop,ybot,x0,x1) instead of bands.csv.
+
+usage: python3 heldout_strips.py boxes.csv PAGE_full.jpg OUTDIR
+"""
+import csv, os, sys
+from PIL import Image, ImageDraw
+
+SCALE = 2.2
+TILE = 760
+PAD = 6
+
+def strip(im, x0, x1, ytop, ybot, out):
+    W, H = im.size
+    yt = max(0, ytop - PAD); yb = min(H, ybot + PAD)
+    xa = max(0, x0 - 40); xb = min(W, x1 + 40)
+    crop = im.crop((xa, yt, xb, yb))
+    crop = crop.resize((int(crop.width * SCALE), int(crop.height * SCALE)), Image.LANCZOS)
+    tiles = [crop.crop((i, 0, min(i + TILE, crop.width), crop.height)) for i in range(0, crop.width, TILE)]
+    TW = max(t.width for t in tiles); TH = crop.height
+    out_im = Image.new('L', (TW, sum(t.height + 16 for t in tiles)), 255)
+    d = ImageDraw.Draw(out_im); y = 0
+    for i, t in enumerate(tiles):
+        d.text((2, y + 2), 'x %d-%d' % (int(xa + i * TILE / SCALE), int(xa + min((i + 1) * TILE, crop.width) / SCALE)), fill=0)
+        for px in range(0, t.width, 100):
+            d.line([(px, y + 12), (px, y + 16)], fill=0)
+            d.text((px + 1, y + 2), str(int(xa + (i * TILE + px) / SCALE)), fill=0)
+        out_im.paste(t, (0, y + 16)); y += t.height + 16
+    out_im.save(out)
+
+def main():
+    boxes, img, outdir = sys.argv[1], sys.argv[2], sys.argv[3]
+    os.makedirs(outdir, exist_ok=True)
+    im = Image.open(img).convert('L')
+    n = 0
+    for r in csv.DictReader(open(boxes, newline='')):
+        out = os.path.join(outdir, '%s_L%s.png' % (r['page'], r['line']))
+        strip(im, int(r['x0']), int(r['x1']), int(r['ytop']), int(r['ybot']), out)
+        print(out); n += 1
+    print('%d strips from %s' % (n, img))
+
+if __name__ == '__main__':
+    main()
+```
+
+### ٧.٥ heldout_stats.py
+
+```python
+#!/usr/bin/env python3
+"""heldout_stats.py - pre-registered analysis for the held-out shape test (2026-12-27).
+
+Reads letters.csv (the 20 new lines) and manual.csv (the 50-line reference).
+Writes results.json next to letters.csv and prints a short summary.
+No network, no image access, no other input. Seed and draw count are fixed here.
+"""
+import csv, json, random, collections, math, sys
+
+NAMES = ['c', '9', 'o', '8', '4', 'a', 'H', '2', 'w', 'u', 'd']
+LINES_PER_PAGE = 5
+XMIN, XMAX = 200, 2350
+SEED = 20261227
+DRAWS = 10000
+REF_ROWS, REF_LINES, REF_PAGES = 2132, 50, 7
+
+
+def load(path):
+    out = []
+    for r in csv.DictReader(open(path, newline='')):
+        lab = r['label'].strip()
+        out.append(dict(page=r['page'].strip(), line=int(r['line']), idx=int(r['idx']),
+                        label=lab, base=lab.rstrip('?'), x0=int(r['x0']), x1=int(r['x1']),
+                        conf=r['conf'].strip()))
+    return out
+
+
+def by_line(rows):
+    d = collections.defaultdict(list)
+    for r in rows:
+        d[(r['page'], r['line'])].append(r)
+    return d
+
+
+def tvd(ca, cb, keys):
+    na = sum(ca[k] for k in keys); nb = sum(cb[k] for k in keys)
+    if na == 0 or nb == 0:
+        return None
+    return 0.5 * sum(abs(ca[k] / na - cb[k] / nb) for k in keys)
+
+
+def pct_rank(obs, draws):
+    lo = sum(1 for v in draws if v <= obs)
+    return lo / len(draws)
+
+
+def pctl(draws, p):
+    s = sorted(draws); k = int(round(p * (len(s) - 1)))
+    return s[k]
+
+
+def wilson(k, n, z=1.96):
+    """95% Wilson interval for k successes in n trials."""
+    if n == 0:
+        return (None, None)
+    p = k / n
+    den = 1 + z * z / n
+    centre = (p + z * z / (2 * n)) / den
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den
+    return (max(0.0, centre - half), min(1.0, centre + half))
+
+
+def main(letters_path, manual_path, newshapes_path, boxes_path):
+    fails = []
+    new = load(letters_path)
+    ref = load(manual_path)
+    new_lines = by_line(new)
+    ref_lines = by_line(ref)
+    sample = [(r['page'].strip(), int(r['line'])) for r in csv.DictReader(open(boxes_path, newline=''))]
+    SAMPLE = set(sample)
+    PAGES = sorted({p for p, _ in sample})
+
+    # ---- gates: stop before any statistic if one fails
+    if sorted(new_lines) != sorted(SAMPLE):
+        fails.append('G1 (page,line) set in letters.csv != boxes.csv')
+    for p in PAGES:
+        ls = sorted(l for (pp, l) in new_lines if pp == p)
+        if ls != list(range(LINES_PER_PAGE)):
+            fails.append('G2 %s lines %s' % (p, ls))
+    for key, rows in new_lines.items():
+        idx = sorted(r['idx'] for r in rows)
+        if idx != list(range(len(idx))):
+            fails.append('G3 idx not contiguous %s' % (key,))
+    for r in new:
+        if not r['x0'] < r['x1']:
+            fails.append('G4 x0>=x1 %s L%s i%s' % (r['page'], r['line'], r['idx']))
+        if r['x1'] > XMAX + 40 or r['x0'] < XMIN - 40:
+            fails.append('G4 x outside declared range %s L%s i%s' % (r['page'], r['line'], r['idx']))
+    declared = set()
+    if newshapes_path:
+        try:
+            for r in csv.DictReader(open(newshapes_path, newline='')):
+                declared.add(r['name'].strip())
+        except FileNotFoundError:
+            pass
+    for r in new:
+        b = r['base']
+        if b in NAMES:
+            continue
+        if not (b.startswith('N') and b[1:].isdigit()):
+            fails.append('G5 undeclared label "%s" %s L%s i%s' % (r['label'], r['page'], r['line'], r['idx']))
+        elif b not in declared:
+            fails.append('G5 label %s missing from new-shapes.csv' % b)
+    if len(ref) != REF_ROWS or len(ref_lines) != REF_LINES or len({r['page'] for r in ref}) != REF_PAGES:
+        fails.append('G6 manual.csv shape %d rows / %d lines / %d pages' % (
+            len(ref), len(ref_lines), len({r['page'] for r in ref})))
+    ref_names = {r['base'] for r in ref}
+    if ref_names != set(NAMES):
+        fails.append('G6 manual.csv labels %s' % sorted(ref_names))
+
+    res = {'seed': SEED, 'draws': DRAWS, 'names': NAMES, 'pages': PAGES,
+           'n_letters_new': len(new), 'n_lines_new': len(new_lines),
+           'n_letters_ref': len(ref), 'n_lines_ref': len(ref_lines)}
+
+    if fails:
+        res['gate'] = 'FAIL'
+        res['failures'] = fails
+        json.dump(res, open('results.json', 'w'), ensure_ascii=False, indent=1)
+        print('GATE FAIL - no statistic computed')
+        for f in fails:
+            print(' -', f)
+        return 2
+
+    res['gate'] = 'PASS'
+    keys = NAMES + sorted({r['base'] for r in new if r['base'] not in NAMES})
+    cn = collections.Counter(r['base'] for r in new)
+    cr = collections.Counter(r['base'] for r in ref)
+    n = len(new)
+
+    # ---- V1 coverage
+    n_out = sum(v for k, v in cn.items() if k not in NAMES)
+    per_label = {}
+    for k in keys:
+        k_cnt = cn.get(k, 0)
+        lo, hi = wilson(k_cnt, n)
+        per_label[k] = {'count': k_cnt, 'share': k_cnt / n, 'ci95': [lo, hi]}
+    new_detail = {}
+    for k in keys:
+        if k in NAMES:
+            continue
+        lines = sorted({(r['page'], r['line']) for r in new if r['base'] == k})
+        new_detail[k] = {'count': cn.get(k, 0),
+                         'lines': ['%s_L%d' % ln for ln in lines],
+                         'status': 'named' if len(lines) >= 2 else 'one-off'}
+    res['V1'] = {
+        'n_out': n_out,
+        'coverage_share': (n - n_out) / n,
+        'per_label': per_label,
+        'per_page': {p: dict(collections.Counter(r['base'] for r in new if r['page'] == p)) for p in PAGES},
+        'uncertain': sum(1 for r in new if r['label'].endswith('?') or r['conf'] == 'u'),
+        'verdict': 'NO_NEW_SHAPE' if n_out == 0 else 'NEW_SHAPE_PRESENT',
+        'new_shapes': new_detail,
+        'detection_floor_p95': 1 - 0.05 ** (1.0 / n),
+        'claim_rule': 'p >= 3/n',
+        'claim_max_share': 3.0 / n,
+        'claim_max_pct': 300.0 / n,
+        'per_line_letters': {('%s_L%d' % k): len(v) for k, v in sorted(new_lines.items())},
+    }
+
+    # ---- V2 distribution against the 50 lines, two nulls
+    obs = tvd(cn, cr, keys)
+    ref_pool = [ref_lines[k] for k in sorted(ref_lines)]
+    ref_pages = sorted({r['page'] for r in ref})
+    rng = random.Random(SEED)
+    nullA, nullB = [], []
+    for _ in range(DRAWS):
+        pick = [rng.choice(ref_pool) for _ in range(len(new_lines))]
+        c = collections.Counter(r['base'] for ln in pick for r in ln)
+        nullA.append(tvd(c, cr, keys))
+    for _ in range(DRAWS):
+        pick = []
+        for _ in range(len(PAGES)):
+            pg = rng.choice(ref_pages)
+            ls = [ref_lines[k] for k in sorted(ref_lines) if k[0] == pg]
+            for _ in range(LINES_PER_PAGE):
+                pick.append(rng.choice(ls))
+        c = collections.Counter(r['base'] for ln in pick for r in ln)
+        nullB.append(tvd(c, cr, keys))
+    pA, pB = pct_rank(obs, nullA), pct_rank(obs, nullB)
+    if pA <= 0.975 and pB <= 0.975:
+        verdict2 = 'CONSISTENT'
+    elif pA > 0.975 and pB > 0.975:
+        verdict2 = 'DIFFERS'
+    else:
+        verdict2 = 'INCONCLUSIVE_BETWEEN_NULLS'
+    contrib = sorted(((k, abs(cn.get(k, 0) / n - cr.get(k, 0) / len(ref))) for k in keys),
+                     key=lambda t: -t[1])[:3]
+    res['V2'] = {'observed_tvd': obs,
+                 'nullA_line': {'median': pctl(nullA, .5), 'p025': pctl(nullA, .025), 'p975': pctl(nullA, .975), 'rank': pA},
+                 'nullB_page': {'median': pctl(nullB, .5), 'p025': pctl(nullB, .025), 'p975': pctl(nullB, .975), 'rank': pB},
+                 'top_contributors': contrib,
+                 'ref_share': {k: cr.get(k, 0) / len(ref) for k in keys},
+                 'verdict': verdict2}
+
+    json.dump(res, open('results.json', 'w'), ensure_ascii=False, indent=1)
+    print('gate PASS  letters %d  lines %d  out %d  coverage %.4f' % (n, len(new_lines), n_out, (n - n_out) / n))
+    print('V1', res['V1']['verdict'], ' detection floor p95 %.4f%%' % (100 * res['V1']['detection_floor_p95']))
+    print('claim: n=%d allows "no shape outside the 11 above %.4f%%" (3/n); no claim tighter than that' % (n, 300.0 / n))
+    for k, d in res['V1']['new_shapes'].items():
+        print('  new shape %s: count %d, lines %d -> %s' % (k, d['count'], len(d['lines']), d['status']))
+    print('V2 tvd %.4f  nullA %.4f [%.4f,%.4f] rank %.3f  nullB %.4f [%.4f,%.4f] rank %.3f  -> %s' % (
+        obs, pctl(nullA, .5), pctl(nullA, .025), pctl(nullA, .975), pA,
+        pctl(nullB, .5), pctl(nullB, .025), pctl(nullB, .975), pB, verdict2))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None, sys.argv[4]))
+```
+
+### ٧.٦ إيه اللي اتعمل واتحقق منه قبل ما الملف يتقفل
+
+- **مفيش تشغيل ومفيش اختيار.** سكربت الاختيار ما اتشغلش بأي بذرة: لا البذرة الحقيقية (مش موجودة قبل قرار نورا) ولا بذرة مؤقتة. اللي اتعمل بس هو `--build-lists` (توليد القايمتين من المانيفست و`manual.csv`) و`--check` (التحقق من الأعداد والهاشات، وده مش بيسحب صفحات).
+- **مفيش قياس على الكتاب.** لا عدّ حروف، ولا تقطيع، ولا فتح شرائط.
+- **السكربتات اتجربت على داتا وهمية** (ملف مرجعي وملف حروف مصطنعين وقايمة صندوقات مصطنعة) للتأكد إن البوابة بتمر وبتفشل في الحالات الصح. الداتا الوهمية مش من الكتاب، ومفيش أي ناتج منها في الملف ده.
+- **كل هاش في الملف ده محسوب من الملف الفعلي**، مش منقول.

@@ -14,3 +14,4 @@
 | f103r | images/canonical/f103r_full.jpg | https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg | 2,339,024 | 28a65644ebf9a16dc41c073e6535117d924765fae6af474dbd1e3fe2b167beda | 2688 × 3805 | 2026-12-27 |
 | f111r | images/canonical/f111r_full.jpg | https://collections.library.yale.edu/iiif/2/1006266/full/full/0/default.jpg | 2,325,154 | 12ea5325dcdc68d0ea9480bb369d1d95b4dc3accd1ff0d9b84beea8827cfdf31 | 2622 × 3783 | 2026-12-27 |
 | f66r | images/canonical/f66r_full.jpg | https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg | 2,438,243 | 47d6a239bb7dbdc8d5e1a2238f2e10cf533d8abb409338017761bd3aed0a7554 | 2793 × 3707 | 2026-12-27 |
+| f2r | images/canonical/f2r_full.jpg | https://collections.library.yale.edu/iiif/2/1006078/full/full/0/default.jpg | 2,169,315 | 826533a0760798acf5a4caa01ac29fe95eb1ed13a9fb26ac82900a8aea11d53f | 2691 × 3770 | 2026-12-27 |

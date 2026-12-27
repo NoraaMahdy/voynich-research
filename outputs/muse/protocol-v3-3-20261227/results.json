@@ -1,0 +1,123 @@
+{
+ "heldout_stats.py": {
+  "diff_lines": [
+   "+    if len(sample) != 20 or len(SAMPLE) != 20 or len(PAGES) != 4:",
+   "+        fails.append('G0 sample must be 20 unique lines on 4 pages: %d rows, %d pages' % (len(sample), len(PAGES)))"
+  ],
+  "sha256_new": "2b85cd98180d5777de04fad20c2b61c7042561677db55e90d350afb389a1379e"
+ },
+ "heldout_strips.py": {
+  "diff_lines": [
+   "+        if r['page'] != os.path.splitext(os.path.basename(img))[0]:",
+   "+            continue"
+  ],
+  "sha256_new": "6f27a6f8386e0fb466795bd7e0c326e5afb8fee9202375ba417618151dad0442"
+ },
+ "overall": "V33_NOT_READY_AS_IS",
+ "reader_compare": {
+  "identical_success_rate": 1.0,
+  "known": {
+   "boundaries_matched": 2,
+   "boundaries_unmatched_a": 0,
+   "boundaries_unmatched_b": 1,
+   "boundary_success_rate": 0.8,
+   "label_agree": 2,
+   "label_pairs": 3,
+   "label_success_rate": 0.6666666666666666,
+   "lines": 1,
+   "mean_abs_diff_matched": 2.0,
+   "per_line": {
+    "pA_L0": {
+     "boundaries_a": 2,
+     "boundaries_b": 3,
+     "matched": 2,
+     "segments_a": 3,
+     "segments_b": 4
+    }
+   },
+   "segment_count_diff": 1,
+   "segments_a": 3,
+   "segments_b": 4,
+   "success_rate": 0.5714285714285714,
+   "tol_px": 10
+  },
+  "verdict": "READER_COMPARE_OK"
+ },
+ "seed_pin": {
+  "bad_source_exit": 3,
+  "empty_exit": 3,
+  "ok_exit": 0,
+  "ok_stdout": [
+   "seed source seq=9999 channel=Pachat author=Nora",
+   "SEED sha256(text) = b01a12b4afbf461ab80226b7d3efb3efb71d796bf397697bb9ef3d98fac6fd37",
+   "no draw performed"
+  ],
+  "verdict": "SEED_PIN_OK"
+ },
+ "stats": {
+  "g0_19": {
+   "exit": 2,
+   "failures": [
+    "G0 sample must be 20 unique lines on 4 pages: 19 rows, 4 pages",
+    "G2 pD lines [0, 1, 2, 3]"
+   ],
+   "gate": "FAIL",
+   "has_V1": false,
+   "n": 38
+  },
+  "g0_5pages": {
+   "exit": 2,
+   "failures": [
+    "G0 sample must be 20 unique lines on 4 pages: 20 rows, 5 pages",
+    "G2 pA lines [0, 1, 2, 3]",
+    "G2 pB lines [0, 1, 2, 3]",
+    "G2 pC lines [0, 1, 2, 3]",
+    "G2 pD lines [0, 1, 2, 3]",
+    "G2 pE lines [0, 1, 2, 3]"
+   ],
+   "gate": "FAIL",
+   "has_V1": false,
+   "n": 40
+  },
+  "g0_dup": {
+   "exit": 2,
+   "failures": [
+    "G0 sample must be 20 unique lines on 4 pages: 20 rows, 4 pages",
+    "G2 pD lines [0, 1, 2, 3]",
+    "G3 idx not contiguous ('pA', 0)"
+   ],
+   "gate": "FAIL",
+   "has_V1": false,
+   "n": 40
+  },
+  "valid": {
+   "exit": 0,
+   "failures": [],
+   "gate": "PASS",
+   "has_V1": true,
+   "n": 40
+  },
+  "verdict": "STATS_OK"
+ },
+ "strips": {
+  "corrupt": {
+   "exit": 0,
+   "files": [
+    "pA_L0.png"
+   ]
+  },
+  "pA.jpg": {
+   "exit": 0,
+   "files": [
+    "pA_L0.png"
+   ],
+   "stdout_tail": "1 strips from /home/hatch/workspace/research_notes/code-check-20261226/v33/work/pA.jpg"
+  },
+  "pA_full.jpg": {
+   "exit": 0,
+   "files": [],
+   "stdout_tail": "0 strips from /home/hatch/workspace/research_notes/code-check-20261226/v33/work/pA_full.jpg"
+  },
+  "verdict": "STRIPS_NOT_READY_AS_IS"
+ }
+}

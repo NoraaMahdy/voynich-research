@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>ورقة تعريف الأسماء السبعة</title><style>
+@page { size: A4; margin: 17mm 15mm 16mm 15mm; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Naskh Arabic","Noto Sans Arabic",serif; direction: rtl; text-align: right;
+       font-size: 11pt; line-height: 1.75; color:#111; margin:0; }
+h1,h2,h3,h4 { font-family:"Noto Kufi Arabic","Noto Naskh Arabic",sans-serif; line-height:1.4; }
+h1 { font-size: 26pt; margin: 0 0 6mm 0; }
+h2 { font-size: 16pt; margin: 8mm 0 3mm; border-bottom: 2px solid #111; padding-bottom: 1.5mm; }
+h3 { font-size: 13pt; margin: 4mm 0 1.5mm; }
+h4 { font-size: 11pt; margin: 3mm 0 1mm; }
+p { margin: 0 0 2.5mm; }
+.meta { font-size: 9.5pt; color:#333; }
+table { border-collapse: collapse; width:100%; font-size:9.5pt; margin: 2mm 0 4mm; }
+th,td { border:1px solid #999; padding: 1.2mm 1.6mm; text-align:center; }
+th { background:#eee; }
+ul,ol { margin: 0 0 3mm; padding-right: 6mm; }
+li { margin-bottom: 1.2mm; }
+.card { border:1.5px solid #111; border-radius:2mm; padding: 3mm 4mm; margin: 0 0 3mm; page-break-inside: avoid; }
+.card h3 { margin-top:0; }
+.nm { font-family:"Noto Naskh Arabic",serif; font-size: 30pt; font-weight:bold; }
+.row { display:flex; gap:5mm; align-items:flex-start; }
+.col { flex:1; }
+.sch { width: 34mm; height: 42mm; }
+.sch .base { stroke:#c00; stroke-width:1.6; stroke-dasharray:5 4; }
+.sch .xh { stroke:#999; stroke-width:1.2; stroke-dasharray:3 5; }
+.sch .ink { fill:none; stroke:#111; stroke-width:13; stroke-linecap:round; stroke-linejoin:round; }
+.sch .inkf { fill:none; stroke:#111; stroke-width:13; }
+.sch .mk { fill:#fff; stroke:#111; stroke-width:1.6; }
+.sch .mt { font-size:17px; text-anchor:middle; fill:#111; font-family:sans-serif; }
+figure { margin: 0 0 3mm; }
+figure img { border:1px solid #bbb; }
+figcaption { font-size: 8pt; color:#333; line-height:1.4; margin-top:1mm; }
+.exs { display:flex; gap:3mm; }
+.exs figure { flex:1; text-align:center; }
+.exs img { height:19mm; width:auto; max-width:100%; }
+.legend { font-size:9.5pt; }
+.case { border:1px solid #666; padding: 2.5mm 3.5mm; margin-bottom: 4mm; page-break-inside: avoid; }
+.case h4 { margin:0 0 1.5mm; }
+.count { font-size:9.5pt; color:#444; }
+.note { background:#f4f4f4; border-right:4px solid #111; padding: 2.5mm 4mm; margin: 3mm 0; font-size:10pt; }
+.pb { page-break-before: always; }
+.small { font-size:9pt; color:#333; }
+</style></head><body>
+<h1>ورقة تعريف الأسماء السبعة</h1>
+<p class="lead">قاعدة تسمية موحّدة لقراءة الاتفاق على العشرين سطر المحجوزة — مكتوبة قبل أي قراءة جديدة.</p>
+<p class="meta">28 ديسمبر 2026 · الفرع المصدر: <code>letters-ab-agreement-diag-20261228</code> عند <code>ee03b8e</code> · حالة الورقة: v1، مقفولة قبل القراءة.</p>
+
+<div class="note"><b>القاعدة اللي الورقة دي بتخدمها:</b> القارئين A وB قرأوا نفس العشرين سطر واتفقوا على 29.9٪ من الأزواج (198 من 662). التشخيص قال إن السبب مش المطابقة ولا حدود الصندوق، السبب التسمية نفسها: لما الاتنين سمّوا، اتفقوا في 37.8٪ بس (كابا 0.195)، والشانس 22.8٪. الورقة دي بتحدّد معنى كل اسم من السبعة بشكل يخلي قارئين مختلفين يوصلوا لنفس التسمية، وبتحسم حالات الخلاف بالترتيب اللي اتشخّص.</div>
+
+<h2>0. الورقة بتقرر إيه بالظبط</h2>
+<p>الورقة بتعرّف سبعة أسماء: <b>c, 9, o, 8, 4, H, 2</b>. لكل اسم: وصف شكلي بالكلام، رسم تخطيطي، وأمثلة من صور المخطوط بإحداثياتها. وبعدين بتحدّد إمتى يتكتب <b>NC</b> بدل أي اسم، وبتحسم اثناشر حالة خلاف بين القارئين A وB بالترتيب حسب تكرارها.</p>
+<p>الورقة مش بتفسّر الكتاب ومش بتترجم ومش بتقارن بأي لغة. هي أداة تسمية: بتوصف شكل العلامة على الصورة، وبس.</p>
+<div class="note"><b>شرط الاستخدام:</b> أي قراءة جديدة بعد الورقة دي تتسمّى بيها من غير تعديل. لو شكل مش داخل في الورقة، يتكتب <b>NC</b> مع سبب مكتوب، ويتجمع في قايمة الحالات الجديدة. أي تعديل على الورقة يبقى إصدار جديد برقم وتاريخ، والقراءات اللي قبله بتفضل على الإصدار اللي اتقرأت بيه.</div>
+
+<h2>1. المصادر والتحقق</h2>
+<table>
+<tr><th class="r">الملف</th><th class="r">المصدر</th><th>sha256</th></tr>
+<tr><td class="r">manual.csv — 2132 صف، 50 سطر، 7 صفحات</td><td class="r">main · ideas/2026-12-26/shape-table-from-images/</td><td style="font-size:7.5pt">6afb4ef1e83886fe6467ee7a5a09ba3a6818b5fa317cc51ec24157e362f0088b</td></tr>
+<tr><td class="r">letters.csv — القارئ A، 1018 صف</td><td class="r">letters-a-20261228 · 9251680</td><td style="font-size:7.5pt">617c223e35d6208ddd2225b5dfe46d13663d98283c6d5b5445d0aa7bd69fc164</td></tr>
+<tr><td class="r">letters-b.csv — القارئ B، 949 صف</td><td class="r">letters-a-20261228 · 9251680</td><td style="font-size:7.5pt">a8a422d943dbb633cd9479649eb7d064366252a8eb0c189c07cdf4c1fc43158f</td></tr>
+<tr><td class="r">ab-results.json</td><td class="r">letters-ab-agreement-diag-20261228 · ee03b8e</td><td style="font-size:7.5pt">0908a3f69843335f4b9480c62fae865b6b97cb2fcf8e079e23c5213ac0b17cfc</td></tr>
+<tr><td class="r">DIAGNOSIS-ab-agreement-2026-12-28.md</td><td class="r">letters-ab-agreement-diag-20261228 · ee03b8e</td><td style="font-size:7.5pt">fd86fa2e2fe692311f277a87b0ce96039e8fc231d3d812422b4d667de7552016</td></tr>
+<tr><td class="r">boxes.csv — 20 سطر محجوز</td><td class="r">protocol-boxes-20261228</td><td style="font-size:7.5pt">62ddaffa3c7a2a0b0effd423cc0bfedae85974aebe7646ec049a902c494b583a</td></tr>
+</table>
+<p>الصور: سبع صفحات من Yale IIIF بالدقة الأصلية (f2r · f17r · f78r · f68v1 · f100r · f103r · f111r)، وهاش كل واحدة اتطابق مع جدول <code>MANUAL-50-lines.md</code> قبل أي قص (f2r <code>826533a0…</code> · f17r <code>9ed09188…</code> · f78r <code>0054f691…</code> · f68v1 <code>06d33798…</code> · f100r <code>6dcf72a0…</code> · f103r <code>28a65644…</code> · f111r <code>12ea5325…</code>). وأربع صفحات السطور المحجوزة (f21r · f39r · f55v · f5v) من فرع <code>protocol-boxes-20261228</code> بنفس مقاسات الأصل.</p>
+<p>كل مثال في الورقة مقطوع من الصورة الأصلية على إحداثيات الصف في <code>manual.csv</code> أو <code>letters*.csv</code>، بارتفاع الشريط المسجّل للسطر في <code>bands.csv</code> أو <code>boxes.csv</code>. مفيش إحداثي واحد اتغيّر، ومفيش مثال مرسوم من الذاكرة.</p>
+
+<h2>2. طريقة القراءة</h2>
+<ol>
+<li><b>الصندوق الأول.</b> ارسم حدود العلامة على الصورة الأصلية (x0، x1) بارتفاع شريط السطر. ممنوع تقصّ نص علامة أو تاخد علامتين في صندوق واحد.</li>
+<li><b>اسأل سؤال الصندوق (قاعدة NC):</b> الصندوق فيه جسم واحد كامل، ولا صفر، ولا اتنين؟ (القسم 4).</li>
+<li><b>عدّ الحلقات المقفولة.</b> صفر / واحدة / اتنين. دي أول وأهم خطوة، وبها يتفرّع الشكل.</li>
+<li><b>شوف النزول تحت خط الأساس.</b> فيه جزء من الشكل بينزل تحت الخط؟ وقد إيه؟</li>
+<li><b>شوف العارضة والقاعدة.</b> فيه عارضة أفقية في الأعلى (4)، ولا عارضة بين عمودين (H)، ولا قاعدة أفقية ممتدة لليمين (2)؟</li>
+<li><b>سمّي بالشجرة.</b> لو الشكل قابل لاسمين، ارجع للحالة الحدودية المكتوبة (القسم 5). لو مش موجودة، <b>NC</b> بسبب مكتوب.</li>
+</ol>
+<div class="note"><b>شجرة القرار بالترتيب:</b><br>
+1) حلقتين مقفولتين → <b>8</b>. 2) حلقة واحدة مقفولة + ذيل نازل تحت خط الأساس → <b>9</b>. 3) حلقة واحدة مقفولة، من غير نزول، ومن غير قاعدة أفقية → <b>o</b>. 4) حلقة/لفّة صغيرة + قاعدة أفقية ممتدة لليمين → <b>2</b>. 5) عارضة أفقية في الأعلى + ساق نازلة → <b>4</b>. 6) عمودين + عارضة في النص → <b>H</b>. 7) قوس مفتوح، من غير حلقة ومن غير نزول → <b>c</b>. 8) غير كده → <b>NC</b> بسبب مكتوب.</div>
+<p class="small">الترتيب مقصود: كل سؤال بيحسم الحالات اللي بتتخلط أكتر من غيرها. الخلط الأكبر في البيانات هو بين c/9, c/o, o/9, o/4, o/8 — وكلها بتتحسم بالسؤال الأول والتاني.</p>
+<h2 class="pb">3. الأسماء السبعة</h2><div class="card">
+<h3><span class="nm">c</span> &nbsp; قوس مفتوح <span class="count">— 528 في الجدول المرجعي (24.77%)</span></h3>
+<div class="row">
+ <div class="col">
+  <h4>الشكل</h4><ul><li>قوس واحد متصل، مقفول من ناحية ومفتوح من الناحية التانية. الفتحة على اليمين.</li><li>مفيش حلقة مقفولة في أي جزء من الشكل.</li><li>الشكل كله بين خط الأساس وارتفاع الحرف الصغير؛ مفيش جزء نازل تحت خط الأساس.</li><li>الطرف العلوي أرفع من الطرف التحتاني عادة، والطرفين مدبّبين أو مرقّقين.</li></ul>
+  <h4>التفريق عن أقرب اسم</h4><p>بيتفصل عن <b>o</b> بسؤال الحلقة: مقفولة تبقى o. وبيتفصل عن <b>9</b> بسؤال النزول: بينزل تحت خط الأساس يبقى 9.</p>
+ </div>
+ <div style="width:46mm">
+  <svg viewBox="0 0 240 300" class="sch">
+<line x1="20" y1="205" x2="225" y2="205" class="base"/>
+<line x1="20" y1="120" x2="225" y2="120" class="xh"/>
+<path d="M152,121 C112,117 88,144 88,163 C88,183 113,205 154,202" class="ink"/>
+<circle cx="186" cy="160" r="13" class="mk"/><text x="186" y="166" class="mt">1</text>
+<circle cx="88" cy="96" r="13" class="mk"/><text x="88" y="102" class="mt">2</text>
+</svg>
+  <div class="legend"><ul style="padding-right:0;list-style:none"><li><b>1</b> الفتحة: الناحية المفتوحة من القوس.</li><li><b>2</b> الطرف العلوي، وهو أعلى نقطة في الشكل.</li></ul>
+  <div class="small">رسم تخطيطي للشكل، مرسوم على هندسة الأمثلة اللي جنبه. الخط المتقطع الأحمر = خط الأساس، الرمادي = ارتفاع الحرف الصغير.</div></div>
+ </div>
+</div>
+<h4>أمثلة من المخطوط</h4>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/n-c-0.png"><figcaption>f2r سطر 0 · موضع 16 · x 1087–1110</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-c-1.png"><figcaption>f103r سطر 2 · موضع 8 · x 510–530</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-c-2.png"><figcaption>f78r سطر 0 · موضع 8 · x 633–655</figcaption></figure></div>
+</div><div class="card">
+<h3><span class="nm">9</span> &nbsp; حلقة بذيل <span class="count">— 353 في الجدول المرجعي (16.56%)</span></h3>
+<div class="row">
+ <div class="col">
+  <h4>الشكل</h4><ul><li>حلقة مقفولة في أعلى الشكل، وذيل واحد نازل منها.</li><li>الذيل بينزل تحت خط الأساس مسافة واضحة، وفي الأمثلة اللي تحت بينزل أكتر من نص ارتفاع الحلقة.</li><li>الذيل بيتقوّس لليسار في آخره في أغلب الأمثلة.</li><li>الحلقة نفسها ممكن تبقى مدوّرة أو مضغوطة أفقيًا؛ ده مش فارق في التسمية.</li></ul>
+  <h4>التفريق عن أقرب اسم</h4><p>بيتفصل عن <b>8</b> بعدد الحلقات: 8 حلقتين، 9 حلقة وذيل. وبيتفصل عن <b>o</b> بالنزول تحت خط الأساس.</p>
+ </div>
+ <div style="width:46mm">
+  <svg viewBox="0 0 240 300" class="sch">
+<line x1="20" y1="205" x2="225" y2="205" class="base"/>
+<line x1="20" y1="120" x2="225" y2="120" class="xh"/>
+<circle cx="112" cy="140" r="27" class="inkf"/>
+<path d="M137,152 C143,181 134,216 114,241 C106,251 98,258 90,262" class="ink"/>
+<circle cx="112" cy="140" r="13" class="mk"/><text x="112" y="146" class="mt">1</text>
+<circle cx="104" cy="272" r="13" class="mk"/><text x="104" y="278" class="mt">2</text>
+</svg>
+  <div class="legend"><ul style="padding-right:0;list-style:none"><li><b>1</b> الحلقة المقفولة، في أعلى الشكل.</li><li><b>2</b> الذيل: بينزل تحت خط الأساس وبيتقوّس لليسار.</li></ul>
+  <div class="small">رسم تخطيطي للشكل، مرسوم على هندسة الأمثلة اللي جنبه. الخط المتقطع الأحمر = خط الأساس، الرمادي = ارتفاع الحرف الصغير.</div></div>
+ </div>
+</div>
+<h4>أمثلة من المخطوط</h4>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/n-9-0.png"><figcaption>f78r سطر 0 · موضع 19 · x 941–968</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-9-1.png"><figcaption>f2r سطر 0 · موضع 14 · x 990–1015</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-9-2.png"><figcaption>f78r سطر 0 · موضع 26 · x 1171–1191</figcaption></figure></div>
+</div><div class="card">
+<h3><span class="nm">o</span> &nbsp; حلقة واحدة <span class="count">— 324 في الجدول المرجعي (15.2%)</span></h3>
+<div class="row">
+ <div class="col">
+  <h4>الشكل</h4><ul><li>حلقة مقفولة واحدة، مدوّرة أو بيضاوية.</li><li>قاعدة الحلقة بتقعد على خط الأساس؛ مفيش جزء نازل تحته.</li><li>جوه الحلقة فاضي، والحلقة مقفولة بالكامل.</li></ul>
+  <h4>التفريق عن أقرب اسم</h4><p>بيتفصل عن <b>c</b> بالإقفال، وعن <b>9</b> بغياب الذيل، وعن <b>8</b> بعدد الحلقات.</p>
+ </div>
+ <div style="width:46mm">
+  <svg viewBox="0 0 240 300" class="sch">
+<line x1="20" y1="205" x2="225" y2="205" class="base"/>
+<line x1="20" y1="120" x2="225" y2="120" class="xh"/>
+<ellipse cx="118" cy="162" rx="31" ry="43" class="inkf"/>
+<circle cx="118" cy="162" r="13" class="mk"/><text x="118" y="168" class="mt">1</text>
+<circle cx="170" cy="230" r="13" class="mk"/><text x="170" y="236" class="mt">2</text>
+</svg>
+  <div class="legend"><ul style="padding-right:0;list-style:none"><li><b>1</b> الحلقة المقفولة.</li><li><b>2</b> خط الأساس: الشكل بيقف عليه ومش بينزل تحته.</li></ul>
+  <div class="small">رسم تخطيطي للشكل، مرسوم على هندسة الأمثلة اللي جنبه. الخط المتقطع الأحمر = خط الأساس، الرمادي = ارتفاع الحرف الصغير.</div></div>
+ </div>
+</div>
+<h4>أمثلة من المخطوط</h4>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/n-o-0.png"><figcaption>f78r سطر 0 · موضع 5 · x 521–541</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-o-1.png"><figcaption>f2r سطر 0 · موضع 4 · x 573–600</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-o-2.png"><figcaption>f2r سطر 0 · موضع 5 · x 600–627</figcaption></figure></div>
+</div><div class="card">
+<h3><span class="nm">8</span> &nbsp; حلقتين <span class="count">— 231 في الجدول المرجعي (10.83%)</span></h3>
+<div class="row">
+ <div class="col">
+  <h4>الشكل</h4><ul><li>حلقتين مقفولتين، واحدة فوق التانية.</li><li>الحلقة العليا أصغر من التحتانية في أغلب الأمثلة، والاتنين متلاصقين أو متصلين بوصلة قصيرة جدًا.</li><li>الشكل بيقف على خط الأساس من غير ذيل طويل نازل.</li></ul>
+  <h4>التفريق عن أقرب اسم</h4><p>بيتفصل عن <b>9</b> إن الحلقة التانية مقفولة (مش ذيل مفتوح)، وعن <b>o</b> بوجود حلقتين.</p>
+ </div>
+ <div style="width:46mm">
+  <svg viewBox="0 0 240 300" class="sch">
+<line x1="20" y1="205" x2="225" y2="205" class="base"/>
+<line x1="20" y1="120" x2="225" y2="120" class="xh"/>
+<ellipse cx="118" cy="128" rx="23" ry="24" class="inkf"/>
+<ellipse cx="118" cy="176" rx="27" ry="27" class="inkf"/>
+<circle cx="118" cy="128" r="12" class="mk"/><text x="118" y="134" class="mt">1</text>
+<circle cx="118" cy="176" r="12" class="mk"/><text x="118" y="182" class="mt">2</text>
+</svg>
+  <div class="legend"><ul style="padding-right:0;list-style:none"><li><b>1</b> الحلقة العليا، الأصغر.</li><li><b>2</b> الحلقة التحتانية، الأكبر.</li></ul>
+  <div class="small">رسم تخطيطي للشكل، مرسوم على هندسة الأمثلة اللي جنبه. الخط المتقطع الأحمر = خط الأساس، الرمادي = ارتفاع الحرف الصغير.</div></div>
+ </div>
+</div>
+<h4>أمثلة من المخطوط</h4>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/n-8-0.png"><figcaption>f78r سطر 0 · موضع 4 · x 491–521</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-8-1.png"><figcaption>f78r سطر 0 · موضع 10 · x 673–708</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-8-2.png"><figcaption>f111r سطر 0 · موضع 23 · x 1115–1135</figcaption></figure></div>
+</div><div class="card">
+<h3><span class="nm">4</span> &nbsp; عارضة وساق <span class="count">— 224 في الجدول المرجعي (10.51%)</span></h3>
+<div class="row">
+ <div class="col">
+  <h4>الشكل</h4><ul><li>عارضة أفقية في أعلى الشكل، وساق رأسية نازلة منها.</li><li>الساق بتنزل تحت خط الأساس مسافة واضحة، وممكن تقطع العارضة وتكمل فوقها شوية.</li><li>مفيش حلقة مقفولة كبيرة في الشكل. الحلقة الصغيرة اللي بتظهر عند تقاطع العارضة مع الساق (زي المثال التاني) بتتحسب جزء من التقاطع، مش حلقة مستقلة.</li></ul>
+  <h4>التفريق عن أقرب اسم</h4><p>بيتفصل عن <b>H</b> إن الـH عمودين + عارضة في النص، والـ4 عارضة فوق + ساق واحدة. وبيتفصل عن <b>2</b> إن الـ2 ليها قاعدة أفقية في الآخر مش ساق نازلة.</p>
+ </div>
+ <div style="width:46mm">
+  <svg viewBox="0 0 240 300" class="sch">
+<line x1="20" y1="205" x2="225" y2="205" class="base"/>
+<line x1="20" y1="120" x2="225" y2="120" class="xh"/>
+<line x1="58" y1="140" x2="156" y2="137" class="ink"/>
+<line x1="134" y1="98" x2="128" y2="266" class="ink"/>
+<circle cx="66" cy="139" r="12" class="mk"/><text x="66" y="145" class="mt">1</text>
+<circle cx="129" cy="238" r="12" class="mk"/><text x="129" y="244" class="mt">2</text>
+</svg>
+  <div class="legend"><ul style="padding-right:0;list-style:none"><li><b>1</b> العارضة الأفقية في الأعلى.</li><li><b>2</b> الساق النازلة تحت خط الأساس.</li></ul>
+  <div class="small">رسم تخطيطي للشكل، مرسوم على هندسة الأمثلة اللي جنبه. الخط المتقطع الأحمر = خط الأساس، الرمادي = ارتفاع الحرف الصغير.</div></div>
+ </div>
+</div>
+<h4>أمثلة من المخطوط</h4>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/n-4-0.png"><figcaption>f2r سطر 0 · موضع 12 · x 935–965</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-4-1.png"><figcaption>f78r سطر 0 · موضع 13 · x 785–808</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-4-2.png"><figcaption>f2r سطر 0 · موضع 20 · x 1263–1290</figcaption></figure></div>
+</div><div class="card">
+<h3><span class="nm">H</span> &nbsp; عمودين وعارضة <span class="count">— 147 في الجدول المرجعي (6.89%)</span></h3>
+<div class="row">
+ <div class="col">
+  <h4>الشكل</h4><ul><li>عمودين رأسيين، بينهم عارضة أفقية في النص.</li><li>العمودين بيقفوا على خط الأساس، والعارضة بتوصل بينهم في النص مش في الطرف.</li><li>أحيانًا العمود اليمين بينتهي بلفّة صغيرة تحت خط الأساس (زي المثال التالت)؛ اللفّة دي مش ذيل طويل ومش بتغيّر الاسم.</li></ul>
+  <h4>التفريق عن أقرب اسم</h4><p>بيتفصل عن <b>4</b> بعدد الأعمدة، وعن <b>2</b> بغياب القاعدة الأفقية الممتدة لليمين.</p>
+ </div>
+ <div style="width:46mm">
+  <svg viewBox="0 0 240 300" class="sch">
+<line x1="20" y1="205" x2="225" y2="205" class="base"/>
+<line x1="20" y1="120" x2="225" y2="120" class="xh"/>
+<line x1="90" y1="112" x2="90" y2="200" class="ink"/>
+<line x1="152" y1="112" x2="152" y2="206" class="ink"/>
+<line x1="90" y1="157" x2="152" y2="157" class="ink"/>
+<circle cx="90" cy="94" r="12" class="mk"/><text x="90" y="100" class="mt">1</text>
+<circle cx="121" cy="157" r="12" class="mk"/><text x="121" y="163" class="mt">2</text>
+<circle cx="152" cy="228" r="12" class="mk"/><text x="152" y="234" class="mt">3</text>
+</svg>
+  <div class="legend"><ul style="padding-right:0;list-style:none"><li><b>1</b> العمود الشمال، واصل لفوق ارتفاع الحرف الطويل.</li><li><b>2</b> العارضة في النص.</li><li><b>3</b> العمود اليمين، وممكن ينتهي بلفّة صغيرة تحت الخط.</li></ul>
+  <div class="small">رسم تخطيطي للشكل، مرسوم على هندسة الأمثلة اللي جنبه. الخط المتقطع الأحمر = خط الأساس، الرمادي = ارتفاع الحرف الصغير.</div></div>
+ </div>
+</div>
+<h4>أمثلة من المخطوط</h4>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/n-H-0.png"><figcaption>f2r سطر 1 · موضع 6 · x 678–704</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-H-1.png"><figcaption>f78r سطر 0 · موضع 15 · x 831–865</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-H-2.png"><figcaption>f111r سطر 6 · موضع 3 · x 470–495</figcaption></figure></div>
+</div><div class="card">
+<h3><span class="nm">2</span> &nbsp; لفّة وقاعدة <span class="count">— 114 في الجدول المرجعي (5.35%)</span></h3>
+<div class="row">
+ <div class="col">
+  <h4>الشكل</h4><ul><li>لفّة أو حلقة صغيرة في أعلى الشكل، وقاعدة أفقية في الآخر.</li><li>القاعدة أفقية وبتنزل لليمين أطول من باقي الشكل.</li><li>مفيش ساق نازلة تحت خط الأساس.</li></ul>
+  <h4>التفريق عن أقرب اسم</h4><p>بيتفصل عن <b>9</b> إن الـ9 ذيلها نازل تحت الخط مش قاعدة أفقية، وعن <b>c</b> بوجود اللفّة والقاعدة.</p>
+ </div>
+ <div style="width:46mm">
+  <svg viewBox="0 0 240 300" class="sch">
+<line x1="20" y1="205" x2="225" y2="205" class="base"/>
+<line x1="20" y1="120" x2="225" y2="120" class="xh"/>
+<path d="M76,150 C76,120 104,107 122,117 C141,128 131,149 108,161 C94,168 83,180 79,191" class="ink"/>
+<line x1="74" y1="204" x2="164" y2="204" class="ink"/>
+<circle cx="128" cy="112" r="12" class="mk"/><text x="128" y="118" class="mt">1</text>
+<circle cx="176" cy="204" r="12" class="mk"/><text x="176" y="210" class="mt">2</text>
+</svg>
+  <div class="legend"><ul style="padding-right:0;list-style:none"><li><b>1</b> اللفّة العلوية.</li><li><b>2</b> القاعدة الأفقية الممتدة لليمين.</li></ul>
+  <div class="small">رسم تخطيطي للشكل، مرسوم على هندسة الأمثلة اللي جنبه. الخط المتقطع الأحمر = خط الأساس، الرمادي = ارتفاع الحرف الصغير.</div></div>
+ </div>
+</div>
+<h4>أمثلة من المخطوط</h4>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/n-2-0.png"><figcaption>f2r سطر 0 · موضع 7 · x 703–723</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-2-1.png"><figcaption>f111r سطر 0 · موضع 35 · x 1450–1470</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/n-2-2.png"><figcaption>f100r سطر 0 · موضع 16 · x 762–782</figcaption></figure></div>
+</div><h2 class="pb">4. قاعدة NC — إمتى يتكتب NC بدل اسم</h2>
+<p>NC مش «مش متأكد». NC قرار على الشكل نفسه، وبيتكتب لما الصندوق مش شايل جسم علامة واحد كامل. عند A اتكتب NC في <b>556</b> من 1018 صف (54.6٪)، وعند B في <b>180</b> من 949 (19.0٪). الفرق ده لوحده بيدخل <b>275</b> زوج في خانة «مش قابلة للمقارنة» (وطرف واحد بس قال NC)، وفيه كمان <b>83</b> زوج الاتنين فيهم NC.</p>
+<p>الرقم ده مش تفصيلة: من 662 زوج، 275 زوج ضايعين على الاتفاق بسبب اختلاف سياسة NC، مش بسبب خلاف على الشكل. عشان كده القاعدة هنا إجبارية، وبتتطبّق قبل أي تسمية.</p>
+<h3>N1 — صندوق فيه صفر جسم</h3>
+<p>الجسم = مكوّن واحد متصل من الخط، ارتفاعه مش أقل من نص ارتفاع السطر. لو الصندوق فيه شرطة وصل بين حرفين، أو نقطة، أو جزء مقطوع من علامة، يتكتب <b>NC</b>. عند A فيه <b>197</b> صندوق من 556 عرضه أقل من 20 بكسل، وأغلبها شرطات وصل من النوع ده.</p>
+<h3>N2 — صندوق فيه أكتر من جسم</h3>
+<p>لو الصندوق فيه جسمين منفصلين أو أكتر، أو عرضه أكبر من 1.6 × وسيط عرض الأجسام في نفس السطر، يتكتب <b>NC</b> ويتعاد رسم الصندوق. عند A فيه <b>14</b> صندوق عرضه 80 بكسل أو أكتر، وعند B <b>10</b>.</p>
+<h3>N3 — جسم واحد، والشكل بين اسمين</h3>
+<p>لو الشكل جسم واحد بس مش بيدخل في أي اسم من السبعة، أو بيدخل في اسمين من غير ما الفارق يبان من دقة الصورة، يتكتب <b>NC</b> ومعاه السبب من قايمة ثابتة: «إقفال غير باين» · «ذيل مقطوع» · «عارضة غير باينة» · «حلقة تانية مقطوعة» · «شكل خارج السبعة».</p>
+<h3>N4 — إيه اللي مش NC</h3>
+<ul>
+<li>الشكل الواضح اللي بيدخل في اسم: يتكتب الاسم، حتى لو القارئ مش مرتاح. NC مش بديل عن الشك.</li>
+<li>الخلاف بين اسمين ليه قرار مكتوب في القسم 5؛ يتّبع القرار، وميتكتبش NC.</li>
+<li>الحروف <b>a, w, u, d</b> مش NC: بتتكتب بأسمائها، وبتفضل برّه أي حساب (القسم 6).</li>
+</ul>
+<div class="note"><b>الملاحظة اللي القاعدة دي بتبني عليها:</b> عند A كل الـ556 صف NC مسجّلين <code>conf=u</code>، وعند B نفس الحكاية في الـ180. يعني الاتنين استخدموا NC كعلامة «مش واثق»، مش كقرار على الشكل. وعرض صناديق NC عند A وسيطه 25 بكسل مقابل 26 بكسل للأسماء المسمّاة، يعني NC مش «الصناديق العريضة» بس. القاعدة هنا بتخلّي NC قرار قابل للتكرار: أي قارئين بيجاوبوا نفس الأسئلة الثلاثة على نفس الصندوق هيوصلوا لنفس النتيجة.</div>
+<h2 class="pb">5. الحالات الحدودية — الأزواج اللي القارئين اختلفوا فيها</h2><p>من 662 زوج، اختلف القارئين في <b>464</b> زوج. الجدول اللي تحت بيرتّب الخلاف حسب تكراره، والقرار المكتوب في كل صف هو اللي بيتّبع من بعد الورقة دي.</p>
+<table><tr><th> A \ B </th><th>c</th><th>9</th><th>o</th><th>8</th><th>4</th><th>H</th><th>2</th><th>مجموع</th></tr><tr><th>c</th><td>64</td><td>20</td><td>18</td><td>5</td><td>5</td><td>6</td><td>4</td><td><b>122</b></td></tr><tr><th>9</th><td>11</td><td>17</td><td>8</td><td>1</td><td>7</td><td>6</td><td>5</td><td><b>55</b></td></tr><tr><th>o</th><td>12</td><td>13</td><td>24</td><td>10</td><td>7</td><td>7</td><td></td><td><b>73</b></td></tr><tr><th>8</th><td>4</td><td>3</td><td>1</td><td>6</td><td></td><td></td><td></td><td><b>14</b></td></tr><tr><th>4</th><td>2</td><td>2</td><td>5</td><td></td><td>4</td><td>2</td><td></td><td><b>15</b></td></tr><tr><th>H</th><td>3</td><td>2</td><td>1</td><td></td><td></td><td></td><td></td><td><b>6</b></td></tr><tr><th>2</th><td>3</td><td>8</td><td>3</td><td>3</td><td>2</td><td></td><td></td><td><b>19</b></td></tr></table>
+<p class="small">جدول الخلط: الصف = تسمية A، العمود = تسمية B، في الأزواج اللي الطرفين سمّوا فيها. الرقم الكبير على القطر = اتفاق. الخلاف مركز في الخمسة c, 9, o, 8, 4: 134 من 189 خلاف (71٪) جواهم، و55 بس عبروا لـ H أو 2.</p>
+<div class="case">
+<h4>NC ضد c <span class="count">— 95 زوج</span></h4>
+<p>لو الجسم كله جوه الصندوق وقوسه متصل وطرفه العلوي والتحتاني باينين، الاسم <b>c</b>، ولو الصندوق واخد جزء من قوس أو شرطة وصل بين حرفين، <b>NC</b>.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-NC_c-0.png"><figcaption>f21r سطر 0 · A: c (648–666) · B: NC (645–668)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-NC_c-1.png"><figcaption>f21r سطر 0 · A: c (1216–1238) · B: NC (1212–1238)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>NC ضد o <span class="count">— 70 زوج</span></h4>
+<p>الحلقة المقفولة بالكامل جوه الصندوق = <b>o</b>. لو الصندوق على جزء من حلقة أو على طرفها، <b>NC</b> ويتعاد رسم الصندوق.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-NC_o-0.png"><figcaption>f21r سطر 0 · A: o (431–456) · B: NC (428–452)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-NC_o-1.png"><figcaption>f21r سطر 0 · A: o (1478–1504) · B: NC (1472–1498)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>9 ضد NC <span class="count">— 44 زوج</span></h4>
+<p>حلقة + ذيل باين تحت خط الأساس = <b>9</b>، ولو الجزء النازل مقطوع عند حد الشريط، <b>NC</b> بسبب القطع.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-9_NC-0.png"><figcaption>f21r سطر 0 · A: NC (1351–1416) · B: 9 (1380–1405)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-9_NC-1.png"><figcaption>f21r سطر 0 · A: NC (1918–1968) · B: 9 (1932–1958)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>9 ضد c <span class="count">— 31 زوج</span></h4>
+<p>الفاصل هو النزول تحت خط الأساس: نزول واضح = <b>9</b>، مفيش نزول = <b>c</b>. إقفال الحلقة مش شرط للـ9.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-9_c-0.png"><figcaption>f21r سطر 1 · A: c (751–776) · B: 9 (745–770)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-9_c-1.png"><figcaption>f21r سطر 1 · A: c (886–912) · B: 9 (890–915)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>c ضد o <span class="count">— 30 زوج</span></h4>
+<p>الحلقة مقفولة = <b>o</b>، مفتوحة = <b>c</b>. لو الإقفال مش باين من دقة الصورة، <b>NC</b> ومكتوب معاها «إقفال غير باين».</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-c_o-0.png"><figcaption>f21r سطر 0 · A: o (494–518) · B: c (486–508)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-c_o-1.png"><figcaption>f21r سطر 0 · A: c (626–648) · B: o (615–640)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>H ضد NC <span class="count">— 26 زوج</span></h4>
+<p>عمودين رأسيين بينهم عارضة في النص = <b>H</b>. لو العارضة مش باينة أو الصندوق على عمود واحد، <b>NC</b>.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-H_NC-0.png"><figcaption>f21r سطر 1 · A: NC (632–668) · B: H (640–680)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-H_NC-1.png"><figcaption>f21r سطر 1 · A: NC (868–886) · B: H (845–885)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>9 ضد o <span class="count">— 21 زوج</span></h4>
+<p>ذيل نازل تحت خط الأساس = <b>9</b>، من غير نزول = <b>o</b>.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-9_o-0.png"><figcaption>f21r سطر 0 · A: o (858–886) · B: 9 (852–895)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-9_o-1.png"><figcaption>f21r سطر 0 · A: 9 (1238–1268) · B: o (1242–1268)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>8 ضد NC <span class="count">— 17 زوج</span></h4>
+<p>حلقتين باينتين = <b>8</b>. لو الحلقة التانية مقطوعة بحد الشريط، <b>NC</b>.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-8_NC-0.png"><figcaption>f21r سطر 0 · A: NC (1566–1588) · B: 8 (1562–1590)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-8_NC-1.png"><figcaption>f39r سطر 0 · A: NC (313–330) · B: 8 (300–345)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>4 ضد NC <span class="count">— 15 زوج</span></h4>
+<p>عارضة أفقية + ساق نازلة = <b>4</b>. لو الساق مقطوعة أو العارضة مش باينة، <b>NC</b>.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-4_NC-0.png"><figcaption>f21r سطر 1 · A: NC (1666–1688) · B: 4 (1665–1705)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-4_NC-1.png"><figcaption>f39r سطر 0 · A: NC (548–562) · B: 4 (540–575)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>2 ضد 9 <span class="count">— 13 زوج</span></h4>
+<p>قاعدة أفقية ممتدة لليمين في الآخر = <b>2</b>، ذيل نازل تحت الخط = <b>9</b>. لو الشكل فيه الاتنين، القاعدة تكسب لو هي الأطول والأوضح، وإلا <b>NC</b>.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-2_9-0.png"><figcaption>f21r سطر 0 · A: 2 (458–488) · B: 9 (455–482)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-2_9-1.png"><figcaption>f21r سطر 0 · A: 9 (768–796) · B: 2 (748–788)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>4 ضد o <span class="count">— 12 زوج</span></h4>
+<p>حلقة كبيرة مقفولة من غير عارضة = <b>o</b>، عارضة أفقية فوق وساق نازلة = <b>4</b>. الحلقة الصغيرة عند التقاطع مش بتخرج الشكل من 4.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-4_o-0.png"><figcaption>f21r سطر 1 · A: 4 (1141–1184) · B: o (1165–1190)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-4_o-1.png"><figcaption>f21r سطر 2 · A: 4 (1056–1096) · B: o (1065–1090)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><div class="case">
+<h4>8 ضد o <span class="count">— 11 زوج</span></h4>
+<p>حلقتين = <b>8</b>، حلقة واحدة = <b>o</b>. الحلقة العليا الصغيرة بتتحسب.</p>
+<div class="exs"><figure class="ex"><img src="file:///workspace/work/figs/case-8_o-0.png"><figcaption>f39r سطر 1 · A: o (291–310) · B: 8 (280–315)</figcaption></figure><figure class="ex"><img src="file:///workspace/work/figs/case-8_o-1.png"><figcaption>f39r سطر 2 · A: o (502–513) · B: 8 (500–530)</figcaption></figure></div>
+<p class="small">الإطار الأحمر صندوق القارئ A، الأزرق صندوق القارئ B، على نفس الصورة وبنفس الإحداثيات المسجّلة.</p>
+</div><h2 class="pb">6. a وw وu وd — تتسجل غير مقاسة</h2>
+<p>الأربعة دول خارج السبعة، وبيتسجلوا في عمود التسمية زي ما هما، وبيفضلوا برّه أي حساب اتفاق أو توزيع على السبعة.</p>
+<table>
+<tr><th>الاسم</th><th>في الجدول المرجعي</th><th>النسبة</th><th>الحالة</th></tr>
+<tr><td><b>a</b></td><td>180</td><td>8.44%</td><td>يتسجل، غير مقاس</td></tr>
+<tr><td><b>w</b></td><td>29</td><td>1.36%</td><td>يتسجل، غير مقاس</td></tr>
+<tr><td><b>u</b></td><td>1</td><td>0.05%</td><td>يتسجل، غير مقاس، مثال واحد بس</td></tr>
+<tr><td><b>d</b></td><td>1</td><td>0.05%</td><td>يتسجل، غير مقاس، مثال واحد بس</td></tr>
+</table>
+<h3>الحدود</h3>
+<ul>
+<li>الورقة دي مش بتعرّف الأربعة: مفيش وصف شكلي ليهم هنا، ومفيش رسم، ومفيش أمثلة. أي وصف ليهم يبقى إصدار تاني.</li>
+<li>لو الشكل مش داخل في السبعة ومش واضح إنه واحد من الأربعة، يتكتب <b>NC</b> بسبب «شكل خارج السبعة»، مش a أو w.</li>
+<li>أي رقم اتفاق أو توزيع بيتقال على السبعة لازم يقول صريح إن الأربعة مستثنيين. الرقم المنشور 29.9٪ على السبعة بس.</li>
+<li><b>u</b> و<b>d</b> عندهم مثال واحد لكل واحد في 2132، فمش كافيين لأي حكم على شكلهم، ولا حتى لتأكيد إنهم اسمين مستقلين.</li>
+</ul>
+<h2>7. إيه اللي الورقة مش بتقرره</h2>
+<ul>
+<li><b>مفيش أي كلام عن الحبر أو ضربة القلم.</b> الورقة بتوصف الشكل المرسوم على الصورة، ومش بتقول حاجة عن سماكة الحبر، ولا الضغط، ولا الميل، ولا نوع القلم، ولا سبب أي فرق بين علامة وعلامة.</li>
+<li><b>مفيش أي كلام عن اتجاه القراءة.</b> «اليمين» و«الشمال» هنا على الصورة زي ما هي معروضة، ومش حكم على اتجاه الكتابة ولا على ترتيب الكلمات.</li>
+<li><b>مفيش ترجمة.</b> مفيش معنى لأي اسم، ومفيش صوت، ومفيش قيمة.</li>
+<li><b>مفيش نسبة لأي لغة.</b> الأسماء السبعة مش حروف هجاء معروفة، ومش مربوطة بأي أبجدية، ومفيش مقارنة بأي خط.</li>
+<li><b>مفيش حكم على أي وحدة أكبر من العلامة.</b> الكلمة والسطر والفقرة برّه نطاق الورقة.</li>
+<li><b>مفيش تعديل على البيانات.</b> الورقة مش بتصلّح صندوق ولا تسمية ولا سطر، والرقم المنشور 29.9٪ يفضل هو المنشور.</li>
+</ul>
+<h2>8. حدود ومش متحقق</h2>
+<ol>
+<li><b>المرجع اتقرأ بعين واحدة.</b> الـ2132 صف في <code>manual.csv</code> كلهم من قارئ واحد، فالورقة دي بتقنّن تسمية واحدة، مش اتفاق بين قارئين. التحقق الحقيقي هو إن قارئين يقرأوا بيها سطور جديدة ويطلعوا نفس التسمية.</li>
+<li><b>f68v1 مش داخل في الأمثلة.</b> الـ239 صف بتاعته (من 2132) ملهاش شرائط y محفوظة في <code>bands.csv</code>، فمفيش مثال مصوّر منها هنا. إحداثياتها x بس، والأرقام بتاعتها داخلة في عدّ الأسماء (الجدول في القسم 3) لأن العدّ مش محتاج y.</li>
+<li><b>شريط f39r السطر 4 بيقطع سطرين</b> (منشور في التشخيص: 29 علامة عند A مقابل 58 عند B). أي مثال هنا من السطر ده ممكن يكون على السطر اللي فوقه أو اللي تحته. مفيش مثال في الورقة من السطر ده.</li>
+<li><b>الأمثلة مش كلها بنفس الوضوح.</b> بعض الصناديق في الملفات الأصلية واقعة على طرف علامة أو على شرطة وصل، ودي بالظبط الحالات اللي القاعدة بتحوّلها لـ NC. الأمثلة المختارة هنا اتشاف كل واحد منها على الصورة قبل ما يدخل، والوصف مبني على اللي ظاهر فيها.</li>
+<li><b>الرسم التخطيطي مش صورة.</b> كل رسم مرسوم على هندسة الأمثلة اللي جنبه (خط الأساس وارتفاع الحرف الصغير واتجاه الفتحة والنزول)، ومش بديل عن الصورة. الحكم على أي شكل جديد يبقى من الصورة، مش من الرسم.</li>
+<li><b>مفيش تحقق آلي للشجرة.</b> شجرة القرار في القسم 2 مبنية على الخلاف المسجّل والأمثلة، ومحدش شغّلها على الـ2132 صف آليًا. تشغيلها وقياس نسبة مطابقتها للجدول المرجعي شغل لاحق، ومش داخل في الإصدار ده.</li>
+</ol>
+<h2 class="pb">9. الأرقام اللي الورقة بتحيل عليها</h2>
+<p>الأرقام دي منشورة في <code>ab-results.json</code> و<code>DIAGNOSIS</code> على الفرع <code>letters-ab-agreement-diag-20261228</code> عند <code>ee03b8e</code>، وبتتعاد بأمر واحد (<code>python3 ab_agreement.py letters.csv letters-b.csv</code>). الورقة مش بتضيف رقم جديد على الاتفاق.</p>
+<table>
+<tr><th class="r">البند</th><th>الرقم</th></tr>
+<tr><td class="r">أزواج متطابقة</td><td>662</td></tr>
+<tr><td class="r">اتفاق الأسماء</td><td>198 = 29.9٪ [26.6–33.5]</td></tr>
+<tr><td class="r">الطرفين سمّوا</td><td>304 زوج، اتفاق 115 = 37.8٪</td></tr>
+<tr><td class="r">الشانس / كابا</td><td>22.8٪ / 0.195</td></tr>
+<tr><td class="r">الاتنين واثقين (conf=c)</td><td>120 زوج، اتفاق 61 = 50.8٪</td></tr>
+<tr><td class="r">طرف NC والتاني سمّى</td><td>275</td></tr>
+<tr><td class="r">الاتنين NC</td><td>83</td></tr>
+<tr><td class="r">NC عند A / عند B</td><td>556 (54.6٪) / 180 (19.0٪)</td></tr>
+<tr><td class="r">أقصى اتفاق ممكن من تحسين المطابقة</td><td>32.2٪ (+2.3 نقطة)</td></tr>
+<tr><td class="r">أزواج حوافها متفقة في 3 بكسل</td><td>50 زوج، اتفاق 16 = 32.0٪</td></tr>
+</table>
+<h3>تفصيل العشرين سطر</h3>
+<table><tr><th>الورقة</th><th>السطر</th><th>عدد A</th><th>عدد B</th><th>أزواج</th><th>اتفاق</th><th>غير مربوط A</th><th>غير مربوط B</th></tr><tr><td>f21r</td><td>0</td><td>50</td><td>50</td><td>41</td><td>14</td><td>9</td><td>9</td></tr><tr><td>f21r</td><td>1</td><td>55</td><td>47</td><td>43</td><td>16</td><td>12</td><td>4</td></tr><tr><td>f21r</td><td>2</td><td>40</td><td>37</td><td>33</td><td>18</td><td>7</td><td>4</td></tr><tr><td>f21r</td><td>3</td><td>42</td><td>47</td><td>36</td><td>17</td><td>6</td><td>11</td></tr><tr><td>f21r</td><td>4</td><td>43</td><td>38</td><td>36</td><td>16</td><td>7</td><td>2</td></tr><tr><td>f39r</td><td>0</td><td>67</td><td>53</td><td>41</td><td>9</td><td>26</td><td>12</td></tr><tr><td>f39r</td><td>1</td><td>44</td><td>50</td><td>30</td><td>5</td><td>14</td><td>20</td></tr><tr><td>f39r</td><td>2</td><td>58</td><td>58</td><td>45</td><td>10</td><td>13</td><td>13</td></tr><tr><td>f39r</td><td>3</td><td>44</td><td>56</td><td>33</td><td>9</td><td>11</td><td>23</td></tr><tr><td>f39r</td><td>4</td><td>29</td><td>58</td><td>24</td><td>1</td><td>5</td><td>34</td></tr><tr><td>f55v</td><td>0</td><td>61</td><td>41</td><td>25</td><td>6</td><td>36</td><td>16</td></tr><tr><td>f55v</td><td>1</td><td>67</td><td>44</td><td>20</td><td>10</td><td>47</td><td>24</td></tr><tr><td>f55v</td><td>2</td><td>64</td><td>44</td><td>28</td><td>10</td><td>36</td><td>16</td></tr><tr><td>f55v</td><td>3</td><td>44</td><td>46</td><td>32</td><td>6</td><td>12</td><td>14</td></tr><tr><td>f55v</td><td>4</td><td>43</td><td>47</td><td>32</td><td>11</td><td>11</td><td>15</td></tr><tr><td>f5v</td><td>0</td><td>46</td><td>48</td><td>38</td><td>13</td><td>8</td><td>10</td></tr><tr><td>f5v</td><td>1</td><td>43</td><td>47</td><td>29</td><td>6</td><td>14</td><td>18</td></tr><tr><td>f5v</td><td>2</td><td>45</td><td>44</td><td>34</td><td>9</td><td>11</td><td>10</td></tr><tr><td>f5v</td><td>3</td><td>65</td><td>48</td><td>29</td><td>7</td><td>36</td><td>19</td></tr><tr><td>f5v</td><td>4</td><td>68</td><td>46</td><td>33</td><td>5</td><td>35</td><td>13</td></tr><tr><th>المجموع</th><th>20</th><th>1018</th><th>949</th><th>662</th><th>198</th><th>356</th><th>287</th></tr></table>
+<p class="small">الأسطر دي بتورّي إن الخلاف مش في سطر واحد: أسوأ سطر هو f39r السطر 4 (اتفاق 1 من 24)، وده السطر اللي شريطه بيقطع سطرين. لكن شيله بيدّي 30.9٪ بدل 29.9٪ (+1.0 نقطة بس)، يعني العيب حقيقي ومش هو اللي شايل الرقم.</p>
+<h2>10. الإصدار والتغيير</h2>
+<table>
+<tr><th class="r">الإصدار</th><th class="r">التاريخ</th><th class="r">الحالة</th><th class="r">التغيير</th></tr>
+<tr><td class="r">v1</td><td class="r">28 ديسمبر 2026</td><td class="r">مقفول قبل أي قراءة جديدة</td><td class="r">أول إصدار: سبعة أسماء + قاعدة NC + 12 حالة حدّية</td></tr>
+</table>
+<p>أي إضافة بعد كده (شكل جديد، أو حالة خلاف مش مذكورة هنا) بتتسجل في قايمة منفصلة، وبتدخل الإصدار اللي بعده. القراءة اللي بتتعمل بالإصدار ده بتفضل منسوبة ليه، ومش بتعاد كتابتها بإصدار جديد.</p>
+<p class="meta">الورقة دي اتبنت من الملفات المذكورة في القسم 1 بهاشاتها، وصورها مقطوعة من صور Yale IIIF الأصلية بإحداثيات مسجّلة. مفيش أي مثال أو وصف فيها من غير مثال مصوّر.</p>
+
+</body></html>

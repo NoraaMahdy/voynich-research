@@ -1,0 +1,718 @@
+{
+  "iteration": 1,
+  "last_update": "2026-12-25T10:55:00+02:00",
+  "current": {
+    "task": "close every open register item with a number or a named state",
+    "item_in_progress": "4.10 ink-block attribution — counted, per-body CSV remaining",
+    "branch": "main — الشغل مباشر على main؛ فرع open-items-audit اتدمج خلاص (شوف git log)",
+    "main_ref": "main — آخر كوميت عليه في git log، مفيش sha محفوظ هنا",
+    "branch_ref": "open-items-audit — اتقفل بعد الدمج، كوميتاته في git log",
+    "note": "٢٥ ديسمبر ٢٠٢٦: الـsha اللي كان هنا (لـmain وللفرع) اتشال بقاعدة «مفيش sha كوميت جوه أي ملف» اللي اتطبقت في تنظيف ٢٤ ديسمبر. القيم القديمة موجودة في تاريخ git لـSTATE.json عند كوميتات ٢٢–٢٤ ديسمبر، مش ممسوحة من الريبو."
+  },
+  "ideas_2026-12-23": {
+    "note": "طبقة أفكار مستقلة عن register_items: مفيش بند قائم بتتغير حالته، ومفيش رقم هنا بيتحول لبند سجل.",
+    "layer": "ideas/2026-12-23/",
+    "as_of": "2026-12-23T20:52:00+02:00",
+    "ideas": [
+      {
+        "id": "01-latin-abbreviation",
+        "owner": "muse",
+        "status": "FAIL",
+        "prev_status": "SUCCESS — على نص اختبار ما شافتهوش الخريطة (حكم المالك)",
+        "status_source": "أمر المشرف ٢٣ ديسمبر ٧:٤١ م (الحكم اتبعت لنورا في الشات ٧:٣٢ م) بعد بوابة الكلون النضيف وضابط إعادة التحسين",
+        "path": "ideas/2026-12-23/01-latin-abbreviation/README.md",
+        "numbers": "قسمة 70/30 بذرة 20261223: ضبط 0.5394942241648455 · اختبار 0.5395611399435492 · ضابط إعادة التحسين 200 خلطة: متوسط 0.5269493763088409 ومئين 95 = 0.5625967404170081 ⇒ نسبة الاختبار أقل من المئين. A 0.4852538765582244 على 3289 توكن · B 0.5627761892383676 على 7694 توكن",
+        "verdict_reason": "الرقم ٥٣.٤٪ مش بيتميز عن خريطة معاد تحسينها على قوائم مخلوطة (0.5396 < p95 0.5626) ⇒ الفكرة FAIL",
+        "number_53_4": "مسجل، مش متحقق",
+        "caveat": "المفردات الموثقة واسعة والتمديدات قصيرة ⇒ دليل على الميكانيزم بالمعيار المسجل، مش قراءة لاتينية للمخطوط",
+        "number_gate": "مستوفية على الفرع muse-latin-abbreviation: بوابة الأرقام 778938e (inputs/ ومسارات نسبية) والضابط والرد 72e3557؛ الكلون النضيف طابق بايت-ببايت — run2 summary 18402420724111d242917c267122dd7e877ba5e5238d58e6671464e07f70eafc · decisive summary ce0fa68b2dd3ebeb427f19f14ce3b14ae77d9ad4161392a0abb25095b40854ce · re-opt summary abc6d7056665f20ac9348d952770efcaef6b50305ab497f7624b3c69e4ebd72d. (الملفات نفسها على الفرع، مش على main)",
+        "critique": "ideas/2026-12-23/01-latin-abbreviation/CRITIQUE.md (جولة ١)"
+      },
+      {
+        "id": "02-syllabary",
+        "owner": "instinct",
+        "status": "Failed",
+        "prev_where": "فرع idea-02-syllabary كوميت 789fc7d — مش مدموج على main",
+        "where": "الملفات على main من 924b2d1 (README + .gitignore + سكربتين + ٣ مخرجات منقولة بايت-ببايت من فرع idea-02-syllabary عند 789fc7d). الفرع نفسه مش مدموج — المحتوى هو اللي اتنقل، مش تاريخ الفرع.",
+        "path": "ideas/2026-12-23/02-syllabary/README.md",
+        "scope": "الأداة عدّت على المعروف (لينير ب وقبرصي) والفشل من البيانات: ٣٢ من ٥٢ وحدة مش مقطع؛ الشرط المكتوب قبل التشغيل اتحقق"
+      },
+      {
+        "id": "03-page-describes-drawing",
+        "owner": "instinct",
+        "status": "مقفولة — حد في المادة",
+        "prev_status": "مفتوح — صفر نتائج على المخطوط، والسؤال لسه قايم",
+        "status_history": ["شغالة — PREREG مسجّل قبل أي حساب، مفيش نتايج (٢٣ ديسمبر ١٩:١٦)", "مفتوح — صفر نتائج على المخطوط، والسؤال لسه قايم (٢٣ ديسمبر ١٩:٤٢)", "مقفولة — حد في المادة (٢٣ ديسمبر ٢٠:٥٢)"],
+        "verdict_reason": "حد في المادة مش فشل تنفيذ: أداتين — خصائص الشكل فشلت اتفاق المُقيّمين (٧٧.٨٪ · ٧٧.٨٪ · ٧٠.٤٪ مقابل عتبة ٨٥٪)، واللون الأداة اتحققت لكن التغطية ٧ من ١٤",
+        "valid_data": "data/page_clusters.json (اللون الصالح) · data/FEATURES.csv · locks/ · code/ · results/ · PREREG-color-v1/v2",
+        "historic_artifact": "data/bodl_colors.json — قياسات القناع القديم، أثر تاريخي للتصحيح مش بيانات صالحة",
+        "path": "ideas/2026-12-23/03-page-describes-drawing/PREREG.md",
+        "prereg_sha256": "8f7f2c41e7e1dc24b0e5eda1e9d404ca1d0573ca9d1ab02e8337ba55c1df1e13",
+        "prereg_version": "النسخة ٥ (٢٣ ديسمبر) — الوحدة بقت رسمة/شابتر، قاعدة تقسيم كتلة المتن مكتوبة قبل أي قياس، وإعادة السحب اتفعّلت بالرقم ٣٧.٥٪ (٩ حيوان من ٢٤)؛ ولا رقم اتحسب على المخطوط",
+        "name_table": "ideas/2026-12-23/03-page-describes-drawing/name-table.md sha256 caf940727ffb70e1b3b6d83786a652cc9fd7d0f9ed6e0a151f247adf98e07948",
+        "name_table_note": "العيّنة اتعادت: ٢٤ صفحة نبات · ٢٧ رسمة · ٢٢ اسم مؤكد · ٥ مش متعرف (١٨.٥٪، تحت حد الـ٢٥٪ فمسار Herbarius ما اتفعّلش)",
+        "prev_name_table_sha256": "fb72e8345aa60bc0daf6ae45a8e1a25165b9e1b58f0812483994af6acd697daa",
+        "prev_prereg_sha256": ["b6d8237dc65d341188cd6cd1c7e21dee48362eec889701d48e06b082de767e6f", "f20e0bf6c23214d8a755a8fb1dec6df36d3e71307fc7e8f00c9228403d3a9a1f", "51a9893f80882d36e2ccd432c019735719f30c9455d71f86659917e1176e2f2c"]
+      },
+      {
+        "id": "04-order-is-wrong",
+        "owner": "instinct",
+        "status": "غير حاسم — (أ) شرط نجاح مستحيل يتحقق وضابط معطوب، (ب) فشل كطريقة مش كفرضية، (ج) ما اتقاسش.",
+        "prev_status": "Failed",
+        "status_source": "أمر المشرف ٢٣ ديسمبر ٧:٤١ م بعد نقد المالك: ideas/2026-12-23/04-order-is-wrong/CRITIQUE.md",
+        "path": "ideas/2026-12-23/04-order-is-wrong/README.md",
+        "verdict": {
+          "a": "شرط نجاح مستحيل يتحقق (هوية جبرية M(R2) = −M(F)) وضابط معطوب — الفشل في الاختبار مش إثبات للاتجاه",
+          "b": "فشل كطريقة مش كفرضية — أداة ما اتعايرتش على حالة معروفة، والشرط مش منفذ",
+          "c": "ما اتقاسش (not tested) — اللي اتقاس هو اتساق metadata وهو دايري، وفحص التوقيعات المادية ما اتنفذش"
+        },
+        "correction": "تصحيح ٢٣ ديسمبر ٧:٠٠ م بعد اعتراض مراجع مستقل (GPT): (ج) من «فشل/متسق» إلى «ما اتقاسش»؛ (أ) و(ب) ما اتغيروش؛ الخلاصة Failed لأن مفيش فرع نجح، مش لأن التلاتة اتفقوا",
+        "scope": "المتن inputs/ZL3b-n.txt (sha256 bf5b6d4a…beccafc)، والمجموعتين A وB منفصلتين، والتعريفات المكتوبة قبل التشغيل في README الفكرة (M = H_beg − H_end على أول/آخر حرفين، مرآة السطر R2، ٢٠٠ خلطة بذرة 20261223)"
+      }
+    ]
+  },
+  "hypotheses_queue": [
+    {
+      "id": "H1",
+      "title": "القيد محلي",
+      "priority": 1,
+      "status": "done",
+      "criterion_ref": "QUEUE.json#H1",
+      "result": "Failed",
+      "note": "ضابط الخلط الأول كان معطوبًا (مدى صفر)؛ الحكم اتصحح بنفس اليوم على bootstrap السطور المحجوزة"
+    },
+    {
+      "id": "H2",
+      "title": "مصدر فصل الأقسام",
+      "priority": 2,
+      "status": "done",
+      "criterion_ref": "QUEUE.json#H2",
+      "result": "Standing",
+      "note": "الفصل موجود في المفردات والأشكال، شرط القتل ما اتحققش؛ ادعاء «الشكل أقوى» مش مدعوم (مقياسين مختلفين)"
+    },
+    {
+      "id": "H3",
+      "title": "علاقة حسابية بين القيم المتتالية",
+      "priority": 3,
+      "status": "done",
+      "criterion_ref": "QUEUE.json#H3",
+      "note": "خام A 0.1132 → جزئي 0.0262 (p=0.84) · B 0.1409 → −0.0147 · الطول A 0.1342 وB 0.1854 (p=0.001) · دانتي سالب في التلاتة",
+      "result": "أثر طول (M3 مش بنية)"
+    },
+    {
+      "id": "H4",
+      "title": "القراءة بالعكس",
+      "priority": 4,
+      "status": "done",
+      "criterion_ref": "QUEUE.json#H4",
+      "status_note": "٢٥ ديسمبر ٢٠٢٦: اتنفذ. الحكم غير حاسم — ٣ إحصاءات قابلة للتقييم والبروتوكول بيطلب ٤. S2 وS3 فشلوا في القراءتين، والاتجاه بيحمل معلومة. المنفّذ وكيل إنستنكت، مش كلود؛ المالك في الطابور اتصلح لـinstinct. الملفات: ideas/2026-12-25/h4-reverse-reading/. كان واقف paused-by-order قبل التنفيذ، والوقفة كانت على كلمة نورا في إيه يبدأ الأول، مش على التجميد.",
+      "correction": "ideas/2026-12-25/h4-reverse-reading/CORRECTION-01.md — تصحيح S6 (٢٥ ديسمبر ٢٠٢٦): خطأ فهرسة في `_mi` — MI الصح 5.745479013867014 وهو نفسه في الكتاب والمعكوس (فرق صفر)، وS6 فحص ثبات مش إحصائية بحكم. التصحيح الكامل في ideas/2026-12-25/h4b-reverse-reading-tiebreak/ — والحكم المنشور لـH4 (غير حاسم) ما اتغيرش."
+    },
+    {
+      "id": "H4-b",
+      "title": "القراءة بالعكس — قاعدة حسم مقفولة",
+      "priority": 4,
+      "status": "done",
+      "method": "نفس بطارية H4 (٨ إحصاءات، نفس التعريفات بالحرف) على نفس التحويل ونفس ٩٩٩٩ خلطة وبذرة 20261225، بقاعدة حسم مكتوبة سلفًا لـn=٢/٣/٤، وS6 متصلّح ومتحوّل لفحص ثبات.",
+      "criterion": "فشل > تعارض > تمرير: أي إحصائية فشلت في كل القراءات المنفذة = فشل · تعارض من غير فشل = غير حاسم · كل الإحصاءات نجاح وn ≥ ٢ = تمرير. مكتوبة في PROTOCOL-h4b.md بند ٧ قبل التشغيل.",
+      "corpora": [
+        "inputs/ZL3b-n.txt"
+      ],
+      "data_in_repo": true,
+      "result": "فشل — الاتجاه حامل للمعلومة",
+      "source": "ideas/2026-12-25/h4b-reverse-reading-tiebreak/RESULT.md",
+      "files": "ideas/2026-12-25/h4b-reverse-reading-tiebreak/ — PROTOCOL-h4b.md · h4b_reverse.py · RESULT.md · result.json · ADDENDUM-01.md",
+      "note": "S2: الكتاب 0.311767 → المعكوس 0.270007 (R−F −0.041761)، ومدى الخلط 0.063054–0.082074 ونصف عرضه 0.009510 ⇒ فشل. S3 نفس الحكاية بالعكس. S6 اتحوّل لفحص ثبات: MI 5.745479 في الكتاب والمعكوس بالحرف ونسبة الأزواج المتكرّرة 0.230041 في الاتنين — أي إحصائية على جدول الأزواج ثابتة تحت العكس رياضيًا. n=2 (S2 وS3). إعادة تشغيل من كلون نضيف: result.json مطابق بالبايت.",
+      "owner": "instinct"
+    },
+    {
+      "id": "H6",
+      "title": "تجانس الصفحة",
+      "priority": 6,
+      "status": "open",
+      "criterion_ref": "NOTES-new-questions.md#H6",
+      "status_note": "أمر التجميد (٢٢ ديسمبر) اتشال بكلام نورا ٢٥ ديسمبر (ingressevent-01MAN4DV9VQJ15Y71H76S1BRM7، ٠٠:٥٨:٢٤) — الحالة paused-by-order معلّقة على كلمتها في إيه يبدأ الأول، مش على التجميد · ٢٥ ديسمبر ٢٠٢٦: التشغيل بدأ بأمر المشرف بعد إقفال البروتوكول على ١٠٠٠ خلطة (هاش البروتوكول في أمر المشرف 6da75e4de3aa6b15c63cab907ce58e92b7e02352495b795846971a54489fa743 — رقم سجل، مش متحقق: هاش PROTOCOL-h6.md على main هو ebcc2d0965d4a7572b897e793578824b2ed9e45a839ef846b769222420cbb3c2)."
+    },
+    {
+      "id": "H7",
+      "title": "هل المسطرة عامة",
+      "priority": 7,
+      "status": "done",
+      "criterion_ref": "NOTES-new-questions.md#H7",
+      "status_note": "كانت paused-by-order قبل التنفيذ. التشغيل اتنفذ (H7) والنتيجة «مفيش حكم» لأن شرط الإيقاف ٢ اشتغل: الستة صفحات الميكانيكية مفيهاش ولا علامة. السؤال لسه مفتوح في H7-b، والـstatus: done معناها التشغيل خلص مش إن السؤال اتجاوب."
+    }
+  ],
+  "observations": [
+    {
+      "id": "O-2026-12-22-01",
+      "text": "قالب السطر Failed",
+      "source": "register/2026-12-22-line-template.md",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-02",
+      "text": "الأقسام بتحتفظ بأشكالها: 0.086683 مقابل 0.108959، p=0.004975",
+      "source": "register/2026-12-22-line-template.md",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-03",
+      "text": "عدم الرجوع Failed: D=+0.016757 للكتاب مقابل +0.636142 لدانتي",
+      "source": "outputs/2026-12-22/4.14-nonreversibility/RESULT.md (فرع open-items-audit)",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-04",
+      "text": "مفيش عبارات: أعلى bigram = 30 (chol+daiin)، أعلى trigram = 2",
+      "source": "observations/2026-12-22/stepD-bigrams-A.csv · observations/2026-12-22/stepD-trigrams-A.csv",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-05",
+      "text": "الملصقات: اقتران 0 من 10 = 0% مع الرسومات",
+      "source": "observations/2026-12-22/labels-A-result.md",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-06",
+      "text": "نص فقط: 190 من 208 كلمة رقمية = 91.35% (16 سطرًا من 26 كلها رقمية)",
+      "source": "observations/2026-12-22/text-only-lines.csv",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-07",
+      "text": "A ≠ B بنيويًا: تغطية B − A = +0.146018 (نسبة 1.886)؛ A 114 صفحة/1,380 سطرًا/353 سطر selection كلهم INVALID؛ B 83 صفحة/2,277 سطرًا/581 سطرًا فيهم 2 ACCEPTABLE؛ K1a L*=5 مقابل 11",
+      "source": "observations/2026-12-22/records-split-ab-raw-2026-12-22.json",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-11",
+      "text": "الطبقة غير الرقمية: أعلى الكلمات غير الرقمية daiin 457، chol 261، chor 165 (بالتعريف الحرفي)؛ وبالتعريف بالعلامة chor 165، s 161، shol 107",
+      "source": "observations/2026-12-22/top50-nonnumeric-literal.csv · observations/2026-12-22/top50-nonnumeric-marker.csv",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-12",
+      "text": "13 سكربت في outputs/2026-12-16/scripts/ بيقروا ملف naibbe_tables_greshko2025-f3504ab9.csv مش موجود في الشجرة ولا في تاريخ git",
+      "source": "outputs/2026-12-22-4.9-naibbe-tables/README.md",
+      "verified_in_repo": false
+    },
+    {
+      "id": "O-2026-12-22-13",
+      "text": "رمزين من 414 (qotdy، olkdy) مش موجودين في ZL3b",
+      "source": "outputs/2026-12-22-4.9-naibbe-tables/results/naibbe-checks.json",
+      "verified_in_repo": true
+    },
+    {
+      "id": "O-2026-12-22-14",
+      "text": "md5 المكتوب في تسليم الكوربس القبرصي (a064761e…) لا يطابق الملف؛ الـsha256 مطابق فالملف صحيح والـmd5 المكتوب خطأ",
+      "source": "outputs/2026-12-22-3.1-cypriot/scripts/build_cypriot.py",
+      "verified_in_repo": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-01",
+      "text": "حلقات لوحات البروج: ٣ على كل لوحة من الخمس",
+      "source": "outputs/2026-12-22/4.3-zodiac-count/RESULT.md"
+    },
+    {
+      "id": "F-02",
+      "text": "عدّ الأجسام: ٢٩–٣٥ لكل لوحة بعدم يقين ±٢–٣، والفرق مع ديبيريو ١٩٧٨ أصغر من خطأ القياس",
+      "source": "outputs/2026-12-22/4.3-zodiac-count/RESULT.md"
+    },
+    {
+      "id": "F-03",
+      "text": "جدول الحروف من ZL3b: ٢٥ حرفًا + رمز كبير شاذ «I» بعدد ١ (مش ٢٦ حرفًا)، ١٩٣٬٠٩١ حرفًا، o أعلى تكرارًا 13.27%",
+      "source": "outputs/2026-12-22/4.6-letter-table/letters.csv"
+    },
+    {
+      "id": "F-04",
+      "text": "علامات هامش f115v: ١٣، منها ٧ بمركز أحمر، ومتباعدين بانتظام (CV 0.175؛ والسبعة 0.058 بفاصل مضاعف)",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md"
+    },
+    {
+      "id": "4.10-count-f71r-f71v",
+      "date": "2026-12-22",
+      "commit": "22adf00",
+      "claim": "Visual count at 1:1 on native IIIF crops: f71r 14-15 bodies (all clothed) + four f71v circles 14/15/26/21 = 76 (16 clothed, 60 naked). Total 90-92 bodies, 30-31 clothed, 60 naked, 0 cover, 1 ambiguous.",
+      "register": "155 bodies / 34 clothed / 120 naked / 1 unreadable / 18 cover (range 139-155) — the 155 is the total over SEVEN plates (f70v2, f70v1, f71r, f71v, f72r1, f72r2, f72r3), not over f71r/f71v; on the same scope the register gives 111 against our 110-112 (reviews/conflicts-resolved.md §2, row 4)",
+      "discrepancy": "clothed close (30-31 vs 34); naked roughly half (60 vs 120); zero covers vs 18",
+      "limits": "visual count, +-2 per circle, +-1 f71r; per-body CSV pending",
+      "input_hashes": {
+        "f71r.jpg": "6405841a75a8fa24...",
+        "f71v.jpg": "45f7caf4b58744fd..."
+      },
+      "file": "outputs/2026-12-22/4.10-ink-attribution/RESULT.md",
+      "status": "مقفول — مطابقة في المدى مع السجل (110–112 مقابل 111)",
+      "superseded_by": "outputs/2026-12-22/4.10-ink-attribution/FINAL.md",
+      "note": "C3=33 (نقطتان على فراغ لنفس الجسم). السجل 111 على نفس النطاق. تصحيح: غطاء الرأس موجود كعمود منفصل، ومفيش 47 جسم ناقص."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "B-01",
+      "text": "4.9 Naibbe: مستني تسليم Claude",
+      "reason": "تسليم خارجي",
+      "status": "محلول — متجاوَز",
+      "resolved_at": "2026-12-25",
+      "resolved_note": "4.9 اتنفّذ واتقفل ٢٢ ديسمبر: register/2026-12-22-4.9-naibbe.md (٤١٤ تعيين) + إعادة تشغيل من كلون نضيف مطابقة بالبايت (db17d72d…) + صف 4.9 في outputs/2026-12-22/number-gate/RERUN.md «نجحت — نعم»."
+    },
+    {
+      "id": "B-02",
+      "text": "3.2 هارلي ١٥٨٥",
+      "reason": "أرشيف مقفول — صور المكتبة البريطانية غير متاحة"
+    },
+    {
+      "id": "B-03",
+      "text": "4.6 العمود الوصفي (١١ من ٢٦)",
+      "reason": "محتاج مسح بدقة أعلى من IIIF المتاحة لوصف شكل كل حرف ومتغيّراته",
+      "status": "محلول — متجاوَز",
+      "resolved_at": "2026-12-25",
+      "resolved_note": "4.6-وصفي مقفول: outputs/2026-12-22-4.6-descriptive/VERIFICATION.md (تحقق مستقل بارسر مكتوب من جديد، صفر فروق) وSTATE.json register_items → 4.6-وصفي «مقفول»."
+    },
+    {
+      "id": "B-04",
+      "text": "4.4 حدود الكشف البرمجي",
+      "reason": "كشف الأجسام بالكثافة الزاوية بيضم خطوط النص (f73r 42 مقابل عدّ بصري 35)، وهندسة f72v1 غلط — الحكم (مفيش شبكة) قائم رغم الحدين"
+    }
+  ],
+  "register_items": [
+    {
+      "item": "4.14",
+      "title": "اختبار الاتجاه (عدم الرجوع)",
+      "status": "Failed",
+      "numbers": "ZL D=+0.016757 (عتبة العدم 0.030236) · IT D=+0.636142 (عتبة 0.023658) · ٩٩٩ تبديلة",
+      "source": "outputs/2026-12-22/4.14-nonreversibility/RESULT.md",
+      "prereg": "PREREG.md (commit a317719 قبل التشغيل)",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "مكتمل — إعادة التشغيل من كلون نضيف نجحت و`result.json` مطابق بايت-ببايت (RERUN.md صف 4.14)",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+        "inputs/it_50k.txt": "bb96cdcb56d28342c1e909db6b2525448b7767136b7e86a2ccc649a1be66fc19"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt",
+        "inputs/it_50k.txt"
+      ]
+    },
+    {
+      "item": "4.3",
+      "title": "عدّ الحلقات والأجسام على لوحات البروج",
+      "status": "Standing (بحدود الدقة)",
+      "numbers": "٣ حلقات على كل لوحة؛ الأجسام 35/30/29/30/~30 بعدم يقين ±٢–٣؛ فرق ديبيريو ٢–٤ أصغر من خطأ القياس",
+      "source": "outputs/2026-12-22/4.3-zodiac-count/RESULT.md",
+      "prereg": "PROTOCOL.md قبل العدّ",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "لا تنطبق كإعادة تشغيل — العدّ بصري بمرورين ومفيش قاعدة قابلة للبرمجة (RERUN.md صف 4.3)",
+      "input_hash": {
+        "IMAGES.sha256": "(15 صورة، الهاشات جوّه الملف)"
+      },
+      "input_files": [
+        "outputs/2026-12-22/4.3-zodiac-count/IMAGES.sha256"
+      ],
+      "gate_note": "الهاشات في IMAGES.sha256؛ صورة f71v المستخدمة هناك 7eaf3115… (دقة مختلفة عن الأصلية 45f7caf4…)"
+    },
+    {
+      "item": "4.6",
+      "title": "جدول الحروف",
+      "status": "Standing للعمود البياني · العمود الوصفي مقفول في 4.6-وصفي (f21e84b)",
+      "numbers": "٢٥ حرفًا + رمز شاذ «I» بعدد ١؛ ١٩٣٬٠٩١ حرفًا؛ ٣٨٬٢٠٦ كلمة؛ o 13.2678% · e 10.5779% · y 9.2594%",
+      "source": "outputs/2026-12-22/4.6-letter-table/letters.csv",
+      "prereg": "تعريف الأعمدة قبل التشغيل في letter_inventory.py",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "لا تنطبق هنا — مجلد التشغيل مش في الريبو؛ التحقق من الصفر في 4.6-وصفي/VERIFICATION.md (RERUN.md صف 4.6)",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt"
+      ]
+    },
+    {
+      "item": "H1",
+      "title": "القيد محلي (ماركوف رتبة أولى)",
+      "status": "Failed",
+      "numbers": "A: M1 0.094737 (مدى 0.011661–0.036291) فشل · M2 0.388974 نجح · M3 0.105680 مقابل 0.064376 (+64.2%) فشل. B: M1 0.025470 فشل · M2 0.392931 مقابل 0.333680 فشل · M3 0.064496 مقابل 0.050915 (+26.7%) فشل. الضابط bootstrap 1000 على السطور المحجوزة، بذرة 20261222.",
+      "source": "register/2026-12-22-H1-local-constraint.md",
+      "prereg": "التسامح والفترة مكتوبين في README قبل التشغيل",
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+        ],
+        "input": "inputs/ZL3b-n.txt"
+      }
+    },
+    {
+      "item": "H3",
+      "title": "علاقة حسابية بين القيم المتتالية",
+      "status": "done — أثر طول (اتقفل بـH3-controls)",
+      "numbers": "A: M1b 0.3365 مقابل وسيط عدم 0.2692 (ناجح) · M3 0.1132 مقابل [0.0237، 0.0930] (خارج لكن متداخل مع bootstrap) · B: M3 0.1409 مقابل 0.0669 (ناجح) · M1b فشل. مفيش مقياس ناجح في المجموعتين.",
+      "source": "register/2026-12-22-H3-value-arithmetic.md",
+      "prereg": "المقاييس والتسامح في README قبل التشغيل",
+      "note": "الحالة pending-replication اتحولت لـ«أثر طول» بعد ضابطي الطول — الحكم النهائي في H3-controls",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "مكتمل — إعادة التشغيل من كلون نضيف نجحت و`results/` مطابق بايت-ببايت (RERUN.md صف H3)",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+        "inputs/it_50k.txt": "bb96cdcb56d28342c1e909db6b2525448b7767136b7e86a2ccc649a1be66fc19",
+        "inputs/dante_clean_v1.txt": "45dc87abfc338b8d25056777e77d835ddcd8a35d99049701beaffcfca219f3a8"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt",
+        "inputs/it_50k.txt",
+        "inputs/dante_clean_v1.txt"
+      ]
+    },
+    {
+      "item": "H2",
+      "title": "مصدر فصل الأقسام (كلمات مقابل شكل)",
+      "status": "done — Standing",
+      "numbers": "مفردات: A 0.125208 · B 0.098412 · أشكال: A 0.001460 · B 0.000471 · p = 0.004975 (200 خلطة) · ٣ أزواج في A و٦ في B",
+      "source": "register/2026-12-22-H2-section-word-vs-shape.md",
+      "prereg": "PREREG.md + PREREG-AMENDMENT.md قبل التشغيل",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "مكتمل — الأرقام مطابقة لست منازل، بس السكربت بيكتب في ملفات مش متعقّبة ⇒ مفيش هاش مخرج (RERUN.md صف H2)",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt"
+      ]
+    },
+    {
+      "item": "4.4",
+      "title": "ربط الأجسام بخانات الـ٣٠",
+      "status": "done — مفيش شبكة",
+      "numbers": "٣ حلقات لكل لوحة (أنصاف أقطار مقاسة) · اختبار شبكة ١٠ خانات × ٣٦° مع ٣٦٠ إزاحة وضابط ٩٩٩: مفيش إزاحة أحسن من العشوائي (p 0.168–1.000، ١٢ شريط) ⇒ مفيش شبكة",
+      "source": "outputs/2026-12-22/4.4-bodies-to-cells/RESULT-3.md + geometry-results.json",
+      "prereg": "PROTOCOL.md قبل أي تعيين",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "مكتمل — إعادة التشغيل نجحت وهاش المخرج مطابق حرفيًا (RERUN.md صف 4.4)",
+      "input_hash": {
+        "geometry-results.json": "0e1cf0cef557dd012230b613071daa6678fc69c9b699b53cb62f68e1fc1e3586",
+        "IMAGES.sha256": "(15 صورة، الهاشات جوّه الملف)"
+      },
+      "input_files": [
+        "outputs/2026-12-22/4.3-zodiac-count/IMAGES.sha256",
+        "outputs/2026-12-22/4.4-bodies-to-cells/geometry-results.json"
+      ]
+    },
+    {
+      "item": "H3-controls",
+      "title": "ضوابط الطول على M3",
+      "status": "done — أثر طول",
+      "numbers": "A: خام 0.1132 → جزئي 0.0262 (p=0.83958) · B: 0.1409 → −0.0147 (p=0.001) · الطول: A 0.1342، B 0.1854 (p=0.00100) · دانتي −0.0713/−0.0702 · أعلام القاعدة الأصلية كلها لا (خطأ إشارة في القاعدة)",
+      "source": "register/2026-12-22-H3-controls.md",
+      "prereg": "القاعدة الأصلية + تصحيح الإشارة مكتوبين في README",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "إعادة التشغيل فشلت (اتقتل بإعادة تشغيل البيئة · اللوج 0 بايت) — الحكم واقف على اعتماد ميوز المستقل بنفس السكربت والهاشات (RERUN.md صف H3-controls)",
+      "input_hash": {
+        "inputs/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+        "inputs/it_50k.txt": "bb96cdcb56d28342c1e909db6b2525448b7767136b7e86a2ccc649a1be66fc19",
+        "inputs/dante_clean_v1.txt": "45dc87abfc338b8d25056777e77d835ddcd8a35d99049701beaffcfca219f3a8"
+      },
+      "input_files": [
+        "inputs/ZL3b-n.txt",
+        "inputs/it_50k.txt",
+        "inputs/dante_clean_v1.txt"
+      ]
+    },
+    {
+      "item": "4.11",
+      "title": "سؤال الـ١١ شهر",
+      "status": "Failed — الأساس اتسقط",
+      "numbers": "شرط القتل المسجل اتحقق: ١٢ كلمة شهر على ١٢ عجلة (المسار ١٢) مش ١١ · manifest Yale: ٨ canvases لقسم البروج، و٦ عجلات اتعدّت بصريًا في ٥ صور · عدد العجلات الكلي غير متحقق",
+      "source": "outputs/2026-12-22/4.11-eleven-month/RESULT.md",
+      "prereg": "شرط القتل مسجل في السجل قبل التشغيل",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "لا تنطبق — دخل خارجي بالـURL، مفيش ملف محلي ولا شبكة (RERUN.md صف 4.11)",
+      "input_hash": "external-source",
+      "input_files": [
+        "https://collections.library.yale.edu/manifests/2002046"
+      ],
+      "gate_note": "المصدر manifest خارجي (URL) — مفيش ملف دخل محلي؛ مفيش رقم تشغيل"
+    },
+    {
+      "item": "4.5",
+      "title": "النجوم في هامش f115v مقابل السطور",
+      "status": "Failed للترتيب على السطور · Standing للانتظام في التباعد",
+      "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
+      "prereg": "PROTOCOL.md قبل التشغيل",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "مكتمل — إعادة التشغيل نجحت و`result-native.json` و`red-stars.json` مطابقين بايت-ببايت (RERUN.md صف 4.5)",
+      "input_hash": {
+        "f115v.jpg": "5700486404459fe1abfc11f6347aa0171bd651e39bcf71d594beecfb170ed8a3"
+      },
+      "input_files": [
+        "IIIF 1006275 (f115v) 2676×3697"
+      ]
+    },
+    {
+      "item": "3.5",
+      "title": "النجوم في هامش f115v مقابل السطور",
+      "status": "Failed للترتيب على السطور · Standing للانتظام في التباعد",
+      "numbers": "١٣ نجمة، ٧ بمركز أحمر (تعريف السبعة) · ترتيب السطور: −0.31 (p=0.5405) للـ١٣ و−0.86 (p=0.5536) للـ٧ ⇒ Failed · الانتظام: CV 0.1751 (١٣) و0.0577 (٧) مقابل عشوائي 0.8646/0.7815، p=0.000 ⇒ Standing · فاصل السبعة 402.5 = ضعف فاصل الـ١٣ (201.2)",
+      "source": "outputs/2026-12-22/4.5-seven-stars/RESULT-FINAL.md + result-native.json",
+      "prereg": "PROTOCOL.md قبل التشغيل",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "مكتمل — إعادة التشغيل نجحت بنفس السكربت والمصدر والهاشين مطابقين (RERUN.md صف 3.5)",
+      "input_hash": {
+        "f115v.jpg": "5700486404459fe1abfc11f6347aa0171bd651e39bcf71d594beecfb170ed8a3"
+      },
+      "input_files": [
+        "IIIF 1006275 (f115v) 2676×3697"
+      ]
+    },
+    {
+      "item": "4.9",
+      "title": "جداول Naibbe الرسمية (414 تعيين)",
+      "status": "done — 414 مكتمل",
+      "numbers": "414 تعيين بلا خلية فاضية · 6 جداول × 23 حرفًا × 3 حالات · مطابقة ZL3b: unigram 136/138 (98.55%)، bigram_start 138/138، bigram_end 138/138 · 48 رمزًا على أكتر من ثلاثية، 0 ثلاثية بأكتر من رمز",
+      "source": "register/2026-12-22-4.9-naibbe.md",
+      "prereg": "PREREG.md قبل التشغيل",
+      "prev_number_gate": "مكتمل — هاش دخل مسجل؛ إعادة التشغيل على كلون نضيف لسه",
+      "number_gate": "مكتمل — إعادة التشغيل من كلون نضيف نجحت و`results/` مطابق بايت-ببايت (`db17d72d…` · RERUN.md صف 4.9 · register/2026-12-22-4.9-naibbe.md)",
+      "input_hash": {
+        "naibbe_414.csv": "b9c677e7c6006ed4e7207c8f5250fd69adbe168db72d9ff34b29cc4c64639997"
+      },
+      "input_files": [
+        "outputs/2026-12-22-4.9-naibbe-tables/data/naibbe_414.csv"
+      ]
+    },
+    {
+      "item": "3.2",
+      "title": "هارلي 1585",
+      "status": "مقفول — مفيش نسخة مصورة كاملة بعد ٤ مصادر",
+      "numbers": "فهرس BL + Wikimedia Commons + Medieval Bestiary + PICRYL",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — مفيش رقم تشغيل — نتيجة بحث مصادر (٤ مصادر، مفيش نسخة مصورة). بوابة الأرقام لا تنطبق؛ المصدر مذكور في register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "input_hash": null
+    },
+    {
+      "item": "4.7",
+      "title": "ترجمة إينوخ",
+      "status": "متوقف بقرار نورا، يفتح بكلمة منها",
+      "numbers": "—",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — متوقف بقرار نورا — مفيش رقم ولا تشغيل. لا تنطبق",
+      "input_hash": null
+    },
+    {
+      "item": "3.3",
+      "title": "صيد الليدات (خطة 24)",
+      "status": "متوقف بقرار نورا، يفتح بكلمة منها",
+      "numbers": "—",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — متوقف بقرار نورا — مفيش رقم ولا تشغيل. لا تنطبق",
+      "input_hash": null
+    },
+    {
+      "item": "3.4",
+      "title": "Lettres divines",
+      "status": "متوقف بقرار نورا، يفتح بكلمة منها",
+      "numbers": "—",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — متوقف بقرار نورا — مفيش رقم ولا تشغيل. لا تنطبق",
+      "input_hash": null
+    },
+    {
+      "item": "4.12",
+      "title": "الطلاء فوق الحبر ولا تحته",
+      "status": "مقفول باللي متاح — الترتيب مش قابل للحسم من غير معمل",
+      "numbers": "McCrone 2009 (EDS) + Zyats 2012",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — مفيش رقم تشغيل — حكم مبني على منشور (McCrone 2009 · Zyats 2012). لا تنطبق",
+      "input_hash": null
+    },
+    {
+      "item": "3.6",
+      "title": "التأريخ",
+      "status": "مقفول بالمنشور — الرق 1404–1438 باحتمال 95%",
+      "numbers": "Yale radiocarbon letter + UA/EurekAlert + voynich.nu",
+      "source": "register/2026-12-22-closures-3.2-4.7-3.3-3.4-4.12-3.6.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — مفيش رقم تشغيل — حكم مبني على منشور (Yale radiocarbon). لا تنطبق",
+      "input_hash": null
+    },
+    {
+      "item": "H5",
+      "title": "كوربسات ضابطة مقطعية",
+      "status": "done — ٣ من ٣ صالحة",
+      "numbers": "linearb 13,734 كلمة / 38,139 مقطع / 94 مختلفة · akkadian 107,749 / 241,139 / 822 · cypriot 1,209 / 4,122 / 107 (57 منظّم) · الهاشات مطابقة · UTF-8 سليم · 0 رموز غريبة. الكوربس القبرصي القديم 594 كلمة **مستبعد** (أقل من عتبة 1000)",
+      "source": "register/2026-12-22-H5-control-corpora.md",
+      "prereg": "معيار مكتوب في QUEUE.json",
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "4ce7d6c7d9ae70d79fe376df9781874a60911411a3415dd40cab02732bb76cfd",
+          "eab9ccdfc4324b62f015bccd5e3f917f256cab8c058840842127eadecfbca2d2",
+          "e3c52344a6e5821c2e1b3b8b5888bfe9825ec4a38c4f0b16d643bb6c6ebe1cc5"
+        ],
+        "input": "كوربسات linearb / akkadian / cypriot (MANIFEST.md)"
+      },
+      "note": "اتحدّث بعد إقفال 3.1 — كان مكتوب «٢ من ٣» وهو قديم."
+    },
+    {
+      "item": "3.1",
+      "title": "«كل علامة مقطع» — كوربسات ضابطة مقطعية",
+      "status": "مقفول — ٣ من ٣ لغات صالحة",
+      "numbers": "linearb 13,734 كلمة/38,139 مقطعًا/94 مخزون (CC BY-NC-SA 4.0) · akkadian 107,749/241,139/822 (CC0) · cypriot 1,209/4,122/57 (CC BY 4.0) · كل الهاشات متحققة مستقلاً",
+      "source": "register/2026-12-22-H5-control-corpora.md + register/2026-12-22-3.1-cypriot.md",
+      "prereg": "معيار H5 في QUEUE.json + PREREG في مجلد 3.1",
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "dd6e1043159eb0851ab014acfcd219619122c2bccbe5930460e95bab360ab753",
+          "73937a6a1aa1b7345e03a1b6776fd88dcc897aafd7eb843925de8247361dc3a9"
+        ],
+        "input": "cypriot-syllabic.txt (خام) + cypriot-syllabic-normalized.txt"
+      }
+    },
+    {
+      "item": "4.6-وصفي",
+      "title": "العمود الوصفي لأشكال الحروف (٢٦ رمزًا × ١٠ خصائص)",
+      "status": "مقفول",
+      "numbers": "26 شكلًا · 10 خصائص · 0 تصادم · أقرب زوج n/b بمسافة 6 (عند مقارنة تامة؛ عند 0.01 تنزل لـ5 I/c) · العمود البياني 5,376 سطرًا/38,206 كلمة/193,091 حرفًا/26 رمزًا/0 فروق",
+      "source": "outputs/2026-12-22-4.6-descriptive/ (VERIFICATION.md)",
+      "prereg": "— (بند بناء جدول، مش اختبار فرضية)",
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+        ],
+        "input": "inputs/ZL3b-n.txt + رسم EVA المرجعي"
+      }
+    },
+    {
+      "item": "adjacent-repetition",
+      "title": "التكرار الموضعي (كلمة جنب نفسها)",
+      "status": "نتيجة مسجلة — مش خط مفتوح",
+      "numbers": "المعتمد (inputs/ZL3b-n.txt sha256 bf5b6d4a…): 5,376 سطرًا · 39,048 كلمة · 7,947 نوع · 297 تسلسلًا أقصى متكررًا · متوقع 109.1 · 2.72× · أطوال 286/10/1 وصفر 5+ · A 11,666/96/1.92× · B 27,382/201/2.30× · الموضع 256/25/16 · 290 سطرًا فيها تكرار. الاختبار المضاد الرسمي: 1000 سحب عشوائي متوسط 108.4 ± 10.3 (مدى 77–145) ⇒ z = 18.26. غير معتمد: نسخة ملف تانية (7b351ee4) 38,843/304/126.1/2.41. الضابط العربي مرفوض ومش في السجل.",
+      "source": "outputs/2026-12-22-adjacent-repetition/ (null-and-split.py + results.json بهاش الدخل)",
+      "prereg": "— (تسجيل نتيجة، مش اختبار جديد)",
+      "number_gate": "مستوفى — هاش دخل كامل منقول من مخرجاته",
+      "input_hash": {
+        "input_sha256": [
+          "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+        ],
+        "input": "inputs/ZL3b-n.txt"
+      }
+    },
+    {
+      "item": "4.10",
+      "title": "حدود c/s/r وa/e وإسناد كتل الحبر",
+      "status": "مفتوح — العدّ خلص، الناقص الإسناد كتلة-بحد",
+      "numbers": "سجل: ١٥٥ جسمًا على ٧ لوحات، ١١١ على نطاقنا (f71r ١٧ + أربع دوائر ٩٤)، وعدّنا المستقل ١٠٦–١٠٨ والفرق ٣–٥ داخل ±٢ للدايرة — رقم سجل، مش متحقق بإعادة تشغيل (عدّ بصري)",
+      "source": "outputs/2026-12-22/4.10-ink-attribution/FINAL.md",
+      "prereg": "PROTOCOL.md قبل العدّ",
+      "number_gate": "لا تنطبق كإعادة تشغيل — العدّ بصري بمرورين ومفيش قاعدة قابلة للبرمجة؛ الأرقام معلّمة «رقم سجل، مش متحقق»",
+      "input_hash": null,
+      "gate_note": "اتضاف ٢٥ ديسمبر: البند الوحيد المفتوح في STATE.open_items وكان مش مسجّل في register_items. الصور مش بهاشات في فولدر البند؛ مسار الصور الأصلية في PROTOCOL.md."
+    },
+    {
+      "item": "4.13",
+      "title": "جمع كل فيديوهات الكتاب ومشاهدتها",
+      "status": "موقوف على وقت/مشاهدة (Blocked-مسمّى) — مش شغل جاري؛ وتصنيفه في OPEN-ITEMS.md ناقص: مش في قايمة المفتوح ومش في قائمة المؤجل ⇒ محتاج كلمة نورا (مفتوح ولا مؤجل)",
+      "numbers": "—",
+      "source": "register/items-ledger-2026-12-22.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — مفيش رقم تشغيل؛ البند تصنيف مصادر (فهرس فيديوهات) مش قياس",
+      "input_hash": null,
+      "gate_note": "اتضاف ٢٥ ديسمبر: البند كان في الجرد ودفتر البنود («Blocked-مسمّى») ومش مسجّل في register_items."
+    },
+    {
+      "item": "4.2",
+      "title": "الكتاب شفرة مش لغة مجهولة",
+      "status": "مقفول بقرار مسجل ٢١ ديسمبر — مفيش كلمة واحدة اتقرت",
+      "numbers": "—",
+      "source": "register/items-ledger-2026-12-22.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — قرار، مش قياس",
+      "input_hash": null,
+      "gate_note": "اتضاف ٢٥ ديسمبر: البند مقفول في دفتر البنود (سطر ٣٣: «4.2 بقرار مسجل ٢١ ديسمبر») ومش مسجّل في register_items. القرار نفسه مش في ملف مستقل في الريبو — السطر في الدفتر هو المسار الوحيد."
+    },
+    {
+      "item": "4.8",
+      "title": "وقائع مؤتمر فوينيتش ٢٠٢٦ — متابعة ما بعد المؤتمر",
+      "status": "Standing — متابعة إصدارات ما بعد المؤتمر (آخر رصد ٢٢ ديسمبر)",
+      "numbers": "—",
+      "source": "register/items-ledger-2026-12-22.md",
+      "prereg": "—",
+      "number_gate": "لا تنطبق — متابعة إصدارات، مش قياس",
+      "input_hash": null,
+      "gate_note": "اتضاف ٢٥ ديسمبر: البند Standing في دفتر البنود ومش مسجّل في register_items. الرصد المنشور في reviews/conference-2026-applied.md."
+    }
+  ],
+  "lanes": [
+    {
+      "id": "repo",
+      "owner": "agent-01MAA7YQ47GQH7W5C04P2HN532",
+      "scope": "دفع الملفات على main، السجل، STATE/QUEUE/LOG، إغلاق بنود السجل (4.4، 4.11، 4.5/3.5، 3.1)",
+      "last_activity": "2026-12-22T18:41:00+02:00"
+    },
+    {
+      "id": "analysis",
+      "owner": "instinct",
+      "owner_note": "٢٥ ديسمبر ٢٠٢٦: الوكيل القديم agent-01MAES9S3V5NXD147EG5KDYGVR مش موجود في قائمة الوكلاء الحية (tools tasks get: not found)، وكان لسه مكتوب كمالك للخط. الخط الداخلي ملكه instinct. H7 واقف paused-by-order، فأي تنفيذ عليه محتاج كلمة نورا الأول — والمالك جاهز.",
+      "scope": "H1 (خلص Failed)، H3 (pending-replication) والتكرار",
+      "last_activity": "2026-12-22T17:19:00+02:00"
+    },
+    {
+      "id": "gpt",
+      "owner": "agent-01MACWVWY7NZ5GHEZHVF94JRR7",
+      "scope": "H2 فصل الأقسام",
+      "last_activity": "2026-12-22T17:27:00+02:00"
+    },
+    {
+      "id": "muse",
+      "owner": "agent-01M9FTJK4XXKYPYXPR3H7RGEF9",
+      "scope": "موضع الكلمة جوه السطر (فرع muse-word-position)",
+      "last_activity": "2026-12-22T18:30:00+02:00"
+    },
+    {
+      "id": "claude",
+      "owner": "(خارجي)",
+      "scope": "H4 القراءة بالعكس — wake عند ٧:٥٠ م",
+      "last_activity": null
+    }
+  ],
+  "open_items": [
+    "4.10"
+  ],
+  "number_gate": {
+    "rule": "أي رقم بيتبعت لنورا أو يتسجل كبند مقفول لازم: هاش ملف الدخل + أمر إعادة التشغيل من الريبو + تأكيد من كلون نضيف بنفس الأرقام. اللي ما يستوفيش التلاتة ما يتبعتش كرقم.",
+    "where": "DISPATCH.md §٧ (عربي) + §7 (English) · README.md",
+    "applies_to": [
+      "main",
+      "instinct (هذا الوكيل)",
+      "analysis",
+      "gpt",
+      "muse",
+      "claude"
+    ]
+  },
+  "number_gate_summary": {
+    "has_input_hash": 16,
+    "prev_not_applicable": 6,
+    "not_applicable": 10,
+    "unresolved": 0,
+    "rerun_verified": 6,
+    "rerun_numbers_match_no_output_hash": 1,
+    "rerun_failed": 1,
+    "rerun_not_possible": 3,
+    "prev_rerun_verified": 4,
+    "prev_rerun_failed": 4,
+    "prev_rerun_not_possible": 2,
+    "file": "outputs/2026-12-22/number-gate/RERUN.md",
+    "note": "إعادة التشغيل من كلون نضيف اتعملت للـ11 بند. 6 مطابقة بالهاش (4.14 · H3 · 4.9 · 4.4 · 4.5 · 3.5) · 1 أرقام مطابقة بلا هاش مخرج (H2) · 1 فشلت (H3-controls) · 3 مش قابلة (4.3 · 4.6 · 4.11). العدد اتصلّح ٢٥ ديسمبر على صفوف RERUN.md بدل سطر الحصيلة القديم؛ الأرقام القديمة محفوظة في prev_rerun_*. مفيش ادعاء تأكيد مش حاصل. **٢٥ ديسمبر: اتضاف ٤ بنود لـregister_items (4.10 · 4.13 · 4.2 · 4.8) كانت في الجرد/الدفتر ومش مسجّلة ⇒ not_applicable من ٦ لـ١٠ (القديم في prev_not_applicable) عشان يفضل الحساب مظبوط: has_input_hash + not_applicable + unresolved = عدد البنود (٢٦). الأربعة دول مش من الـ١١ اللي عدّوا بوابة الأرقام، فـ rerun_* زي ما هي.**",
+    "conflict_note": "٢٤ ديسمبر ٢٠٢٦: سطر الحصيلة في RERUN.md بيعدّ 4.5 و3.5 فاشلين، وصفّهم في نفس الملف مكتوب فيهم نجحت بهاشين مطابقين بالبايت — الصفوف هي المرجع. **٢٥ ديسمبر ٢٠٢٦: الأرقام هنا اتصلّحت على الصفوف (6/1/1/3)، والقديمة محفوظة في prev_*، وسطر الحصيلة في RERUN.md متعلّم «متجاوَز».** كلمة «مكتمل» في number_gate جوه register_items معناها إن هاش الدخل مسجل بس. الحسم في reviews/conflicts-resolved.md §٥."
+  }
+}

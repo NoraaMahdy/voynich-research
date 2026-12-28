@@ -1,0 +1,45 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "pair29_f39r": 9,
+  "six_lines03": 6,
+  "step1_cases": 6,
+  "step1_centre_diffs_a_minus_b": [
+    -2,
+    -7,
+    -12,
+    16,
+    -22,
+    -23
+  ],
+  "step1_positive": 1,
+  "step1_share_positive": 0.1667,
+  "step1_verdict": "PAIR_29_CENTRE_ORDERED",
+  "step2_a_lt_b_line0": 6,
+  "step2_a_lt_b_line3": 4,
+  "step2_abs_diff": 0.1,
+  "step2_others_line0": 15,
+  "step2_others_line3": 8,
+  "step2_share_a_lt_b_line0": 0.4,
+  "step2_share_a_lt_b_line3": 0.5,
+  "step2_verdict": "PAIR_29_FLIP_NOT_GENERAL",
+  "step3_at_or_below_median": 4,
+  "step3_cases": 6,
+  "step3_median_a_idx_pool": 28,
+  "step3_pool_lines03_named_disagree_f39r": 29,
+  "step3_share_at_or_below": 0.6667,
+  "step3_six_a_idx": [
+    22,
+    25,
+    53,
+    13,
+    23,
+    43
+  ],
+  "step3_verdict": "PAIR_29_POSITION_MIXED",
+  "verdict": "PAIR_29_CENTRE_ORDERED + PAIR_29_FLIP_NOT_GENERAL + PAIR_29_POSITION_MIXED"
+}

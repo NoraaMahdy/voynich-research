@@ -1,0 +1,60 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "pair29_all": 13,
+  "step1_left_edge_abs_diffs": [
+    3,
+    20,
+    21,
+    8,
+    5,
+    1,
+    1,
+    8,
+    4,
+    7,
+    7,
+    9,
+    4
+  ],
+  "step1_median_diff_right_minus_left": 1,
+  "step1_median_left_edge_abs_diff": 7,
+  "step1_median_right_edge_abs_diff": 8,
+  "step1_right_edge_abs_diffs": [
+    6,
+    8,
+    2,
+    9,
+    7,
+    6,
+    11,
+    6,
+    16,
+    9,
+    15,
+    14,
+    2
+  ],
+  "step1_verdict": "PAIR_29_NO_ANCHOR_DIFF",
+  "step2_all_disagreements": {
+    "centre_nonpositive_cases": 103,
+    "centre_positive_cases": 86,
+    "median_abs_diff": 0.0436,
+    "median_width_ratio_nonpositive": 0.9429,
+    "median_width_ratio_positive": 0.9865,
+    "verdict": "PAIR_29_WIDTH_CENTRE_NOT_GENERAL"
+  },
+  "step3_all_agreements": {
+    "centre_nonpositive_cases": 58,
+    "centre_positive_cases": 57,
+    "median_abs_diff": 0.0,
+    "median_width_ratio_nonpositive": 1.0,
+    "median_width_ratio_positive": 1.0,
+    "verdict": "PAIR_29_WIDTH_CENTRE_AGREE_NOT_LINKED"
+  },
+  "verdict": "PAIR_29_NO_ANCHOR_DIFF + PAIR_29_WIDTH_CENTRE_NOT_GENERAL + PAIR_29_WIDTH_CENTRE_AGREE_NOT_LINKED"
+}

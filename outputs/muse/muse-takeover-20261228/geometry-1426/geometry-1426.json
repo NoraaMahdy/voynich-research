@@ -1,0 +1,185 @@
+{
+  "input": "inputs/pairs-final-0711.csv",
+  "input_sha256": "5020b2bd9486053b1db0b688263dbfbd2e91a3da8e128853ff4ed75a119443c2",
+  "named_agree": 115,
+  "named_disagree": 189,
+  "named_pairs": 304,
+  "passing_features": [],
+  "stable_features": [],
+  "step1": {
+    "centre_diff_le3": {
+      "agree": 115,
+      "balanced_accuracy": 0.5113871635610766,
+      "disagree": 189,
+      "n": 304,
+      "tn": 144,
+      "tnr": 0.7619047619047619,
+      "tp": 30,
+      "tpr": 0.2608695652173913
+    },
+    "iou_ge_0p5": {
+      "agree": 115,
+      "balanced_accuracy": 0.54170692431562,
+      "disagree": 189,
+      "n": 304,
+      "tn": 70,
+      "tnr": 0.37037037037037035,
+      "tp": 82,
+      "tpr": 0.7130434782608696
+    },
+    "width_diff_le3": {
+      "agree": 115,
+      "balanced_accuracy": 0.5488382792730618,
+      "disagree": 189,
+      "n": 304,
+      "tn": 122,
+      "tnr": 0.6455026455026455,
+      "tp": 52,
+      "tpr": 0.45217391304347826
+    }
+  },
+  "step2_by_page": {
+    "f21r": {
+      "centre_diff_le3": {
+        "agree": 63,
+        "balanced_accuracy": 0.509796626984127,
+        "disagree": 64,
+        "n": 127,
+        "tn": 49,
+        "tnr": 0.765625,
+        "tp": 16,
+        "tpr": 0.25396825396825395
+      },
+      "iou_ge_0p5": {
+        "agree": 63,
+        "balanced_accuracy": 0.5529513888888888,
+        "disagree": 64,
+        "n": 127,
+        "tn": 21,
+        "tnr": 0.328125,
+        "tp": 49,
+        "tpr": 0.7777777777777778
+      },
+      "width_diff_le3": {
+        "agree": 63,
+        "balanced_accuracy": 0.5432787698412698,
+        "disagree": 64,
+        "n": 127,
+        "tn": 35,
+        "tnr": 0.546875,
+        "tp": 34,
+        "tpr": 0.5396825396825397
+      }
+    },
+    "f39r": {
+      "centre_diff_le3": {
+        "agree": 22,
+        "balanced_accuracy": 0.48122529644268774,
+        "disagree": 69,
+        "n": 91,
+        "tn": 57,
+        "tnr": 0.8260869565217391,
+        "tp": 3,
+        "tpr": 0.13636363636363635
+      },
+      "iou_ge_0p5": {
+        "agree": 22,
+        "balanced_accuracy": 0.49835309617918316,
+        "disagree": 69,
+        "n": 91,
+        "tn": 28,
+        "tnr": 0.4057971014492754,
+        "tp": 13,
+        "tpr": 0.5909090909090909
+      },
+      "width_diff_le3": {
+        "agree": 22,
+        "balanced_accuracy": 0.5059288537549407,
+        "disagree": 69,
+        "n": 91,
+        "tn": 51,
+        "tnr": 0.7391304347826086,
+        "tp": 6,
+        "tpr": 0.2727272727272727
+      }
+    },
+    "f55v": {
+      "centre_diff_le3": {
+        "agree": 18,
+        "balanced_accuracy": 0.49879227053140096,
+        "disagree": 23,
+        "n": 41,
+        "tn": 14,
+        "tnr": 0.6086956521739131,
+        "tp": 7,
+        "tpr": 0.3888888888888889
+      },
+      "iou_ge_0p5": {
+        "agree": 18,
+        "balanced_accuracy": 0.501207729468599,
+        "disagree": 23,
+        "n": 41,
+        "tn": 9,
+        "tnr": 0.391304347826087,
+        "tp": 11,
+        "tpr": 0.6111111111111112
+      },
+      "width_diff_le3": {
+        "agree": 18,
+        "balanced_accuracy": 0.6135265700483092,
+        "disagree": 23,
+        "n": 41,
+        "tn": 18,
+        "tnr": 0.782608695652174,
+        "tp": 8,
+        "tpr": 0.4444444444444444
+      }
+    },
+    "f5v": {
+      "centre_diff_le3": {
+        "agree": 12,
+        "balanced_accuracy": 0.5303030303030303,
+        "disagree": 33,
+        "n": 45,
+        "tn": 24,
+        "tnr": 0.7272727272727273,
+        "tp": 4,
+        "tpr": 0.3333333333333333
+      },
+      "iou_ge_0p5": {
+        "agree": 12,
+        "balanced_accuracy": 0.5568181818181819,
+        "disagree": 33,
+        "n": 45,
+        "tn": 12,
+        "tnr": 0.36363636363636365,
+        "tp": 9,
+        "tpr": 0.75
+      },
+      "width_diff_le3": {
+        "agree": 12,
+        "balanced_accuracy": 0.43939393939393934,
+        "disagree": 33,
+        "n": 45,
+        "tn": 18,
+        "tnr": 0.5454545454545454,
+        "tp": 4,
+        "tpr": 0.3333333333333333
+      }
+    }
+  },
+  "step3_combined": {
+    "agree": 115,
+    "balanced_accuracy": 0.5107890499194847,
+    "disagree": 189,
+    "n": 304,
+    "tn": 175,
+    "tnr": 0.9259259259259259,
+    "tp": 11,
+    "tpr": 0.09565217391304348
+  },
+  "total_pairs": 662,
+  "verdict1": "GEOMETRY_FEATURES_FAIL",
+  "verdict2": "GEOMETRY_NOT_PAGE_STABLE",
+  "verdict3": "GEOMETRY_COMBINED_FAIL"
+}

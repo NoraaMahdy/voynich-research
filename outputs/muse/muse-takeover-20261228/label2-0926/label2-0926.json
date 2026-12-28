@@ -1,0 +1,82 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "step1_per_label": {
+    "2": {
+      "agree": 0,
+      "rate": 0.0,
+      "touched": 28
+    },
+    "4": {
+      "agree": 4,
+      "rate": 0.1111,
+      "touched": 36
+    },
+    "8": {
+      "agree": 6,
+      "rate": 0.1818,
+      "touched": 33
+    },
+    "9": {
+      "agree": 17,
+      "rate": 0.165,
+      "touched": 103
+    },
+    "H": {
+      "agree": 0,
+      "rate": 0.0,
+      "touched": 27
+    },
+    "c": {
+      "agree": 64,
+      "rate": 0.4076,
+      "touched": 157
+    },
+    "o": {
+      "agree": 24,
+      "rate": 0.2202,
+      "touched": 109
+    }
+  },
+  "step1_verdict": "LABEL2_NOT_UNIQUE",
+  "step1_zero_agree_labels": [
+    "2",
+    "H"
+  ],
+  "step2_f39r": 14,
+  "step2_f39r_share": 0.4516,
+  "step2_pair_9c_by_page": {
+    "f21r": 9,
+    "f39r": 14,
+    "f55v": 5,
+    "f5v": 3
+  },
+  "step2_pair_9c_disagree_total": 31,
+  "step2_rest": 17,
+  "step2_verdict": "PAIR_9C_GENERAL",
+  "step3_f5v_named_disagree": 33,
+  "step3_f5v_pairs": {
+    "2/4": 1,
+    "2/o": 1,
+    "4/H": 1,
+    "4/c": 1,
+    "4/o": 4,
+    "8/9": 1,
+    "8/c": 2,
+    "8/o": 5,
+    "9/H": 1,
+    "9/c": 3,
+    "9/o": 5,
+    "H/o": 3,
+    "c/o": 5
+  },
+  "step3_f5v_top_n": 5,
+  "step3_f5v_top_pair": "8/o",
+  "step3_f5v_top_share": 0.1515,
+  "step3_verdict": "F5V_DIFFERENT_CAUSE",
+  "verdict": "LABEL2_NOT_UNIQUE + PAIR_9C_GENERAL + F5V_DIFFERENT_CAUSE"
+}

@@ -1,0 +1,35 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "pair_29_by_page": {
+    "f21r": 4,
+    "f39r": 9
+  },
+  "pair_29_disagree": 13,
+  "step1_f39r_a2_b9": 6,
+  "step1_f39r_a9_b2": 3,
+  "step1_f39r_n": 9,
+  "step1_larger_share": 0.6667,
+  "step1_verdict": "PAIR_29_F39R_SYMMETRIC",
+  "step2_f21r_a2_b9": 2,
+  "step2_f21r_a9_b2": 2,
+  "step2_f21r_majority": "tie",
+  "step2_f21r_n": 4,
+  "step2_f39r_majority": "a2_b9",
+  "step2_verdict": "PAIR_29_PAGE_TIE",
+  "step3_f39r_by_line": {
+    "0": 3,
+    "2": 2,
+    "3": 3,
+    "4": 1
+  },
+  "step3_top_line": "0",
+  "step3_top_line_n": 3,
+  "step3_top_line_share": 0.3333,
+  "step3_verdict": "PAIR_29_LINE_CLUSTERED",
+  "verdict": "PAIR_29_F39R_SYMMETRIC + PAIR_29_PAGE_TIE + PAIR_29_LINE_CLUSTERED"
+}

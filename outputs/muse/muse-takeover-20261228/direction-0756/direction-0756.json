@@ -1,0 +1,86 @@
+{
+  "agreement": 115,
+  "disagreement": 189,
+  "named": 304,
+  "rows_total": 662,
+  "step1_pairs": {
+    "9|c": {
+      "a_to_b": 11,
+      "b_to_a": 20,
+      "dominant_share": 0.6452,
+      "total": 31,
+      "verdict": "NO_DIRECTIONAL_SHIFT"
+    },
+    "9|o": {
+      "a_to_b": 8,
+      "b_to_a": 13,
+      "dominant_share": 0.619,
+      "total": 21,
+      "verdict": "NO_DIRECTIONAL_SHIFT"
+    },
+    "c|o": {
+      "a_to_b": 18,
+      "b_to_a": 12,
+      "dominant_share": 0.6,
+      "total": 30,
+      "verdict": "NO_DIRECTIONAL_SHIFT"
+    }
+  },
+  "step1_verdict": "NO_DIRECTIONAL_SHIFT",
+  "step2": {
+    "median_width_agreement": 26,
+    "median_width_disagreement": 26,
+    "relative_median_difference": 0.0,
+    "verdict": "NOT_WIDTH_LINKED"
+  },
+  "step3": {
+    "lines_total": 20,
+    "lines_with_disagreement": 20,
+    "top20pct_disagreements": 70,
+    "top20pct_line_count": 4,
+    "top20pct_share": 0.3704,
+    "top_lines": [
+      [
+        "f39r:2",
+        21
+      ],
+      [
+        "f39r:0",
+        18
+      ],
+      [
+        "f21r:4",
+        16
+      ],
+      [
+        "f21r:0",
+        15
+      ],
+      [
+        "f39r:1",
+        13
+      ],
+      [
+        "f21r:3",
+        12
+      ],
+      [
+        "f5v:0",
+        12
+      ],
+      [
+        "f21r:1",
+        11
+      ],
+      [
+        "f39r:3",
+        11
+      ],
+      [
+        "f21r:2",
+        10
+      ]
+    ],
+    "verdict": "LINE_DIFFUSE"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "input_sha256": "5020b2bd9486053b1db0b688263dbfbd2e91a3da8e128853ff4ed75a119443c2",
+  "pairs_total": 662,
+  "named_pairs": 304,
+  "named_agree": 115,
+  "named_disagree": 189,
+  "step1": "PACKET_BASE_MATCH",
+  "confusion_pairs": 18,
+  "top_confusion": {
+    "pair": "9|c",
+    "n": 31,
+    "share": 0.164
+  },
+  "confusion_top10": [
+    {
+      "pair": "9|c",
+      "n": 31,
+      "share": 0.164
+    },
+    {
+      "pair": "c|o",
+      "n": 30,
+      "share": 0.1587
+    },
+    {
+      "pair": "9|o",
+      "n": 21,
+      "share": 0.1111
+    },
+    {
+      "pair": "2|9",
+      "n": 13,
+      "share": 0.0688
+    },
+    {
+      "pair": "4|o",
+      "n": 12,
+      "share": 0.0635
+    },
+    {
+      "pair": "8|o",
+      "n": 11,
+      "share": 0.0582
+    },
+    {
+      "pair": "H|c",
+      "n": 9,
+      "share": 0.0476
+    },
+    {
+      "pair": "4|9",
+      "n": 9,
+      "share": 0.0476
+    },
+    {
+      "pair": "8|c",
+      "n": 9,
+      "share": 0.0476
+    },
+    {
+      "pair": "9|H",
+      "n": 8,
+      "share": 0.0423
+    }
+  ],
+  "pages": {
+    "f21r": 64,
+    "f39r": 69,
+    "f55v": 23,
+    "f5v": 33
+  },
+  "step2": "DIFFUSE_PACKET",
+  "packet_rows": 189,
+  "step3": "PACKET_COMPLETE"
+}

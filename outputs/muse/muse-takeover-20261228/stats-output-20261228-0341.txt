@@ -1,0 +1,32 @@
+gate PASS  marks 855  lines 20  outside11 233 (NC 233 + new 0)  covered 622  coverage 0.7275
+NC 233 of 855 marks = 0.2725 [0.2437, 0.3033] recorded, not judged
+readers: A 855 letters, B 949 letters, 20 lines; matched 756 pairs (A unmatched 99, B unmatched 193)
+  label agreement 151/756 = 0.1997
+  |dx0| median 10 p90 20 max 113 ; |dx1| median 10 p90 20 max 113 (px)
+  within 10 px: x0 476/756, x1 503/756
+readers: raw measures only, no reference, no pass/fail (protocol 2.10)
+  per line: page_Lk  nA  nB  matched  unmatchedA  unmatchedB  agree
+    f21r_L0  44  50  43  1  7  12
+    f21r_L1  47  47  43  4  4  10
+    f21r_L2  38  37  35  3  2  5
+    f21r_L3  45  47  42  3  5  17
+    f21r_L4  46  38  36  10  2  2
+    f39r_L0  47  53  42  5  11  5
+    f39r_L1  51  50  40  11  10  8
+    f39r_L2  55  58  49  6  9  7
+    f39r_L3  49  56  43  6  13  8
+    f39r_L4  47  58  44  3  14  3
+    f55v_L0  33  41  29  4  12  7
+    f55v_L1  35  44  29  6  15  7
+    f55v_L2  39  44  33  6  11  5
+    f55v_L3  37  46  31  6  15  6
+    f55v_L4  35  47  32  3  15  5
+    f5v_L0  41  48  38  3  10  15
+    f5v_L1  41  47  38  3  9  9
+    f5v_L2  39  44  34  5  10  9
+    f5v_L3  43  48  39  4  9  8
+    f5v_L4  43  46  36  7  10  3
+V1 NO_NEW_SHAPE  (covered marks only)  detection floor p95 0.4805%
+claim: n_covered=622 allows "no new shape above 0.4823%" (3/n_covered), among covered marks only; no claim tighter than that
+V2 basis: seven covered names on both sides (a w u d dropped from the reference: a=180, w=29, u=1, d=1); NC 233 and N<k> 0 excluded
+V2 tvd 0.1360  nullA 0.0397 [0.0178,0.0759] rank 1.000  nullB 0.0791 [0.0311,0.1916] rank 0.877  -> INCONCLUSIVE_BETWEEN_NULLS

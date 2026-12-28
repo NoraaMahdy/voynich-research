@@ -1,0 +1,254 @@
+{
+ "hashes": {
+  "letters.csv": "7f34813d315260e268548cc4649de4a96d3db11e85dbcf483fad44addd54ad7e",
+  "letters-b.csv": "a8a422d943dbb633cd9479649eb7d064366252a8eb0c189c07cdf4c1fc43158f",
+  "inputs/v313-heldout_stats.py": "9433d1e36148676b7e2666eff1ce180d998e6459cd7bf65a29a0ad6255671989"
+ },
+ "pairs": 756,
+ "agree": 151,
+ "unmatched_a": 99,
+ "unmatched_b": 193,
+ "cats": {
+  "both_named": 469,
+  "both_nc": 42,
+  "one_nc": 245
+ },
+ "cat_agree": {
+  "both_nc": 42,
+  "both_named": 109
+ },
+ "conditional_named_agreement": 0.232409381663113,
+ "verdict2": "NAMING_UNRELIABLE",
+ "unmatched_by_page": {
+  "f21r": 41,
+  "f39r": 88,
+  "f55v": 93,
+  "f5v": 70
+ },
+ "named_disagreements": 360,
+ "confusion": {
+  "9-c": 56,
+  "c-o": 50,
+  "9-o": 34,
+  "H-o": 24,
+  "8-c": 23,
+  "H-c": 21,
+  "4-o": 19,
+  "2-c": 18,
+  "4-c": 16,
+  "2-9": 15,
+  "8-o": 15,
+  "8-9": 11,
+  "9-H": 10,
+  "2-4": 10,
+  "2-o": 8,
+  "2-H": 7,
+  "8-H": 6,
+  "4-9": 5,
+  "4-H": 4,
+  "4-8": 4,
+  "2-8": 4
+ },
+ "per_line": [
+  {
+   "page": "f21r",
+   "line": 0,
+   "n_a": 44,
+   "n_b": 50,
+   "matched": 43,
+   "unmatched_a": 1,
+   "unmatched_b": 7,
+   "agree": 12
+  },
+  {
+   "page": "f21r",
+   "line": 1,
+   "n_a": 47,
+   "n_b": 47,
+   "matched": 43,
+   "unmatched_a": 4,
+   "unmatched_b": 4,
+   "agree": 10
+  },
+  {
+   "page": "f21r",
+   "line": 2,
+   "n_a": 38,
+   "n_b": 37,
+   "matched": 35,
+   "unmatched_a": 3,
+   "unmatched_b": 2,
+   "agree": 5
+  },
+  {
+   "page": "f21r",
+   "line": 3,
+   "n_a": 45,
+   "n_b": 47,
+   "matched": 42,
+   "unmatched_a": 3,
+   "unmatched_b": 5,
+   "agree": 17
+  },
+  {
+   "page": "f21r",
+   "line": 4,
+   "n_a": 46,
+   "n_b": 38,
+   "matched": 36,
+   "unmatched_a": 10,
+   "unmatched_b": 2,
+   "agree": 2
+  },
+  {
+   "page": "f39r",
+   "line": 0,
+   "n_a": 47,
+   "n_b": 53,
+   "matched": 42,
+   "unmatched_a": 5,
+   "unmatched_b": 11,
+   "agree": 5
+  },
+  {
+   "page": "f39r",
+   "line": 1,
+   "n_a": 51,
+   "n_b": 50,
+   "matched": 40,
+   "unmatched_a": 11,
+   "unmatched_b": 10,
+   "agree": 8
+  },
+  {
+   "page": "f39r",
+   "line": 2,
+   "n_a": 55,
+   "n_b": 58,
+   "matched": 49,
+   "unmatched_a": 6,
+   "unmatched_b": 9,
+   "agree": 7
+  },
+  {
+   "page": "f39r",
+   "line": 3,
+   "n_a": 49,
+   "n_b": 56,
+   "matched": 43,
+   "unmatched_a": 6,
+   "unmatched_b": 13,
+   "agree": 8
+  },
+  {
+   "page": "f39r",
+   "line": 4,
+   "n_a": 47,
+   "n_b": 58,
+   "matched": 44,
+   "unmatched_a": 3,
+   "unmatched_b": 14,
+   "agree": 3
+  },
+  {
+   "page": "f55v",
+   "line": 0,
+   "n_a": 33,
+   "n_b": 41,
+   "matched": 29,
+   "unmatched_a": 4,
+   "unmatched_b": 12,
+   "agree": 7
+  },
+  {
+   "page": "f55v",
+   "line": 1,
+   "n_a": 35,
+   "n_b": 44,
+   "matched": 29,
+   "unmatched_a": 6,
+   "unmatched_b": 15,
+   "agree": 7
+  },
+  {
+   "page": "f55v",
+   "line": 2,
+   "n_a": 39,
+   "n_b": 44,
+   "matched": 33,
+   "unmatched_a": 6,
+   "unmatched_b": 11,
+   "agree": 5
+  },
+  {
+   "page": "f55v",
+   "line": 3,
+   "n_a": 37,
+   "n_b": 46,
+   "matched": 31,
+   "unmatched_a": 6,
+   "unmatched_b": 15,
+   "agree": 6
+  },
+  {
+   "page": "f55v",
+   "line": 4,
+   "n_a": 35,
+   "n_b": 47,
+   "matched": 32,
+   "unmatched_a": 3,
+   "unmatched_b": 15,
+   "agree": 5
+  },
+  {
+   "page": "f5v",
+   "line": 0,
+   "n_a": 41,
+   "n_b": 48,
+   "matched": 38,
+   "unmatched_a": 3,
+   "unmatched_b": 10,
+   "agree": 15
+  },
+  {
+   "page": "f5v",
+   "line": 1,
+   "n_a": 41,
+   "n_b": 47,
+   "matched": 38,
+   "unmatched_a": 3,
+   "unmatched_b": 9,
+   "agree": 9
+  },
+  {
+   "page": "f5v",
+   "line": 2,
+   "n_a": 39,
+   "n_b": 44,
+   "matched": 34,
+   "unmatched_a": 5,
+   "unmatched_b": 10,
+   "agree": 9
+  },
+  {
+   "page": "f5v",
+   "line": 3,
+   "n_a": 43,
+   "n_b": 48,
+   "matched": 39,
+   "unmatched_a": 4,
+   "unmatched_b": 9,
+   "agree": 8
+  },
+  {
+   "page": "f5v",
+   "line": 4,
+   "n_a": 43,
+   "n_b": 46,
+   "matched": 36,
+   "unmatched_a": 7,
+   "unmatched_b": 10,
+   "agree": 3
+  }
+ ]
+}

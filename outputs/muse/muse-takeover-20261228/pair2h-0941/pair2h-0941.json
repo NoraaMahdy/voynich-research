@@ -1,0 +1,60 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "step1_pair_2H_by_page": {},
+  "step1_pair_2H_disagree": 0,
+  "step1_share": 0.0,
+  "step1_touch_2_or_H_named": 55,
+  "step1_verdict": "PAIR_2H_NOT_SYSTEMATIC",
+  "step2_per_label": {
+    "2": {
+      "counterparts": {
+        "4": 2,
+        "8": 3,
+        "9": 13,
+        "c": 7,
+        "o": 3
+      },
+      "disagree": 28,
+      "top_counterpart": "9",
+      "top_n": 13,
+      "top_share": 0.4643
+    },
+    "H": {
+      "counterparts": {
+        "4": 2,
+        "9": 8,
+        "c": 9,
+        "o": 8
+      },
+      "disagree": 27,
+      "top_counterpart": "c",
+      "top_n": 9,
+      "top_share": 0.3333
+    }
+  },
+  "step2_verdict": "COUNTERPART_CONCENTRATED",
+  "step3_diff": 0.2071,
+  "step3_named_by_page": {
+    "f21r": 127,
+    "f39r": 91,
+    "f55v": 41,
+    "f5v": 45
+  },
+  "step3_named_weak_pages": 136,
+  "step3_share_named_weak": 0.4474,
+  "step3_share_touch_weak": 0.6545,
+  "step3_touch_by_page": {
+    "f21r": 16,
+    "f39r": 29,
+    "f55v": 3,
+    "f5v": 7
+  },
+  "step3_touch_weak_pages": 36,
+  "step3_verdict": "ZERO_LABELS_WEAK_PAGES",
+  "verdict": "PAIR_2H_NOT_SYSTEMATIC + COUNTERPART_CONCENTRATED + ZERO_LABELS_WEAK_PAGES"
+}

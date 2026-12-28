@@ -1,0 +1,26 @@
+step1 letters.csv bytes=24991 sha256=617c223e35d6208ddd2225b5dfe46d13663d98283c6d5b5445d0aa7bd69fc164 claimed=617c223e35d6208ddd2225b5dfe46d13663d98283c6d5b5445d0aa7bd69fc164 match=True
+step1 letters-b.csv bytes=23011 sha256=a8a422d943dbb633cd9479649eb7d064366252a8eb0c189c07cdf4c1fc43158f claimed=a8a422d943dbb633cd9479649eb7d064366252a8eb0c189c07cdf4c1fc43158f match=True
+step1 boxes.csv bytes=505 sha256=62ddaffa3c7a2a0b0effd423cc0bfedae85974aebe7646ec049a902c494b583a claimed=62ddaffa3c7a2a0b0effd423cc0bfedae85974aebe7646ec049a902c494b583a match=True
+step1 manual.csv bytes=52739 sha256=6afb4ef1e83886fe6467ee7a5a09ba3a6818b5fa317cc51ec24157e362f0088b claimed=6afb4ef1e83886fe6467ee7a5a09ba3a6818b5fa317cc51ec24157e362f0088b match=True
+step1 RESULT-heldout-2026-12-28.md bytes=4041 sha256=188258531bc67f5e78c679b1719c1f406dada0fb0dd453e8b41a46ef71d7be46 claimed=188258531bc67f5e78c679b1719c1f406dada0fb0dd453e8b41a46ef71d7be46 match=True
+step1 verdict=HASHES_MATCH
+step2 letters.csv rows=1018 named=462 nc=556 lines=20 pages=4
+step2 letters.csv page=f21r rows=230 named=171 nc=59
+step2 letters.csv page=f39r rows=242 named=153 nc=89
+step2 letters.csv page=f55v rows=279 named=68 nc=211
+step2 letters.csv page=f5v rows=267 named=70 nc=197
+step2 letters.csv labels={'2': 32, '2?': 1, '4': 23, '8': 27, '9': 86, 'H': 6, 'H?': 2, 'NC': 556, 'c': 180, 'c?': 1, 'o': 104}
+step2 letters-b.csv rows=949 named=769 nc=180 lines=20 pages=4
+step2 letters-b.csv page=f21r rows=219 named=183 nc=36
+step2 letters-b.csv page=f39r rows=275 named=229 nc=46
+step2 letters-b.csv page=f55v rows=222 named=169 nc=53
+step2 letters-b.csv page=f5v rows=233 named=188 nc=45
+step2 letters-b.csv labels={'2': 16, '4': 66, '8': 55, '9': 145, 'H': 67, 'NC': 180, 'c': 261, 'o': 159}
+step2 verdict=RECOUNT_MATCH named_share=0.4538 nc_share=0.5462
+step3 heldout_stats.py sha256=9433d1e36148676b7e2666eff1ce180d998e6459cd7bf65a29a0ad6255671989
+step3 pairs=662 agree=198 raw=0.2991 unmatched_a=356 unmatched_b=287
+step3 both_nc n=83 agree=83
+step3 one_nc n=275 agree=0
+step3 both_named n=304 agree=115
+step3 conditional_named=115/304=0.3783 verdict=NAMING_UNRELIABLE_STANDS
+wrote pairs-final-0711.csv verify-final-0711.json

@@ -1,0 +1,71 @@
+{
+  "agreement": 115,
+  "disagreement": 189,
+  "named": 304,
+  "rows_total": 662,
+  "step1": {
+    "difference": 0.1505,
+    "expected_agreement_rate": 0.2278,
+    "labels_a": {
+      "2": 19,
+      "4": 15,
+      "8": 14,
+      "9": 55,
+      "H": 6,
+      "c": 122,
+      "o": 73
+    },
+    "labels_b": {
+      "2": 9,
+      "4": 25,
+      "8": 25,
+      "9": 65,
+      "H": 21,
+      "c": 99,
+      "o": 60
+    },
+    "observed_agreement_rate": 0.3783,
+    "verdict": "ABOVE_CHANCE"
+  },
+  "step2": {
+    "max_rate": 0.7582,
+    "min_rate": 0.5039,
+    "pages": {
+      "f21r": {
+        "disagreement": 64,
+        "named": 127,
+        "rate": 0.5039
+      },
+      "f39r": {
+        "disagreement": 69,
+        "named": 91,
+        "rate": 0.7582
+      },
+      "f55v": {
+        "disagreement": 23,
+        "named": 41,
+        "rate": 0.561
+      },
+      "f5v": {
+        "disagreement": 33,
+        "named": 45,
+        "rate": 0.7333
+      }
+    },
+    "spread": 0.2543,
+    "verdict": "PAGE_HETEROGENEOUS"
+  },
+  "step3": {
+    "above": {
+      "disagreement_rate": 0.5306,
+      "named": 147
+    },
+    "at_or_below": {
+      "disagreement_rate": 0.707,
+      "named": 157
+    },
+    "median_a_idx": 24.0,
+    "rate_difference": 0.1764,
+    "verdict": "POSITION_LINKED"
+  }
+}

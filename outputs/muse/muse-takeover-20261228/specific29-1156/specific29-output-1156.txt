@@ -1,0 +1,74 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "pair29_all": 13,
+  "pair29_f39r": 9,
+  "step1_left_edge_signed_diffs": [
+    3,
+    20,
+    21,
+    8,
+    5,
+    -1,
+    -1,
+    -8,
+    -4,
+    7,
+    -7,
+    -9,
+    -4
+  ],
+  "step1_median_abs_diff": 5,
+  "step1_median_left_edge_signed_diff": -1,
+  "step1_median_right_edge_signed_diff": -6,
+  "step1_right_edge_signed_diffs": [
+    6,
+    8,
+    2,
+    9,
+    -7,
+    -6,
+    -11,
+    -6,
+    -16,
+    9,
+    -15,
+    -14,
+    -2
+  ],
+  "step1_verdict": "PAIR_29_SIGNED_EXPANSION",
+  "step2_other_pair": {
+    "cases": 31,
+    "centre_nonpositive_cases": 16,
+    "centre_positive_cases": 15,
+    "median_abs_diff": 0.14,
+    "median_width_ratio_nonpositive": 0.9,
+    "median_width_ratio_positive": 1.04,
+    "other_pair": [
+      "9",
+      "c"
+    ],
+    "other_pair_count": 31,
+    "pairs_at_max_count": [
+      [
+        "9",
+        "c"
+      ]
+    ],
+    "verdict": "PAIR_29_WIDTH_CENTRE_29_SPECIFIC"
+  },
+  "step3_pair29_f39r": {
+    "cases": 9,
+    "centre_nonpositive_cases": 8,
+    "centre_positive_cases": 1,
+    "median_abs_diff": 0.2967,
+    "median_width_ratio_nonpositive": 0.7833,
+    "median_width_ratio_positive": 1.08,
+    "verdict": "PAIR_29_WIDTH_CENTRE_F39R_NOT_SHOWN"
+  },
+  "verdict": "PAIR_29_SIGNED_EXPANSION + PAIR_29_WIDTH_CENTRE_29_SPECIFIC + PAIR_29_WIDTH_CENTRE_F39R_NOT_SHOWN"
+}

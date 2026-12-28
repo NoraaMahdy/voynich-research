@@ -1,0 +1,41 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "pairs": 662
+  },
+  "step1": {
+    "b_label_9_count": 6,
+    "b_label_9_share": 0.4615,
+    "b_label_distribution": {
+      "4": 1,
+      "8": 3,
+      "9": 6,
+      "c": 1,
+      "o": 2
+    },
+    "n": 13,
+    "verdict": "F39R_DIFFUSE"
+  },
+  "step2": {
+    "a2_b9": 8,
+    "a9_b2": 5,
+    "verdict": "PAIR_COUNT_SYMMETRIC"
+  },
+  "step3": {
+    "abs_diff": 0.1949,
+    "f39r": {
+      "agree": 22,
+      "n": 91,
+      "rate": 0.2418
+    },
+    "other_pages": {
+      "agree": 93,
+      "n": 213,
+      "rate": 0.4366
+    },
+    "verdict": "F39R_PAGE_EFFECT"
+  },
+  "verdict": "F39R_DIFFUSE + PAIR_COUNT_SYMMETRIC + F39R_PAGE_EFFECT"
+}

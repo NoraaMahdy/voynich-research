@@ -1,0 +1,42 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "pair29_f39r": 9,
+  "six_lines03": 6,
+  "step1_comparison_cases": 23,
+  "step1_median_diff_comp_minus_six": -0.0933,
+  "step1_median_overlap_comparison": 0.5,
+  "step1_median_overlap_six": 0.5933,
+  "step1_six_overlaps": [
+    0.6571,
+    0.7742,
+    0.6667,
+    0.5294,
+    0.4054,
+    0.4103
+  ],
+  "step1_verdict": "PAIR_29_OVERLAP_NOT_LOW",
+  "step2_centre_diffs_a_minus_b": [
+    9,
+    28,
+    23,
+    17
+  ],
+  "step2_elsewhere_cases": 4,
+  "step2_positive": 4,
+  "step2_share_positive": 1.0,
+  "step2_verdict": "PAIR_29_CENTRE_ORDERED_ELSEWHERE",
+  "step3_lines03_nc29": 8,
+  "step3_lines03_pairs": 74,
+  "step3_rest_nc29": 10,
+  "step3_rest_pairs": 99,
+  "step3_share_diff": 0.0071,
+  "step3_share_lines03": 0.1081,
+  "step3_share_rest": 0.101,
+  "step3_verdict": "PAIR_29_NC_BOUNDARY_NOT_LINES03",
+  "verdict": "PAIR_29_OVERLAP_NOT_LOW + PAIR_29_CENTRE_ORDERED_ELSEWHERE + PAIR_29_NC_BOUNDARY_NOT_LINES03"
+}

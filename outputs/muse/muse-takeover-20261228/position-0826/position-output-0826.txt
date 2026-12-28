@@ -1,0 +1,92 @@
+{
+  "agreement": 115,
+  "disagreement": 189,
+  "named": 304,
+  "rows_total": 662,
+  "step1": {
+    "median_a_idx_locked": 24,
+    "pages": {
+      "f21r": {
+        "high_disagreement_rate": 0.3051,
+        "high_named": 59,
+        "low_disagreement_rate": 0.6765,
+        "low_named": 68,
+        "low_worse": true
+      },
+      "f39r": {
+        "high_disagreement_rate": 0.68,
+        "high_named": 50,
+        "low_disagreement_rate": 0.8537,
+        "low_named": 41,
+        "low_worse": true
+      },
+      "f55v": {
+        "high_disagreement_rate": 0.6667,
+        "high_named": 15,
+        "low_disagreement_rate": 0.5,
+        "low_named": 26,
+        "low_worse": false
+      },
+      "f5v": {
+        "high_disagreement_rate": 0.6957,
+        "high_named": 23,
+        "low_disagreement_rate": 0.7727,
+        "low_named": 22,
+        "low_worse": true
+      }
+    },
+    "pages_low_worse": 3,
+    "pages_total": 4,
+    "verdict": "WITHIN_PAGE_POSITION"
+  },
+  "step2": {
+    "labels": {
+      "2": {
+        "agreement": 0,
+        "agreement_rate": 0.0,
+        "named": 19
+      },
+      "4": {
+        "agreement": 4,
+        "agreement_rate": 0.2667,
+        "named": 15
+      },
+      "8": {
+        "agreement": 6,
+        "agreement_rate": 0.4286,
+        "named": 14
+      },
+      "9": {
+        "agreement": 17,
+        "agreement_rate": 0.3091,
+        "named": 55
+      },
+      "H": {
+        "agreement": 0,
+        "agreement_rate": 0.0,
+        "named": 6
+      },
+      "c": {
+        "agreement": 64,
+        "agreement_rate": 0.5246,
+        "named": 122
+      },
+      "o": {
+        "agreement": 24,
+        "agreement_rate": 0.3288,
+        "named": 73
+      }
+    },
+    "max_rate": 0.5246,
+    "min_rate": 0.0,
+    "spread": 0.5246,
+    "verdict": "LABEL_HETEROGENEOUS"
+  },
+  "step3": {
+    "a_named_b_nc": 49,
+    "a_nc_b_named": 226,
+    "asymmetry_ratio": 0.6436,
+    "both_nc": 83,
+    "verdict": "NC_ASYMMETRIC"
+  }
+}

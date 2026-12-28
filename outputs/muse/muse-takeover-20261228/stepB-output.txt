@@ -1,0 +1,6 @@
+pages 4   strips 20   one image per page   no overwrite
+  f21r   img/f21r.jpg  0d28a9ed56ad63a4  -> 5 strips
+  f39r   img/f39r.jpg  c86b9bc0182e1385  -> 5 strips
+  f55v   img/f55v.jpg  0e9b1dac025cad18  -> 5 strips
+  f5v    img/f5v.jpg  c294a7576438c767  -> 5 strips
+manifest strips/strips-manifest.csv  ceba95a83d1b8c0b7ce884debc2b62328aa5a1fa3641bbb1bdc31a4aac5ddb70

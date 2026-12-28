@@ -1,0 +1,59 @@
+hashes OK {"letters.csv": "7f34813d315260e268548cc4649de4a96d3db11e85dbcf483fad44addd54ad7e", "letters-b.csv": "a8a422d943dbb633cd9479649eb7d064366252a8eb0c189c07cdf4c1fc43158f", "inputs/v313-heldout_stats.py": "9433d1e36148676b7e2666eff1ce180d998e6459cd7bf65a29a0ad6255671989"}
+step1 pairs=756 agree=151 unmatched_a=99 unmatched_b=193
+step2 both_nc n=42 agree=42 share=1.0000
+step2 one_nc n=245 agree=0 share=0.0000
+step2 both_named n=469 agree=109 share=0.2324
+step2 conditional_named_agreement=0.2324 verdict=NAMING_UNRELIABLE
+step2 label_A=2 n=53 agree=0 share=0.0000
+step2 label_A=4 n=12 agree=2 share=0.1667
+step2 label_A=8 n=40 agree=7 share=0.1750
+step2 label_A=9 n=64 agree=12 share=0.1875
+step2 label_A=H n=48 agree=10 share=0.2083
+step2 label_A=c n=159 agree=60 share=0.3774
+step2 label_A=o n=93 agree=18 share=0.1935
+step3 unmatched_total=292 by_page={'f21r': 41, 'f39r': 88, 'f55v': 93, 'f5v': 70} top=f55v 93/292=0.3185
+step3 verdict_unmatched=SYSTEMIC_BOUNDARY_DIFF
+step3 named_disagreements=360
+step3 confusion 9-c n=56 share_of_named_disagreements=0.1556
+step3 confusion c-o n=50 share_of_named_disagreements=0.1389
+step3 confusion 9-o n=34 share_of_named_disagreements=0.0944
+step3 confusion H-o n=24 share_of_named_disagreements=0.0667
+step3 confusion 8-c n=23 share_of_named_disagreements=0.0639
+step3 confusion H-c n=21 share_of_named_disagreements=0.0583
+step3 confusion 4-o n=19 share_of_named_disagreements=0.0528
+step3 confusion 2-c n=18 share_of_named_disagreements=0.0500
+step3 confusion 4-c n=16 share_of_named_disagreements=0.0444
+step3 confusion 2-9 n=15 share_of_named_disagreements=0.0417
+step3 confusion 8-o n=15 share_of_named_disagreements=0.0417
+step3 confusion 8-9 n=11 share_of_named_disagreements=0.0306
+step3 confusion 9-H n=10 share_of_named_disagreements=0.0278
+step3 confusion 2-4 n=10 share_of_named_disagreements=0.0278
+step3 confusion 2-o n=8 share_of_named_disagreements=0.0222
+step3 confusion 2-H n=7 share_of_named_disagreements=0.0194
+step3 confusion 8-H n=6 share_of_named_disagreements=0.0167
+step3 confusion 4-9 n=5 share_of_named_disagreements=0.0139
+step3 confusion 4-H n=4 share_of_named_disagreements=0.0111
+step3 confusion 4-8 n=4 share_of_named_disagreements=0.0111
+step3 confusion 2-8 n=4 share_of_named_disagreements=0.0111
+step3 verdict_confusion=DIFFUSE
+line f21r_L0 nA=44 nB=50 matched=43 unA=1 unB=7 agree=12
+line f21r_L1 nA=47 nB=47 matched=43 unA=4 unB=4 agree=10
+line f21r_L2 nA=38 nB=37 matched=35 unA=3 unB=2 agree=5
+line f21r_L3 nA=45 nB=47 matched=42 unA=3 unB=5 agree=17
+line f21r_L4 nA=46 nB=38 matched=36 unA=10 unB=2 agree=2
+line f39r_L0 nA=47 nB=53 matched=42 unA=5 unB=11 agree=5
+line f39r_L1 nA=51 nB=50 matched=40 unA=11 unB=10 agree=8
+line f39r_L2 nA=55 nB=58 matched=49 unA=6 unB=9 agree=7
+line f39r_L3 nA=49 nB=56 matched=43 unA=6 unB=13 agree=8
+line f39r_L4 nA=47 nB=58 matched=44 unA=3 unB=14 agree=3
+line f55v_L0 nA=33 nB=41 matched=29 unA=4 unB=12 agree=7
+line f55v_L1 nA=35 nB=44 matched=29 unA=6 unB=15 agree=7
+line f55v_L2 nA=39 nB=44 matched=33 unA=6 unB=11 agree=5
+line f55v_L3 nA=37 nB=46 matched=31 unA=6 unB=15 agree=6
+line f55v_L4 nA=35 nB=47 matched=32 unA=3 unB=15 agree=5
+line f5v_L0 nA=41 nB=48 matched=38 unA=3 unB=10 agree=15
+line f5v_L1 nA=41 nB=47 matched=38 unA=3 unB=9 agree=9
+line f5v_L2 nA=39 nB=44 matched=34 unA=5 unB=10 agree=9
+line f5v_L3 nA=43 nB=48 matched=39 unA=4 unB=9 agree=8
+line f5v_L4 nA=43 nB=46 matched=36 unA=7 unB=10 agree=3
+wrote agreement-pairs-20261228-0356.csv agreement-diag-20261228-0356.json

@@ -1,0 +1,66 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "pairs": 662
+  },
+  "step1": {
+    "a_label_2_count": 8,
+    "a_label_2_share": 0.1231,
+    "a_label_distribution": {
+      "2": 8,
+      "4": 2,
+      "8": 3,
+      "9": 17,
+      "H": 2,
+      "c": 20,
+      "o": 13
+    },
+    "n": 65,
+    "verdict": "ONE_SIDED_2_TO_9"
+  },
+  "step2": {
+    "min_a_share": 0.6818,
+    "per_page": {
+      "f21r": {
+        "a_named_b_nc": 14,
+        "a_nc_b_named": 30,
+        "a_share": 0.6818,
+        "total": 44
+      },
+      "f39r": {
+        "a_named_b_nc": 20,
+        "a_nc_b_named": 50,
+        "a_share": 0.7143,
+        "total": 70
+      },
+      "f55v": {
+        "a_named_b_nc": 8,
+        "a_nc_b_named": 63,
+        "a_share": 0.8873,
+        "total": 71
+      },
+      "f5v": {
+        "a_named_b_nc": 7,
+        "a_nc_b_named": 83,
+        "a_share": 0.9222,
+        "total": 90
+      }
+    },
+    "verdict": "NC_ASYMMETRY_UNIFORM"
+  },
+  "step3": {
+    "n": 19,
+    "page_distribution": {
+      "f21r": 4,
+      "f39r": 13,
+      "f5v": 2
+    },
+    "top_count": 13,
+    "top_page": "f39r",
+    "top_share": 0.6842,
+    "verdict": "LABEL2_PAGE_CONCENTRATED"
+  },
+  "verdict": "ONE_SIDED_2_TO_9 + NC_ASYMMETRY_UNIFORM + LABEL2_PAGE_CONCENTRATED"
+}

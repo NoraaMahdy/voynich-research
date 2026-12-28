@@ -1,0 +1,86 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "pairs": 662
+  },
+  "step1": {
+    "gap_lowest_to_second": 0.0249,
+    "lowest_page": "f39r",
+    "per_page": {
+      "f21r": {
+        "agree": 63,
+        "n": 127,
+        "rate": 0.4961
+      },
+      "f39r": {
+        "agree": 22,
+        "n": 91,
+        "rate": 0.2418
+      },
+      "f55v": {
+        "agree": 18,
+        "n": 41,
+        "rate": 0.439
+      },
+      "f5v": {
+        "agree": 12,
+        "n": 45,
+        "rate": 0.2667
+      }
+    },
+    "ranking_low_to_high": [
+      "f39r",
+      "f5v",
+      "f55v",
+      "f21r"
+    ],
+    "second_lowest_page": "f5v",
+    "verdict": "PAGE_GRADIENT"
+  },
+  "step2": {
+    "abs_diff": 0.1438,
+    "f39r_no_label2": {
+      "agree": 22,
+      "n": 71,
+      "rate": 0.3099
+    },
+    "other_pages_no_label2": {
+      "agree": 93,
+      "n": 205,
+      "rate": 0.4537
+    },
+    "verdict": "LABEL2_DRIVEN"
+  },
+  "step3": {
+    "distinct_unordered_pairs": 16,
+    "distribution": {
+      "2/4": 1,
+      "2/8": 3,
+      "2/9": 9,
+      "2/c": 5,
+      "2/o": 2,
+      "4/9": 3,
+      "4/o": 2,
+      "8/9": 1,
+      "8/c": 5,
+      "8/o": 4,
+      "9/H": 4,
+      "9/c": 14,
+      "9/o": 3,
+      "H/c": 3,
+      "H/o": 2,
+      "c/o": 8
+    },
+    "f39r_named_disagreements": 69,
+    "top_count": 14,
+    "top_pair": [
+      "9",
+      "c"
+    ],
+    "top_share": 0.2029,
+    "verdict": "BROAD_DISAGREEMENT"
+  },
+  "verdict": "PAGE_GRADIENT + LABEL2_DRIVEN + BROAD_DISAGREEMENT"
+}

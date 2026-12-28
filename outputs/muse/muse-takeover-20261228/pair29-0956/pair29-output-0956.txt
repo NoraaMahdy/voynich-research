@@ -1,0 +1,28 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "pair_29_by_page": {
+    "f21r": 4,
+    "f39r": 9
+  },
+  "pair_29_disagree": 13,
+  "step1_f39r_n": 9,
+  "step1_f39r_share": 0.6923,
+  "step1_verdict": "PAIR_29_F39R_CONCENTRATED",
+  "step2_a2_b9": 8,
+  "step2_a9_b2": 5,
+  "step2_larger_share": 0.6154,
+  "step2_verdict": "PAIR_29_SYMMETRIC",
+  "step3_diff": 0.2449,
+  "step3_named_total": 304,
+  "step3_named_weak_pages": 136,
+  "step3_share_named_weak": 0.4474,
+  "step3_verdict": "PAIR_29_WEAK_PAGES",
+  "step3_weak_pages_n": 9,
+  "step3_weak_share": 0.6923,
+  "verdict": "PAIR_29_F39R_CONCENTRATED + PAIR_29_SYMMETRIC + PAIR_29_WEAK_PAGES"
+}

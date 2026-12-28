@@ -1,0 +1,8 @@
+tau=0.1 total_pieces=1675
+  f21r_L0:64 f21r_L1:94 f21r_L2:59 f21r_L3:93 f21r_L4:71 f39r_L0:88 f39r_L1:91 f39r_L2:101 f39r_L3:89 f39r_L4:59 f55v_L0:66 f55v_L1:89 f55v_L2:104 f55v_L3:98 f55v_L4:94 f5v_L0:90 f5v_L1:78 f5v_L2:74 f5v_L3:95 f5v_L4:78
+tau=0.22 total_pieces=1164
+  f21r_L0:14 f21r_L1:53 f21r_L2:54 f21r_L3:30 f21r_L4:59 f39r_L0:29 f39r_L1:77 f39r_L2:84 f39r_L3:73 f39r_L4:38 f55v_L0:62 f55v_L1:103 f55v_L2:85 f55v_L3:84 f55v_L4:67 f5v_L0:39 f5v_L1:50 f5v_L2:57 f5v_L3:59 f5v_L4:47
+tau=0.25 total_pieces=937
+  f21r_L0:9 f21r_L1:32 f21r_L2:42 f21r_L3:20 f21r_L4:44 f39r_L0:22 f39r_L1:69 f39r_L2:73 f39r_L3:55 f39r_L4:27 f55v_L0:50 f55v_L1:88 f55v_L2:76 f55v_L3:71 f55v_L4:66 f5v_L0:32 f5v_L1:30 f5v_L2:47 f5v_L3:50 f5v_L4:34
+widths tau0.22 {'n': 1164, 'min': 1, 'median': 4, 'p90': 11, 'max': 66}
+pieces-tau022.csv sha256 27764b69ec56b2bf4aeff2d03f0b03ade778882aed9e64f564ad98342565a3f5

@@ -1,0 +1,196 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "total": 662
+  },
+  "name9_non_c_full": {
+    "cases": 55,
+    "left_median_abs_diff": 6.0,
+    "name_first": 27,
+    "name_second": 28,
+    "pattern": true,
+    "right_median_abs_diff": 1.5
+  },
+  "step1_left_max": 9,
+  "step1_left_min": 1.0,
+  "step1_lopo": [
+    {
+      "cases": 32,
+      "cases_removed": 23,
+      "left_median_abs_diff": 9,
+      "name_first": 13,
+      "name_second": 19,
+      "page_removed": "f21r",
+      "pattern": false,
+      "right_median_abs_diff": 5
+    },
+    {
+      "cases": 35,
+      "cases_removed": 20,
+      "left_median_abs_diff": 1.0,
+      "name_first": 19,
+      "name_second": 16,
+      "page_removed": "f39r",
+      "pattern": false,
+      "right_median_abs_diff": 1.0
+    },
+    {
+      "cases": 50,
+      "cases_removed": 5,
+      "left_median_abs_diff": 2,
+      "name_first": 25,
+      "name_second": 25,
+      "page_removed": "f55v",
+      "pattern": false,
+      "right_median_abs_diff": 0
+    },
+    {
+      "cases": 48,
+      "cases_removed": 7,
+      "left_median_abs_diff": 7.0,
+      "name_first": 24,
+      "name_second": 24,
+      "page_removed": "f5v",
+      "pattern": true,
+      "right_median_abs_diff": 2.0
+    }
+  ],
+  "step1_pages": [
+    "f21r",
+    "f39r",
+    "f55v",
+    "f5v"
+  ],
+  "step1_right_max": 5,
+  "step1_right_min": 0,
+  "step1_verdict": "NAME9_PAGE_DEPENDENT",
+  "step2_left_values_9_first": [
+    22,
+    20,
+    21,
+    -4,
+    11,
+    13,
+    8,
+    -11,
+    -9,
+    -4,
+    0,
+    -10,
+    -13,
+    -15,
+    5,
+    -1,
+    -1,
+    12,
+    14,
+    17,
+    9,
+    3,
+    5,
+    2,
+    12,
+    1,
+    -4
+  ],
+  "step2_left_values_9_second": [
+    3,
+    6,
+    8,
+    -3,
+    4,
+    1,
+    8,
+    -10,
+    5,
+    -3,
+    5,
+    2,
+    6,
+    -7,
+    -8,
+    -4,
+    -6,
+    7,
+    -7,
+    -9,
+    -4,
+    -14,
+    -4,
+    -10,
+    -5,
+    -5,
+    10,
+    4
+  ],
+  "step2_match_9_first": 10,
+  "step2_match_9_second": 13,
+  "step2_n_9_first": 27,
+  "step2_n_9_second": 28,
+  "step2_rate_9_first": 0.37037037037037035,
+  "step2_rate_9_second": 0.4642857142857143,
+  "step2_verdict": "NAME9_CASE_SIGN_MEDIAN_ONLY",
+  "step3_eligible_other_names": [
+    {
+      "cases": 28,
+      "left_median_abs_diff": 3,
+      "name": "2",
+      "name_first": 19,
+      "name_second": 9,
+      "pattern": false,
+      "right_median_abs_diff": 5
+    },
+    {
+      "cases": 32,
+      "left_median_abs_diff": 5,
+      "name": "4",
+      "name_first": 11,
+      "name_second": 21,
+      "pattern": false,
+      "right_median_abs_diff": 8
+    },
+    {
+      "cases": 27,
+      "left_median_abs_diff": 3.0,
+      "name": "8",
+      "name_first": 8,
+      "name_second": 19,
+      "pattern": false,
+      "right_median_abs_diff": 5.5
+    },
+    {
+      "cases": 27,
+      "left_median_abs_diff": 16.0,
+      "name": "H",
+      "name_first": 6,
+      "name_second": 21,
+      "pattern": true,
+      "right_median_abs_diff": 2.0
+    },
+    {
+      "cases": 93,
+      "left_median_abs_diff": 7.5,
+      "name": "c",
+      "name_first": 58,
+      "name_second": 35,
+      "pattern": false,
+      "right_median_abs_diff": 3.0
+    },
+    {
+      "cases": 85,
+      "left_median_abs_diff": 1.0,
+      "name": "o",
+      "name_first": 49,
+      "name_second": 36,
+      "pattern": false,
+      "right_median_abs_diff": 7.0
+    }
+  ],
+  "step3_pattern_hits": [
+    "H"
+  ],
+  "step3_verdict": "NAME9_PATTERN_NOT_UNIQUE",
+  "verdict": "NAME9_PAGE_DEPENDENT + NAME9_CASE_SIGN_MEDIAN_ONLY + NAME9_PATTERN_NOT_UNIQUE"
+}

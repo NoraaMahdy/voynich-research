@@ -1,0 +1,108 @@
+{
+ "commit": "fa61791b702f195d3e05a43ef1f53e36d41eedbf",
+ "hashes": {
+  "letters.csv": "617c223e35d6208ddd2225b5dfe46d13663d98283c6d5b5445d0aa7bd69fc164",
+  "letters-b.csv": "a8a422d943dbb633cd9479649eb7d064366252a8eb0c189c07cdf4c1fc43158f",
+  "boxes.csv": "62ddaffa3c7a2a0b0effd423cc0bfedae85974aebe7646ec049a902c494b583a",
+  "manual.csv": "6afb4ef1e83886fe6467ee7a5a09ba3a6818b5fa317cc51ec24157e362f0088b",
+  "RESULT-heldout-2026-12-28.md": "188258531bc67f5e78c679b1719c1f406dada0fb0dd453e8b41a46ef71d7be46"
+ },
+ "verdict1": "HASHES_MATCH",
+ "recount_a": {
+  "rows": 1018,
+  "named": 462,
+  "nc": 556,
+  "lines": 20,
+  "pages": 4,
+  "labels": {
+   "2": 32,
+   "2?": 1,
+   "4": 23,
+   "8": 27,
+   "9": 86,
+   "H": 6,
+   "H?": 2,
+   "NC": 556,
+   "c": 180,
+   "c?": 1,
+   "o": 104
+  },
+  "per_page": {
+   "f21r": {
+    "rows": 230,
+    "named": 171,
+    "nc": 59
+   },
+   "f39r": {
+    "rows": 242,
+    "named": 153,
+    "nc": 89
+   },
+   "f55v": {
+    "rows": 279,
+    "named": 68,
+    "nc": 211
+   },
+   "f5v": {
+    "rows": 267,
+    "named": 70,
+    "nc": 197
+   }
+  }
+ },
+ "recount_b": {
+  "rows": 949,
+  "named": 769,
+  "nc": 180,
+  "lines": 20,
+  "pages": 4,
+  "labels": {
+   "2": 16,
+   "4": 66,
+   "8": 55,
+   "9": 145,
+   "H": 67,
+   "NC": 180,
+   "c": 261,
+   "o": 159
+  },
+  "per_page": {
+   "f21r": {
+    "rows": 219,
+    "named": 183,
+    "nc": 36
+   },
+   "f39r": {
+    "rows": 275,
+    "named": 229,
+    "nc": 46
+   },
+   "f55v": {
+    "rows": 222,
+    "named": 169,
+    "nc": 53
+   },
+   "f5v": {
+    "rows": 233,
+    "named": 188,
+    "nc": 45
+   }
+  }
+ },
+ "verdict2": "RECOUNT_MATCH",
+ "pairs": 662,
+ "agree": 198,
+ "unmatched_a": 356,
+ "unmatched_b": 287,
+ "cats": {
+  "both_named": 304,
+  "one_nc": 275,
+  "both_nc": 83
+ },
+ "cat_agree": {
+  "both_named": 115,
+  "both_nc": 83
+ },
+ "conditional_named_agreement": 0.3782894736842105,
+ "verdict3": "NAMING_UNRELIABLE_STANDS"
+}

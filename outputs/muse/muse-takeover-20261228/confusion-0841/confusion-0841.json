@@ -1,0 +1,68 @@
+{
+  "gate": {
+    "agree": 115,
+    "disagree": 189,
+    "named": 304,
+    "pairs": 662
+  },
+  "step1": {
+    "b_label_distribution": {
+      "4": 2,
+      "8": 3,
+      "9": 8,
+      "c": 3,
+      "o": 3
+    },
+    "n": 19,
+    "top_count": 8,
+    "top_label": "9",
+    "top_share": 0.4211,
+    "verdict": "DIFFUSE_CONFUSION"
+  },
+  "step2": {
+    "a_higher_pages": 4,
+    "pages": 4,
+    "per_page": {
+      "f21r": {
+        "a_higher": true,
+        "a_named_b_nc": 14,
+        "a_nc_b_named": 30,
+        "pairs": 189
+      },
+      "f39r": {
+        "a_higher": true,
+        "a_named_b_nc": 20,
+        "a_nc_b_named": 50,
+        "pairs": 173
+      },
+      "f55v": {
+        "a_higher": true,
+        "a_named_b_nc": 8,
+        "a_nc_b_named": 63,
+        "pairs": 137
+      },
+      "f5v": {
+        "a_higher": true,
+        "a_named_b_nc": 7,
+        "a_nc_b_named": 83,
+        "pairs": 163
+      }
+    },
+    "verdict": "READER_A_NC_GLOBAL"
+  },
+  "step3": {
+    "abs_diff": 0.0312,
+    "gt24": {
+      "a_nc": 147,
+      "n": 326,
+      "rate": 0.4509
+    },
+    "le24": {
+      "a_nc": 162,
+      "n": 336,
+      "rate": 0.4821
+    },
+    "verdict": "NC_NOT_POSITION_LINKED"
+  },
+  "verdict": "DIFFUSE_CONFUSION + READER_A_NC_GLOBAL + NC_NOT_POSITION_LINKED"
+}

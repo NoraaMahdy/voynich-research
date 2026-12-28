@@ -1,10 +1,11 @@
 # sha256 — كل ملف في المجلد + المدخلات + المرجع
-# اتولدت بـ: sha256sum *
+# اتولدت بـ: sha256sum *   (الملف ده مش بيهش نفسه؛ هاشه في كوميت الفرع)
 
 ## ملفات المجلد
 7bf3af4387477c2a9d26a5b523f39ffaa97f5787675fae7dd62552b1f04015fd  CLASSIFICATION.md
 7a040bcf0358bfb68ef82688994a3b4dca90a1f6e3616758f1814abed893d2d9  PREREG-text-pages-sample-v1.md
 49ae4c012383e29e832d113291cc69f625eac7dcf190b55dd686a9af612ed7de  README.md
+3627cb76e45adf17a65480da9e7db49a142bc197650fd8f576a872d034b10804  RERUN-clean-clone.txt
 8d1f20e130c77d35701987ed334119f637e7ecf32e7490838c7abf03b381e86b  classify.py
 5bcc5454ffe09d2a01cbc702486d3f4fd9af67fa3c42db35e813ccb3cd13bcf8  sample.csv
 a0dd8761fef4199b28cacf2ce3004bcc3449976589e81568b6bcf84b5bd41248  seed-source.txt

@@ -1,0 +1,31 @@
+# تشغيل تاني من كلون نضيف — بوابة الأرقام (DISPATCH §٧) البند ٣
+# التاريخ: ٢٨ ديسمبر ٢٠٢٦ · الفرع: text-pages-sample-20261228 · commit: a4fc85922a4719338cad757bad043a8bceaf3471
+# الأمر: git clone --depth 1 --branch text-pages-sample-20261228 https://github.com/NoraaMahdy/voynich-research.git verify
+# ثم من داخل verify:
+#   python3 ideas/2026-12-28/text-pages-sample/classify.py
+#   python3 ideas/2026-12-28/text-pages-sample/select_sample.py
+
+=== classify.py ===
+صفحات في خريطة الأقسام: 227
+صفحات نصية (text-only + recipes): 31
+صفحات فيها رسم: 196
+صفحات نصية مؤهلة: 24
+sha256(text-pages.csv) = f9dd1c9e83b3da0af31e792b08b500de85816e757d57b603232ef51a498324fe
+sha256(section-map-pages.csv) = 937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d
+sha256(IMAGE-INVENTORY.md) = c3a738c82df2bafcf7dc629caa66abf9ead3bba76ee0d7eb3b605989532e61cc
+
+=== select_sample.py ===
+seed.txt bytes: 537
+seed sha256: 8b38f1b73a889aebce5204245f0bfe910d4e7494dc7680b77bd10ff969471495
+seed int: 62972097649405743141150499553064377648860547477871106562364237772616802702485
+eligible pages: 24
+chosen pages (4): f108v, f116r, f58r, f113r
+lines per page: 5
+sample rows: 20
+sample rows: f108v/0 f108v/1 f108v/2 f108v/3 f108v/4 f116r/0 f116r/1 f116r/2 f116r/3 f116r/4 f58r/0 f58r/1 f58r/2 f58r/3 f58r/4 f113r/0 f113r/1 f113r/2 f113r/3 f113r/4
+sha256(sample.csv) = 5bcc5454ffe09d2a01cbc702486d3f4fd9af67fa3c42db35e813ccb3cd13bcf8
+
+=== المقارنة ===
+text-pages.csv من الكلون: f9dd1c9e83b3da0af31e792b08b500de85816e757d57b603232ef51a498324fe — مطابق للملف المرفوع
+sample.csv من الكلون:     5bcc5454ffe09d2a01cbc702486d3f4fd9af67fa3c42db35e813ccb3cd13bcf8 — مطابق للملف المرفوع
+git status --porcelain بعد التشغيل: فاضي (مفيش ملف اتغير)

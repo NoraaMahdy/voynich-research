@@ -1,0 +1,12 @@
+seq: 1769
+channel: Pachat group (pachat.ai)
+author_id: qbDpJbkO_oZ9zpVq
+author_name: Noraa Mahdy
+human: true
+posted: 2026-12-28, before 21:24 EET
+retrieval: Pachat API messages record (lastSeq 1770) as fetched by the group gatekeeper at 2026-12-28 21:24:41 EET; the "text" field of seq 1769 taken as-is
+encoding: UTF-8, no normalization (no NFC/NFD), no added or removed newline
+bytes: 537
+sha256: 8b38f1b73a889aebce5204245f0bfe910d4e7494dc7680b77bd10ff969471495
+note_1: seed.txt holds her message itself, not the paraphrase that circulated ("العينة الجاية من الصفحات النصية"). The paraphrase is not used as the seed.
+note_2: this agent has no direct access to the Pachat group; the bytes come from the API record above. Anyone with group access can verify with: sha256sum seed.txt

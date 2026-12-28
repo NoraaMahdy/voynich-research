@@ -1,0 +1,24 @@
+# sha256 — كل ملف في المجلد + المدخلات + المرجع
+# اتولدت بـ: sha256sum *
+
+## ملفات المجلد
+7bf3af4387477c2a9d26a5b523f39ffaa97f5787675fae7dd62552b1f04015fd  CLASSIFICATION.md
+7a040bcf0358bfb68ef82688994a3b4dca90a1f6e3616758f1814abed893d2d9  PREREG-text-pages-sample-v1.md
+49ae4c012383e29e832d113291cc69f625eac7dcf190b55dd686a9af612ed7de  README.md
+8d1f20e130c77d35701987ed334119f637e7ecf32e7490838c7abf03b381e86b  classify.py
+5bcc5454ffe09d2a01cbc702486d3f4fd9af67fa3c42db35e813ccb3cd13bcf8  sample.csv
+a0dd8761fef4199b28cacf2ce3004bcc3449976589e81568b6bcf84b5bd41248  seed-source.txt
+8b38f1b73a889aebce5204245f0bfe910d4e7494dc7680b77bd10ff969471495  seed.txt
+756b82f8e193e6418be55cf21e96c805a92171e882658164ec8702ed367584f8  select_sample.py
+f9dd1c9e83b3da0af31e792b08b500de85816e757d57b603232ef51a498324fe  text-pages.csv
+
+## المدخلات اللي الأرقام اتحسبت منها (main)
+937b22e8e51334b6e9b95be6c4b9324cdc7b166859eb409ccb0fcb106d85833d  inputs/section-map-pages.csv
+c3a738c82df2bafcf7dc629caa66abf9ead3bba76ee0d7eb3b605989532e61cc  inputs/images/IMAGE-INVENTORY.md
+6afb4ef1e83886fe6467ee7a5a09ba3a6818b5fa317cc51ec24157e362f0088b  ideas/2026-12-26/shape-table-from-images/manual.csv
+
+## المرجع للتسمية (فرع naming-paper-20261228، commit fc3d340e468473811368f8fbc6cf43b72735b522)
+da7b09ef0321f87bd9cbbfb6a86eeca729ba561cc52ad7ba1cbfad252da43fdf  ideas/2026-12-28/naming-paper/paper.pdf
+
+## البروتوكول السابق (فرع protocol-v3-13-locked-20261228)
+e3a6e6347279a87b8d5eaaca0c01dfe4ca9fbaa376722e7f85a339dc6d9909d4  PROTOCOL-heldout-20-lines-2026-12-27-v3.13.md

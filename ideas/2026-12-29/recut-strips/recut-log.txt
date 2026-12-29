@@ -1,0 +1,47 @@
+== f21r marked cols 1680 | centres [738, 823, 894, 1028, 1108, 1178]
+   gaps [759, 854, 931, 1047, 1124]
+   registered internal boundaries [759, 848, 929, 1048] -> nearest gap [0, 6, 2, 1] px
+== f39r marked cols 1995 | centres [412, 493, 564, 624, 708, 750]
+   gaps [443, 520, 589, 667, 729]
+   registered internal boundaries [460, 530, 598, 666] -> nearest gap [17, 10, 9, 1] px
+== f55v marked cols 2032 | centres [334, 374, 425, 466, 524, 588, 645, 704]
+   gaps [364, 398, 438, 512, 544, 627, 686]
+   registered internal boundaries [479, 546, 610, 668] -> nearest gap [33, 2, 17, 18] px
+== f5v marked cols 1740 | centres [703, 795, 874, 966, 1059, 1129]
+   gaps [731, 820, 908, 989, 1075]
+   registered internal boundaries [737, 822, 900, 983] -> nearest gap [6, 2, 8, 6] px
+
+calibration OK: on ['f21r', 'f5v'] every registered boundary is within 8 px of a detected gap
+
+-- f39r: kept line centres [412, 493, 564, 624, 708] (pitch 76.0); dropped [750]
+   new bands [(321, 443), (443, 520), (520, 589), (589, 667), (667, 729)]
+   old bands [(330, 460), (461, 530), (531, 598), (599, 666), (667, 748)]
+
+-- f55v: kept line centres [466, 524, 588, 645, 704] (pitch 58.5); dropped [334, 374, 425]
+   new bands [(438, 512), (512, 544), (544, 627), (627, 686), (686, 749)]
+   old bands [(384, 479), (480, 546), (547, 610), (611, 668), (669, 725)]
+   f39r line bodies per new band: [1, 1, 1, 1, 1] -> OK
+   f55v line bodies per new band: [1, 1, 1, 1, 1] -> OK
+   R5 visual: f39r PASS, f55v FAIL (two offset text columns; see evidence_f55v_before_after.png)
+
+gates: PASS
+good pages unchanged: True
+   f39r edges before->after [(460, 443, 17, 0), (530, 520, 10, 0), (598, 589, 9, 0), (666, 667, 1, 0), (748, 729, 19, 0)]
+   f55v edges before->after [(479, 512, 33, 0), (546, 544, 2, 0), (610, 627, 17, 0), (668, 686, 18, 0), (725, 749, 39, 63)]
+
+== agreement
+baseline (published cut)           pairs  662 agree 198 raw 0.2991 [0.265,0.335] | bothnamed 304 agree 115 cond 0.3783
+page f21r                          pairs  189 agree  81 raw 0.4286 [0.360,0.500] | bothnamed 127 agree  63 cond 0.4961
+page f39r                          pairs  173 agree  34 raw 0.1965 [0.144,0.262] | bothnamed  91 agree  22 cond 0.2418
+page f55v                          pairs  137 agree  43 raw 0.3139 [0.242,0.396] | bothnamed  41 agree  18 cond 0.4390
+page f5v                           pairs  163 agree  40 raw 0.2454 [0.186,0.317] | bothnamed  45 agree  12 cond 0.2667
+re-lined marks dropped (ink outside every new band): {'A': 17, 'B': 68}
+re-cut strips (re-lined)           pairs  653 agree 196 raw 0.3002 [0.266,0.336] | bothnamed 304 agree 113 cond 0.3717
+page f21r                          pairs  189 agree  81 raw 0.4286 [0.360,0.500] | bothnamed 127 agree  63 cond 0.4961
+page f39r                          pairs  168 agree  33 raw 0.1964 [0.143,0.263] | bothnamed  91 agree  21 cond 0.2308
+page f55v                          pairs  133 agree  42 raw 0.3158 [0.243,0.399] | bothnamed  41 agree  17 cond 0.4146
+page f5v                           pairs  163 agree  40 raw 0.2454 [0.186,0.317] | bothnamed  45 agree  12 cond 0.2667
+the two re-cut pages               pairs  301 agree  75 raw 0.2492 [0.204,0.301] | bothnamed 132 agree  38 cond 0.2879
+same two, old cut                  pairs  310 agree  77 raw 0.2484 [0.204,0.299] | bothnamed 132 agree  40 cond 0.3030
+
+wrote new-boxes.csv
